@@ -1,0 +1,848 @@
+{
+  "language": "en",
+  "full_text": "If you fall asleep holding two steel balls, you might wake up a genius. You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand. Then, you just let yourself drift off. Now, here's the weird part. The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake. Sounds like the worst nap ever. But Thomas Edison was rumored to do it on purpose. That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake. Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.88,
+      "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+      "words": [
+        {
+          "word": "If",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "you",
+          "start": 0.24,
+          "end": 0.4
+        },
+        {
+          "word": "fall",
+          "start": 0.4,
+          "end": 0.56
+        },
+        {
+          "word": "asleep",
+          "start": 0.56,
+          "end": 0.96
+        },
+        {
+          "word": "holding",
+          "start": 0.96,
+          "end": 1.28
+        },
+        {
+          "word": "two",
+          "start": 1.28,
+          "end": 1.48
+        },
+        {
+          "word": "steel",
+          "start": 1.52,
+          "end": 1.84
+        },
+        {
+          "word": "balls,",
+          "start": 1.84,
+          "end": 2.4
+        },
+        {
+          "word": "you",
+          "start": 2.4,
+          "end": 2.56
+        },
+        {
+          "word": "might",
+          "start": 2.56,
+          "end": 2.76
+        },
+        {
+          "word": "wake",
+          "start": 2.8,
+          "end": 3.04
+        },
+        {
+          "word": "up",
+          "start": 3.04,
+          "end": 3.2
+        },
+        {
+          "word": "a",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "word": "genius.",
+          "start": 3.28,
+          "end": 3.88
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 3,
+        "timestamp": 1.733,
+        "filename": "keyframe_0003_00-01-733.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.92,
+      "end": 9.8,
+      "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+      "words": [
+        {
+          "word": "You",
+          "start": 3.92,
+          "end": 4.08
+        },
+        {
+          "word": "see,",
+          "start": 4.08,
+          "end": 4.4
+        },
+        {
+          "word": "first,",
+          "start": 4.4,
+          "end": 4.8
+        },
+        {
+          "word": "you",
+          "start": 4.8,
+          "end": 4.96
+        },
+        {
+          "word": "put",
+          "start": 4.96,
+          "end": 5.12
+        },
+        {
+          "word": "two",
+          "start": 5.12,
+          "end": 5.32
+        },
+        {
+          "word": "metal",
+          "start": 5.36,
+          "end": 5.68
+        },
+        {
+          "word": "plates",
+          "start": 5.68,
+          "end": 6.0
+        },
+        {
+          "word": "on",
+          "start": 6.0,
+          "end": 6.08
+        },
+        {
+          "word": "the",
+          "start": 6.08,
+          "end": 6.16
+        },
+        {
+          "word": "floor,",
+          "start": 6.16,
+          "end": 6.64
+        },
+        {
+          "word": "sit",
+          "start": 6.64,
+          "end": 6.96
+        },
+        {
+          "word": "down",
+          "start": 6.96,
+          "end": 7.12
+        },
+        {
+          "word": "right",
+          "start": 7.12,
+          "end": 7.32
+        },
+        {
+          "word": "above",
+          "start": 7.36,
+          "end": 7.68
+        },
+        {
+          "word": "them,",
+          "start": 7.68,
+          "end": 7.92
+        },
+        {
+          "word": "and",
+          "start": 7.92,
+          "end": 8.08
+        },
+        {
+          "word": "hold",
+          "start": 8.08,
+          "end": 8.24
+        },
+        {
+          "word": "a",
+          "start": 8.24,
+          "end": 8.32
+        },
+        {
+          "word": "steel",
+          "start": 8.32,
+          "end": 8.72
+        },
+        {
+          "word": "ball",
+          "start": 8.72,
+          "end": 9.04
+        },
+        {
+          "word": "in",
+          "start": 9.04,
+          "end": 9.2
+        },
+        {
+          "word": "each",
+          "start": 9.2,
+          "end": 9.36
+        },
+        {
+          "word": "hand.",
+          "start": 9.36,
+          "end": 9.8
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 13,
+        "timestamp": 7.066,
+        "filename": "keyframe_0013_00-07-066.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.84,
+      "end": 11.76,
+      "text": "Then, you just let yourself drift off.",
+      "words": [
+        {
+          "word": "Then,",
+          "start": 9.84,
+          "end": 10.16
+        },
+        {
+          "word": "you",
+          "start": 10.16,
+          "end": 10.32
+        },
+        {
+          "word": "just",
+          "start": 10.32,
+          "end": 10.52
+        },
+        {
+          "word": "let",
+          "start": 10.56,
+          "end": 10.76
+        },
+        {
+          "word": "yourself",
+          "start": 10.8,
+          "end": 11.12
+        },
+        {
+          "word": "drift",
+          "start": 11.12,
+          "end": 11.44
+        },
+        {
+          "word": "off.",
+          "start": 11.44,
+          "end": 11.76
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 20,
+        "timestamp": 11.066,
+        "filename": "keyframe_0020_00-11-065.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.76,
+      "end": 13.24,
+      "text": "Now, here's the weird part.",
+      "words": [
+        {
+          "word": "Now,",
+          "start": 11.76,
+          "end": 12.08
+        },
+        {
+          "word": "here's",
+          "start": 12.08,
+          "end": 12.32
+        },
+        {
+          "word": "the",
+          "start": 12.32,
+          "end": 12.48
+        },
+        {
+          "word": "weird",
+          "start": 12.48,
+          "end": 12.88
+        },
+        {
+          "word": "part.",
+          "start": 12.88,
+          "end": 13.24
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 23,
+        "timestamp": 12.766,
+        "filename": "keyframe_0023_00-12-765.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.36,
+      "end": 18.96,
+      "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+      "words": [
+        {
+          "word": "The",
+          "start": 13.36,
+          "end": 13.44
+        },
+        {
+          "word": "second",
+          "start": 13.44,
+          "end": 13.76
+        },
+        {
+          "word": "you",
+          "start": 13.76,
+          "end": 13.92
+        },
+        {
+          "word": "fall",
+          "start": 13.92,
+          "end": 14.16
+        },
+        {
+          "word": "asleep,",
+          "start": 14.16,
+          "end": 14.64
+        },
+        {
+          "word": "your",
+          "start": 14.64,
+          "end": 14.8
+        },
+        {
+          "word": "hands",
+          "start": 14.8,
+          "end": 15.12
+        },
+        {
+          "word": "go",
+          "start": 15.12,
+          "end": 15.28
+        },
+        {
+          "word": "limp,",
+          "start": 15.28,
+          "end": 15.76
+        },
+        {
+          "word": "the",
+          "start": 15.76,
+          "end": 15.84
+        },
+        {
+          "word": "balls",
+          "start": 15.84,
+          "end": 16.24
+        },
+        {
+          "word": "smash",
+          "start": 16.24,
+          "end": 16.56
+        },
+        {
+          "word": "into",
+          "start": 16.56,
+          "end": 16.76
+        },
+        {
+          "word": "the",
+          "start": 16.8,
+          "end": 16.88
+        },
+        {
+          "word": "plates,",
+          "start": 16.88,
+          "end": 17.36
+        },
+        {
+          "word": "and",
+          "start": 17.36,
+          "end": 17.44
+        },
+        {
+          "word": "the",
+          "start": 17.44,
+          "end": 17.6
+        },
+        {
+          "word": "noise",
+          "start": 17.6,
+          "end": 17.92
+        },
+        {
+          "word": "jolts",
+          "start": 17.92,
+          "end": 18.4
+        },
+        {
+          "word": "you",
+          "start": 18.4,
+          "end": 18.48
+        },
+        {
+          "word": "awake.",
+          "start": 18.48,
+          "end": 18.96
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 29,
+        "timestamp": 16.066,
+        "filename": "keyframe_0029_00-16-065.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 18.96,
+      "end": 20.68,
+      "text": "Sounds like the worst nap ever.",
+      "words": [
+        {
+          "word": "Sounds",
+          "start": 18.96,
+          "end": 19.28
+        },
+        {
+          "word": "like",
+          "start": 19.28,
+          "end": 19.44
+        },
+        {
+          "word": "the",
+          "start": 19.44,
+          "end": 19.52
+        },
+        {
+          "word": "worst",
+          "start": 19.52,
+          "end": 19.84
+        },
+        {
+          "word": "nap",
+          "start": 19.84,
+          "end": 20.24
+        },
+        {
+          "word": "ever.",
+          "start": 20.24,
+          "end": 20.68
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 36,
+        "timestamp": 19.799,
+        "filename": "keyframe_0036_00-19-798.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 20.72,
+      "end": 23.05,
+      "text": "But Thomas Edison was rumored to do it on purpose.",
+      "words": [
+        {
+          "word": "But",
+          "start": 20.72,
+          "end": 20.88
+        },
+        {
+          "word": "Thomas",
+          "start": 20.88,
+          "end": 21.2
+        },
+        {
+          "word": "Edison",
+          "start": 21.2,
+          "end": 21.68
+        },
+        {
+          "word": "was",
+          "start": 21.68,
+          "end": 21.76
+        },
+        {
+          "word": "rumored",
+          "start": 21.76,
+          "end": 22.08
+        },
+        {
+          "word": "to",
+          "start": 22.08,
+          "end": 22.16
+        },
+        {
+          "word": "do",
+          "start": 22.16,
+          "end": 22.32
+        },
+        {
+          "word": "it",
+          "start": 22.32,
+          "end": 22.4
+        },
+        {
+          "word": "on",
+          "start": 22.4,
+          "end": 22.56
+        },
+        {
+          "word": "purpose.",
+          "start": 22.56,
+          "end": 23.05
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 39,
+        "timestamp": 21.632,
+        "filename": "keyframe_0039_00-21-631.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 23.05,
+      "end": 31.05,
+      "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 23.05,
+          "end": 23.45
+        },
+        {
+          "word": "because",
+          "start": 23.45,
+          "end": 23.65
+        },
+        {
+          "word": "right",
+          "start": 23.69,
+          "end": 23.89
+        },
+        {
+          "word": "before",
+          "start": 23.93,
+          "end": 24.13
+        },
+        {
+          "word": "deep",
+          "start": 24.17,
+          "end": 24.49
+        },
+        {
+          "word": "sleep,",
+          "start": 24.49,
+          "end": 24.97
+        },
+        {
+          "word": "your",
+          "start": 24.97,
+          "end": 25.13
+        },
+        {
+          "word": "brain",
+          "start": 25.13,
+          "end": 25.37
+        },
+        {
+          "word": "hits",
+          "start": 25.37,
+          "end": 25.69
+        },
+        {
+          "word": "a",
+          "start": 25.69,
+          "end": 25.77
+        },
+        {
+          "word": "strange",
+          "start": 25.77,
+          "end": 26.13
+        },
+        {
+          "word": "halfway",
+          "start": 26.17,
+          "end": 26.73
+        },
+        {
+          "word": "state",
+          "start": 26.73,
+          "end": 26.97
+        },
+        {
+          "word": "called",
+          "start": 26.97,
+          "end": 27.13
+        },
+        {
+          "word": "hypnagogia,",
+          "start": 27.13,
+          "end": 28.17
+        },
+        {
+          "word": "where",
+          "start": 28.17,
+          "end": 28.33
+        },
+        {
+          "word": "it",
+          "start": 28.33,
+          "end": 28.41
+        },
+        {
+          "word": "starts",
+          "start": 28.41,
+          "end": 28.65
+        },
+        {
+          "word": "connecting",
+          "start": 28.65,
+          "end": 29.05
+        },
+        {
+          "word": "ideas",
+          "start": 29.05,
+          "end": 29.53
+        },
+        {
+          "word": "it",
+          "start": 29.53,
+          "end": 29.69
+        },
+        {
+          "word": "never",
+          "start": 29.69,
+          "end": 29.89
+        },
+        {
+          "word": "would",
+          "start": 29.93,
+          "end": 30.13
+        },
+        {
+          "word": "while",
+          "start": 30.25,
+          "end": 30.41
+        },
+        {
+          "word": "you're",
+          "start": 30.41,
+          "end": 30.65
+        },
+        {
+          "word": "awake.",
+          "start": 30.65,
+          "end": 31.05
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 49,
+        "timestamp": 26.965,
+        "filename": "keyframe_0049_00-26-964.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 31.05,
+      "end": 39.01,
+      "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+      "words": [
+        {
+          "word": "Normally,",
+          "start": 31.05,
+          "end": 31.53
+        },
+        {
+          "word": "you",
+          "start": 31.53,
+          "end": 31.69
+        },
+        {
+          "word": "sink",
+          "start": 31.69,
+          "end": 32.05
+        },
+        {
+          "word": "right",
+          "start": 32.09,
+          "end": 32.25
+        },
+        {
+          "word": "past",
+          "start": 32.25,
+          "end": 32.57
+        },
+        {
+          "word": "it",
+          "start": 32.57,
+          "end": 32.73
+        },
+        {
+          "word": "and",
+          "start": 32.73,
+          "end": 32.89
+        },
+        {
+          "word": "forget",
+          "start": 32.89,
+          "end": 33.25
+        },
+        {
+          "word": "everything,",
+          "start": 33.29,
+          "end": 33.73
+        },
+        {
+          "word": "but",
+          "start": 33.77,
+          "end": 33.85
+        },
+        {
+          "word": "the",
+          "start": 33.85,
+          "end": 34.01
+        },
+        {
+          "word": "crash",
+          "start": 34.01,
+          "end": 34.41
+        },
+        {
+          "word": "yanks",
+          "start": 34.41,
+          "end": 34.81
+        },
+        {
+          "word": "you",
+          "start": 34.81,
+          "end": 34.97
+        },
+        {
+          "word": "out",
+          "start": 34.97,
+          "end": 35.13
+        },
+        {
+          "word": "right",
+          "start": 35.13,
+          "end": 35.33
+        },
+        {
+          "word": "in",
+          "start": 35.37,
+          "end": 35.45
+        },
+        {
+          "word": "the",
+          "start": 35.45,
+          "end": 35.53
+        },
+        {
+          "word": "middle",
+          "start": 35.53,
+          "end": 35.77
+        },
+        {
+          "word": "of",
+          "start": 35.77,
+          "end": 35.85
+        },
+        {
+          "word": "it,",
+          "start": 35.85,
+          "end": 36.17
+        },
+        {
+          "word": "so",
+          "start": 36.17,
+          "end": 36.33
+        },
+        {
+          "word": "you",
+          "start": 36.33,
+          "end": 36.41
+        },
+        {
+          "word": "wake",
+          "start": 36.41,
+          "end": 36.65
+        },
+        {
+          "word": "up",
+          "start": 36.65,
+          "end": 36.85
+        },
+        {
+          "word": "holding",
+          "start": 36.89,
+          "end": 37.13
+        },
+        {
+          "word": "the",
+          "start": 37.13,
+          "end": 37.29
+        },
+        {
+          "word": "idea",
+          "start": 37.29,
+          "end": 37.73
+        },
+        {
+          "word": "instead",
+          "start": 37.77,
+          "end": 38.09
+        },
+        {
+          "word": "of",
+          "start": 38.09,
+          "end": 38.25
+        },
+        {
+          "word": "the",
+          "start": 38.25,
+          "end": 38.33
+        },
+        {
+          "word": "balls.",
+          "start": 38.33,
+          "end": 39.01
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 64,
+        "timestamp": 34.964,
+        "filename": "keyframe_0064_00-34-964.png"
+      }
+    }
+  ]
+}

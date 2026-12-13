@@ -1,0 +1,2437 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_Your_Brain_s_Secret_Idea_Zone.webm",
+  "analysis_time": "2026-12-12T12:10:05.272864",
+  "video_info": {
+    "duration": 38.731,
+    "keyframe_count": 72,
+    "segment_count": 9
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 18.51,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 5.44,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.733,
+      "timestamp_formatted": "00:01.733",
+      "filename": "keyframe_0003_00-01-733.png",
+      "filepath": "keyframes/keyframe_0003_00-01-733.png",
+      "change_percentage": 1.16,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.267,
+      "timestamp_formatted": "00:02.266",
+      "filename": "keyframe_0004_00-02-266.png",
+      "filepath": "keyframes/keyframe_0004_00-02-266.png",
+      "change_percentage": 4.31,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.8,
+      "timestamp_formatted": "00:02.799",
+      "filename": "keyframe_0005_00-02-799.png",
+      "filepath": "keyframes/keyframe_0005_00-02-799.png",
+      "change_percentage": 14.3,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.333,
+      "timestamp_formatted": "00:03.333",
+      "filename": "keyframe_0006_00-03-333.png",
+      "filepath": "keyframes/keyframe_0006_00-03-333.png",
+      "change_percentage": 8.02,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.866,
+      "timestamp_formatted": "00:03.866",
+      "filename": "keyframe_0007_00-03-866.png",
+      "filepath": "keyframes/keyframe_0007_00-03-866.png",
+      "change_percentage": 1.63,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.4,
+      "timestamp_formatted": "00:04.399",
+      "filename": "keyframe_0008_00-04-399.png",
+      "filepath": "keyframes/keyframe_0008_00-04-399.png",
+      "change_percentage": 2.37,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.933,
+      "timestamp_formatted": "00:04.932",
+      "filename": "keyframe_0009_00-04-932.png",
+      "filepath": "keyframes/keyframe_0009_00-04-932.png",
+      "change_percentage": 2.53,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.466,
+      "timestamp_formatted": "00:05.466",
+      "filename": "keyframe_0010_00-05-466.png",
+      "filepath": "keyframes/keyframe_0010_00-05-466.png",
+      "change_percentage": 1.79,
+      "transcript_context": [
+        {
+          "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 6.0,
+      "timestamp_formatted": "00:05.999",
+      "filename": "keyframe_0011_00-05-999.png",
+      "filepath": "keyframes/keyframe_0011_00-05-999.png",
+      "change_percentage": 4.93,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.533,
+      "timestamp_formatted": "00:06.532",
+      "filename": "keyframe_0012_00-06-532.png",
+      "filepath": "keyframes/keyframe_0012_00-06-532.png",
+      "change_percentage": 5.18,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 7.066,
+      "timestamp_formatted": "00:07.066",
+      "filename": "keyframe_0013_00-07-066.png",
+      "filepath": "keyframes/keyframe_0013_00-07-066.png",
+      "change_percentage": 2.74,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.799,
+      "timestamp_formatted": "00:07.799",
+      "filename": "keyframe_0014_00-07-799.png",
+      "filepath": "keyframes/keyframe_0014_00-07-799.png",
+      "change_percentage": 1.92,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.333,
+      "timestamp_formatted": "00:08.332",
+      "filename": "keyframe_0015_00-08-332.png",
+      "filepath": "keyframes/keyframe_0015_00-08-332.png",
+      "change_percentage": 1.61,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.866,
+      "timestamp_formatted": "00:08.866",
+      "filename": "keyframe_0016_00-08-866.png",
+      "filepath": "keyframes/keyframe_0016_00-08-866.png",
+      "change_percentage": 4.48,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.399,
+      "timestamp_formatted": "00:09.399",
+      "filename": "keyframe_0017_00-09-399.png",
+      "filepath": "keyframes/keyframe_0017_00-09-399.png",
+      "change_percentage": 7.51,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.933,
+      "timestamp_formatted": "00:09.932",
+      "filename": "keyframe_0018_00-09-932.png",
+      "filepath": "keyframes/keyframe_0018_00-09-932.png",
+      "change_percentage": 8.25,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.466,
+      "timestamp_formatted": "00:10.465",
+      "filename": "keyframe_0019_00-10-465.png",
+      "filepath": "keyframes/keyframe_0019_00-10-465.png",
+      "change_percentage": 4.31,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 11.066,
+      "timestamp_formatted": "00:11.065",
+      "filename": "keyframe_0020_00-11-065.png",
+      "filepath": "keyframes/keyframe_0020_00-11-065.png",
+      "change_percentage": 2.28,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.633,
+      "timestamp_formatted": "00:11.632",
+      "filename": "keyframe_0021_00-11-632.png",
+      "filepath": "keyframes/keyframe_0021_00-11-632.png",
+      "change_percentage": 1.66,
+      "transcript_context": [
+        {
+          "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+          "start": 3.92,
+          "end": 9.8
+        },
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 12.232,
+      "timestamp_formatted": "00:12.232",
+      "filename": "keyframe_0022_00-12-232.png",
+      "filepath": "keyframes/keyframe_0022_00-12-232.png",
+      "change_percentage": 1.34,
+      "transcript_context": [
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.766,
+      "timestamp_formatted": "00:12.765",
+      "filename": "keyframe_0023_00-12-765.png",
+      "filepath": "keyframes/keyframe_0023_00-12-765.png",
+      "change_percentage": 1.67,
+      "transcript_context": [
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 13.399,
+      "timestamp_formatted": "00:13.399",
+      "filename": "keyframe_0024_00-13-399.png",
+      "filepath": "keyframes/keyframe_0024_00-13-399.png",
+      "change_percentage": 1.28,
+      "transcript_context": [
+        {
+          "text": "Then, you just let yourself drift off.",
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.932,
+      "timestamp_formatted": "00:13.932",
+      "filename": "keyframe_0025_00-13-932.png",
+      "filepath": "keyframes/keyframe_0025_00-13-932.png",
+      "change_percentage": 1.19,
+      "transcript_context": [
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 14.466,
+      "timestamp_formatted": "00:14.465",
+      "filename": "keyframe_0026_00-14-465.png",
+      "filepath": "keyframes/keyframe_0026_00-14-465.png",
+      "change_percentage": 1.31,
+      "transcript_context": [
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.999,
+      "timestamp_formatted": "00:14.998",
+      "filename": "keyframe_0027_00-14-998.png",
+      "filepath": "keyframes/keyframe_0027_00-14-998.png",
+      "change_percentage": 1.93,
+      "transcript_context": [
+        {
+          "text": "Now, here's the weird part.",
+          "start": 11.76,
+          "end": 13.24
+        },
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 15.532,
+      "timestamp_formatted": "00:15.532",
+      "filename": "keyframe_0028_00-15-532.png",
+      "filepath": "keyframes/keyframe_0028_00-15-532.png",
+      "change_percentage": 2.2,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 16.066,
+      "timestamp_formatted": "00:16.065",
+      "filename": "keyframe_0029_00-16-065.png",
+      "filepath": "keyframes/keyframe_0029_00-16-065.png",
+      "change_percentage": 1.99,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.599,
+      "timestamp_formatted": "00:16.598",
+      "filename": "keyframe_0030_00-16-598.png",
+      "filepath": "keyframes/keyframe_0030_00-16-598.png",
+      "change_percentage": 3.95,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 17.132,
+      "timestamp_formatted": "00:17.132",
+      "filename": "keyframe_0031_00-17-132.png",
+      "filepath": "keyframes/keyframe_0031_00-17-132.png",
+      "change_percentage": 6.65,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.665,
+      "timestamp_formatted": "00:17.665",
+      "filename": "keyframe_0032_00-17-665.png",
+      "filepath": "keyframes/keyframe_0032_00-17-665.png",
+      "change_percentage": 8.15,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 18.199,
+      "timestamp_formatted": "00:18.198",
+      "filename": "keyframe_0033_00-18-198.png",
+      "filepath": "keyframes/keyframe_0033_00-18-198.png",
+      "change_percentage": 8.86,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.732,
+      "timestamp_formatted": "00:18.732",
+      "filename": "keyframe_0034_00-18-732.png",
+      "filepath": "keyframes/keyframe_0034_00-18-732.png",
+      "change_percentage": 14.1,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 19.265,
+      "timestamp_formatted": "00:19.265",
+      "filename": "keyframe_0035_00-19-265.png",
+      "filepath": "keyframes/keyframe_0035_00-19-265.png",
+      "change_percentage": 5.3,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.799,
+      "timestamp_formatted": "00:19.798",
+      "filename": "keyframe_0036_00-19-798.png",
+      "filepath": "keyframes/keyframe_0036_00-19-798.png",
+      "change_percentage": 2.11,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 20.565,
+      "timestamp_formatted": "00:20.565",
+      "filename": "keyframe_0037_00-20-565.png",
+      "filepath": "keyframes/keyframe_0037_00-20-565.png",
+      "change_percentage": 1.29,
+      "transcript_context": [
+        {
+          "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+          "start": 13.36,
+          "end": 18.96
+        },
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 21.099,
+      "timestamp_formatted": "00:21.098",
+      "filename": "keyframe_0038_00-21-098.png",
+      "filepath": "keyframes/keyframe_0038_00-21-098.png",
+      "change_percentage": 8.29,
+      "transcript_context": [
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 21.632,
+      "timestamp_formatted": "00:21.631",
+      "filename": "keyframe_0039_00-21-631.png",
+      "filepath": "keyframes/keyframe_0039_00-21-631.png",
+      "change_percentage": 7.48,
+      "transcript_context": [
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 22.165,
+      "timestamp_formatted": "00:22.165",
+      "filename": "keyframe_0040_00-22-165.png",
+      "filepath": "keyframes/keyframe_0040_00-22-165.png",
+      "change_percentage": 3.88,
+      "transcript_context": [
+        {
+          "text": "Sounds like the worst nap ever.",
+          "start": 18.96,
+          "end": 20.68
+        },
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 22.698,
+      "timestamp_formatted": "00:22.698",
+      "filename": "keyframe_0041_00-22-698.png",
+      "filepath": "keyframes/keyframe_0041_00-22-698.png",
+      "change_percentage": 3.63,
+      "transcript_context": [
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 23.232,
+      "timestamp_formatted": "00:23.231",
+      "filename": "keyframe_0042_00-23-231.png",
+      "filepath": "keyframes/keyframe_0042_00-23-231.png",
+      "change_percentage": 2.84,
+      "transcript_context": [
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 23.765,
+      "timestamp_formatted": "00:23.765",
+      "filename": "keyframe_0043_00-23-765.png",
+      "filepath": "keyframes/keyframe_0043_00-23-765.png",
+      "change_percentage": 1.38,
+      "transcript_context": [
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 24.298,
+      "timestamp_formatted": "00:24.298",
+      "filename": "keyframe_0044_00-24-298.png",
+      "filepath": "keyframes/keyframe_0044_00-24-298.png",
+      "change_percentage": 5.64,
+      "transcript_context": [
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.832,
+      "timestamp_formatted": "00:24.831",
+      "filename": "keyframe_0045_00-24-831.png",
+      "filepath": "keyframes/keyframe_0045_00-24-831.png",
+      "change_percentage": 3.14,
+      "transcript_context": [
+        {
+          "text": "But Thomas Edison was rumored to do it on purpose.",
+          "start": 20.72,
+          "end": 23.05
+        },
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 25.365,
+      "timestamp_formatted": "00:25.364",
+      "filename": "keyframe_0046_00-25-364.png",
+      "filepath": "keyframes/keyframe_0046_00-25-364.png",
+      "change_percentage": 4.62,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.898,
+      "timestamp_formatted": "00:25.898",
+      "filename": "keyframe_0047_00-25-898.png",
+      "filepath": "keyframes/keyframe_0047_00-25-898.png",
+      "change_percentage": 7.43,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 26.432,
+      "timestamp_formatted": "00:26.431",
+      "filename": "keyframe_0048_00-26-431.png",
+      "filepath": "keyframes/keyframe_0048_00-26-431.png",
+      "change_percentage": 8.58,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.965,
+      "timestamp_formatted": "00:26.964",
+      "filename": "keyframe_0049_00-26-964.png",
+      "filepath": "keyframes/keyframe_0049_00-26-964.png",
+      "change_percentage": 17.0,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 27.498,
+      "timestamp_formatted": "00:27.498",
+      "filename": "keyframe_0050_00-27-498.png",
+      "filepath": "keyframes/keyframe_0050_00-27-498.png",
+      "change_percentage": 2.37,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 28.031,
+      "timestamp_formatted": "00:28.031",
+      "filename": "keyframe_0051_00-28-031.png",
+      "filepath": "keyframes/keyframe_0051_00-28-031.png",
+      "change_percentage": 6.32,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 28.565,
+      "timestamp_formatted": "00:28.564",
+      "filename": "keyframe_0052_00-28-564.png",
+      "filepath": "keyframes/keyframe_0052_00-28-564.png",
+      "change_percentage": 41.74,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 29.098,
+      "timestamp_formatted": "00:29.098",
+      "filename": "keyframe_0053_00-29-098.png",
+      "filepath": "keyframes/keyframe_0053_00-29-098.png",
+      "change_percentage": 15.82,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 29.631,
+      "timestamp_formatted": "00:29.631",
+      "filename": "keyframe_0054_00-29-631.png",
+      "filepath": "keyframes/keyframe_0054_00-29-631.png",
+      "change_percentage": 13.66,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 30.165,
+      "timestamp_formatted": "00:30.164",
+      "filename": "keyframe_0055_00-30-164.png",
+      "filepath": "keyframes/keyframe_0055_00-30-164.png",
+      "change_percentage": 14.51,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 30.698,
+      "timestamp_formatted": "00:30.697",
+      "filename": "keyframe_0056_00-30-697.png",
+      "filepath": "keyframes/keyframe_0056_00-30-697.png",
+      "change_percentage": 14.61,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 31.231,
+      "timestamp_formatted": "00:31.231",
+      "filename": "keyframe_0057_00-31-231.png",
+      "filepath": "keyframes/keyframe_0057_00-31-231.png",
+      "change_percentage": 5.1,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.764,
+      "timestamp_formatted": "00:31.764",
+      "filename": "keyframe_0058_00-31-764.png",
+      "filepath": "keyframes/keyframe_0058_00-31-764.png",
+      "change_percentage": 3.68,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 32.298,
+      "timestamp_formatted": "00:32.297",
+      "filename": "keyframe_0059_00-32-297.png",
+      "filepath": "keyframes/keyframe_0059_00-32-297.png",
+      "change_percentage": 4.51,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.831,
+      "timestamp_formatted": "00:32.831",
+      "filename": "keyframe_0060_00-32-831.png",
+      "filepath": "keyframes/keyframe_0060_00-32-831.png",
+      "change_percentage": 1.51,
+      "transcript_context": [
+        {
+          "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+          "start": 23.05,
+          "end": 31.05
+        },
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 33.364,
+      "timestamp_formatted": "00:33.364",
+      "filename": "keyframe_0061_00-33-364.png",
+      "filepath": "keyframes/keyframe_0061_00-33-364.png",
+      "change_percentage": 1.27,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.898,
+      "timestamp_formatted": "00:33.897",
+      "filename": "keyframe_0062_00-33-897.png",
+      "filepath": "keyframes/keyframe_0062_00-33-897.png",
+      "change_percentage": 5.43,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 34.431,
+      "timestamp_formatted": "00:34.430",
+      "filename": "keyframe_0063_00-34-430.png",
+      "filepath": "keyframes/keyframe_0063_00-34-430.png",
+      "change_percentage": 6.09,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.964,
+      "timestamp_formatted": "00:34.964",
+      "filename": "keyframe_0064_00-34-964.png",
+      "filepath": "keyframes/keyframe_0064_00-34-964.png",
+      "change_percentage": 5.52,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 35.498,
+      "timestamp_formatted": "00:35.497",
+      "filename": "keyframe_0065_00-35-497.png",
+      "filepath": "keyframes/keyframe_0065_00-35-497.png",
+      "change_percentage": 7.41,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 36.031,
+      "timestamp_formatted": "00:36.030",
+      "filename": "keyframe_0066_00-36-030.png",
+      "filepath": "keyframes/keyframe_0066_00-36-030.png",
+      "change_percentage": 8.33,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 36.564,
+      "timestamp_formatted": "00:36.564",
+      "filename": "keyframe_0067_00-36-564.png",
+      "filepath": "keyframes/keyframe_0067_00-36-564.png",
+      "change_percentage": 3.85,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 37.097,
+      "timestamp_formatted": "00:37.097",
+      "filename": "keyframe_0068_00-37-097.png",
+      "filepath": "keyframes/keyframe_0068_00-37-097.png",
+      "change_percentage": 2.9,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 37.631,
+      "timestamp_formatted": "00:37.630",
+      "filename": "keyframe_0069_00-37-630.png",
+      "filepath": "keyframes/keyframe_0069_00-37-630.png",
+      "change_percentage": 7.59,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 38.164,
+      "timestamp_formatted": "00:38.164",
+      "filename": "keyframe_0070_00-38-164.png",
+      "filepath": "keyframes/keyframe_0070_00-38-164.png",
+      "change_percentage": 8.91,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 38.731,
+      "timestamp_formatted": "00:38.730",
+      "filename": "keyframe_0071_00-38-730.png",
+      "filepath": "keyframes/keyframe_0071_00-38-730.png",
+      "change_percentage": 1.26,
+      "transcript_context": [
+        {
+          "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+          "start": 31.05,
+          "end": 39.01
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "If you fall asleep holding two steel balls, you might wake up a genius. You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand. Then, you just let yourself drift off. Now, here's the weird part. The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake. Sounds like the worst nap ever. But Thomas Edison was rumored to do it on purpose. That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake. Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.88,
+        "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+        "words": [
+          {
+            "word": "If",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "you",
+            "start": 0.24,
+            "end": 0.4
+          },
+          {
+            "word": "fall",
+            "start": 0.4,
+            "end": 0.56
+          },
+          {
+            "word": "asleep",
+            "start": 0.56,
+            "end": 0.96
+          },
+          {
+            "word": "holding",
+            "start": 0.96,
+            "end": 1.28
+          },
+          {
+            "word": "two",
+            "start": 1.28,
+            "end": 1.48
+          },
+          {
+            "word": "steel",
+            "start": 1.52,
+            "end": 1.84
+          },
+          {
+            "word": "balls,",
+            "start": 1.84,
+            "end": 2.4
+          },
+          {
+            "word": "you",
+            "start": 2.4,
+            "end": 2.56
+          },
+          {
+            "word": "might",
+            "start": 2.56,
+            "end": 2.76
+          },
+          {
+            "word": "wake",
+            "start": 2.8,
+            "end": 3.04
+          },
+          {
+            "word": "up",
+            "start": 3.04,
+            "end": 3.2
+          },
+          {
+            "word": "a",
+            "start": 3.2,
+            "end": 3.28
+          },
+          {
+            "word": "genius.",
+            "start": 3.28,
+            "end": 3.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 3,
+          "timestamp": 1.733,
+          "filename": "keyframe_0003_00-01-733.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.92,
+        "end": 9.8,
+        "text": "You see, first, you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand.",
+        "words": [
+          {
+            "word": "You",
+            "start": 3.92,
+            "end": 4.08
+          },
+          {
+            "word": "see,",
+            "start": 4.08,
+            "end": 4.4
+          },
+          {
+            "word": "first,",
+            "start": 4.4,
+            "end": 4.8
+          },
+          {
+            "word": "you",
+            "start": 4.8,
+            "end": 4.96
+          },
+          {
+            "word": "put",
+            "start": 4.96,
+            "end": 5.12
+          },
+          {
+            "word": "two",
+            "start": 5.12,
+            "end": 5.32
+          },
+          {
+            "word": "metal",
+            "start": 5.36,
+            "end": 5.68
+          },
+          {
+            "word": "plates",
+            "start": 5.68,
+            "end": 6.0
+          },
+          {
+            "word": "on",
+            "start": 6.0,
+            "end": 6.08
+          },
+          {
+            "word": "the",
+            "start": 6.08,
+            "end": 6.16
+          },
+          {
+            "word": "floor,",
+            "start": 6.16,
+            "end": 6.64
+          },
+          {
+            "word": "sit",
+            "start": 6.64,
+            "end": 6.96
+          },
+          {
+            "word": "down",
+            "start": 6.96,
+            "end": 7.12
+          },
+          {
+            "word": "right",
+            "start": 7.12,
+            "end": 7.32
+          },
+          {
+            "word": "above",
+            "start": 7.36,
+            "end": 7.68
+          },
+          {
+            "word": "them,",
+            "start": 7.68,
+            "end": 7.92
+          },
+          {
+            "word": "and",
+            "start": 7.92,
+            "end": 8.08
+          },
+          {
+            "word": "hold",
+            "start": 8.08,
+            "end": 8.24
+          },
+          {
+            "word": "a",
+            "start": 8.24,
+            "end": 8.32
+          },
+          {
+            "word": "steel",
+            "start": 8.32,
+            "end": 8.72
+          },
+          {
+            "word": "ball",
+            "start": 8.72,
+            "end": 9.04
+          },
+          {
+            "word": "in",
+            "start": 9.04,
+            "end": 9.2
+          },
+          {
+            "word": "each",
+            "start": 9.2,
+            "end": 9.36
+          },
+          {
+            "word": "hand.",
+            "start": 9.36,
+            "end": 9.8
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 13,
+          "timestamp": 7.066,
+          "filename": "keyframe_0013_00-07-066.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 9.84,
+        "end": 11.76,
+        "text": "Then, you just let yourself drift off.",
+        "words": [
+          {
+            "word": "Then,",
+            "start": 9.84,
+            "end": 10.16
+          },
+          {
+            "word": "you",
+            "start": 10.16,
+            "end": 10.32
+          },
+          {
+            "word": "just",
+            "start": 10.32,
+            "end": 10.52
+          },
+          {
+            "word": "let",
+            "start": 10.56,
+            "end": 10.76
+          },
+          {
+            "word": "yourself",
+            "start": 10.8,
+            "end": 11.12
+          },
+          {
+            "word": "drift",
+            "start": 11.12,
+            "end": 11.44
+          },
+          {
+            "word": "off.",
+            "start": 11.44,
+            "end": 11.76
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 20,
+          "timestamp": 11.066,
+          "filename": "keyframe_0020_00-11-065.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 11.76,
+        "end": 13.24,
+        "text": "Now, here's the weird part.",
+        "words": [
+          {
+            "word": "Now,",
+            "start": 11.76,
+            "end": 12.08
+          },
+          {
+            "word": "here's",
+            "start": 12.08,
+            "end": 12.32
+          },
+          {
+            "word": "the",
+            "start": 12.32,
+            "end": 12.48
+          },
+          {
+            "word": "weird",
+            "start": 12.48,
+            "end": 12.88
+          },
+          {
+            "word": "part.",
+            "start": 12.88,
+            "end": 13.24
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 23,
+          "timestamp": 12.766,
+          "filename": "keyframe_0023_00-12-765.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 13.36,
+        "end": 18.96,
+        "text": "The second you fall asleep, your hands go limp, the balls smash into the plates, and the noise jolts you awake.",
+        "words": [
+          {
+            "word": "The",
+            "start": 13.36,
+            "end": 13.44
+          },
+          {
+            "word": "second",
+            "start": 13.44,
+            "end": 13.76
+          },
+          {
+            "word": "you",
+            "start": 13.76,
+            "end": 13.92
+          },
+          {
+            "word": "fall",
+            "start": 13.92,
+            "end": 14.16
+          },
+          {
+            "word": "asleep,",
+            "start": 14.16,
+            "end": 14.64
+          },
+          {
+            "word": "your",
+            "start": 14.64,
+            "end": 14.8
+          },
+          {
+            "word": "hands",
+            "start": 14.8,
+            "end": 15.12
+          },
+          {
+            "word": "go",
+            "start": 15.12,
+            "end": 15.28
+          },
+          {
+            "word": "limp,",
+            "start": 15.28,
+            "end": 15.76
+          },
+          {
+            "word": "the",
+            "start": 15.76,
+            "end": 15.84
+          },
+          {
+            "word": "balls",
+            "start": 15.84,
+            "end": 16.24
+          },
+          {
+            "word": "smash",
+            "start": 16.24,
+            "end": 16.56
+          },
+          {
+            "word": "into",
+            "start": 16.56,
+            "end": 16.76
+          },
+          {
+            "word": "the",
+            "start": 16.8,
+            "end": 16.88
+          },
+          {
+            "word": "plates,",
+            "start": 16.88,
+            "end": 17.36
+          },
+          {
+            "word": "and",
+            "start": 17.36,
+            "end": 17.44
+          },
+          {
+            "word": "the",
+            "start": 17.44,
+            "end": 17.6
+          },
+          {
+            "word": "noise",
+            "start": 17.6,
+            "end": 17.92
+          },
+          {
+            "word": "jolts",
+            "start": 17.92,
+            "end": 18.4
+          },
+          {
+            "word": "you",
+            "start": 18.4,
+            "end": 18.48
+          },
+          {
+            "word": "awake.",
+            "start": 18.48,
+            "end": 18.96
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 29,
+          "timestamp": 16.066,
+          "filename": "keyframe_0029_00-16-065.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 18.96,
+        "end": 20.68,
+        "text": "Sounds like the worst nap ever.",
+        "words": [
+          {
+            "word": "Sounds",
+            "start": 18.96,
+            "end": 19.28
+          },
+          {
+            "word": "like",
+            "start": 19.28,
+            "end": 19.44
+          },
+          {
+            "word": "the",
+            "start": 19.44,
+            "end": 19.52
+          },
+          {
+            "word": "worst",
+            "start": 19.52,
+            "end": 19.84
+          },
+          {
+            "word": "nap",
+            "start": 19.84,
+            "end": 20.24
+          },
+          {
+            "word": "ever.",
+            "start": 20.24,
+            "end": 20.68
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 36,
+          "timestamp": 19.799,
+          "filename": "keyframe_0036_00-19-798.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 20.72,
+        "end": 23.05,
+        "text": "But Thomas Edison was rumored to do it on purpose.",
+        "words": [
+          {
+            "word": "But",
+            "start": 20.72,
+            "end": 20.88
+          },
+          {
+            "word": "Thomas",
+            "start": 20.88,
+            "end": 21.2
+          },
+          {
+            "word": "Edison",
+            "start": 21.2,
+            "end": 21.68
+          },
+          {
+            "word": "was",
+            "start": 21.68,
+            "end": 21.76
+          },
+          {
+            "word": "rumored",
+            "start": 21.76,
+            "end": 22.08
+          },
+          {
+            "word": "to",
+            "start": 22.08,
+            "end": 22.16
+          },
+          {
+            "word": "do",
+            "start": 22.16,
+            "end": 22.32
+          },
+          {
+            "word": "it",
+            "start": 22.32,
+            "end": 22.4
+          },
+          {
+            "word": "on",
+            "start": 22.4,
+            "end": 22.56
+          },
+          {
+            "word": "purpose.",
+            "start": 22.56,
+            "end": 23.05
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 39,
+          "timestamp": 21.632,
+          "filename": "keyframe_0039_00-21-631.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 23.05,
+        "end": 31.05,
+        "text": "That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake.",
+        "words": [
+          {
+            "word": "That's",
+            "start": 23.05,
+            "end": 23.45
+          },
+          {
+            "word": "because",
+            "start": 23.45,
+            "end": 23.65
+          },
+          {
+            "word": "right",
+            "start": 23.69,
+            "end": 23.89
+          },
+          {
+            "word": "before",
+            "start": 23.93,
+            "end": 24.13
+          },
+          {
+            "word": "deep",
+            "start": 24.17,
+            "end": 24.49
+          },
+          {
+            "word": "sleep,",
+            "start": 24.49,
+            "end": 24.97
+          },
+          {
+            "word": "your",
+            "start": 24.97,
+            "end": 25.13
+          },
+          {
+            "word": "brain",
+            "start": 25.13,
+            "end": 25.37
+          },
+          {
+            "word": "hits",
+            "start": 25.37,
+            "end": 25.69
+          },
+          {
+            "word": "a",
+            "start": 25.69,
+            "end": 25.77
+          },
+          {
+            "word": "strange",
+            "start": 25.77,
+            "end": 26.13
+          },
+          {
+            "word": "halfway",
+            "start": 26.17,
+            "end": 26.73
+          },
+          {
+            "word": "state",
+            "start": 26.73,
+            "end": 26.97
+          },
+          {
+            "word": "called",
+            "start": 26.97,
+            "end": 27.13
+          },
+          {
+            "word": "hypnagogia,",
+            "start": 27.13,
+            "end": 28.17
+          },
+          {
+            "word": "where",
+            "start": 28.17,
+            "end": 28.33
+          },
+          {
+            "word": "it",
+            "start": 28.33,
+            "end": 28.41
+          },
+          {
+            "word": "starts",
+            "start": 28.41,
+            "end": 28.65
+          },
+          {
+            "word": "connecting",
+            "start": 28.65,
+            "end": 29.05
+          },
+          {
+            "word": "ideas",
+            "start": 29.05,
+            "end": 29.53
+          },
+          {
+            "word": "it",
+            "start": 29.53,
+            "end": 29.69
+          },
+          {
+            "word": "never",
+            "start": 29.69,
+            "end": 29.89
+          },
+          {
+            "word": "would",
+            "start": 29.93,
+            "end": 30.13
+          },
+          {
+            "word": "while",
+            "start": 30.25,
+            "end": 30.41
+          },
+          {
+            "word": "you're",
+            "start": 30.41,
+            "end": 30.65
+          },
+          {
+            "word": "awake.",
+            "start": 30.65,
+            "end": 31.05
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 49,
+          "timestamp": 26.965,
+          "filename": "keyframe_0049_00-26-964.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 31.05,
+        "end": 39.01,
+        "text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+        "words": [
+          {
+            "word": "Normally,",
+            "start": 31.05,
+            "end": 31.53
+          },
+          {
+            "word": "you",
+            "start": 31.53,
+            "end": 31.69
+          },
+          {
+            "word": "sink",
+            "start": 31.69,
+            "end": 32.05
+          },
+          {
+            "word": "right",
+            "start": 32.09,
+            "end": 32.25
+          },
+          {
+            "word": "past",
+            "start": 32.25,
+            "end": 32.57
+          },
+          {
+            "word": "it",
+            "start": 32.57,
+            "end": 32.73
+          },
+          {
+            "word": "and",
+            "start": 32.73,
+            "end": 32.89
+          },
+          {
+            "word": "forget",
+            "start": 32.89,
+            "end": 33.25
+          },
+          {
+            "word": "everything,",
+            "start": 33.29,
+            "end": 33.73
+          },
+          {
+            "word": "but",
+            "start": 33.77,
+            "end": 33.85
+          },
+          {
+            "word": "the",
+            "start": 33.85,
+            "end": 34.01
+          },
+          {
+            "word": "crash",
+            "start": 34.01,
+            "end": 34.41
+          },
+          {
+            "word": "yanks",
+            "start": 34.41,
+            "end": 34.81
+          },
+          {
+            "word": "you",
+            "start": 34.81,
+            "end": 34.97
+          },
+          {
+            "word": "out",
+            "start": 34.97,
+            "end": 35.13
+          },
+          {
+            "word": "right",
+            "start": 35.13,
+            "end": 35.33
+          },
+          {
+            "word": "in",
+            "start": 35.37,
+            "end": 35.45
+          },
+          {
+            "word": "the",
+            "start": 35.45,
+            "end": 35.53
+          },
+          {
+            "word": "middle",
+            "start": 35.53,
+            "end": 35.77
+          },
+          {
+            "word": "of",
+            "start": 35.77,
+            "end": 35.85
+          },
+          {
+            "word": "it,",
+            "start": 35.85,
+            "end": 36.17
+          },
+          {
+            "word": "so",
+            "start": 36.17,
+            "end": 36.33
+          },
+          {
+            "word": "you",
+            "start": 36.33,
+            "end": 36.41
+          },
+          {
+            "word": "wake",
+            "start": 36.41,
+            "end": 36.65
+          },
+          {
+            "word": "up",
+            "start": 36.65,
+            "end": 36.85
+          },
+          {
+            "word": "holding",
+            "start": 36.89,
+            "end": 37.13
+          },
+          {
+            "word": "the",
+            "start": 37.13,
+            "end": 37.29
+          },
+          {
+            "word": "idea",
+            "start": 37.29,
+            "end": 37.73
+          },
+          {
+            "word": "instead",
+            "start": 37.77,
+            "end": 38.09
+          },
+          {
+            "word": "of",
+            "start": 38.09,
+            "end": 38.25
+          },
+          {
+            "word": "the",
+            "start": 38.25,
+            "end": 38.33
+          },
+          {
+            "word": "balls.",
+            "start": 38.33,
+            "end": 39.01
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 64,
+          "timestamp": 34.964,
+          "filename": "keyframe_0064_00-34-964.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:09",
+    "transcription": "00:00:06",
+    "total": "00:00:16",
+    "keyframes_extraction_seconds": 9.97,
+    "transcription_seconds": 6.96,
+    "total_seconds": 16.92
+  }
+}
