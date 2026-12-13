@@ -1,0 +1,1438 @@
+{
+  "language": "en",
+  "full_text": "They painted the jail cell pink, and not just any pink. A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade. The guards are thrilled. Barbie's gonna love it in here. Then he gives them one strange rule. Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch. So the first guy they throw in is the biggest inmate in the building. 300 pounds of tattoos laughing at the walls. But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds. Wait, what? Well, nobody can explain it. But within a year, jails all over the country are painting their cells by the truckload. Until one night, a guard forgets about the guy in the pink cell. At 15 minutes, he's sitting quietly. At 20, he's pacing. And by the time they open the door, he's trying to rip the bench out of the floor. You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners. But it only works for 15 minutes. Leave someone in any longer, and it does the exact opposite.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.32,
+      "text": "They painted the jail cell pink, and not just any pink.",
+      "words": [
+        {
+          "word": "They",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "painted",
+          "start": 0.32,
+          "end": 0.64
+        },
+        {
+          "word": "the",
+          "start": 0.64,
+          "end": 0.72
+        },
+        {
+          "word": "jail",
+          "start": 0.72,
+          "end": 1.08
+        },
+        {
+          "word": "cell",
+          "start": 1.12,
+          "end": 1.44
+        },
+        {
+          "word": "pink,",
+          "start": 1.44,
+          "end": 2.0
+        },
+        {
+          "word": "and",
+          "start": 2.0,
+          "end": 2.16
+        },
+        {
+          "word": "not",
+          "start": 2.16,
+          "end": 2.32
+        },
+        {
+          "word": "just",
+          "start": 2.32,
+          "end": 2.52
+        },
+        {
+          "word": "any",
+          "start": 2.56,
+          "end": 2.76
+        },
+        {
+          "word": "pink.",
+          "start": 2.8,
+          "end": 3.32
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 3,
+        "timestamp": 1.633,
+        "filename": "keyframe_0003_00-01-633.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.36,
+      "end": 11.08,
+      "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+      "words": [
+        {
+          "word": "A",
+          "start": 3.36,
+          "end": 3.44
+        },
+        {
+          "word": "scientist",
+          "start": 3.44,
+          "end": 3.92
+        },
+        {
+          "word": "mixes",
+          "start": 3.92,
+          "end": 4.4
+        },
+        {
+          "word": "exactly",
+          "start": 4.4,
+          "end": 4.88
+        },
+        {
+          "word": "one",
+          "start": 4.88,
+          "end": 5.08
+        },
+        {
+          "word": "pint",
+          "start": 5.2,
+          "end": 5.44
+        },
+        {
+          "word": "of",
+          "start": 5.44,
+          "end": 5.6
+        },
+        {
+          "word": "red",
+          "start": 5.6,
+          "end": 5.92
+        },
+        {
+          "word": "into",
+          "start": 5.92,
+          "end": 6.12
+        },
+        {
+          "word": "a",
+          "start": 6.16,
+          "end": 6.32
+        },
+        {
+          "word": "gallon",
+          "start": 6.32,
+          "end": 6.64
+        },
+        {
+          "word": "of",
+          "start": 6.64,
+          "end": 6.72
+        },
+        {
+          "word": "white",
+          "start": 6.72,
+          "end": 7.04
+        },
+        {
+          "word": "and",
+          "start": 7.04,
+          "end": 7.2
+        },
+        {
+          "word": "makes",
+          "start": 7.2,
+          "end": 7.44
+        },
+        {
+          "word": "the",
+          "start": 7.44,
+          "end": 7.52
+        },
+        {
+          "word": "guards",
+          "start": 7.52,
+          "end": 7.84
+        },
+        {
+          "word": "repaint",
+          "start": 7.84,
+          "end": 8.4
+        },
+        {
+          "word": "the",
+          "start": 8.4,
+          "end": 8.56
+        },
+        {
+          "word": "whole",
+          "start": 8.56,
+          "end": 8.88
+        },
+        {
+          "word": "thing",
+          "start": 8.88,
+          "end": 9.08
+        },
+        {
+          "word": "because",
+          "start": 9.12,
+          "end": 9.32
+        },
+        {
+          "word": "the",
+          "start": 9.44,
+          "end": 9.6
+        },
+        {
+          "word": "first",
+          "start": 9.6,
+          "end": 9.8
+        },
+        {
+          "word": "coat",
+          "start": 9.84,
+          "end": 10.16
+        },
+        {
+          "word": "was",
+          "start": 10.16,
+          "end": 10.32
+        },
+        {
+          "word": "the",
+          "start": 10.32,
+          "end": 10.4
+        },
+        {
+          "word": "wrong",
+          "start": 10.4,
+          "end": 10.64
+        },
+        {
+          "word": "shade.",
+          "start": 10.64,
+          "end": 11.08
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 13,
+        "timestamp": 6.966,
+        "filename": "keyframe_0013_00-06-966.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.2,
+      "end": 12.56,
+      "text": "The guards are thrilled.",
+      "words": [
+        {
+          "word": "The",
+          "start": 11.2,
+          "end": 11.28
+        },
+        {
+          "word": "guards",
+          "start": 11.28,
+          "end": 11.68
+        },
+        {
+          "word": "are",
+          "start": 11.68,
+          "end": 11.88
+        },
+        {
+          "word": "thrilled.",
+          "start": 11.92,
+          "end": 12.56
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 22,
+        "timestamp": 11.766,
+        "filename": "keyframe_0022_00-11-766.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.56,
+      "end": 14.28,
+      "text": "Barbie's gonna love it in here.",
+      "words": [
+        {
+          "word": "Barbie's",
+          "start": 12.56,
+          "end": 13.2
+        },
+        {
+          "word": "gonna",
+          "start": 13.2,
+          "end": 13.4
+        },
+        {
+          "word": "love",
+          "start": 13.44,
+          "end": 13.6
+        },
+        {
+          "word": "it",
+          "start": 13.6,
+          "end": 13.76
+        },
+        {
+          "word": "in",
+          "start": 13.76,
+          "end": 13.92
+        },
+        {
+          "word": "here.",
+          "start": 13.92,
+          "end": 14.28
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 25,
+        "timestamp": 13.366,
+        "filename": "keyframe_0025_00-13-365.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 14.4,
+      "end": 16.52,
+      "text": "Then he gives them one strange rule.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 14.4,
+          "end": 14.64
+        },
+        {
+          "word": "he",
+          "start": 14.64,
+          "end": 14.8
+        },
+        {
+          "word": "gives",
+          "start": 14.8,
+          "end": 15.12
+        },
+        {
+          "word": "them",
+          "start": 15.12,
+          "end": 15.28
+        },
+        {
+          "word": "one",
+          "start": 15.28,
+          "end": 15.48
+        },
+        {
+          "word": "strange",
+          "start": 15.52,
+          "end": 15.96
+        },
+        {
+          "word": "rule.",
+          "start": 16.0,
+          "end": 16.52
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 29,
+        "timestamp": 15.499,
+        "filename": "keyframe_0029_00-15-499.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 16.56,
+      "end": 22.2,
+      "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+      "words": [
+        {
+          "word": "Every",
+          "start": 16.56,
+          "end": 16.72
+        },
+        {
+          "word": "prisoner",
+          "start": 16.72,
+          "end": 17.2
+        },
+        {
+          "word": "who",
+          "start": 17.2,
+          "end": 17.36
+        },
+        {
+          "word": "goes",
+          "start": 17.36,
+          "end": 17.6
+        },
+        {
+          "word": "in",
+          "start": 17.6,
+          "end": 17.8
+        },
+        {
+          "word": "comes",
+          "start": 17.84,
+          "end": 18.16
+        },
+        {
+          "word": "out",
+          "start": 18.16,
+          "end": 18.36
+        },
+        {
+          "word": "after",
+          "start": 18.4,
+          "end": 18.6
+        },
+        {
+          "word": "exactly",
+          "start": 18.64,
+          "end": 19.2
+        },
+        {
+          "word": "15",
+          "start": 19.2,
+          "end": 19.68
+        },
+        {
+          "word": "minutes,",
+          "start": 19.68,
+          "end": 20.16
+        },
+        {
+          "word": "and",
+          "start": 20.16,
+          "end": 20.32
+        },
+        {
+          "word": "he",
+          "start": 20.32,
+          "end": 20.48
+        },
+        {
+          "word": "waits",
+          "start": 20.48,
+          "end": 20.72
+        },
+        {
+          "word": "at",
+          "start": 20.72,
+          "end": 20.88
+        },
+        {
+          "word": "the",
+          "start": 20.88,
+          "end": 20.96
+        },
+        {
+          "word": "door",
+          "start": 20.96,
+          "end": 21.2
+        },
+        {
+          "word": "with",
+          "start": 21.2,
+          "end": 21.36
+        },
+        {
+          "word": "a",
+          "start": 21.36,
+          "end": 21.44
+        },
+        {
+          "word": "stopwatch.",
+          "start": 21.44,
+          "end": 22.2
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 36,
+        "timestamp": 19.232,
+        "filename": "keyframe_0036_00-19-232.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.24,
+      "end": 25.24,
+      "text": "So the first guy they throw in is the biggest inmate in the building.",
+      "words": [
+        {
+          "word": "So",
+          "start": 22.24,
+          "end": 22.4
+        },
+        {
+          "word": "the",
+          "start": 22.4,
+          "end": 22.48
+        },
+        {
+          "word": "first",
+          "start": 22.48,
+          "end": 22.64
+        },
+        {
+          "word": "guy",
+          "start": 22.64,
+          "end": 22.88
+        },
+        {
+          "word": "they",
+          "start": 22.88,
+          "end": 23.04
+        },
+        {
+          "word": "throw",
+          "start": 23.04,
+          "end": 23.28
+        },
+        {
+          "word": "in",
+          "start": 23.28,
+          "end": 23.48
+        },
+        {
+          "word": "is",
+          "start": 23.52,
+          "end": 23.68
+        },
+        {
+          "word": "the",
+          "start": 23.68,
+          "end": 23.84
+        },
+        {
+          "word": "biggest",
+          "start": 23.84,
+          "end": 24.16
+        },
+        {
+          "word": "inmate",
+          "start": 24.16,
+          "end": 24.56
+        },
+        {
+          "word": "in",
+          "start": 24.56,
+          "end": 24.64
+        },
+        {
+          "word": "the",
+          "start": 24.64,
+          "end": 24.72
+        },
+        {
+          "word": "building.",
+          "start": 24.72,
+          "end": 25.24
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 44,
+        "timestamp": 23.499,
+        "filename": "keyframe_0044_00-23-498.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 25.49,
+      "end": 28.41,
+      "text": "300 pounds of tattoos laughing at the walls.",
+      "words": [
+        {
+          "word": "300",
+          "start": 25.49,
+          "end": 25.97
+        },
+        {
+          "word": "pounds",
+          "start": 25.97,
+          "end": 26.29
+        },
+        {
+          "word": "of",
+          "start": 26.29,
+          "end": 26.45
+        },
+        {
+          "word": "tattoos",
+          "start": 26.45,
+          "end": 27.05
+        },
+        {
+          "word": "laughing",
+          "start": 27.25,
+          "end": 27.65
+        },
+        {
+          "word": "at",
+          "start": 27.65,
+          "end": 27.81
+        },
+        {
+          "word": "the",
+          "start": 27.81,
+          "end": 27.89
+        },
+        {
+          "word": "walls.",
+          "start": 27.89,
+          "end": 28.41
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 50,
+        "timestamp": 26.699,
+        "filename": "keyframe_0050_00-26-698.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 28.45,
+      "end": 36.01,
+      "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+      "words": [
+        {
+          "word": "But",
+          "start": 28.45,
+          "end": 28.61
+        },
+        {
+          "word": "when",
+          "start": 28.61,
+          "end": 28.77
+        },
+        {
+          "word": "they",
+          "start": 28.77,
+          "end": 28.85
+        },
+        {
+          "word": "pull",
+          "start": 28.85,
+          "end": 29.01
+        },
+        {
+          "word": "him",
+          "start": 29.01,
+          "end": 29.17
+        },
+        {
+          "word": "out",
+          "start": 29.17,
+          "end": 29.33
+        },
+        {
+          "word": "15",
+          "start": 29.33,
+          "end": 29.73
+        },
+        {
+          "word": "minutes",
+          "start": 29.73,
+          "end": 29.97
+        },
+        {
+          "word": "later,",
+          "start": 29.97,
+          "end": 30.37
+        },
+        {
+          "word": "the",
+          "start": 30.37,
+          "end": 30.53
+        },
+        {
+          "word": "scientist",
+          "start": 30.53,
+          "end": 31.01
+        },
+        {
+          "word": "asks",
+          "start": 31.01,
+          "end": 31.33
+        },
+        {
+          "word": "the",
+          "start": 31.33,
+          "end": 31.41
+        },
+        {
+          "word": "skinniest",
+          "start": 31.41,
+          "end": 31.97
+        },
+        {
+          "word": "guard",
+          "start": 31.97,
+          "end": 32.29
+        },
+        {
+          "word": "there",
+          "start": 32.29,
+          "end": 32.45
+        },
+        {
+          "word": "to",
+          "start": 32.45,
+          "end": 32.53
+        },
+        {
+          "word": "arm",
+          "start": 32.53,
+          "end": 32.77
+        },
+        {
+          "word": "wrestle",
+          "start": 32.77,
+          "end": 33.17
+        },
+        {
+          "word": "him,",
+          "start": 33.17,
+          "end": 33.33
+        },
+        {
+          "word": "and",
+          "start": 33.33,
+          "end": 33.49
+        },
+        {
+          "word": "the",
+          "start": 33.49,
+          "end": 33.57
+        },
+        {
+          "word": "guard",
+          "start": 33.57,
+          "end": 33.89
+        },
+        {
+          "word": "slams",
+          "start": 33.89,
+          "end": 34.29
+        },
+        {
+          "word": "his",
+          "start": 34.29,
+          "end": 34.45
+        },
+        {
+          "word": "hand",
+          "start": 34.45,
+          "end": 34.77
+        },
+        {
+          "word": "down",
+          "start": 34.77,
+          "end": 34.93
+        },
+        {
+          "word": "in",
+          "start": 34.93,
+          "end": 35.13
+        },
+        {
+          "word": "two",
+          "start": 35.17,
+          "end": 35.37
+        },
+        {
+          "word": "seconds.",
+          "start": 35.41,
+          "end": 36.01
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 60,
+        "timestamp": 32.032,
+        "filename": "keyframe_0060_00-32-031.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 36.05,
+      "end": 36.89,
+      "text": "Wait, what?",
+      "words": [
+        {
+          "word": "Wait,",
+          "start": 36.05,
+          "end": 36.45
+        },
+        {
+          "word": "what?",
+          "start": 36.45,
+          "end": 36.89
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 68,
+        "timestamp": 36.298,
+        "filename": "keyframe_0068_00-36-298.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 36.93,
+      "end": 38.53,
+      "text": "Well, nobody can explain it.",
+      "words": [
+        {
+          "word": "Well,",
+          "start": 36.93,
+          "end": 37.29
+        },
+        {
+          "word": "nobody",
+          "start": 37.33,
+          "end": 37.73
+        },
+        {
+          "word": "can",
+          "start": 37.73,
+          "end": 37.89
+        },
+        {
+          "word": "explain",
+          "start": 37.89,
+          "end": 38.21
+        },
+        {
+          "word": "it.",
+          "start": 38.21,
+          "end": 38.53
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 71,
+        "timestamp": 37.898,
+        "filename": "keyframe_0071_00-37-898.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 38.53,
+      "end": 42.77,
+      "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+      "words": [
+        {
+          "word": "But",
+          "start": 38.53,
+          "end": 38.69
+        },
+        {
+          "word": "within",
+          "start": 38.69,
+          "end": 38.93
+        },
+        {
+          "word": "a",
+          "start": 38.93,
+          "end": 39.01
+        },
+        {
+          "word": "year,",
+          "start": 39.01,
+          "end": 39.33
+        },
+        {
+          "word": "jails",
+          "start": 39.33,
+          "end": 39.89
+        },
+        {
+          "word": "all",
+          "start": 39.89,
+          "end": 40.05
+        },
+        {
+          "word": "over",
+          "start": 40.05,
+          "end": 40.25
+        },
+        {
+          "word": "the",
+          "start": 40.29,
+          "end": 40.37
+        },
+        {
+          "word": "country",
+          "start": 40.37,
+          "end": 40.69
+        },
+        {
+          "word": "are",
+          "start": 40.69,
+          "end": 40.85
+        },
+        {
+          "word": "painting",
+          "start": 40.85,
+          "end": 41.25
+        },
+        {
+          "word": "their",
+          "start": 41.25,
+          "end": 41.41
+        },
+        {
+          "word": "cells",
+          "start": 41.41,
+          "end": 41.73
+        },
+        {
+          "word": "by",
+          "start": 41.73,
+          "end": 41.89
+        },
+        {
+          "word": "the",
+          "start": 41.89,
+          "end": 42.05
+        },
+        {
+          "word": "truckload.",
+          "start": 42.05,
+          "end": 42.77
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 76,
+        "timestamp": 40.565,
+        "filename": "keyframe_0076_00-40-564.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 42.77,
+      "end": 45.81,
+      "text": "Until one night, a guard forgets about the guy in the pink cell.",
+      "words": [
+        {
+          "word": "Until",
+          "start": 42.77,
+          "end": 43.09
+        },
+        {
+          "word": "one",
+          "start": 43.09,
+          "end": 43.25
+        },
+        {
+          "word": "night,",
+          "start": 43.25,
+          "end": 43.65
+        },
+        {
+          "word": "a",
+          "start": 43.65,
+          "end": 43.81
+        },
+        {
+          "word": "guard",
+          "start": 43.81,
+          "end": 44.05
+        },
+        {
+          "word": "forgets",
+          "start": 44.05,
+          "end": 44.45
+        },
+        {
+          "word": "about",
+          "start": 44.45,
+          "end": 44.65
+        },
+        {
+          "word": "the",
+          "start": 44.69,
+          "end": 44.77
+        },
+        {
+          "word": "guy",
+          "start": 44.77,
+          "end": 45.01
+        },
+        {
+          "word": "in",
+          "start": 45.01,
+          "end": 45.09
+        },
+        {
+          "word": "the",
+          "start": 45.09,
+          "end": 45.17
+        },
+        {
+          "word": "pink",
+          "start": 45.17,
+          "end": 45.41
+        },
+        {
+          "word": "cell.",
+          "start": 45.41,
+          "end": 45.81
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 83,
+        "timestamp": 44.298,
+        "filename": "keyframe_0083_00-44-297.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 45.81,
+      "end": 47.81,
+      "text": "At 15 minutes, he's sitting quietly.",
+      "words": [
+        {
+          "word": "At",
+          "start": 45.81,
+          "end": 45.97
+        },
+        {
+          "word": "15",
+          "start": 45.97,
+          "end": 46.29
+        },
+        {
+          "word": "minutes,",
+          "start": 46.29,
+          "end": 46.69
+        },
+        {
+          "word": "he's",
+          "start": 46.69,
+          "end": 46.93
+        },
+        {
+          "word": "sitting",
+          "start": 46.93,
+          "end": 47.25
+        },
+        {
+          "word": "quietly.",
+          "start": 47.25,
+          "end": 47.81
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 88,
+        "timestamp": 46.964,
+        "filename": "keyframe_0088_00-46-964.png"
+      }
+    },
+    {
+      "id": 14,
+      "start": 47.81,
+      "end": 49.1,
+      "text": "At 20, he's pacing.",
+      "words": [
+        {
+          "word": "At",
+          "start": 47.81,
+          "end": 47.97
+        },
+        {
+          "word": "20,",
+          "start": 47.97,
+          "end": 48.45
+        },
+        {
+          "word": "he's",
+          "start": 48.45,
+          "end": 48.61
+        },
+        {
+          "word": "pacing.",
+          "start": 48.61,
+          "end": 49.1
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 91,
+        "timestamp": 48.564,
+        "filename": "keyframe_0091_00-48-564.png"
+      }
+    },
+    {
+      "id": 15,
+      "start": 49.1,
+      "end": 52.66,
+      "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+      "words": [
+        {
+          "word": "And",
+          "start": 49.1,
+          "end": 49.3
+        },
+        {
+          "word": "by",
+          "start": 49.34,
+          "end": 49.5
+        },
+        {
+          "word": "the",
+          "start": 49.5,
+          "end": 49.58
+        },
+        {
+          "word": "time",
+          "start": 49.58,
+          "end": 49.66
+        },
+        {
+          "word": "they",
+          "start": 49.66,
+          "end": 49.82
+        },
+        {
+          "word": "open",
+          "start": 49.82,
+          "end": 50.02
+        },
+        {
+          "word": "the",
+          "start": 50.06,
+          "end": 50.14
+        },
+        {
+          "word": "door,",
+          "start": 50.14,
+          "end": 50.46
+        },
+        {
+          "word": "he's",
+          "start": 50.46,
+          "end": 50.78
+        },
+        {
+          "word": "trying",
+          "start": 50.78,
+          "end": 50.94
+        },
+        {
+          "word": "to",
+          "start": 50.94,
+          "end": 51.02
+        },
+        {
+          "word": "rip",
+          "start": 51.02,
+          "end": 51.34
+        },
+        {
+          "word": "the",
+          "start": 51.34,
+          "end": 51.5
+        },
+        {
+          "word": "bench",
+          "start": 51.5,
+          "end": 51.82
+        },
+        {
+          "word": "out",
+          "start": 51.82,
+          "end": 51.98
+        },
+        {
+          "word": "of",
+          "start": 51.98,
+          "end": 52.06
+        },
+        {
+          "word": "the",
+          "start": 52.06,
+          "end": 52.14
+        },
+        {
+          "word": "floor.",
+          "start": 52.14,
+          "end": 52.66
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 95,
+        "timestamp": 50.697,
+        "filename": "keyframe_0095_00-50-697.png"
+      }
+    },
+    {
+      "id": 16,
+      "start": 52.7,
+      "end": 60.02,
+      "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+      "words": [
+        {
+          "word": "You",
+          "start": 52.7,
+          "end": 52.86
+        },
+        {
+          "word": "see,",
+          "start": 52.86,
+          "end": 53.1
+        },
+        {
+          "word": "the",
+          "start": 53.1,
+          "end": 53.26
+        },
+        {
+          "word": "scientists",
+          "start": 53.26,
+          "end": 53.82
+        },
+        {
+          "word": "swore",
+          "start": 53.82,
+          "end": 54.22
+        },
+        {
+          "word": "this",
+          "start": 54.22,
+          "end": 54.38
+        },
+        {
+          "word": "pink",
+          "start": 54.38,
+          "end": 54.74
+        },
+        {
+          "word": "drained",
+          "start": 54.86,
+          "end": 55.18
+        },
+        {
+          "word": "the",
+          "start": 55.18,
+          "end": 55.26
+        },
+        {
+          "word": "fight",
+          "start": 55.26,
+          "end": 55.58
+        },
+        {
+          "word": "out",
+          "start": 55.58,
+          "end": 55.74
+        },
+        {
+          "word": "of",
+          "start": 55.74,
+          "end": 55.9
+        },
+        {
+          "word": "anyone",
+          "start": 55.9,
+          "end": 56.26
+        },
+        {
+          "word": "in",
+          "start": 56.3,
+          "end": 56.46
+        },
+        {
+          "word": "15",
+          "start": 56.46,
+          "end": 56.78
+        },
+        {
+          "word": "minutes,",
+          "start": 56.78,
+          "end": 57.22
+        },
+        {
+          "word": "so",
+          "start": 57.26,
+          "end": 57.42
+        },
+        {
+          "word": "jails",
+          "start": 57.42,
+          "end": 57.82
+        },
+        {
+          "word": "used",
+          "start": 57.82,
+          "end": 57.98
+        },
+        {
+          "word": "it",
+          "start": 57.98,
+          "end": 58.14
+        },
+        {
+          "word": "to",
+          "start": 58.14,
+          "end": 58.22
+        },
+        {
+          "word": "calm",
+          "start": 58.22,
+          "end": 58.54
+        },
+        {
+          "word": "their",
+          "start": 58.54,
+          "end": 58.7
+        },
+        {
+          "word": "most",
+          "start": 58.7,
+          "end": 58.9
+        },
+        {
+          "word": "violent",
+          "start": 58.94,
+          "end": 59.34
+        },
+        {
+          "word": "prisoners.",
+          "start": 59.34,
+          "end": 60.02
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 106,
+        "timestamp": 56.597,
+        "filename": "keyframe_0106_00-56-597.png"
+      }
+    },
+    {
+      "id": 17,
+      "start": 60.06,
+      "end": 62.3,
+      "text": "But it only works for 15 minutes.",
+      "words": [
+        {
+          "word": "But",
+          "start": 60.06,
+          "end": 60.26
+        },
+        {
+          "word": "it",
+          "start": 60.3,
+          "end": 60.5
+        },
+        {
+          "word": "only",
+          "start": 60.54,
+          "end": 60.74
+        },
+        {
+          "word": "works",
+          "start": 60.78,
+          "end": 61.14
+        },
+        {
+          "word": "for",
+          "start": 61.18,
+          "end": 61.34
+        },
+        {
+          "word": "15",
+          "start": 61.34,
+          "end": 61.82
+        },
+        {
+          "word": "minutes.",
+          "start": 61.82,
+          "end": 62.3
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 115,
+        "timestamp": 61.397,
+        "filename": "keyframe_0115_01-01-396.png"
+      }
+    },
+    {
+      "id": 18,
+      "start": 62.3,
+      "end": 65.22,
+      "text": "Leave someone in any longer, and it does the exact opposite.",
+      "words": [
+        {
+          "word": "Leave",
+          "start": 62.3,
+          "end": 62.62
+        },
+        {
+          "word": "someone",
+          "start": 62.62,
+          "end": 62.86
+        },
+        {
+          "word": "in",
+          "start": 62.86,
+          "end": 63.02
+        },
+        {
+          "word": "any",
+          "start": 63.02,
+          "end": 63.22
+        },
+        {
+          "word": "longer,",
+          "start": 63.26,
+          "end": 63.66
+        },
+        {
+          "word": "and",
+          "start": 63.66,
+          "end": 63.82
+        },
+        {
+          "word": "it",
+          "start": 63.82,
+          "end": 63.9
+        },
+        {
+          "word": "does",
+          "start": 63.9,
+          "end": 64.06
+        },
+        {
+          "word": "the",
+          "start": 64.06,
+          "end": 64.22
+        },
+        {
+          "word": "exact",
+          "start": 64.22,
+          "end": 64.58
+        },
+        {
+          "word": "opposite.",
+          "start": 64.62,
+          "end": 65.22
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 119,
+        "timestamp": 63.53,
+        "filename": "keyframe_0119_01-03-530.png"
+      }
+    }
+  ]
+}

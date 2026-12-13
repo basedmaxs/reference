@@ -1,0 +1,4457 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_The_Pink_Prison_Cell_Experiment.webm",
+  "analysis_time": "2026-12-12T12:09:20.893755",
+  "video_info": {
+    "duration": 65.13,
+    "keyframe_count": 123,
+    "segment_count": 19
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 1.44,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.1,
+      "timestamp_formatted": "00:01.099",
+      "filename": "keyframe_0002_00-01-099.png",
+      "filepath": "keyframes/keyframe_0002_00-01-099.png",
+      "change_percentage": 1.13,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.633,
+      "timestamp_formatted": "00:01.633",
+      "filename": "keyframe_0003_00-01-633.png",
+      "filepath": "keyframes/keyframe_0003_00-01-633.png",
+      "change_percentage": 1.74,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.167,
+      "timestamp_formatted": "00:02.166",
+      "filename": "keyframe_0004_00-02-166.png",
+      "filepath": "keyframes/keyframe_0004_00-02-166.png",
+      "change_percentage": 9.22,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.7,
+      "timestamp_formatted": "00:02.699",
+      "filename": "keyframe_0005_00-02-699.png",
+      "filepath": "keyframes/keyframe_0005_00-02-699.png",
+      "change_percentage": 4.33,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.233,
+      "timestamp_formatted": "00:03.233",
+      "filename": "keyframe_0006_00-03-233.png",
+      "filepath": "keyframes/keyframe_0006_00-03-233.png",
+      "change_percentage": 1.13,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.766,
+      "timestamp_formatted": "00:03.766",
+      "filename": "keyframe_0007_00-03-766.png",
+      "filepath": "keyframes/keyframe_0007_00-03-766.png",
+      "change_percentage": 3.16,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.3,
+      "timestamp_formatted": "00:04.299",
+      "filename": "keyframe_0008_00-04-299.png",
+      "filepath": "keyframes/keyframe_0008_00-04-299.png",
+      "change_percentage": 4.13,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.833,
+      "timestamp_formatted": "00:04.833",
+      "filename": "keyframe_0009_00-04-833.png",
+      "filepath": "keyframes/keyframe_0009_00-04-833.png",
+      "change_percentage": 4.41,
+      "transcript_context": [
+        {
+          "text": "They painted the jail cell pink, and not just any pink.",
+          "start": 0.0,
+          "end": 3.32
+        },
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.366,
+      "timestamp_formatted": "00:05.366",
+      "filename": "keyframe_0010_00-05-366.png",
+      "filepath": "keyframes/keyframe_0010_00-05-366.png",
+      "change_percentage": 12.27,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.9,
+      "timestamp_formatted": "00:05.899",
+      "filename": "keyframe_0011_00-05-899.png",
+      "filepath": "keyframes/keyframe_0011_00-05-899.png",
+      "change_percentage": 35.6,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.433,
+      "timestamp_formatted": "00:06.433",
+      "filename": "keyframe_0012_00-06-433.png",
+      "filepath": "keyframes/keyframe_0012_00-06-433.png",
+      "change_percentage": 27.85,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 6.966,
+      "timestamp_formatted": "00:06.966",
+      "filename": "keyframe_0013_00-06-966.png",
+      "filepath": "keyframes/keyframe_0013_00-06-966.png",
+      "change_percentage": 15.21,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.5,
+      "timestamp_formatted": "00:07.499",
+      "filename": "keyframe_0014_00-07-499.png",
+      "filepath": "keyframes/keyframe_0014_00-07-499.png",
+      "change_percentage": 11.38,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.033,
+      "timestamp_formatted": "00:08.032",
+      "filename": "keyframe_0015_00-08-032.png",
+      "filepath": "keyframes/keyframe_0015_00-08-032.png",
+      "change_percentage": 4.18,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.566,
+      "timestamp_formatted": "00:08.566",
+      "filename": "keyframe_0016_00-08-566.png",
+      "filepath": "keyframes/keyframe_0016_00-08-566.png",
+      "change_percentage": 3.88,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.1,
+      "timestamp_formatted": "00:09.099",
+      "filename": "keyframe_0017_00-09-099.png",
+      "filepath": "keyframes/keyframe_0017_00-09-099.png",
+      "change_percentage": 6.5,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.633,
+      "timestamp_formatted": "00:09.632",
+      "filename": "keyframe_0018_00-09-632.png",
+      "filepath": "keyframes/keyframe_0018_00-09-632.png",
+      "change_percentage": 19.94,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.166,
+      "timestamp_formatted": "00:10.166",
+      "filename": "keyframe_0019_00-10-166.png",
+      "filepath": "keyframes/keyframe_0019_00-10-166.png",
+      "change_percentage": 9.03,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.699,
+      "timestamp_formatted": "00:10.699",
+      "filename": "keyframe_0020_00-10-699.png",
+      "filepath": "keyframes/keyframe_0020_00-10-699.png",
+      "change_percentage": 1.09,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.233,
+      "timestamp_formatted": "00:11.232",
+      "filename": "keyframe_0021_00-11-232.png",
+      "filepath": "keyframes/keyframe_0021_00-11-232.png",
+      "change_percentage": 1.72,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.766,
+      "timestamp_formatted": "00:11.766",
+      "filename": "keyframe_0022_00-11-766.png",
+      "filepath": "keyframes/keyframe_0022_00-11-766.png",
+      "change_percentage": 3.61,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.299,
+      "timestamp_formatted": "00:12.299",
+      "filename": "keyframe_0023_00-12-299.png",
+      "filepath": "keyframes/keyframe_0023_00-12-299.png",
+      "change_percentage": 2.61,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.833,
+      "timestamp_formatted": "00:12.832",
+      "filename": "keyframe_0024_00-12-832.png",
+      "filepath": "keyframes/keyframe_0024_00-12-832.png",
+      "change_percentage": 2.98,
+      "transcript_context": [
+        {
+          "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+          "start": 3.36,
+          "end": 11.08
+        },
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.366,
+      "timestamp_formatted": "00:13.365",
+      "filename": "keyframe_0025_00-13-365.png",
+      "filepath": "keyframes/keyframe_0025_00-13-365.png",
+      "change_percentage": 3.31,
+      "transcript_context": [
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.899,
+      "timestamp_formatted": "00:13.899",
+      "filename": "keyframe_0026_00-13-899.png",
+      "filepath": "keyframes/keyframe_0026_00-13-899.png",
+      "change_percentage": 30.81,
+      "transcript_context": [
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.433,
+      "timestamp_formatted": "00:14.432",
+      "filename": "keyframe_0027_00-14-432.png",
+      "filepath": "keyframes/keyframe_0027_00-14-432.png",
+      "change_percentage": 3.77,
+      "transcript_context": [
+        {
+          "text": "The guards are thrilled.",
+          "start": 11.2,
+          "end": 12.56
+        },
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 14.966,
+      "timestamp_formatted": "00:14.965",
+      "filename": "keyframe_0028_00-14-965.png",
+      "filepath": "keyframes/keyframe_0028_00-14-965.png",
+      "change_percentage": 2.36,
+      "transcript_context": [
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.499,
+      "timestamp_formatted": "00:15.499",
+      "filename": "keyframe_0029_00-15-499.png",
+      "filepath": "keyframes/keyframe_0029_00-15-499.png",
+      "change_percentage": 3.66,
+      "transcript_context": [
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.033,
+      "timestamp_formatted": "00:16.032",
+      "filename": "keyframe_0030_00-16-032.png",
+      "filepath": "keyframes/keyframe_0030_00-16-032.png",
+      "change_percentage": 3.57,
+      "transcript_context": [
+        {
+          "text": "Barbie's gonna love it in here.",
+          "start": 12.56,
+          "end": 14.28
+        },
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.566,
+      "timestamp_formatted": "00:16.565",
+      "filename": "keyframe_0031_00-16-565.png",
+      "filepath": "keyframes/keyframe_0031_00-16-565.png",
+      "change_percentage": 5.51,
+      "transcript_context": [
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.099,
+      "timestamp_formatted": "00:17.099",
+      "filename": "keyframe_0032_00-17-099.png",
+      "filepath": "keyframes/keyframe_0032_00-17-099.png",
+      "change_percentage": 8.41,
+      "transcript_context": [
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.632,
+      "timestamp_formatted": "00:17.632",
+      "filename": "keyframe_0033_00-17-632.png",
+      "filepath": "keyframes/keyframe_0033_00-17-632.png",
+      "change_percentage": 3.98,
+      "transcript_context": [
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.166,
+      "timestamp_formatted": "00:18.165",
+      "filename": "keyframe_0034_00-18-165.png",
+      "filepath": "keyframes/keyframe_0034_00-18-165.png",
+      "change_percentage": 8.4,
+      "transcript_context": [
+        {
+          "text": "Then he gives them one strange rule.",
+          "start": 14.4,
+          "end": 16.52
+        },
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.699,
+      "timestamp_formatted": "00:18.699",
+      "filename": "keyframe_0035_00-18-699.png",
+      "filepath": "keyframes/keyframe_0035_00-18-699.png",
+      "change_percentage": 11.37,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.232,
+      "timestamp_formatted": "00:19.232",
+      "filename": "keyframe_0036_00-19-232.png",
+      "filepath": "keyframes/keyframe_0036_00-19-232.png",
+      "change_percentage": 31.65,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.766,
+      "timestamp_formatted": "00:19.765",
+      "filename": "keyframe_0037_00-19-765.png",
+      "filepath": "keyframes/keyframe_0037_00-19-765.png",
+      "change_percentage": 6.14,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.299,
+      "timestamp_formatted": "00:20.298",
+      "filename": "keyframe_0038_00-20-298.png",
+      "filepath": "keyframes/keyframe_0038_00-20-298.png",
+      "change_percentage": 2.89,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.832,
+      "timestamp_formatted": "00:20.832",
+      "filename": "keyframe_0039_00-20-832.png",
+      "filepath": "keyframes/keyframe_0039_00-20-832.png",
+      "change_percentage": 5.22,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.366,
+      "timestamp_formatted": "00:21.365",
+      "filename": "keyframe_0040_00-21-365.png",
+      "filepath": "keyframes/keyframe_0040_00-21-365.png",
+      "change_percentage": 7.15,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.899,
+      "timestamp_formatted": "00:21.898",
+      "filename": "keyframe_0041_00-21-898.png",
+      "filepath": "keyframes/keyframe_0041_00-21-898.png",
+      "change_percentage": 5.7,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.432,
+      "timestamp_formatted": "00:22.432",
+      "filename": "keyframe_0042_00-22-432.png",
+      "filepath": "keyframes/keyframe_0042_00-22-432.png",
+      "change_percentage": 18.62,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 22.965,
+      "timestamp_formatted": "00:22.965",
+      "filename": "keyframe_0043_00-22-965.png",
+      "filepath": "keyframes/keyframe_0043_00-22-965.png",
+      "change_percentage": 3.84,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.499,
+      "timestamp_formatted": "00:23.498",
+      "filename": "keyframe_0044_00-23-498.png",
+      "filepath": "keyframes/keyframe_0044_00-23-498.png",
+      "change_percentage": 34.14,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.032,
+      "timestamp_formatted": "00:24.032",
+      "filename": "keyframe_0045_00-24-032.png",
+      "filepath": "keyframes/keyframe_0045_00-24-032.png",
+      "change_percentage": 5.84,
+      "transcript_context": [
+        {
+          "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+          "start": 16.56,
+          "end": 22.2
+        },
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.565,
+      "timestamp_formatted": "00:24.565",
+      "filename": "keyframe_0046_00-24-565.png",
+      "filepath": "keyframes/keyframe_0046_00-24-565.png",
+      "change_percentage": 10.04,
+      "transcript_context": [
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.099,
+      "timestamp_formatted": "00:25.098",
+      "filename": "keyframe_0047_00-25-098.png",
+      "filepath": "keyframes/keyframe_0047_00-25-098.png",
+      "change_percentage": 5.22,
+      "transcript_context": [
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.632,
+      "timestamp_formatted": "00:25.632",
+      "filename": "keyframe_0048_00-25-632.png",
+      "filepath": "keyframes/keyframe_0048_00-25-632.png",
+      "change_percentage": 3.71,
+      "transcript_context": [
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.165,
+      "timestamp_formatted": "00:26.165",
+      "filename": "keyframe_0049_00-26-165.png",
+      "filepath": "keyframes/keyframe_0049_00-26-165.png",
+      "change_percentage": 3.17,
+      "transcript_context": [
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.699,
+      "timestamp_formatted": "00:26.698",
+      "filename": "keyframe_0050_00-26-698.png",
+      "filepath": "keyframes/keyframe_0050_00-26-698.png",
+      "change_percentage": 2.34,
+      "transcript_context": [
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.232,
+      "timestamp_formatted": "00:27.231",
+      "filename": "keyframe_0051_00-27-231.png",
+      "filepath": "keyframes/keyframe_0051_00-27-231.png",
+      "change_percentage": 7.41,
+      "transcript_context": [
+        {
+          "text": "So the first guy they throw in is the biggest inmate in the building.",
+          "start": 22.24,
+          "end": 25.24
+        },
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.765,
+      "timestamp_formatted": "00:27.765",
+      "filename": "keyframe_0052_00-27-765.png",
+      "filepath": "keyframes/keyframe_0052_00-27-765.png",
+      "change_percentage": 3.59,
+      "transcript_context": [
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.299,
+      "timestamp_formatted": "00:28.298",
+      "filename": "keyframe_0053_00-28-298.png",
+      "filepath": "keyframes/keyframe_0053_00-28-298.png",
+      "change_percentage": 5.99,
+      "transcript_context": [
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.832,
+      "timestamp_formatted": "00:28.831",
+      "filename": "keyframe_0054_00-28-831.png",
+      "filepath": "keyframes/keyframe_0054_00-28-831.png",
+      "change_percentage": 3.94,
+      "transcript_context": [
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.365,
+      "timestamp_formatted": "00:29.365",
+      "filename": "keyframe_0055_00-29-365.png",
+      "filepath": "keyframes/keyframe_0055_00-29-365.png",
+      "change_percentage": 6.03,
+      "transcript_context": [
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 29.898,
+      "timestamp_formatted": "00:29.898",
+      "filename": "keyframe_0056_00-29-898.png",
+      "filepath": "keyframes/keyframe_0056_00-29-898.png",
+      "change_percentage": 6.76,
+      "transcript_context": [
+        {
+          "text": "300 pounds of tattoos laughing at the walls.",
+          "start": 25.49,
+          "end": 28.41
+        },
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.432,
+      "timestamp_formatted": "00:30.431",
+      "filename": "keyframe_0057_00-30-431.png",
+      "filepath": "keyframes/keyframe_0057_00-30-431.png",
+      "change_percentage": 4.22,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 30.965,
+      "timestamp_formatted": "00:30.965",
+      "filename": "keyframe_0058_00-30-965.png",
+      "filepath": "keyframes/keyframe_0058_00-30-965.png",
+      "change_percentage": 4.17,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.498,
+      "timestamp_formatted": "00:31.498",
+      "filename": "keyframe_0059_00-31-498.png",
+      "filepath": "keyframes/keyframe_0059_00-31-498.png",
+      "change_percentage": 1.49,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.032,
+      "timestamp_formatted": "00:32.031",
+      "filename": "keyframe_0060_00-32-031.png",
+      "filepath": "keyframes/keyframe_0060_00-32-031.png",
+      "change_percentage": 2.6,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.565,
+      "timestamp_formatted": "00:32.565",
+      "filename": "keyframe_0061_00-32-565.png",
+      "filepath": "keyframes/keyframe_0061_00-32-565.png",
+      "change_percentage": 11.21,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.098,
+      "timestamp_formatted": "00:33.098",
+      "filename": "keyframe_0062_00-33-098.png",
+      "filepath": "keyframes/keyframe_0062_00-33-098.png",
+      "change_percentage": 8.41,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.632,
+      "timestamp_formatted": "00:33.631",
+      "filename": "keyframe_0063_00-33-631.png",
+      "filepath": "keyframes/keyframe_0063_00-33-631.png",
+      "change_percentage": 1.43,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.165,
+      "timestamp_formatted": "00:34.164",
+      "filename": "keyframe_0064_00-34-164.png",
+      "filepath": "keyframes/keyframe_0064_00-34-164.png",
+      "change_percentage": 5.14,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.698,
+      "timestamp_formatted": "00:34.698",
+      "filename": "keyframe_0065_00-34-698.png",
+      "filepath": "keyframes/keyframe_0065_00-34-698.png",
+      "change_percentage": 2.31,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.232,
+      "timestamp_formatted": "00:35.231",
+      "filename": "keyframe_0066_00-35-231.png",
+      "filepath": "keyframes/keyframe_0066_00-35-231.png",
+      "change_percentage": 5.24,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.765,
+      "timestamp_formatted": "00:35.764",
+      "filename": "keyframe_0067_00-35-764.png",
+      "filepath": "keyframes/keyframe_0067_00-35-764.png",
+      "change_percentage": 9.26,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.298,
+      "timestamp_formatted": "00:36.298",
+      "filename": "keyframe_0068_00-36-298.png",
+      "filepath": "keyframes/keyframe_0068_00-36-298.png",
+      "change_percentage": 3.41,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 36.831,
+      "timestamp_formatted": "00:36.831",
+      "filename": "keyframe_0069_00-36-831.png",
+      "filepath": "keyframes/keyframe_0069_00-36-831.png",
+      "change_percentage": 2.75,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.365,
+      "timestamp_formatted": "00:37.364",
+      "filename": "keyframe_0070_00-37-364.png",
+      "filepath": "keyframes/keyframe_0070_00-37-364.png",
+      "change_percentage": 4.69,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 37.898,
+      "timestamp_formatted": "00:37.898",
+      "filename": "keyframe_0071_00-37-898.png",
+      "filepath": "keyframes/keyframe_0071_00-37-898.png",
+      "change_percentage": 14.78,
+      "transcript_context": [
+        {
+          "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+          "start": 28.45,
+          "end": 36.01
+        },
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.431,
+      "timestamp_formatted": "00:38.431",
+      "filename": "keyframe_0072_00-38-431.png",
+      "filepath": "keyframes/keyframe_0072_00-38-431.png",
+      "change_percentage": 17.01,
+      "transcript_context": [
+        {
+          "text": "Wait, what?",
+          "start": 36.05,
+          "end": 36.89
+        },
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 38.965,
+      "timestamp_formatted": "00:38.964",
+      "filename": "keyframe_0073_00-38-964.png",
+      "filepath": "keyframes/keyframe_0073_00-38-964.png",
+      "change_percentage": 68.41,
+      "transcript_context": [
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.498,
+      "timestamp_formatted": "00:39.497",
+      "filename": "keyframe_0074_00-39-497.png",
+      "filepath": "keyframes/keyframe_0074_00-39-497.png",
+      "change_percentage": 19.36,
+      "transcript_context": [
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.031,
+      "timestamp_formatted": "00:40.031",
+      "filename": "keyframe_0075_00-40-031.png",
+      "filepath": "keyframes/keyframe_0075_00-40-031.png",
+      "change_percentage": 31.05,
+      "transcript_context": [
+        {
+          "text": "Well, nobody can explain it.",
+          "start": 36.93,
+          "end": 38.53
+        },
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.565,
+      "timestamp_formatted": "00:40.564",
+      "filename": "keyframe_0076_00-40-564.png",
+      "filepath": "keyframes/keyframe_0076_00-40-564.png",
+      "change_percentage": 22.73,
+      "transcript_context": [
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.098,
+      "timestamp_formatted": "00:41.097",
+      "filename": "keyframe_0077_00-41-097.png",
+      "filepath": "keyframes/keyframe_0077_00-41-097.png",
+      "change_percentage": 41.79,
+      "transcript_context": [
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.631,
+      "timestamp_formatted": "00:41.631",
+      "filename": "keyframe_0078_00-41-631.png",
+      "filepath": "keyframes/keyframe_0078_00-41-631.png",
+      "change_percentage": 10.59,
+      "transcript_context": [
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.165,
+      "timestamp_formatted": "00:42.164",
+      "filename": "keyframe_0079_00-42-164.png",
+      "filepath": "keyframes/keyframe_0079_00-42-164.png",
+      "change_percentage": 3.39,
+      "transcript_context": [
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.698,
+      "timestamp_formatted": "00:42.697",
+      "filename": "keyframe_0080_00-42-697.png",
+      "filepath": "keyframes/keyframe_0080_00-42-697.png",
+      "change_percentage": 1.03,
+      "transcript_context": [
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.231,
+      "timestamp_formatted": "00:43.231",
+      "filename": "keyframe_0081_00-43-231.png",
+      "filepath": "keyframes/keyframe_0081_00-43-231.png",
+      "change_percentage": 16.38,
+      "transcript_context": [
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 43.764,
+      "timestamp_formatted": "00:43.764",
+      "filename": "keyframe_0082_00-43-764.png",
+      "filepath": "keyframes/keyframe_0082_00-43-764.png",
+      "change_percentage": 8.95,
+      "transcript_context": [
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.298,
+      "timestamp_formatted": "00:44.297",
+      "filename": "keyframe_0083_00-44-297.png",
+      "filepath": "keyframes/keyframe_0083_00-44-297.png",
+      "change_percentage": 27.39,
+      "transcript_context": [
+        {
+          "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+          "start": 38.53,
+          "end": 42.77
+        },
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 44.831,
+      "timestamp_formatted": "00:44.831",
+      "filename": "keyframe_0084_00-44-831.png",
+      "filepath": "keyframes/keyframe_0084_00-44-831.png",
+      "change_percentage": 18.06,
+      "transcript_context": [
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.364,
+      "timestamp_formatted": "00:45.364",
+      "filename": "keyframe_0085_00-45-364.png",
+      "filepath": "keyframes/keyframe_0085_00-45-364.png",
+      "change_percentage": 21.54,
+      "transcript_context": [
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 45.898,
+      "timestamp_formatted": "00:45.897",
+      "filename": "keyframe_0086_00-45-897.png",
+      "filepath": "keyframes/keyframe_0086_00-45-897.png",
+      "change_percentage": 7.16,
+      "transcript_context": [
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.431,
+      "timestamp_formatted": "00:46.430",
+      "filename": "keyframe_0087_00-46-430.png",
+      "filepath": "keyframes/keyframe_0087_00-46-430.png",
+      "change_percentage": 47.03,
+      "transcript_context": [
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 46.964,
+      "timestamp_formatted": "00:46.964",
+      "filename": "keyframe_0088_00-46-964.png",
+      "filepath": "keyframes/keyframe_0088_00-46-964.png",
+      "change_percentage": 2.05,
+      "transcript_context": [
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.498,
+      "timestamp_formatted": "00:47.497",
+      "filename": "keyframe_0089_00-47-497.png",
+      "filepath": "keyframes/keyframe_0089_00-47-497.png",
+      "change_percentage": 3.34,
+      "transcript_context": [
+        {
+          "text": "Until one night, a guard forgets about the guy in the pink cell.",
+          "start": 42.77,
+          "end": 45.81
+        },
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.031,
+      "timestamp_formatted": "00:48.030",
+      "filename": "keyframe_0090_00-48-030.png",
+      "filepath": "keyframes/keyframe_0090_00-48-030.png",
+      "change_percentage": 1.24,
+      "transcript_context": [
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.564,
+      "timestamp_formatted": "00:48.564",
+      "filename": "keyframe_0091_00-48-564.png",
+      "filepath": "keyframes/keyframe_0091_00-48-564.png",
+      "change_percentage": 3.8,
+      "transcript_context": [
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.097,
+      "timestamp_formatted": "00:49.097",
+      "filename": "keyframe_0092_00-49-097.png",
+      "filepath": "keyframes/keyframe_0092_00-49-097.png",
+      "change_percentage": 6.42,
+      "transcript_context": [
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 49.631,
+      "timestamp_formatted": "00:49.630",
+      "filename": "keyframe_0093_00-49-630.png",
+      "filepath": "keyframes/keyframe_0093_00-49-630.png",
+      "change_percentage": 10.03,
+      "transcript_context": [
+        {
+          "text": "At 15 minutes, he's sitting quietly.",
+          "start": 45.81,
+          "end": 47.81
+        },
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.164,
+      "timestamp_formatted": "00:50.164",
+      "filename": "keyframe_0094_00-50-164.png",
+      "filepath": "keyframes/keyframe_0094_00-50-164.png",
+      "change_percentage": 1.44,
+      "transcript_context": [
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 50.697,
+      "timestamp_formatted": "00:50.697",
+      "filename": "keyframe_0095_00-50-697.png",
+      "filepath": "keyframes/keyframe_0095_00-50-697.png",
+      "change_percentage": 8.13,
+      "transcript_context": [
+        {
+          "text": "At 20, he's pacing.",
+          "start": 47.81,
+          "end": 49.1
+        },
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.231,
+      "timestamp_formatted": "00:51.230",
+      "filename": "keyframe_0096_00-51-230.png",
+      "filepath": "keyframes/keyframe_0096_00-51-230.png",
+      "change_percentage": 7.96,
+      "transcript_context": [
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 51.764,
+      "timestamp_formatted": "00:51.764",
+      "filename": "keyframe_0097_00-51-764.png",
+      "filepath": "keyframes/keyframe_0097_00-51-764.png",
+      "change_percentage": 37.18,
+      "transcript_context": [
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.297,
+      "timestamp_formatted": "00:52.297",
+      "filename": "keyframe_0098_00-52-297.png",
+      "filepath": "keyframes/keyframe_0098_00-52-297.png",
+      "change_percentage": 17.62,
+      "transcript_context": [
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 52.831,
+      "timestamp_formatted": "00:52.830",
+      "filename": "keyframe_0099_00-52-830.png",
+      "filepath": "keyframes/keyframe_0099_00-52-830.png",
+      "change_percentage": 12.06,
+      "transcript_context": [
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.364,
+      "timestamp_formatted": "00:53.363",
+      "filename": "keyframe_0100_00-53-363.png",
+      "filepath": "keyframes/keyframe_0100_00-53-363.png",
+      "change_percentage": 5.8,
+      "transcript_context": [
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 53.897,
+      "timestamp_formatted": "00:53.897",
+      "filename": "keyframe_0101_00-53-897.png",
+      "filepath": "keyframes/keyframe_0101_00-53-897.png",
+      "change_percentage": 1.75,
+      "transcript_context": [
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.464,
+      "timestamp_formatted": "00:54.463",
+      "filename": "keyframe_0102_00-54-463.png",
+      "filepath": "keyframes/keyframe_0102_00-54-463.png",
+      "change_percentage": 1.22,
+      "transcript_context": [
+        {
+          "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+          "start": 49.1,
+          "end": 52.66
+        },
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 54.997,
+      "timestamp_formatted": "00:54.997",
+      "filename": "keyframe_0103_00-54-997.png",
+      "filepath": "keyframes/keyframe_0103_00-54-997.png",
+      "change_percentage": 25.39,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.53,
+      "timestamp_formatted": "00:55.530",
+      "filename": "keyframe_0104_00-55-530.png",
+      "filepath": "keyframes/keyframe_0104_00-55-530.png",
+      "change_percentage": 6.21,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.064,
+      "timestamp_formatted": "00:56.063",
+      "filename": "keyframe_0105_00-56-063.png",
+      "filepath": "keyframes/keyframe_0105_00-56-063.png",
+      "change_percentage": 3.27,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 56.597,
+      "timestamp_formatted": "00:56.597",
+      "filename": "keyframe_0106_00-56-597.png",
+      "filepath": "keyframes/keyframe_0106_00-56-597.png",
+      "change_percentage": 3.4,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.13,
+      "timestamp_formatted": "00:57.130",
+      "filename": "keyframe_0107_00-57-130.png",
+      "filepath": "keyframes/keyframe_0107_00-57-130.png",
+      "change_percentage": 2.74,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 57.664,
+      "timestamp_formatted": "00:57.663",
+      "filename": "keyframe_0108_00-57-663.png",
+      "filepath": "keyframes/keyframe_0108_00-57-663.png",
+      "change_percentage": 10.41,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.197,
+      "timestamp_formatted": "00:58.197",
+      "filename": "keyframe_0109_00-58-197.png",
+      "filepath": "keyframes/keyframe_0109_00-58-197.png",
+      "change_percentage": 8.43,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 58.73,
+      "timestamp_formatted": "00:58.730",
+      "filename": "keyframe_0110_00-58-730.png",
+      "filepath": "keyframes/keyframe_0110_00-58-730.png",
+      "change_percentage": 7.3,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 59.264,
+      "timestamp_formatted": "00:59.263",
+      "filename": "keyframe_0111_00-59-263.png",
+      "filepath": "keyframes/keyframe_0111_00-59-263.png",
+      "change_percentage": 5.38,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 59.797,
+      "timestamp_formatted": "00:59.796",
+      "filename": "keyframe_0112_00-59-796.png",
+      "filepath": "keyframes/keyframe_0112_00-59-796.png",
+      "change_percentage": 4.33,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "timestamp": 60.33,
+      "timestamp_formatted": "01:00.330",
+      "filename": "keyframe_0113_01-00-330.png",
+      "filepath": "keyframes/keyframe_0113_01-00-330.png",
+      "change_percentage": 6.16,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "timestamp": 60.864,
+      "timestamp_formatted": "01:00.863",
+      "filename": "keyframe_0114_01-00-863.png",
+      "filepath": "keyframes/keyframe_0114_01-00-863.png",
+      "change_percentage": 9.03,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "timestamp": 61.397,
+      "timestamp_formatted": "01:01.396",
+      "filename": "keyframe_0115_01-01-396.png",
+      "filepath": "keyframes/keyframe_0115_01-01-396.png",
+      "change_percentage": 6.61,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "timestamp": 61.93,
+      "timestamp_formatted": "01:01.930",
+      "filename": "keyframe_0116_01-01-930.png",
+      "filepath": "keyframes/keyframe_0116_01-01-930.png",
+      "change_percentage": 10.05,
+      "transcript_context": [
+        {
+          "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+          "start": 52.7,
+          "end": 60.02
+        },
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "timestamp": 62.463,
+      "timestamp_formatted": "01:02.463",
+      "filename": "keyframe_0117_01-02-463.png",
+      "filepath": "keyframes/keyframe_0117_01-02-463.png",
+      "change_percentage": 7.52,
+      "transcript_context": [
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "timestamp": 62.997,
+      "timestamp_formatted": "01:02.996",
+      "filename": "keyframe_0118_01-02-996.png",
+      "filepath": "keyframes/keyframe_0118_01-02-996.png",
+      "change_percentage": 7.34,
+      "transcript_context": [
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "timestamp": 63.53,
+      "timestamp_formatted": "01:03.530",
+      "filename": "keyframe_0119_01-03-530.png",
+      "filepath": "keyframes/keyframe_0119_01-03-530.png",
+      "change_percentage": 8.05,
+      "transcript_context": [
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "timestamp": 64.063,
+      "timestamp_formatted": "01:04.063",
+      "filename": "keyframe_0120_01-04-063.png",
+      "filepath": "keyframes/keyframe_0120_01-04-063.png",
+      "change_percentage": 8.34,
+      "transcript_context": [
+        {
+          "text": "But it only works for 15 minutes.",
+          "start": 60.06,
+          "end": 62.3
+        },
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "timestamp": 64.597,
+      "timestamp_formatted": "01:04.596",
+      "filename": "keyframe_0121_01-04-596.png",
+      "filepath": "keyframes/keyframe_0121_01-04-596.png",
+      "change_percentage": 17.79,
+      "transcript_context": [
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "timestamp": 65.13,
+      "timestamp_formatted": "01:05.130",
+      "filename": "keyframe_0122_01-05-130.png",
+      "filepath": "keyframes/keyframe_0122_01-05-130.png",
+      "change_percentage": 14.19,
+      "transcript_context": [
+        {
+          "text": "Leave someone in any longer, and it does the exact opposite.",
+          "start": 62.3,
+          "end": 65.22
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "They painted the jail cell pink, and not just any pink. A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade. The guards are thrilled. Barbie's gonna love it in here. Then he gives them one strange rule. Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch. So the first guy they throw in is the biggest inmate in the building. 300 pounds of tattoos laughing at the walls. But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds. Wait, what? Well, nobody can explain it. But within a year, jails all over the country are painting their cells by the truckload. Until one night, a guard forgets about the guy in the pink cell. At 15 minutes, he's sitting quietly. At 20, he's pacing. And by the time they open the door, he's trying to rip the bench out of the floor. You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners. But it only works for 15 minutes. Leave someone in any longer, and it does the exact opposite.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.32,
+        "text": "They painted the jail cell pink, and not just any pink.",
+        "words": [
+          {
+            "word": "They",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "painted",
+            "start": 0.32,
+            "end": 0.64
+          },
+          {
+            "word": "the",
+            "start": 0.64,
+            "end": 0.72
+          },
+          {
+            "word": "jail",
+            "start": 0.72,
+            "end": 1.08
+          },
+          {
+            "word": "cell",
+            "start": 1.12,
+            "end": 1.44
+          },
+          {
+            "word": "pink,",
+            "start": 1.44,
+            "end": 2.0
+          },
+          {
+            "word": "and",
+            "start": 2.0,
+            "end": 2.16
+          },
+          {
+            "word": "not",
+            "start": 2.16,
+            "end": 2.32
+          },
+          {
+            "word": "just",
+            "start": 2.32,
+            "end": 2.52
+          },
+          {
+            "word": "any",
+            "start": 2.56,
+            "end": 2.76
+          },
+          {
+            "word": "pink.",
+            "start": 2.8,
+            "end": 3.32
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 3,
+          "timestamp": 1.633,
+          "filename": "keyframe_0003_00-01-633.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.36,
+        "end": 11.08,
+        "text": "A scientist mixes exactly one pint of red into a gallon of white and makes the guards repaint the whole thing because the first coat was the wrong shade.",
+        "words": [
+          {
+            "word": "A",
+            "start": 3.36,
+            "end": 3.44
+          },
+          {
+            "word": "scientist",
+            "start": 3.44,
+            "end": 3.92
+          },
+          {
+            "word": "mixes",
+            "start": 3.92,
+            "end": 4.4
+          },
+          {
+            "word": "exactly",
+            "start": 4.4,
+            "end": 4.88
+          },
+          {
+            "word": "one",
+            "start": 4.88,
+            "end": 5.08
+          },
+          {
+            "word": "pint",
+            "start": 5.2,
+            "end": 5.44
+          },
+          {
+            "word": "of",
+            "start": 5.44,
+            "end": 5.6
+          },
+          {
+            "word": "red",
+            "start": 5.6,
+            "end": 5.92
+          },
+          {
+            "word": "into",
+            "start": 5.92,
+            "end": 6.12
+          },
+          {
+            "word": "a",
+            "start": 6.16,
+            "end": 6.32
+          },
+          {
+            "word": "gallon",
+            "start": 6.32,
+            "end": 6.64
+          },
+          {
+            "word": "of",
+            "start": 6.64,
+            "end": 6.72
+          },
+          {
+            "word": "white",
+            "start": 6.72,
+            "end": 7.04
+          },
+          {
+            "word": "and",
+            "start": 7.04,
+            "end": 7.2
+          },
+          {
+            "word": "makes",
+            "start": 7.2,
+            "end": 7.44
+          },
+          {
+            "word": "the",
+            "start": 7.44,
+            "end": 7.52
+          },
+          {
+            "word": "guards",
+            "start": 7.52,
+            "end": 7.84
+          },
+          {
+            "word": "repaint",
+            "start": 7.84,
+            "end": 8.4
+          },
+          {
+            "word": "the",
+            "start": 8.4,
+            "end": 8.56
+          },
+          {
+            "word": "whole",
+            "start": 8.56,
+            "end": 8.88
+          },
+          {
+            "word": "thing",
+            "start": 8.88,
+            "end": 9.08
+          },
+          {
+            "word": "because",
+            "start": 9.12,
+            "end": 9.32
+          },
+          {
+            "word": "the",
+            "start": 9.44,
+            "end": 9.6
+          },
+          {
+            "word": "first",
+            "start": 9.6,
+            "end": 9.8
+          },
+          {
+            "word": "coat",
+            "start": 9.84,
+            "end": 10.16
+          },
+          {
+            "word": "was",
+            "start": 10.16,
+            "end": 10.32
+          },
+          {
+            "word": "the",
+            "start": 10.32,
+            "end": 10.4
+          },
+          {
+            "word": "wrong",
+            "start": 10.4,
+            "end": 10.64
+          },
+          {
+            "word": "shade.",
+            "start": 10.64,
+            "end": 11.08
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 13,
+          "timestamp": 6.966,
+          "filename": "keyframe_0013_00-06-966.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 11.2,
+        "end": 12.56,
+        "text": "The guards are thrilled.",
+        "words": [
+          {
+            "word": "The",
+            "start": 11.2,
+            "end": 11.28
+          },
+          {
+            "word": "guards",
+            "start": 11.28,
+            "end": 11.68
+          },
+          {
+            "word": "are",
+            "start": 11.68,
+            "end": 11.88
+          },
+          {
+            "word": "thrilled.",
+            "start": 11.92,
+            "end": 12.56
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 22,
+          "timestamp": 11.766,
+          "filename": "keyframe_0022_00-11-766.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 12.56,
+        "end": 14.28,
+        "text": "Barbie's gonna love it in here.",
+        "words": [
+          {
+            "word": "Barbie's",
+            "start": 12.56,
+            "end": 13.2
+          },
+          {
+            "word": "gonna",
+            "start": 13.2,
+            "end": 13.4
+          },
+          {
+            "word": "love",
+            "start": 13.44,
+            "end": 13.6
+          },
+          {
+            "word": "it",
+            "start": 13.6,
+            "end": 13.76
+          },
+          {
+            "word": "in",
+            "start": 13.76,
+            "end": 13.92
+          },
+          {
+            "word": "here.",
+            "start": 13.92,
+            "end": 14.28
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 25,
+          "timestamp": 13.366,
+          "filename": "keyframe_0025_00-13-365.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 14.4,
+        "end": 16.52,
+        "text": "Then he gives them one strange rule.",
+        "words": [
+          {
+            "word": "Then",
+            "start": 14.4,
+            "end": 14.64
+          },
+          {
+            "word": "he",
+            "start": 14.64,
+            "end": 14.8
+          },
+          {
+            "word": "gives",
+            "start": 14.8,
+            "end": 15.12
+          },
+          {
+            "word": "them",
+            "start": 15.12,
+            "end": 15.28
+          },
+          {
+            "word": "one",
+            "start": 15.28,
+            "end": 15.48
+          },
+          {
+            "word": "strange",
+            "start": 15.52,
+            "end": 15.96
+          },
+          {
+            "word": "rule.",
+            "start": 16.0,
+            "end": 16.52
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 29,
+          "timestamp": 15.499,
+          "filename": "keyframe_0029_00-15-499.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 16.56,
+        "end": 22.2,
+        "text": "Every prisoner who goes in comes out after exactly 15 minutes, and he waits at the door with a stopwatch.",
+        "words": [
+          {
+            "word": "Every",
+            "start": 16.56,
+            "end": 16.72
+          },
+          {
+            "word": "prisoner",
+            "start": 16.72,
+            "end": 17.2
+          },
+          {
+            "word": "who",
+            "start": 17.2,
+            "end": 17.36
+          },
+          {
+            "word": "goes",
+            "start": 17.36,
+            "end": 17.6
+          },
+          {
+            "word": "in",
+            "start": 17.6,
+            "end": 17.8
+          },
+          {
+            "word": "comes",
+            "start": 17.84,
+            "end": 18.16
+          },
+          {
+            "word": "out",
+            "start": 18.16,
+            "end": 18.36
+          },
+          {
+            "word": "after",
+            "start": 18.4,
+            "end": 18.6
+          },
+          {
+            "word": "exactly",
+            "start": 18.64,
+            "end": 19.2
+          },
+          {
+            "word": "15",
+            "start": 19.2,
+            "end": 19.68
+          },
+          {
+            "word": "minutes,",
+            "start": 19.68,
+            "end": 20.16
+          },
+          {
+            "word": "and",
+            "start": 20.16,
+            "end": 20.32
+          },
+          {
+            "word": "he",
+            "start": 20.32,
+            "end": 20.48
+          },
+          {
+            "word": "waits",
+            "start": 20.48,
+            "end": 20.72
+          },
+          {
+            "word": "at",
+            "start": 20.72,
+            "end": 20.88
+          },
+          {
+            "word": "the",
+            "start": 20.88,
+            "end": 20.96
+          },
+          {
+            "word": "door",
+            "start": 20.96,
+            "end": 21.2
+          },
+          {
+            "word": "with",
+            "start": 21.2,
+            "end": 21.36
+          },
+          {
+            "word": "a",
+            "start": 21.36,
+            "end": 21.44
+          },
+          {
+            "word": "stopwatch.",
+            "start": 21.44,
+            "end": 22.2
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 36,
+          "timestamp": 19.232,
+          "filename": "keyframe_0036_00-19-232.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 22.24,
+        "end": 25.24,
+        "text": "So the first guy they throw in is the biggest inmate in the building.",
+        "words": [
+          {
+            "word": "So",
+            "start": 22.24,
+            "end": 22.4
+          },
+          {
+            "word": "the",
+            "start": 22.4,
+            "end": 22.48
+          },
+          {
+            "word": "first",
+            "start": 22.48,
+            "end": 22.64
+          },
+          {
+            "word": "guy",
+            "start": 22.64,
+            "end": 22.88
+          },
+          {
+            "word": "they",
+            "start": 22.88,
+            "end": 23.04
+          },
+          {
+            "word": "throw",
+            "start": 23.04,
+            "end": 23.28
+          },
+          {
+            "word": "in",
+            "start": 23.28,
+            "end": 23.48
+          },
+          {
+            "word": "is",
+            "start": 23.52,
+            "end": 23.68
+          },
+          {
+            "word": "the",
+            "start": 23.68,
+            "end": 23.84
+          },
+          {
+            "word": "biggest",
+            "start": 23.84,
+            "end": 24.16
+          },
+          {
+            "word": "inmate",
+            "start": 24.16,
+            "end": 24.56
+          },
+          {
+            "word": "in",
+            "start": 24.56,
+            "end": 24.64
+          },
+          {
+            "word": "the",
+            "start": 24.64,
+            "end": 24.72
+          },
+          {
+            "word": "building.",
+            "start": 24.72,
+            "end": 25.24
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 44,
+          "timestamp": 23.499,
+          "filename": "keyframe_0044_00-23-498.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 25.49,
+        "end": 28.41,
+        "text": "300 pounds of tattoos laughing at the walls.",
+        "words": [
+          {
+            "word": "300",
+            "start": 25.49,
+            "end": 25.97
+          },
+          {
+            "word": "pounds",
+            "start": 25.97,
+            "end": 26.29
+          },
+          {
+            "word": "of",
+            "start": 26.29,
+            "end": 26.45
+          },
+          {
+            "word": "tattoos",
+            "start": 26.45,
+            "end": 27.05
+          },
+          {
+            "word": "laughing",
+            "start": 27.25,
+            "end": 27.65
+          },
+          {
+            "word": "at",
+            "start": 27.65,
+            "end": 27.81
+          },
+          {
+            "word": "the",
+            "start": 27.81,
+            "end": 27.89
+          },
+          {
+            "word": "walls.",
+            "start": 27.89,
+            "end": 28.41
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 50,
+          "timestamp": 26.699,
+          "filename": "keyframe_0050_00-26-698.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 28.45,
+        "end": 36.01,
+        "text": "But when they pull him out 15 minutes later, the scientist asks the skinniest guard there to arm wrestle him, and the guard slams his hand down in two seconds.",
+        "words": [
+          {
+            "word": "But",
+            "start": 28.45,
+            "end": 28.61
+          },
+          {
+            "word": "when",
+            "start": 28.61,
+            "end": 28.77
+          },
+          {
+            "word": "they",
+            "start": 28.77,
+            "end": 28.85
+          },
+          {
+            "word": "pull",
+            "start": 28.85,
+            "end": 29.01
+          },
+          {
+            "word": "him",
+            "start": 29.01,
+            "end": 29.17
+          },
+          {
+            "word": "out",
+            "start": 29.17,
+            "end": 29.33
+          },
+          {
+            "word": "15",
+            "start": 29.33,
+            "end": 29.73
+          },
+          {
+            "word": "minutes",
+            "start": 29.73,
+            "end": 29.97
+          },
+          {
+            "word": "later,",
+            "start": 29.97,
+            "end": 30.37
+          },
+          {
+            "word": "the",
+            "start": 30.37,
+            "end": 30.53
+          },
+          {
+            "word": "scientist",
+            "start": 30.53,
+            "end": 31.01
+          },
+          {
+            "word": "asks",
+            "start": 31.01,
+            "end": 31.33
+          },
+          {
+            "word": "the",
+            "start": 31.33,
+            "end": 31.41
+          },
+          {
+            "word": "skinniest",
+            "start": 31.41,
+            "end": 31.97
+          },
+          {
+            "word": "guard",
+            "start": 31.97,
+            "end": 32.29
+          },
+          {
+            "word": "there",
+            "start": 32.29,
+            "end": 32.45
+          },
+          {
+            "word": "to",
+            "start": 32.45,
+            "end": 32.53
+          },
+          {
+            "word": "arm",
+            "start": 32.53,
+            "end": 32.77
+          },
+          {
+            "word": "wrestle",
+            "start": 32.77,
+            "end": 33.17
+          },
+          {
+            "word": "him,",
+            "start": 33.17,
+            "end": 33.33
+          },
+          {
+            "word": "and",
+            "start": 33.33,
+            "end": 33.49
+          },
+          {
+            "word": "the",
+            "start": 33.49,
+            "end": 33.57
+          },
+          {
+            "word": "guard",
+            "start": 33.57,
+            "end": 33.89
+          },
+          {
+            "word": "slams",
+            "start": 33.89,
+            "end": 34.29
+          },
+          {
+            "word": "his",
+            "start": 34.29,
+            "end": 34.45
+          },
+          {
+            "word": "hand",
+            "start": 34.45,
+            "end": 34.77
+          },
+          {
+            "word": "down",
+            "start": 34.77,
+            "end": 34.93
+          },
+          {
+            "word": "in",
+            "start": 34.93,
+            "end": 35.13
+          },
+          {
+            "word": "two",
+            "start": 35.17,
+            "end": 35.37
+          },
+          {
+            "word": "seconds.",
+            "start": 35.41,
+            "end": 36.01
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 60,
+          "timestamp": 32.032,
+          "filename": "keyframe_0060_00-32-031.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 36.05,
+        "end": 36.89,
+        "text": "Wait, what?",
+        "words": [
+          {
+            "word": "Wait,",
+            "start": 36.05,
+            "end": 36.45
+          },
+          {
+            "word": "what?",
+            "start": 36.45,
+            "end": 36.89
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 68,
+          "timestamp": 36.298,
+          "filename": "keyframe_0068_00-36-298.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 36.93,
+        "end": 38.53,
+        "text": "Well, nobody can explain it.",
+        "words": [
+          {
+            "word": "Well,",
+            "start": 36.93,
+            "end": 37.29
+          },
+          {
+            "word": "nobody",
+            "start": 37.33,
+            "end": 37.73
+          },
+          {
+            "word": "can",
+            "start": 37.73,
+            "end": 37.89
+          },
+          {
+            "word": "explain",
+            "start": 37.89,
+            "end": 38.21
+          },
+          {
+            "word": "it.",
+            "start": 38.21,
+            "end": 38.53
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 71,
+          "timestamp": 37.898,
+          "filename": "keyframe_0071_00-37-898.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 38.53,
+        "end": 42.77,
+        "text": "But within a year, jails all over the country are painting their cells by the truckload.",
+        "words": [
+          {
+            "word": "But",
+            "start": 38.53,
+            "end": 38.69
+          },
+          {
+            "word": "within",
+            "start": 38.69,
+            "end": 38.93
+          },
+          {
+            "word": "a",
+            "start": 38.93,
+            "end": 39.01
+          },
+          {
+            "word": "year,",
+            "start": 39.01,
+            "end": 39.33
+          },
+          {
+            "word": "jails",
+            "start": 39.33,
+            "end": 39.89
+          },
+          {
+            "word": "all",
+            "start": 39.89,
+            "end": 40.05
+          },
+          {
+            "word": "over",
+            "start": 40.05,
+            "end": 40.25
+          },
+          {
+            "word": "the",
+            "start": 40.29,
+            "end": 40.37
+          },
+          {
+            "word": "country",
+            "start": 40.37,
+            "end": 40.69
+          },
+          {
+            "word": "are",
+            "start": 40.69,
+            "end": 40.85
+          },
+          {
+            "word": "painting",
+            "start": 40.85,
+            "end": 41.25
+          },
+          {
+            "word": "their",
+            "start": 41.25,
+            "end": 41.41
+          },
+          {
+            "word": "cells",
+            "start": 41.41,
+            "end": 41.73
+          },
+          {
+            "word": "by",
+            "start": 41.73,
+            "end": 41.89
+          },
+          {
+            "word": "the",
+            "start": 41.89,
+            "end": 42.05
+          },
+          {
+            "word": "truckload.",
+            "start": 42.05,
+            "end": 42.77
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 76,
+          "timestamp": 40.565,
+          "filename": "keyframe_0076_00-40-564.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 42.77,
+        "end": 45.81,
+        "text": "Until one night, a guard forgets about the guy in the pink cell.",
+        "words": [
+          {
+            "word": "Until",
+            "start": 42.77,
+            "end": 43.09
+          },
+          {
+            "word": "one",
+            "start": 43.09,
+            "end": 43.25
+          },
+          {
+            "word": "night,",
+            "start": 43.25,
+            "end": 43.65
+          },
+          {
+            "word": "a",
+            "start": 43.65,
+            "end": 43.81
+          },
+          {
+            "word": "guard",
+            "start": 43.81,
+            "end": 44.05
+          },
+          {
+            "word": "forgets",
+            "start": 44.05,
+            "end": 44.45
+          },
+          {
+            "word": "about",
+            "start": 44.45,
+            "end": 44.65
+          },
+          {
+            "word": "the",
+            "start": 44.69,
+            "end": 44.77
+          },
+          {
+            "word": "guy",
+            "start": 44.77,
+            "end": 45.01
+          },
+          {
+            "word": "in",
+            "start": 45.01,
+            "end": 45.09
+          },
+          {
+            "word": "the",
+            "start": 45.09,
+            "end": 45.17
+          },
+          {
+            "word": "pink",
+            "start": 45.17,
+            "end": 45.41
+          },
+          {
+            "word": "cell.",
+            "start": 45.41,
+            "end": 45.81
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 83,
+          "timestamp": 44.298,
+          "filename": "keyframe_0083_00-44-297.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 45.81,
+        "end": 47.81,
+        "text": "At 15 minutes, he's sitting quietly.",
+        "words": [
+          {
+            "word": "At",
+            "start": 45.81,
+            "end": 45.97
+          },
+          {
+            "word": "15",
+            "start": 45.97,
+            "end": 46.29
+          },
+          {
+            "word": "minutes,",
+            "start": 46.29,
+            "end": 46.69
+          },
+          {
+            "word": "he's",
+            "start": 46.69,
+            "end": 46.93
+          },
+          {
+            "word": "sitting",
+            "start": 46.93,
+            "end": 47.25
+          },
+          {
+            "word": "quietly.",
+            "start": 47.25,
+            "end": 47.81
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 88,
+          "timestamp": 46.964,
+          "filename": "keyframe_0088_00-46-964.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 47.81,
+        "end": 49.1,
+        "text": "At 20, he's pacing.",
+        "words": [
+          {
+            "word": "At",
+            "start": 47.81,
+            "end": 47.97
+          },
+          {
+            "word": "20,",
+            "start": 47.97,
+            "end": 48.45
+          },
+          {
+            "word": "he's",
+            "start": 48.45,
+            "end": 48.61
+          },
+          {
+            "word": "pacing.",
+            "start": 48.61,
+            "end": 49.1
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 91,
+          "timestamp": 48.564,
+          "filename": "keyframe_0091_00-48-564.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 49.1,
+        "end": 52.66,
+        "text": "And by the time they open the door, he's trying to rip the bench out of the floor.",
+        "words": [
+          {
+            "word": "And",
+            "start": 49.1,
+            "end": 49.3
+          },
+          {
+            "word": "by",
+            "start": 49.34,
+            "end": 49.5
+          },
+          {
+            "word": "the",
+            "start": 49.5,
+            "end": 49.58
+          },
+          {
+            "word": "time",
+            "start": 49.58,
+            "end": 49.66
+          },
+          {
+            "word": "they",
+            "start": 49.66,
+            "end": 49.82
+          },
+          {
+            "word": "open",
+            "start": 49.82,
+            "end": 50.02
+          },
+          {
+            "word": "the",
+            "start": 50.06,
+            "end": 50.14
+          },
+          {
+            "word": "door,",
+            "start": 50.14,
+            "end": 50.46
+          },
+          {
+            "word": "he's",
+            "start": 50.46,
+            "end": 50.78
+          },
+          {
+            "word": "trying",
+            "start": 50.78,
+            "end": 50.94
+          },
+          {
+            "word": "to",
+            "start": 50.94,
+            "end": 51.02
+          },
+          {
+            "word": "rip",
+            "start": 51.02,
+            "end": 51.34
+          },
+          {
+            "word": "the",
+            "start": 51.34,
+            "end": 51.5
+          },
+          {
+            "word": "bench",
+            "start": 51.5,
+            "end": 51.82
+          },
+          {
+            "word": "out",
+            "start": 51.82,
+            "end": 51.98
+          },
+          {
+            "word": "of",
+            "start": 51.98,
+            "end": 52.06
+          },
+          {
+            "word": "the",
+            "start": 52.06,
+            "end": 52.14
+          },
+          {
+            "word": "floor.",
+            "start": 52.14,
+            "end": 52.66
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 95,
+          "timestamp": 50.697,
+          "filename": "keyframe_0095_00-50-697.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 52.7,
+        "end": 60.02,
+        "text": "You see, the scientists swore this pink drained the fight out of anyone in 15 minutes, so jails used it to calm their most violent prisoners.",
+        "words": [
+          {
+            "word": "You",
+            "start": 52.7,
+            "end": 52.86
+          },
+          {
+            "word": "see,",
+            "start": 52.86,
+            "end": 53.1
+          },
+          {
+            "word": "the",
+            "start": 53.1,
+            "end": 53.26
+          },
+          {
+            "word": "scientists",
+            "start": 53.26,
+            "end": 53.82
+          },
+          {
+            "word": "swore",
+            "start": 53.82,
+            "end": 54.22
+          },
+          {
+            "word": "this",
+            "start": 54.22,
+            "end": 54.38
+          },
+          {
+            "word": "pink",
+            "start": 54.38,
+            "end": 54.74
+          },
+          {
+            "word": "drained",
+            "start": 54.86,
+            "end": 55.18
+          },
+          {
+            "word": "the",
+            "start": 55.18,
+            "end": 55.26
+          },
+          {
+            "word": "fight",
+            "start": 55.26,
+            "end": 55.58
+          },
+          {
+            "word": "out",
+            "start": 55.58,
+            "end": 55.74
+          },
+          {
+            "word": "of",
+            "start": 55.74,
+            "end": 55.9
+          },
+          {
+            "word": "anyone",
+            "start": 55.9,
+            "end": 56.26
+          },
+          {
+            "word": "in",
+            "start": 56.3,
+            "end": 56.46
+          },
+          {
+            "word": "15",
+            "start": 56.46,
+            "end": 56.78
+          },
+          {
+            "word": "minutes,",
+            "start": 56.78,
+            "end": 57.22
+          },
+          {
+            "word": "so",
+            "start": 57.26,
+            "end": 57.42
+          },
+          {
+            "word": "jails",
+            "start": 57.42,
+            "end": 57.82
+          },
+          {
+            "word": "used",
+            "start": 57.82,
+            "end": 57.98
+          },
+          {
+            "word": "it",
+            "start": 57.98,
+            "end": 58.14
+          },
+          {
+            "word": "to",
+            "start": 58.14,
+            "end": 58.22
+          },
+          {
+            "word": "calm",
+            "start": 58.22,
+            "end": 58.54
+          },
+          {
+            "word": "their",
+            "start": 58.54,
+            "end": 58.7
+          },
+          {
+            "word": "most",
+            "start": 58.7,
+            "end": 58.9
+          },
+          {
+            "word": "violent",
+            "start": 58.94,
+            "end": 59.34
+          },
+          {
+            "word": "prisoners.",
+            "start": 59.34,
+            "end": 60.02
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 106,
+          "timestamp": 56.597,
+          "filename": "keyframe_0106_00-56-597.png"
+        }
+      },
+      {
+        "id": 17,
+        "start": 60.06,
+        "end": 62.3,
+        "text": "But it only works for 15 minutes.",
+        "words": [
+          {
+            "word": "But",
+            "start": 60.06,
+            "end": 60.26
+          },
+          {
+            "word": "it",
+            "start": 60.3,
+            "end": 60.5
+          },
+          {
+            "word": "only",
+            "start": 60.54,
+            "end": 60.74
+          },
+          {
+            "word": "works",
+            "start": 60.78,
+            "end": 61.14
+          },
+          {
+            "word": "for",
+            "start": 61.18,
+            "end": 61.34
+          },
+          {
+            "word": "15",
+            "start": 61.34,
+            "end": 61.82
+          },
+          {
+            "word": "minutes.",
+            "start": 61.82,
+            "end": 62.3
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 115,
+          "timestamp": 61.397,
+          "filename": "keyframe_0115_01-01-396.png"
+        }
+      },
+      {
+        "id": 18,
+        "start": 62.3,
+        "end": 65.22,
+        "text": "Leave someone in any longer, and it does the exact opposite.",
+        "words": [
+          {
+            "word": "Leave",
+            "start": 62.3,
+            "end": 62.62
+          },
+          {
+            "word": "someone",
+            "start": 62.62,
+            "end": 62.86
+          },
+          {
+            "word": "in",
+            "start": 62.86,
+            "end": 63.02
+          },
+          {
+            "word": "any",
+            "start": 63.02,
+            "end": 63.22
+          },
+          {
+            "word": "longer,",
+            "start": 63.26,
+            "end": 63.66
+          },
+          {
+            "word": "and",
+            "start": 63.66,
+            "end": 63.82
+          },
+          {
+            "word": "it",
+            "start": 63.82,
+            "end": 63.9
+          },
+          {
+            "word": "does",
+            "start": 63.9,
+            "end": 64.06
+          },
+          {
+            "word": "the",
+            "start": 64.06,
+            "end": 64.22
+          },
+          {
+            "word": "exact",
+            "start": 64.22,
+            "end": 64.58
+          },
+          {
+            "word": "opposite.",
+            "start": 64.62,
+            "end": 65.22
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 119,
+          "timestamp": 63.53,
+          "filename": "keyframe_0119_01-03-530.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:18",
+    "transcription": "00:00:10",
+    "total": "00:00:29",
+    "keyframes_extraction_seconds": 18.98,
+    "transcription_seconds": 10.35,
+    "total_seconds": 29.33
+  }
+}
