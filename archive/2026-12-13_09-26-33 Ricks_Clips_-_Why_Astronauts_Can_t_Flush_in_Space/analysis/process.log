@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_Why_Astronauts_Can_t_Flush_in_Space.webm
+Output: /root/video-to-code-skill-storage/analysis/Why_Astronauts_Can_t_Flush_in_Space
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 61.23s
+  Extracted 113 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 19 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/Why_Astronauts_Can_t_Flush_in_Space/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/Why_Astronauts_Can_t_Flush_in_Space/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/Why_Astronauts_Can_t_Flush_in_Space/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 113
+  Transcript segments: 19
+  Duration: 60.7s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:19
+    Transcription:        00:00:10
+    Total:                00:00:29

@@ -1,0 +1,1273 @@
+{
+  "language": "en",
+  "full_text": "If you flush the toilet on a spaceship, you'll never make it back to Earth. You see, mission control tells astronauts exactly when they're allowed to flush. So when tonight's order is no flushing, the new guy rolls his eyes. It's a toilet. What's it gonna do? That night, while everyone's asleep, he floats to the back and flushes. The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship. Stars that aren't on any map. Then the radio crackles. You're drifting off course! Who flushed? And every hour they drift, they're another few thousand miles from home. But how do you get lost from one flush? Well, a spaceship toilet doesn't have pipes. It's just a hose that sprays straight out into space. And every flush kicks the ship sideways like a tiny rocket. The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship. So much like stars that even astronauts can't tell which ones are real. And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.88,
+      "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+      "words": [
+        {
+          "word": "If",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "word": "you",
+          "start": 0.16,
+          "end": 0.32
+        },
+        {
+          "word": "flush",
+          "start": 0.32,
+          "end": 0.64
+        },
+        {
+          "word": "the",
+          "start": 0.64,
+          "end": 0.8
+        },
+        {
+          "word": "toilet",
+          "start": 0.8,
+          "end": 1.2
+        },
+        {
+          "word": "on",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "word": "a",
+          "start": 1.36,
+          "end": 1.44
+        },
+        {
+          "word": "spaceship,",
+          "start": 1.44,
+          "end": 2.16
+        },
+        {
+          "word": "you'll",
+          "start": 2.16,
+          "end": 2.48
+        },
+        {
+          "word": "never",
+          "start": 2.48,
+          "end": 2.68
+        },
+        {
+          "word": "make",
+          "start": 2.72,
+          "end": 2.88
+        },
+        {
+          "word": "it",
+          "start": 2.88,
+          "end": 3.04
+        },
+        {
+          "word": "back",
+          "start": 3.04,
+          "end": 3.2
+        },
+        {
+          "word": "to",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "word": "Earth.",
+          "start": 3.36,
+          "end": 3.88
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 4,
+        "timestamp": 2.2,
+        "filename": "keyframe_0004_00-02-199.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.92,
+      "end": 8.0,
+      "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+      "words": [
+        {
+          "word": "You",
+          "start": 3.92,
+          "end": 4.0
+        },
+        {
+          "word": "see,",
+          "start": 4.0,
+          "end": 4.32
+        },
+        {
+          "word": "mission",
+          "start": 4.32,
+          "end": 4.64
+        },
+        {
+          "word": "control",
+          "start": 4.64,
+          "end": 5.12
+        },
+        {
+          "word": "tells",
+          "start": 5.12,
+          "end": 5.36
+        },
+        {
+          "word": "astronauts",
+          "start": 5.36,
+          "end": 6.08
+        },
+        {
+          "word": "exactly",
+          "start": 6.08,
+          "end": 6.64
+        },
+        {
+          "word": "when",
+          "start": 6.64,
+          "end": 6.8
+        },
+        {
+          "word": "they're",
+          "start": 6.8,
+          "end": 7.04
+        },
+        {
+          "word": "allowed",
+          "start": 7.04,
+          "end": 7.28
+        },
+        {
+          "word": "to",
+          "start": 7.28,
+          "end": 7.44
+        },
+        {
+          "word": "flush.",
+          "start": 7.44,
+          "end": 8.0
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 11,
+        "timestamp": 5.933,
+        "filename": "keyframe_0011_00-05-932.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 8.0,
+      "end": 11.6,
+      "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+      "words": [
+        {
+          "word": "So",
+          "start": 8.0,
+          "end": 8.16
+        },
+        {
+          "word": "when",
+          "start": 8.16,
+          "end": 8.32
+        },
+        {
+          "word": "tonight's",
+          "start": 8.32,
+          "end": 8.8
+        },
+        {
+          "word": "order",
+          "start": 8.8,
+          "end": 9.04
+        },
+        {
+          "word": "is",
+          "start": 9.04,
+          "end": 9.24
+        },
+        {
+          "word": "no",
+          "start": 9.28,
+          "end": 9.48
+        },
+        {
+          "word": "flushing,",
+          "start": 9.52,
+          "end": 10.16
+        },
+        {
+          "word": "the",
+          "start": 10.16,
+          "end": 10.24
+        },
+        {
+          "word": "new",
+          "start": 10.24,
+          "end": 10.4
+        },
+        {
+          "word": "guy",
+          "start": 10.4,
+          "end": 10.64
+        },
+        {
+          "word": "rolls",
+          "start": 10.64,
+          "end": 11.04
+        },
+        {
+          "word": "his",
+          "start": 11.04,
+          "end": 11.2
+        },
+        {
+          "word": "eyes.",
+          "start": 11.2,
+          "end": 11.6
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 18,
+        "timestamp": 9.666,
+        "filename": "keyframe_0018_00-09-666.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.6,
+      "end": 12.64,
+      "text": "It's a toilet.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 11.6,
+          "end": 11.84
+        },
+        {
+          "word": "a",
+          "start": 11.84,
+          "end": 12.0
+        },
+        {
+          "word": "toilet.",
+          "start": 12.0,
+          "end": 12.64
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 23,
+        "timestamp": 12.333,
+        "filename": "keyframe_0023_00-12-332.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 12.64,
+      "end": 13.56,
+      "text": "What's it gonna do?",
+      "words": [
+        {
+          "word": "What's",
+          "start": 12.64,
+          "end": 12.8
+        },
+        {
+          "word": "it",
+          "start": 12.8,
+          "end": 12.96
+        },
+        {
+          "word": "gonna",
+          "start": 12.96,
+          "end": 13.16
+        },
+        {
+          "word": "do?",
+          "start": 13.2,
+          "end": 13.56
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 24,
+        "timestamp": 12.866,
+        "filename": "keyframe_0024_00-12-865.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 13.6,
+      "end": 17.44,
+      "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+      "words": [
+        {
+          "word": "That",
+          "start": 13.6,
+          "end": 13.8
+        },
+        {
+          "word": "night,",
+          "start": 13.84,
+          "end": 14.24
+        },
+        {
+          "word": "while",
+          "start": 14.24,
+          "end": 14.48
+        },
+        {
+          "word": "everyone's",
+          "start": 14.48,
+          "end": 14.88
+        },
+        {
+          "word": "asleep,",
+          "start": 14.88,
+          "end": 15.4
+        },
+        {
+          "word": "he",
+          "start": 15.44,
+          "end": 15.6
+        },
+        {
+          "word": "floats",
+          "start": 15.6,
+          "end": 16.0
+        },
+        {
+          "word": "to",
+          "start": 16.0,
+          "end": 16.16
+        },
+        {
+          "word": "the",
+          "start": 16.16,
+          "end": 16.32
+        },
+        {
+          "word": "back",
+          "start": 16.32,
+          "end": 16.52
+        },
+        {
+          "word": "and",
+          "start": 16.56,
+          "end": 16.72
+        },
+        {
+          "word": "flushes.",
+          "start": 16.72,
+          "end": 17.44
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 29,
+        "timestamp": 15.532,
+        "filename": "keyframe_0029_00-15-532.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 17.44,
+      "end": 23.4,
+      "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+      "words": [
+        {
+          "word": "The",
+          "start": 17.44,
+          "end": 17.6
+        },
+        {
+          "word": "next",
+          "start": 17.6,
+          "end": 17.76
+        },
+        {
+          "word": "morning,",
+          "start": 17.76,
+          "end": 18.16
+        },
+        {
+          "word": "the",
+          "start": 18.16,
+          "end": 18.32
+        },
+        {
+          "word": "navigator",
+          "start": 18.32,
+          "end": 18.88
+        },
+        {
+          "word": "looks",
+          "start": 18.88,
+          "end": 19.12
+        },
+        {
+          "word": "out",
+          "start": 19.12,
+          "end": 19.28
+        },
+        {
+          "word": "the",
+          "start": 19.28,
+          "end": 19.36
+        },
+        {
+          "word": "window",
+          "start": 19.36,
+          "end": 19.72
+        },
+        {
+          "word": "and",
+          "start": 19.76,
+          "end": 19.92
+        },
+        {
+          "word": "there",
+          "start": 19.92,
+          "end": 20.08
+        },
+        {
+          "word": "are",
+          "start": 20.08,
+          "end": 20.24
+        },
+        {
+          "word": "hundreds",
+          "start": 20.24,
+          "end": 20.72
+        },
+        {
+          "word": "of",
+          "start": 20.72,
+          "end": 20.92
+        },
+        {
+          "word": "new",
+          "start": 20.96,
+          "end": 21.16
+        },
+        {
+          "word": "stars",
+          "start": 21.2,
+          "end": 21.6
+        },
+        {
+          "word": "glittering",
+          "start": 21.6,
+          "end": 22.24
+        },
+        {
+          "word": "right",
+          "start": 22.24,
+          "end": 22.44
+        },
+        {
+          "word": "beside",
+          "start": 22.48,
+          "end": 22.8
+        },
+        {
+          "word": "the",
+          "start": 22.8,
+          "end": 22.96
+        },
+        {
+          "word": "ship.",
+          "start": 22.96,
+          "end": 23.4
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 38,
+        "timestamp": 20.332,
+        "filename": "keyframe_0038_00-20-332.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 23.44,
+      "end": 25.32,
+      "text": "Stars that aren't on any map.",
+      "words": [
+        {
+          "word": "Stars",
+          "start": 23.44,
+          "end": 23.84
+        },
+        {
+          "word": "that",
+          "start": 23.84,
+          "end": 24.0
+        },
+        {
+          "word": "aren't",
+          "start": 24.0,
+          "end": 24.32
+        },
+        {
+          "word": "on",
+          "start": 24.32,
+          "end": 24.52
+        },
+        {
+          "word": "any",
+          "start": 24.56,
+          "end": 24.72
+        },
+        {
+          "word": "map.",
+          "start": 24.72,
+          "end": 25.32
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 46,
+        "timestamp": 24.598,
+        "filename": "keyframe_0046_00-24-598.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 25.36,
+      "end": 26.8,
+      "text": "Then the radio crackles.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 25.36,
+          "end": 25.6
+        },
+        {
+          "word": "the",
+          "start": 25.6,
+          "end": 25.76
+        },
+        {
+          "word": "radio",
+          "start": 25.76,
+          "end": 26.24
+        },
+        {
+          "word": "crackles.",
+          "start": 26.24,
+          "end": 26.8
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 49,
+        "timestamp": 26.198,
+        "filename": "keyframe_0049_00-26-198.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 26.8,
+      "end": 28.0,
+      "text": "You're drifting off course!",
+      "words": [
+        {
+          "word": "You're",
+          "start": 26.8,
+          "end": 27.04
+        },
+        {
+          "word": "drifting",
+          "start": 27.04,
+          "end": 27.36
+        },
+        {
+          "word": "off",
+          "start": 27.36,
+          "end": 27.56
+        },
+        {
+          "word": "course!",
+          "start": 27.6,
+          "end": 28.0
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 51,
+        "timestamp": 27.298,
+        "filename": "keyframe_0051_00-27-298.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 28.0,
+      "end": 28.75,
+      "text": "Who flushed?",
+      "words": [
+        {
+          "word": "Who",
+          "start": 28.0,
+          "end": 28.24
+        },
+        {
+          "word": "flushed?",
+          "start": 28.24,
+          "end": 28.75
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 53,
+        "timestamp": 28.365,
+        "filename": "keyframe_0053_00-28-364.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 28.75,
+      "end": 32.87,
+      "text": "And every hour they drift, they're another few thousand miles from home.",
+      "words": [
+        {
+          "word": "And",
+          "start": 28.75,
+          "end": 28.95
+        },
+        {
+          "word": "every",
+          "start": 29.07,
+          "end": 29.27
+        },
+        {
+          "word": "hour",
+          "start": 29.39,
+          "end": 29.71
+        },
+        {
+          "word": "they",
+          "start": 29.71,
+          "end": 29.87
+        },
+        {
+          "word": "drift,",
+          "start": 29.87,
+          "end": 30.35
+        },
+        {
+          "word": "they're",
+          "start": 30.35,
+          "end": 30.67
+        },
+        {
+          "word": "another",
+          "start": 30.67,
+          "end": 30.87
+        },
+        {
+          "word": "few",
+          "start": 30.99,
+          "end": 31.39
+        },
+        {
+          "word": "thousand",
+          "start": 31.39,
+          "end": 31.83
+        },
+        {
+          "word": "miles",
+          "start": 31.87,
+          "end": 32.27
+        },
+        {
+          "word": "from",
+          "start": 32.27,
+          "end": 32.43
+        },
+        {
+          "word": "home.",
+          "start": 32.43,
+          "end": 32.87
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 58,
+        "timestamp": 31.031,
+        "filename": "keyframe_0058_00-31-031.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 32.91,
+      "end": 35.35,
+      "text": "But how do you get lost from one flush?",
+      "words": [
+        {
+          "word": "But",
+          "start": 32.91,
+          "end": 33.11
+        },
+        {
+          "word": "how",
+          "start": 33.15,
+          "end": 33.35
+        },
+        {
+          "word": "do",
+          "start": 33.39,
+          "end": 33.47
+        },
+        {
+          "word": "you",
+          "start": 33.47,
+          "end": 33.63
+        },
+        {
+          "word": "get",
+          "start": 33.63,
+          "end": 33.79
+        },
+        {
+          "word": "lost",
+          "start": 33.79,
+          "end": 34.11
+        },
+        {
+          "word": "from",
+          "start": 34.11,
+          "end": 34.31
+        },
+        {
+          "word": "one",
+          "start": 34.35,
+          "end": 34.55
+        },
+        {
+          "word": "flush?",
+          "start": 34.67,
+          "end": 35.35
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 64,
+        "timestamp": 34.231,
+        "filename": "keyframe_0064_00-34-231.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 35.39,
+      "end": 37.79,
+      "text": "Well, a spaceship toilet doesn't have pipes.",
+      "words": [
+        {
+          "word": "Well,",
+          "start": 35.39,
+          "end": 35.63
+        },
+        {
+          "word": "a",
+          "start": 35.63,
+          "end": 35.79
+        },
+        {
+          "word": "spaceship",
+          "start": 35.79,
+          "end": 36.35
+        },
+        {
+          "word": "toilet",
+          "start": 36.35,
+          "end": 36.83
+        },
+        {
+          "word": "doesn't",
+          "start": 36.83,
+          "end": 37.07
+        },
+        {
+          "word": "have",
+          "start": 37.07,
+          "end": 37.23
+        },
+        {
+          "word": "pipes.",
+          "start": 37.23,
+          "end": 37.79
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 68,
+        "timestamp": 36.364,
+        "filename": "keyframe_0068_00-36-364.png"
+      }
+    },
+    {
+      "id": 14,
+      "start": 37.79,
+      "end": 40.55,
+      "text": "It's just a hose that sprays straight out into space.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 37.79,
+          "end": 38.03
+        },
+        {
+          "word": "just",
+          "start": 38.03,
+          "end": 38.19
+        },
+        {
+          "word": "a",
+          "start": 38.19,
+          "end": 38.35
+        },
+        {
+          "word": "hose",
+          "start": 38.35,
+          "end": 38.67
+        },
+        {
+          "word": "that",
+          "start": 38.67,
+          "end": 38.83
+        },
+        {
+          "word": "sprays",
+          "start": 38.83,
+          "end": 39.39
+        },
+        {
+          "word": "straight",
+          "start": 39.39,
+          "end": 39.71
+        },
+        {
+          "word": "out",
+          "start": 39.71,
+          "end": 39.87
+        },
+        {
+          "word": "into",
+          "start": 39.87,
+          "end": 40.07
+        },
+        {
+          "word": "space.",
+          "start": 40.11,
+          "end": 40.55
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 73,
+        "timestamp": 39.031,
+        "filename": "keyframe_0073_00-39-030.png"
+      }
+    },
+    {
+      "id": 15,
+      "start": 40.67,
+      "end": 43.99,
+      "text": "And every flush kicks the ship sideways like a tiny rocket.",
+      "words": [
+        {
+          "word": "And",
+          "start": 40.67,
+          "end": 40.83
+        },
+        {
+          "word": "every",
+          "start": 40.83,
+          "end": 41.03
+        },
+        {
+          "word": "flush",
+          "start": 41.07,
+          "end": 41.55
+        },
+        {
+          "word": "kicks",
+          "start": 41.55,
+          "end": 41.87
+        },
+        {
+          "word": "the",
+          "start": 41.87,
+          "end": 41.95
+        },
+        {
+          "word": "ship",
+          "start": 41.95,
+          "end": 42.31
+        },
+        {
+          "word": "sideways",
+          "start": 42.35,
+          "end": 42.79
+        },
+        {
+          "word": "like",
+          "start": 42.83,
+          "end": 42.99
+        },
+        {
+          "word": "a",
+          "start": 42.99,
+          "end": 43.07
+        },
+        {
+          "word": "tiny",
+          "start": 43.07,
+          "end": 43.39
+        },
+        {
+          "word": "rocket.",
+          "start": 43.39,
+          "end": 43.99
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 79,
+        "timestamp": 42.231,
+        "filename": "keyframe_0079_00-42-230.png"
+      }
+    },
+    {
+      "id": 16,
+      "start": 44.03,
+      "end": 51.83,
+      "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+      "words": [
+        {
+          "word": "The",
+          "start": 44.03,
+          "end": 44.19
+        },
+        {
+          "word": "second",
+          "start": 44.19,
+          "end": 44.51
+        },
+        {
+          "word": "that",
+          "start": 44.51,
+          "end": 44.67
+        },
+        {
+          "word": "spray",
+          "start": 44.67,
+          "end": 45.07
+        },
+        {
+          "word": "hits",
+          "start": 45.07,
+          "end": 45.31
+        },
+        {
+          "word": "space,",
+          "start": 45.31,
+          "end": 45.75
+        },
+        {
+          "word": "it",
+          "start": 45.79,
+          "end": 45.95
+        },
+        {
+          "word": "boils",
+          "start": 45.95,
+          "end": 46.43
+        },
+        {
+          "word": "and",
+          "start": 46.43,
+          "end": 46.59
+        },
+        {
+          "word": "freezes",
+          "start": 46.59,
+          "end": 47.15
+        },
+        {
+          "word": "into",
+          "start": 47.15,
+          "end": 47.35
+        },
+        {
+          "word": "millions",
+          "start": 47.39,
+          "end": 47.87
+        },
+        {
+          "word": "of",
+          "start": 47.87,
+          "end": 48.03
+        },
+        {
+          "word": "tiny",
+          "start": 48.03,
+          "end": 48.43
+        },
+        {
+          "word": "ice",
+          "start": 48.43,
+          "end": 48.67
+        },
+        {
+          "word": "crystals",
+          "start": 48.67,
+          "end": 49.15
+        },
+        {
+          "word": "that",
+          "start": 49.15,
+          "end": 49.31
+        },
+        {
+          "word": "catch",
+          "start": 49.31,
+          "end": 49.63
+        },
+        {
+          "word": "the",
+          "start": 49.63,
+          "end": 49.79
+        },
+        {
+          "word": "sun",
+          "start": 49.79,
+          "end": 50.11
+        },
+        {
+          "word": "and",
+          "start": 50.11,
+          "end": 50.27
+        },
+        {
+          "word": "glitter",
+          "start": 50.27,
+          "end": 50.75
+        },
+        {
+          "word": "right",
+          "start": 50.75,
+          "end": 50.95
+        },
+        {
+          "word": "beside",
+          "start": 50.99,
+          "end": 51.31
+        },
+        {
+          "word": "the",
+          "start": 51.31,
+          "end": 51.39
+        },
+        {
+          "word": "ship.",
+          "start": 51.39,
+          "end": 51.83
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 90,
+        "timestamp": 48.097,
+        "filename": "keyframe_0090_00-48-096.png"
+      }
+    },
+    {
+      "id": 17,
+      "start": 52.12,
+      "end": 55.68,
+      "text": "So much like stars that even astronauts can't tell which ones are real.",
+      "words": [
+        {
+          "word": "So",
+          "start": 52.12,
+          "end": 52.28
+        },
+        {
+          "word": "much",
+          "start": 52.28,
+          "end": 52.44
+        },
+        {
+          "word": "like",
+          "start": 52.44,
+          "end": 52.64
+        },
+        {
+          "word": "stars",
+          "start": 52.68,
+          "end": 53.12
+        },
+        {
+          "word": "that",
+          "start": 53.16,
+          "end": 53.32
+        },
+        {
+          "word": "even",
+          "start": 53.32,
+          "end": 53.52
+        },
+        {
+          "word": "astronauts",
+          "start": 53.56,
+          "end": 54.2
+        },
+        {
+          "word": "can't",
+          "start": 54.2,
+          "end": 54.52
+        },
+        {
+          "word": "tell",
+          "start": 54.52,
+          "end": 54.68
+        },
+        {
+          "word": "which",
+          "start": 54.68,
+          "end": 54.84
+        },
+        {
+          "word": "ones",
+          "start": 54.84,
+          "end": 55.08
+        },
+        {
+          "word": "are",
+          "start": 55.08,
+          "end": 55.24
+        },
+        {
+          "word": "real.",
+          "start": 55.24,
+          "end": 55.68
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 101,
+        "timestamp": 53.963,
+        "filename": "keyframe_0101_00-53-963.png"
+      }
+    },
+    {
+      "id": 18,
+      "start": 55.72,
+      "end": 61.12,
+      "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+      "words": [
+        {
+          "word": "And",
+          "start": 55.72,
+          "end": 55.88
+        },
+        {
+          "word": "because",
+          "start": 55.88,
+          "end": 56.08
+        },
+        {
+          "word": "there's",
+          "start": 56.12,
+          "end": 56.36
+        },
+        {
+          "word": "no",
+          "start": 56.36,
+          "end": 56.52
+        },
+        {
+          "word": "GPS",
+          "start": 56.52,
+          "end": 57.16
+        },
+        {
+          "word": "out",
+          "start": 57.16,
+          "end": 57.32
+        },
+        {
+          "word": "here,",
+          "start": 57.32,
+          "end": 57.68
+        },
+        {
+          "word": "the",
+          "start": 57.72,
+          "end": 57.88
+        },
+        {
+          "word": "only",
+          "start": 57.88,
+          "end": 58.08
+        },
+        {
+          "word": "way",
+          "start": 58.12,
+          "end": 58.28
+        },
+        {
+          "word": "to",
+          "start": 58.28,
+          "end": 58.36
+        },
+        {
+          "word": "find",
+          "start": 58.36,
+          "end": 58.56
+        },
+        {
+          "word": "home",
+          "start": 58.6,
+          "end": 58.96
+        },
+        {
+          "word": "is",
+          "start": 59.0,
+          "end": 59.16
+        },
+        {
+          "word": "by",
+          "start": 59.16,
+          "end": 59.32
+        },
+        {
+          "word": "lining",
+          "start": 59.32,
+          "end": 59.8
+        },
+        {
+          "word": "up",
+          "start": 59.8,
+          "end": 59.96
+        },
+        {
+          "word": "the",
+          "start": 59.96,
+          "end": 60.12
+        },
+        {
+          "word": "real",
+          "start": 60.12,
+          "end": 60.32
+        },
+        {
+          "word": "stars.",
+          "start": 60.52,
+          "end": 61.12
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 109,
+        "timestamp": 58.43,
+        "filename": "keyframe_0109_00-58-429.png"
+      }
+    }
+  ]
+}

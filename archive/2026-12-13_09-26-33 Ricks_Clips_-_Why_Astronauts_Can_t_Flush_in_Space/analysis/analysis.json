@@ -1,0 +1,4147 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_Why_Astronauts_Can_t_Flush_in_Space.webm",
+  "analysis_time": "2026-12-12T12:14:04.642163",
+  "video_info": {
+    "duration": 60.663,
+    "keyframe_count": 113,
+    "segment_count": 19
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 4.19,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 43.2,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 17.19,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.2,
+      "timestamp_formatted": "00:02.199",
+      "filename": "keyframe_0004_00-02-199.png",
+      "filepath": "keyframes/keyframe_0004_00-02-199.png",
+      "change_percentage": 1.13,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.733,
+      "timestamp_formatted": "00:02.733",
+      "filename": "keyframe_0005_00-02-733.png",
+      "filepath": "keyframes/keyframe_0005_00-02-733.png",
+      "change_percentage": 10.35,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.266,
+      "timestamp_formatted": "00:03.266",
+      "filename": "keyframe_0006_00-03-266.png",
+      "filepath": "keyframes/keyframe_0006_00-03-266.png",
+      "change_percentage": 8.94,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.8,
+      "timestamp_formatted": "00:03.799",
+      "filename": "keyframe_0007_00-03-799.png",
+      "filepath": "keyframes/keyframe_0007_00-03-799.png",
+      "change_percentage": 3.35,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.333,
+      "timestamp_formatted": "00:04.333",
+      "filename": "keyframe_0008_00-04-333.png",
+      "filepath": "keyframes/keyframe_0008_00-04-333.png",
+      "change_percentage": 16.8,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.866,
+      "timestamp_formatted": "00:04.866",
+      "filename": "keyframe_0009_00-04-866.png",
+      "filepath": "keyframes/keyframe_0009_00-04-866.png",
+      "change_percentage": 25.41,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.4,
+      "timestamp_formatted": "00:05.399",
+      "filename": "keyframe_0010_00-05-399.png",
+      "filepath": "keyframes/keyframe_0010_00-05-399.png",
+      "change_percentage": 14.83,
+      "transcript_context": [
+        {
+          "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+          "start": 0.0,
+          "end": 3.88
+        },
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.933,
+      "timestamp_formatted": "00:05.932",
+      "filename": "keyframe_0011_00-05-932.png",
+      "filepath": "keyframes/keyframe_0011_00-05-932.png",
+      "change_percentage": 10.56,
+      "transcript_context": [
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.466,
+      "timestamp_formatted": "00:06.466",
+      "filename": "keyframe_0012_00-06-466.png",
+      "filepath": "keyframes/keyframe_0012_00-06-466.png",
+      "change_percentage": 3.96,
+      "transcript_context": [
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 7.0,
+      "timestamp_formatted": "00:06.999",
+      "filename": "keyframe_0013_00-06-999.png",
+      "filepath": "keyframes/keyframe_0013_00-06-999.png",
+      "change_percentage": 4.81,
+      "transcript_context": [
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.533,
+      "timestamp_formatted": "00:07.532",
+      "filename": "keyframe_0014_00-07-532.png",
+      "filepath": "keyframes/keyframe_0014_00-07-532.png",
+      "change_percentage": 4.17,
+      "transcript_context": [
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.066,
+      "timestamp_formatted": "00:08.066",
+      "filename": "keyframe_0015_00-08-066.png",
+      "filepath": "keyframes/keyframe_0015_00-08-066.png",
+      "change_percentage": 3.41,
+      "transcript_context": [
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.599,
+      "timestamp_formatted": "00:08.599",
+      "filename": "keyframe_0016_00-08-599.png",
+      "filepath": "keyframes/keyframe_0016_00-08-599.png",
+      "change_percentage": 4.66,
+      "transcript_context": [
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.133,
+      "timestamp_formatted": "00:09.132",
+      "filename": "keyframe_0017_00-09-132.png",
+      "filepath": "keyframes/keyframe_0017_00-09-132.png",
+      "change_percentage": 4.25,
+      "transcript_context": [
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.666,
+      "timestamp_formatted": "00:09.666",
+      "filename": "keyframe_0018_00-09-666.png",
+      "filepath": "keyframes/keyframe_0018_00-09-666.png",
+      "change_percentage": 23.91,
+      "transcript_context": [
+        {
+          "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+          "start": 3.92,
+          "end": 8.0
+        },
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.199,
+      "timestamp_formatted": "00:10.199",
+      "filename": "keyframe_0019_00-10-199.png",
+      "filepath": "keyframes/keyframe_0019_00-10-199.png",
+      "change_percentage": 39.05,
+      "transcript_context": [
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.733,
+      "timestamp_formatted": "00:10.732",
+      "filename": "keyframe_0020_00-10-732.png",
+      "filepath": "keyframes/keyframe_0020_00-10-732.png",
+      "change_percentage": 4.28,
+      "transcript_context": [
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.266,
+      "timestamp_formatted": "00:11.265",
+      "filename": "keyframe_0021_00-11-265.png",
+      "filepath": "keyframes/keyframe_0021_00-11-265.png",
+      "change_percentage": 11.88,
+      "transcript_context": [
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.799,
+      "timestamp_formatted": "00:11.799",
+      "filename": "keyframe_0022_00-11-799.png",
+      "filepath": "keyframes/keyframe_0022_00-11-799.png",
+      "change_percentage": 6.25,
+      "transcript_context": [
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.333,
+      "timestamp_formatted": "00:12.332",
+      "filename": "keyframe_0023_00-12-332.png",
+      "filepath": "keyframes/keyframe_0023_00-12-332.png",
+      "change_percentage": 1.38,
+      "transcript_context": [
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.866,
+      "timestamp_formatted": "00:12.865",
+      "filename": "keyframe_0024_00-12-865.png",
+      "filepath": "keyframes/keyframe_0024_00-12-865.png",
+      "change_percentage": 5.0,
+      "transcript_context": [
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.399,
+      "timestamp_formatted": "00:13.399",
+      "filename": "keyframe_0025_00-13-399.png",
+      "filepath": "keyframes/keyframe_0025_00-13-399.png",
+      "change_percentage": 4.45,
+      "transcript_context": [
+        {
+          "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+          "start": 8.0,
+          "end": 11.6
+        },
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.932,
+      "timestamp_formatted": "00:13.932",
+      "filename": "keyframe_0026_00-13-932.png",
+      "filepath": "keyframes/keyframe_0026_00-13-932.png",
+      "change_percentage": 9.93,
+      "transcript_context": [
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.466,
+      "timestamp_formatted": "00:14.465",
+      "filename": "keyframe_0027_00-14-465.png",
+      "filepath": "keyframes/keyframe_0027_00-14-465.png",
+      "change_percentage": 13.53,
+      "transcript_context": [
+        {
+          "text": "It's a toilet.",
+          "start": 11.6,
+          "end": 12.64
+        },
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 14.999,
+      "timestamp_formatted": "00:14.999",
+      "filename": "keyframe_0028_00-14-999.png",
+      "filepath": "keyframes/keyframe_0028_00-14-999.png",
+      "change_percentage": 6.26,
+      "transcript_context": [
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.532,
+      "timestamp_formatted": "00:15.532",
+      "filename": "keyframe_0029_00-15-532.png",
+      "filepath": "keyframes/keyframe_0029_00-15-532.png",
+      "change_percentage": 8.89,
+      "transcript_context": [
+        {
+          "text": "What's it gonna do?",
+          "start": 12.64,
+          "end": 13.56
+        },
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.066,
+      "timestamp_formatted": "00:16.065",
+      "filename": "keyframe_0030_00-16-065.png",
+      "filepath": "keyframes/keyframe_0030_00-16-065.png",
+      "change_percentage": 9.71,
+      "transcript_context": [
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.599,
+      "timestamp_formatted": "00:16.598",
+      "filename": "keyframe_0031_00-16-598.png",
+      "filepath": "keyframes/keyframe_0031_00-16-598.png",
+      "change_percentage": 30.89,
+      "transcript_context": [
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.132,
+      "timestamp_formatted": "00:17.132",
+      "filename": "keyframe_0032_00-17-132.png",
+      "filepath": "keyframes/keyframe_0032_00-17-132.png",
+      "change_percentage": 4.45,
+      "transcript_context": [
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.666,
+      "timestamp_formatted": "00:17.665",
+      "filename": "keyframe_0033_00-17-665.png",
+      "filepath": "keyframes/keyframe_0033_00-17-665.png",
+      "change_percentage": 9.0,
+      "transcript_context": [
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.199,
+      "timestamp_formatted": "00:18.198",
+      "filename": "keyframe_0034_00-18-198.png",
+      "filepath": "keyframes/keyframe_0034_00-18-198.png",
+      "change_percentage": 21.19,
+      "transcript_context": [
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.732,
+      "timestamp_formatted": "00:18.732",
+      "filename": "keyframe_0035_00-18-732.png",
+      "filepath": "keyframes/keyframe_0035_00-18-732.png",
+      "change_percentage": 9.16,
+      "transcript_context": [
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.265,
+      "timestamp_formatted": "00:19.265",
+      "filename": "keyframe_0036_00-19-265.png",
+      "filepath": "keyframes/keyframe_0036_00-19-265.png",
+      "change_percentage": 6.24,
+      "transcript_context": [
+        {
+          "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+          "start": 13.6,
+          "end": 17.44
+        },
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.799,
+      "timestamp_formatted": "00:19.798",
+      "filename": "keyframe_0037_00-19-798.png",
+      "filepath": "keyframes/keyframe_0037_00-19-798.png",
+      "change_percentage": 6.88,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.332,
+      "timestamp_formatted": "00:20.332",
+      "filename": "keyframe_0038_00-20-332.png",
+      "filepath": "keyframes/keyframe_0038_00-20-332.png",
+      "change_percentage": 18.95,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.865,
+      "timestamp_formatted": "00:20.865",
+      "filename": "keyframe_0039_00-20-865.png",
+      "filepath": "keyframes/keyframe_0039_00-20-865.png",
+      "change_percentage": 18.54,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.399,
+      "timestamp_formatted": "00:21.398",
+      "filename": "keyframe_0040_00-21-398.png",
+      "filepath": "keyframes/keyframe_0040_00-21-398.png",
+      "change_percentage": 12.58,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.932,
+      "timestamp_formatted": "00:21.931",
+      "filename": "keyframe_0041_00-21-931.png",
+      "filepath": "keyframes/keyframe_0041_00-21-931.png",
+      "change_percentage": 9.8,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.465,
+      "timestamp_formatted": "00:22.465",
+      "filename": "keyframe_0042_00-22-465.png",
+      "filepath": "keyframes/keyframe_0042_00-22-465.png",
+      "change_percentage": 6.88,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 22.998,
+      "timestamp_formatted": "00:22.998",
+      "filename": "keyframe_0043_00-22-998.png",
+      "filepath": "keyframes/keyframe_0043_00-22-998.png",
+      "change_percentage": 5.4,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.532,
+      "timestamp_formatted": "00:23.531",
+      "filename": "keyframe_0044_00-23-531.png",
+      "filepath": "keyframes/keyframe_0044_00-23-531.png",
+      "change_percentage": 2.27,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.065,
+      "timestamp_formatted": "00:24.065",
+      "filename": "keyframe_0045_00-24-065.png",
+      "filepath": "keyframes/keyframe_0045_00-24-065.png",
+      "change_percentage": 3.29,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.598,
+      "timestamp_formatted": "00:24.598",
+      "filename": "keyframe_0046_00-24-598.png",
+      "filepath": "keyframes/keyframe_0046_00-24-598.png",
+      "change_percentage": 3.67,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.132,
+      "timestamp_formatted": "00:25.131",
+      "filename": "keyframe_0047_00-25-131.png",
+      "filepath": "keyframes/keyframe_0047_00-25-131.png",
+      "change_percentage": 8.84,
+      "transcript_context": [
+        {
+          "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+          "start": 17.44,
+          "end": 23.4
+        },
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.665,
+      "timestamp_formatted": "00:25.664",
+      "filename": "keyframe_0048_00-25-664.png",
+      "filepath": "keyframes/keyframe_0048_00-25-664.png",
+      "change_percentage": 4.67,
+      "transcript_context": [
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.198,
+      "timestamp_formatted": "00:26.198",
+      "filename": "keyframe_0049_00-26-198.png",
+      "filepath": "keyframes/keyframe_0049_00-26-198.png",
+      "change_percentage": 4.4,
+      "transcript_context": [
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.765,
+      "timestamp_formatted": "00:26.764",
+      "filename": "keyframe_0050_00-26-764.png",
+      "filepath": "keyframes/keyframe_0050_00-26-764.png",
+      "change_percentage": 68.74,
+      "transcript_context": [
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.298,
+      "timestamp_formatted": "00:27.298",
+      "filename": "keyframe_0051_00-27-298.png",
+      "filepath": "keyframes/keyframe_0051_00-27-298.png",
+      "change_percentage": 10.31,
+      "transcript_context": [
+        {
+          "text": "Stars that aren't on any map.",
+          "start": 23.44,
+          "end": 25.32
+        },
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.832,
+      "timestamp_formatted": "00:27.831",
+      "filename": "keyframe_0052_00-27-831.png",
+      "filepath": "keyframes/keyframe_0052_00-27-831.png",
+      "change_percentage": 11.88,
+      "transcript_context": [
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.365,
+      "timestamp_formatted": "00:28.364",
+      "filename": "keyframe_0053_00-28-364.png",
+      "filepath": "keyframes/keyframe_0053_00-28-364.png",
+      "change_percentage": 5.43,
+      "transcript_context": [
+        {
+          "text": "Then the radio crackles.",
+          "start": 25.36,
+          "end": 26.8
+        },
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.898,
+      "timestamp_formatted": "00:28.898",
+      "filename": "keyframe_0054_00-28-898.png",
+      "filepath": "keyframes/keyframe_0054_00-28-898.png",
+      "change_percentage": 62.47,
+      "transcript_context": [
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.431,
+      "timestamp_formatted": "00:29.431",
+      "filename": "keyframe_0055_00-29-431.png",
+      "filepath": "keyframes/keyframe_0055_00-29-431.png",
+      "change_percentage": 17.88,
+      "transcript_context": [
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 29.965,
+      "timestamp_formatted": "00:29.964",
+      "filename": "keyframe_0056_00-29-964.png",
+      "filepath": "keyframes/keyframe_0056_00-29-964.png",
+      "change_percentage": 19.23,
+      "transcript_context": [
+        {
+          "text": "You're drifting off course!",
+          "start": 26.8,
+          "end": 28.0
+        },
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.498,
+      "timestamp_formatted": "00:30.498",
+      "filename": "keyframe_0057_00-30-498.png",
+      "filepath": "keyframes/keyframe_0057_00-30-498.png",
+      "change_percentage": 10.35,
+      "transcript_context": [
+        {
+          "text": "Who flushed?",
+          "start": 28.0,
+          "end": 28.75
+        },
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.031,
+      "timestamp_formatted": "00:31.031",
+      "filename": "keyframe_0058_00-31-031.png",
+      "filepath": "keyframes/keyframe_0058_00-31-031.png",
+      "change_percentage": 9.16,
+      "transcript_context": [
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.565,
+      "timestamp_formatted": "00:31.564",
+      "filename": "keyframe_0059_00-31-564.png",
+      "filepath": "keyframes/keyframe_0059_00-31-564.png",
+      "change_percentage": 6.73,
+      "transcript_context": [
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.098,
+      "timestamp_formatted": "00:32.097",
+      "filename": "keyframe_0060_00-32-097.png",
+      "filepath": "keyframes/keyframe_0060_00-32-097.png",
+      "change_percentage": 6.78,
+      "transcript_context": [
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.631,
+      "timestamp_formatted": "00:32.631",
+      "filename": "keyframe_0061_00-32-631.png",
+      "filepath": "keyframes/keyframe_0061_00-32-631.png",
+      "change_percentage": 5.01,
+      "transcript_context": [
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.164,
+      "timestamp_formatted": "00:33.164",
+      "filename": "keyframe_0062_00-33-164.png",
+      "filepath": "keyframes/keyframe_0062_00-33-164.png",
+      "change_percentage": 1.32,
+      "transcript_context": [
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.698,
+      "timestamp_formatted": "00:33.697",
+      "filename": "keyframe_0063_00-33-697.png",
+      "filepath": "keyframes/keyframe_0063_00-33-697.png",
+      "change_percentage": 3.32,
+      "transcript_context": [
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.231,
+      "timestamp_formatted": "00:34.231",
+      "filename": "keyframe_0064_00-34-231.png",
+      "filepath": "keyframes/keyframe_0064_00-34-231.png",
+      "change_percentage": 5.0,
+      "transcript_context": [
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.764,
+      "timestamp_formatted": "00:34.764",
+      "filename": "keyframe_0065_00-34-764.png",
+      "filepath": "keyframes/keyframe_0065_00-34-764.png",
+      "change_percentage": 6.21,
+      "transcript_context": [
+        {
+          "text": "And every hour they drift, they're another few thousand miles from home.",
+          "start": 28.75,
+          "end": 32.87
+        },
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.298,
+      "timestamp_formatted": "00:35.297",
+      "filename": "keyframe_0066_00-35-297.png",
+      "filepath": "keyframes/keyframe_0066_00-35-297.png",
+      "change_percentage": 8.93,
+      "transcript_context": [
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.831,
+      "timestamp_formatted": "00:35.830",
+      "filename": "keyframe_0067_00-35-830.png",
+      "filepath": "keyframes/keyframe_0067_00-35-830.png",
+      "change_percentage": 9.41,
+      "transcript_context": [
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.364,
+      "timestamp_formatted": "00:36.364",
+      "filename": "keyframe_0068_00-36-364.png",
+      "filepath": "keyframes/keyframe_0068_00-36-364.png",
+      "change_percentage": 8.39,
+      "transcript_context": [
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 36.898,
+      "timestamp_formatted": "00:36.897",
+      "filename": "keyframe_0069_00-36-897.png",
+      "filepath": "keyframes/keyframe_0069_00-36-897.png",
+      "change_percentage": 8.42,
+      "transcript_context": [
+        {
+          "text": "But how do you get lost from one flush?",
+          "start": 32.91,
+          "end": 35.35
+        },
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.431,
+      "timestamp_formatted": "00:37.430",
+      "filename": "keyframe_0070_00-37-430.png",
+      "filepath": "keyframes/keyframe_0070_00-37-430.png",
+      "change_percentage": 39.71,
+      "transcript_context": [
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 37.964,
+      "timestamp_formatted": "00:37.964",
+      "filename": "keyframe_0071_00-37-964.png",
+      "filepath": "keyframes/keyframe_0071_00-37-964.png",
+      "change_percentage": 40.7,
+      "transcript_context": [
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.497,
+      "timestamp_formatted": "00:38.497",
+      "filename": "keyframe_0072_00-38-497.png",
+      "filepath": "keyframes/keyframe_0072_00-38-497.png",
+      "change_percentage": 21.1,
+      "transcript_context": [
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.031,
+      "timestamp_formatted": "00:39.030",
+      "filename": "keyframe_0073_00-39-030.png",
+      "filepath": "keyframes/keyframe_0073_00-39-030.png",
+      "change_percentage": 37.95,
+      "transcript_context": [
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.564,
+      "timestamp_formatted": "00:39.564",
+      "filename": "keyframe_0074_00-39-564.png",
+      "filepath": "keyframes/keyframe_0074_00-39-564.png",
+      "change_percentage": 25.93,
+      "transcript_context": [
+        {
+          "text": "Well, a spaceship toilet doesn't have pipes.",
+          "start": 35.39,
+          "end": 37.79
+        },
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.097,
+      "timestamp_formatted": "00:40.097",
+      "filename": "keyframe_0075_00-40-097.png",
+      "filepath": "keyframes/keyframe_0075_00-40-097.png",
+      "change_percentage": 31.47,
+      "transcript_context": [
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.631,
+      "timestamp_formatted": "00:40.630",
+      "filename": "keyframe_0076_00-40-630.png",
+      "filepath": "keyframes/keyframe_0076_00-40-630.png",
+      "change_percentage": 6.75,
+      "transcript_context": [
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.164,
+      "timestamp_formatted": "00:41.163",
+      "filename": "keyframe_0077_00-41-163.png",
+      "filepath": "keyframes/keyframe_0077_00-41-163.png",
+      "change_percentage": 10.26,
+      "transcript_context": [
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.697,
+      "timestamp_formatted": "00:41.697",
+      "filename": "keyframe_0078_00-41-697.png",
+      "filepath": "keyframes/keyframe_0078_00-41-697.png",
+      "change_percentage": 10.96,
+      "transcript_context": [
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.231,
+      "timestamp_formatted": "00:42.230",
+      "filename": "keyframe_0079_00-42-230.png",
+      "filepath": "keyframes/keyframe_0079_00-42-230.png",
+      "change_percentage": 7.9,
+      "transcript_context": [
+        {
+          "text": "It's just a hose that sprays straight out into space.",
+          "start": 37.79,
+          "end": 40.55
+        },
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.764,
+      "timestamp_formatted": "00:42.763",
+      "filename": "keyframe_0080_00-42-763.png",
+      "filepath": "keyframes/keyframe_0080_00-42-763.png",
+      "change_percentage": 5.13,
+      "transcript_context": [
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.297,
+      "timestamp_formatted": "00:43.297",
+      "filename": "keyframe_0081_00-43-297.png",
+      "filepath": "keyframes/keyframe_0081_00-43-297.png",
+      "change_percentage": 7.8,
+      "transcript_context": [
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 43.83,
+      "timestamp_formatted": "00:43.830",
+      "filename": "keyframe_0082_00-43-830.png",
+      "filepath": "keyframes/keyframe_0082_00-43-830.png",
+      "change_percentage": 16.84,
+      "transcript_context": [
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.364,
+      "timestamp_formatted": "00:44.363",
+      "filename": "keyframe_0083_00-44-363.png",
+      "filepath": "keyframes/keyframe_0083_00-44-363.png",
+      "change_percentage": 6.43,
+      "transcript_context": [
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 44.897,
+      "timestamp_formatted": "00:44.897",
+      "filename": "keyframe_0084_00-44-897.png",
+      "filepath": "keyframes/keyframe_0084_00-44-897.png",
+      "change_percentage": 14.77,
+      "transcript_context": [
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.43,
+      "timestamp_formatted": "00:45.430",
+      "filename": "keyframe_0085_00-45-430.png",
+      "filepath": "keyframes/keyframe_0085_00-45-430.png",
+      "change_percentage": 16.65,
+      "transcript_context": [
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 45.964,
+      "timestamp_formatted": "00:45.963",
+      "filename": "keyframe_0086_00-45-963.png",
+      "filepath": "keyframes/keyframe_0086_00-45-963.png",
+      "change_percentage": 12.74,
+      "transcript_context": [
+        {
+          "text": "And every flush kicks the ship sideways like a tiny rocket.",
+          "start": 40.67,
+          "end": 43.99
+        },
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.497,
+      "timestamp_formatted": "00:46.496",
+      "filename": "keyframe_0087_00-46-496.png",
+      "filepath": "keyframes/keyframe_0087_00-46-496.png",
+      "change_percentage": 15.33,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.03,
+      "timestamp_formatted": "00:47.030",
+      "filename": "keyframe_0088_00-47-030.png",
+      "filepath": "keyframes/keyframe_0088_00-47-030.png",
+      "change_percentage": 19.78,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.564,
+      "timestamp_formatted": "00:47.563",
+      "filename": "keyframe_0089_00-47-563.png",
+      "filepath": "keyframes/keyframe_0089_00-47-563.png",
+      "change_percentage": 12.96,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.097,
+      "timestamp_formatted": "00:48.096",
+      "filename": "keyframe_0090_00-48-096.png",
+      "filepath": "keyframes/keyframe_0090_00-48-096.png",
+      "change_percentage": 10.76,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.63,
+      "timestamp_formatted": "00:48.630",
+      "filename": "keyframe_0091_00-48-630.png",
+      "filepath": "keyframes/keyframe_0091_00-48-630.png",
+      "change_percentage": 19.14,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.163,
+      "timestamp_formatted": "00:49.163",
+      "filename": "keyframe_0092_00-49-163.png",
+      "filepath": "keyframes/keyframe_0092_00-49-163.png",
+      "change_percentage": 15.15,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 49.697,
+      "timestamp_formatted": "00:49.696",
+      "filename": "keyframe_0093_00-49-696.png",
+      "filepath": "keyframes/keyframe_0093_00-49-696.png",
+      "change_percentage": 11.06,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.23,
+      "timestamp_formatted": "00:50.230",
+      "filename": "keyframe_0094_00-50-230.png",
+      "filepath": "keyframes/keyframe_0094_00-50-230.png",
+      "change_percentage": 14.75,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 50.763,
+      "timestamp_formatted": "00:50.763",
+      "filename": "keyframe_0095_00-50-763.png",
+      "filepath": "keyframes/keyframe_0095_00-50-763.png",
+      "change_percentage": 6.14,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.297,
+      "timestamp_formatted": "00:51.296",
+      "filename": "keyframe_0096_00-51-296.png",
+      "filepath": "keyframes/keyframe_0096_00-51-296.png",
+      "change_percentage": 3.3,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 51.83,
+      "timestamp_formatted": "00:51.829",
+      "filename": "keyframe_0097_00-51-829.png",
+      "filepath": "keyframes/keyframe_0097_00-51-829.png",
+      "change_percentage": 2.41,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.363,
+      "timestamp_formatted": "00:52.363",
+      "filename": "keyframe_0098_00-52-363.png",
+      "filepath": "keyframes/keyframe_0098_00-52-363.png",
+      "change_percentage": 7.4,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 52.897,
+      "timestamp_formatted": "00:52.896",
+      "filename": "keyframe_0099_00-52-896.png",
+      "filepath": "keyframes/keyframe_0099_00-52-896.png",
+      "change_percentage": 9.69,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.43,
+      "timestamp_formatted": "00:53.429",
+      "filename": "keyframe_0100_00-53-429.png",
+      "filepath": "keyframes/keyframe_0100_00-53-429.png",
+      "change_percentage": 8.38,
+      "transcript_context": [
+        {
+          "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+          "start": 44.03,
+          "end": 51.83
+        },
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 53.963,
+      "timestamp_formatted": "00:53.963",
+      "filename": "keyframe_0101_00-53-963.png",
+      "filepath": "keyframes/keyframe_0101_00-53-963.png",
+      "change_percentage": 6.49,
+      "transcript_context": [
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.496,
+      "timestamp_formatted": "00:54.496",
+      "filename": "keyframe_0102_00-54-496.png",
+      "filepath": "keyframes/keyframe_0102_00-54-496.png",
+      "change_percentage": 4.77,
+      "transcript_context": [
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 55.03,
+      "timestamp_formatted": "00:55.029",
+      "filename": "keyframe_0103_00-55-029.png",
+      "filepath": "keyframes/keyframe_0103_00-55-029.png",
+      "change_percentage": 4.11,
+      "transcript_context": [
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.563,
+      "timestamp_formatted": "00:55.563",
+      "filename": "keyframe_0104_00-55-563.png",
+      "filepath": "keyframes/keyframe_0104_00-55-563.png",
+      "change_percentage": 3.25,
+      "transcript_context": [
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.096,
+      "timestamp_formatted": "00:56.096",
+      "filename": "keyframe_0105_00-56-096.png",
+      "filepath": "keyframes/keyframe_0105_00-56-096.png",
+      "change_percentage": 3.08,
+      "transcript_context": [
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 56.63,
+      "timestamp_formatted": "00:56.629",
+      "filename": "keyframe_0106_00-56-629.png",
+      "filepath": "keyframes/keyframe_0106_00-56-629.png",
+      "change_percentage": 14.58,
+      "transcript_context": [
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.163,
+      "timestamp_formatted": "00:57.162",
+      "filename": "keyframe_0107_00-57-162.png",
+      "filepath": "keyframes/keyframe_0107_00-57-162.png",
+      "change_percentage": 6.09,
+      "transcript_context": [
+        {
+          "text": "So much like stars that even astronauts can't tell which ones are real.",
+          "start": 52.12,
+          "end": 55.68
+        },
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 57.896,
+      "timestamp_formatted": "00:57.896",
+      "filename": "keyframe_0108_00-57-896.png",
+      "filepath": "keyframes/keyframe_0108_00-57-896.png",
+      "change_percentage": 63.39,
+      "transcript_context": [
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.43,
+      "timestamp_formatted": "00:58.429",
+      "filename": "keyframe_0109_00-58-429.png",
+      "filepath": "keyframes/keyframe_0109_00-58-429.png",
+      "change_percentage": 5.2,
+      "transcript_context": [
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 58.963,
+      "timestamp_formatted": "00:58.962",
+      "filename": "keyframe_0110_00-58-962.png",
+      "filepath": "keyframes/keyframe_0110_00-58-962.png",
+      "change_percentage": 5.47,
+      "transcript_context": [
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 60.129,
+      "timestamp_formatted": "01:00.129",
+      "filename": "keyframe_0111_01-00-129.png",
+      "filepath": "keyframes/keyframe_0111_01-00-129.png",
+      "change_percentage": 69.65,
+      "transcript_context": [
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 60.663,
+      "timestamp_formatted": "01:00.662",
+      "filename": "keyframe_0112_01-00-662.png",
+      "filepath": "keyframes/keyframe_0112_01-00-662.png",
+      "change_percentage": 1.96,
+      "transcript_context": [
+        {
+          "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+          "start": 55.72,
+          "end": 61.12
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "If you flush the toilet on a spaceship, you'll never make it back to Earth. You see, mission control tells astronauts exactly when they're allowed to flush. So when tonight's order is no flushing, the new guy rolls his eyes. It's a toilet. What's it gonna do? That night, while everyone's asleep, he floats to the back and flushes. The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship. Stars that aren't on any map. Then the radio crackles. You're drifting off course! Who flushed? And every hour they drift, they're another few thousand miles from home. But how do you get lost from one flush? Well, a spaceship toilet doesn't have pipes. It's just a hose that sprays straight out into space. And every flush kicks the ship sideways like a tiny rocket. The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship. So much like stars that even astronauts can't tell which ones are real. And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.88,
+        "text": "If you flush the toilet on a spaceship, you'll never make it back to Earth.",
+        "words": [
+          {
+            "word": "If",
+            "start": 0.0,
+            "end": 0.16
+          },
+          {
+            "word": "you",
+            "start": 0.16,
+            "end": 0.32
+          },
+          {
+            "word": "flush",
+            "start": 0.32,
+            "end": 0.64
+          },
+          {
+            "word": "the",
+            "start": 0.64,
+            "end": 0.8
+          },
+          {
+            "word": "toilet",
+            "start": 0.8,
+            "end": 1.2
+          },
+          {
+            "word": "on",
+            "start": 1.2,
+            "end": 1.36
+          },
+          {
+            "word": "a",
+            "start": 1.36,
+            "end": 1.44
+          },
+          {
+            "word": "spaceship,",
+            "start": 1.44,
+            "end": 2.16
+          },
+          {
+            "word": "you'll",
+            "start": 2.16,
+            "end": 2.48
+          },
+          {
+            "word": "never",
+            "start": 2.48,
+            "end": 2.68
+          },
+          {
+            "word": "make",
+            "start": 2.72,
+            "end": 2.88
+          },
+          {
+            "word": "it",
+            "start": 2.88,
+            "end": 3.04
+          },
+          {
+            "word": "back",
+            "start": 3.04,
+            "end": 3.2
+          },
+          {
+            "word": "to",
+            "start": 3.2,
+            "end": 3.36
+          },
+          {
+            "word": "Earth.",
+            "start": 3.36,
+            "end": 3.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 4,
+          "timestamp": 2.2,
+          "filename": "keyframe_0004_00-02-199.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.92,
+        "end": 8.0,
+        "text": "You see, mission control tells astronauts exactly when they're allowed to flush.",
+        "words": [
+          {
+            "word": "You",
+            "start": 3.92,
+            "end": 4.0
+          },
+          {
+            "word": "see,",
+            "start": 4.0,
+            "end": 4.32
+          },
+          {
+            "word": "mission",
+            "start": 4.32,
+            "end": 4.64
+          },
+          {
+            "word": "control",
+            "start": 4.64,
+            "end": 5.12
+          },
+          {
+            "word": "tells",
+            "start": 5.12,
+            "end": 5.36
+          },
+          {
+            "word": "astronauts",
+            "start": 5.36,
+            "end": 6.08
+          },
+          {
+            "word": "exactly",
+            "start": 6.08,
+            "end": 6.64
+          },
+          {
+            "word": "when",
+            "start": 6.64,
+            "end": 6.8
+          },
+          {
+            "word": "they're",
+            "start": 6.8,
+            "end": 7.04
+          },
+          {
+            "word": "allowed",
+            "start": 7.04,
+            "end": 7.28
+          },
+          {
+            "word": "to",
+            "start": 7.28,
+            "end": 7.44
+          },
+          {
+            "word": "flush.",
+            "start": 7.44,
+            "end": 8.0
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 11,
+          "timestamp": 5.933,
+          "filename": "keyframe_0011_00-05-932.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 8.0,
+        "end": 11.6,
+        "text": "So when tonight's order is no flushing, the new guy rolls his eyes.",
+        "words": [
+          {
+            "word": "So",
+            "start": 8.0,
+            "end": 8.16
+          },
+          {
+            "word": "when",
+            "start": 8.16,
+            "end": 8.32
+          },
+          {
+            "word": "tonight's",
+            "start": 8.32,
+            "end": 8.8
+          },
+          {
+            "word": "order",
+            "start": 8.8,
+            "end": 9.04
+          },
+          {
+            "word": "is",
+            "start": 9.04,
+            "end": 9.24
+          },
+          {
+            "word": "no",
+            "start": 9.28,
+            "end": 9.48
+          },
+          {
+            "word": "flushing,",
+            "start": 9.52,
+            "end": 10.16
+          },
+          {
+            "word": "the",
+            "start": 10.16,
+            "end": 10.24
+          },
+          {
+            "word": "new",
+            "start": 10.24,
+            "end": 10.4
+          },
+          {
+            "word": "guy",
+            "start": 10.4,
+            "end": 10.64
+          },
+          {
+            "word": "rolls",
+            "start": 10.64,
+            "end": 11.04
+          },
+          {
+            "word": "his",
+            "start": 11.04,
+            "end": 11.2
+          },
+          {
+            "word": "eyes.",
+            "start": 11.2,
+            "end": 11.6
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 18,
+          "timestamp": 9.666,
+          "filename": "keyframe_0018_00-09-666.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 11.6,
+        "end": 12.64,
+        "text": "It's a toilet.",
+        "words": [
+          {
+            "word": "It's",
+            "start": 11.6,
+            "end": 11.84
+          },
+          {
+            "word": "a",
+            "start": 11.84,
+            "end": 12.0
+          },
+          {
+            "word": "toilet.",
+            "start": 12.0,
+            "end": 12.64
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 23,
+          "timestamp": 12.333,
+          "filename": "keyframe_0023_00-12-332.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 12.64,
+        "end": 13.56,
+        "text": "What's it gonna do?",
+        "words": [
+          {
+            "word": "What's",
+            "start": 12.64,
+            "end": 12.8
+          },
+          {
+            "word": "it",
+            "start": 12.8,
+            "end": 12.96
+          },
+          {
+            "word": "gonna",
+            "start": 12.96,
+            "end": 13.16
+          },
+          {
+            "word": "do?",
+            "start": 13.2,
+            "end": 13.56
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 24,
+          "timestamp": 12.866,
+          "filename": "keyframe_0024_00-12-865.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 13.6,
+        "end": 17.44,
+        "text": "That night, while everyone's asleep, he floats to the back and flushes.",
+        "words": [
+          {
+            "word": "That",
+            "start": 13.6,
+            "end": 13.8
+          },
+          {
+            "word": "night,",
+            "start": 13.84,
+            "end": 14.24
+          },
+          {
+            "word": "while",
+            "start": 14.24,
+            "end": 14.48
+          },
+          {
+            "word": "everyone's",
+            "start": 14.48,
+            "end": 14.88
+          },
+          {
+            "word": "asleep,",
+            "start": 14.88,
+            "end": 15.4
+          },
+          {
+            "word": "he",
+            "start": 15.44,
+            "end": 15.6
+          },
+          {
+            "word": "floats",
+            "start": 15.6,
+            "end": 16.0
+          },
+          {
+            "word": "to",
+            "start": 16.0,
+            "end": 16.16
+          },
+          {
+            "word": "the",
+            "start": 16.16,
+            "end": 16.32
+          },
+          {
+            "word": "back",
+            "start": 16.32,
+            "end": 16.52
+          },
+          {
+            "word": "and",
+            "start": 16.56,
+            "end": 16.72
+          },
+          {
+            "word": "flushes.",
+            "start": 16.72,
+            "end": 17.44
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 29,
+          "timestamp": 15.532,
+          "filename": "keyframe_0029_00-15-532.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 17.44,
+        "end": 23.4,
+        "text": "The next morning, the navigator looks out the window and there are hundreds of new stars glittering right beside the ship.",
+        "words": [
+          {
+            "word": "The",
+            "start": 17.44,
+            "end": 17.6
+          },
+          {
+            "word": "next",
+            "start": 17.6,
+            "end": 17.76
+          },
+          {
+            "word": "morning,",
+            "start": 17.76,
+            "end": 18.16
+          },
+          {
+            "word": "the",
+            "start": 18.16,
+            "end": 18.32
+          },
+          {
+            "word": "navigator",
+            "start": 18.32,
+            "end": 18.88
+          },
+          {
+            "word": "looks",
+            "start": 18.88,
+            "end": 19.12
+          },
+          {
+            "word": "out",
+            "start": 19.12,
+            "end": 19.28
+          },
+          {
+            "word": "the",
+            "start": 19.28,
+            "end": 19.36
+          },
+          {
+            "word": "window",
+            "start": 19.36,
+            "end": 19.72
+          },
+          {
+            "word": "and",
+            "start": 19.76,
+            "end": 19.92
+          },
+          {
+            "word": "there",
+            "start": 19.92,
+            "end": 20.08
+          },
+          {
+            "word": "are",
+            "start": 20.08,
+            "end": 20.24
+          },
+          {
+            "word": "hundreds",
+            "start": 20.24,
+            "end": 20.72
+          },
+          {
+            "word": "of",
+            "start": 20.72,
+            "end": 20.92
+          },
+          {
+            "word": "new",
+            "start": 20.96,
+            "end": 21.16
+          },
+          {
+            "word": "stars",
+            "start": 21.2,
+            "end": 21.6
+          },
+          {
+            "word": "glittering",
+            "start": 21.6,
+            "end": 22.24
+          },
+          {
+            "word": "right",
+            "start": 22.24,
+            "end": 22.44
+          },
+          {
+            "word": "beside",
+            "start": 22.48,
+            "end": 22.8
+          },
+          {
+            "word": "the",
+            "start": 22.8,
+            "end": 22.96
+          },
+          {
+            "word": "ship.",
+            "start": 22.96,
+            "end": 23.4
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 38,
+          "timestamp": 20.332,
+          "filename": "keyframe_0038_00-20-332.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 23.44,
+        "end": 25.32,
+        "text": "Stars that aren't on any map.",
+        "words": [
+          {
+            "word": "Stars",
+            "start": 23.44,
+            "end": 23.84
+          },
+          {
+            "word": "that",
+            "start": 23.84,
+            "end": 24.0
+          },
+          {
+            "word": "aren't",
+            "start": 24.0,
+            "end": 24.32
+          },
+          {
+            "word": "on",
+            "start": 24.32,
+            "end": 24.52
+          },
+          {
+            "word": "any",
+            "start": 24.56,
+            "end": 24.72
+          },
+          {
+            "word": "map.",
+            "start": 24.72,
+            "end": 25.32
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 46,
+          "timestamp": 24.598,
+          "filename": "keyframe_0046_00-24-598.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 25.36,
+        "end": 26.8,
+        "text": "Then the radio crackles.",
+        "words": [
+          {
+            "word": "Then",
+            "start": 25.36,
+            "end": 25.6
+          },
+          {
+            "word": "the",
+            "start": 25.6,
+            "end": 25.76
+          },
+          {
+            "word": "radio",
+            "start": 25.76,
+            "end": 26.24
+          },
+          {
+            "word": "crackles.",
+            "start": 26.24,
+            "end": 26.8
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 49,
+          "timestamp": 26.198,
+          "filename": "keyframe_0049_00-26-198.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 26.8,
+        "end": 28.0,
+        "text": "You're drifting off course!",
+        "words": [
+          {
+            "word": "You're",
+            "start": 26.8,
+            "end": 27.04
+          },
+          {
+            "word": "drifting",
+            "start": 27.04,
+            "end": 27.36
+          },
+          {
+            "word": "off",
+            "start": 27.36,
+            "end": 27.56
+          },
+          {
+            "word": "course!",
+            "start": 27.6,
+            "end": 28.0
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 51,
+          "timestamp": 27.298,
+          "filename": "keyframe_0051_00-27-298.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 28.0,
+        "end": 28.75,
+        "text": "Who flushed?",
+        "words": [
+          {
+            "word": "Who",
+            "start": 28.0,
+            "end": 28.24
+          },
+          {
+            "word": "flushed?",
+            "start": 28.24,
+            "end": 28.75
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 53,
+          "timestamp": 28.365,
+          "filename": "keyframe_0053_00-28-364.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 28.75,
+        "end": 32.87,
+        "text": "And every hour they drift, they're another few thousand miles from home.",
+        "words": [
+          {
+            "word": "And",
+            "start": 28.75,
+            "end": 28.95
+          },
+          {
+            "word": "every",
+            "start": 29.07,
+            "end": 29.27
+          },
+          {
+            "word": "hour",
+            "start": 29.39,
+            "end": 29.71
+          },
+          {
+            "word": "they",
+            "start": 29.71,
+            "end": 29.87
+          },
+          {
+            "word": "drift,",
+            "start": 29.87,
+            "end": 30.35
+          },
+          {
+            "word": "they're",
+            "start": 30.35,
+            "end": 30.67
+          },
+          {
+            "word": "another",
+            "start": 30.67,
+            "end": 30.87
+          },
+          {
+            "word": "few",
+            "start": 30.99,
+            "end": 31.39
+          },
+          {
+            "word": "thousand",
+            "start": 31.39,
+            "end": 31.83
+          },
+          {
+            "word": "miles",
+            "start": 31.87,
+            "end": 32.27
+          },
+          {
+            "word": "from",
+            "start": 32.27,
+            "end": 32.43
+          },
+          {
+            "word": "home.",
+            "start": 32.43,
+            "end": 32.87
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 58,
+          "timestamp": 31.031,
+          "filename": "keyframe_0058_00-31-031.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 32.91,
+        "end": 35.35,
+        "text": "But how do you get lost from one flush?",
+        "words": [
+          {
+            "word": "But",
+            "start": 32.91,
+            "end": 33.11
+          },
+          {
+            "word": "how",
+            "start": 33.15,
+            "end": 33.35
+          },
+          {
+            "word": "do",
+            "start": 33.39,
+            "end": 33.47
+          },
+          {
+            "word": "you",
+            "start": 33.47,
+            "end": 33.63
+          },
+          {
+            "word": "get",
+            "start": 33.63,
+            "end": 33.79
+          },
+          {
+            "word": "lost",
+            "start": 33.79,
+            "end": 34.11
+          },
+          {
+            "word": "from",
+            "start": 34.11,
+            "end": 34.31
+          },
+          {
+            "word": "one",
+            "start": 34.35,
+            "end": 34.55
+          },
+          {
+            "word": "flush?",
+            "start": 34.67,
+            "end": 35.35
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 64,
+          "timestamp": 34.231,
+          "filename": "keyframe_0064_00-34-231.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 35.39,
+        "end": 37.79,
+        "text": "Well, a spaceship toilet doesn't have pipes.",
+        "words": [
+          {
+            "word": "Well,",
+            "start": 35.39,
+            "end": 35.63
+          },
+          {
+            "word": "a",
+            "start": 35.63,
+            "end": 35.79
+          },
+          {
+            "word": "spaceship",
+            "start": 35.79,
+            "end": 36.35
+          },
+          {
+            "word": "toilet",
+            "start": 36.35,
+            "end": 36.83
+          },
+          {
+            "word": "doesn't",
+            "start": 36.83,
+            "end": 37.07
+          },
+          {
+            "word": "have",
+            "start": 37.07,
+            "end": 37.23
+          },
+          {
+            "word": "pipes.",
+            "start": 37.23,
+            "end": 37.79
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 68,
+          "timestamp": 36.364,
+          "filename": "keyframe_0068_00-36-364.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 37.79,
+        "end": 40.55,
+        "text": "It's just a hose that sprays straight out into space.",
+        "words": [
+          {
+            "word": "It's",
+            "start": 37.79,
+            "end": 38.03
+          },
+          {
+            "word": "just",
+            "start": 38.03,
+            "end": 38.19
+          },
+          {
+            "word": "a",
+            "start": 38.19,
+            "end": 38.35
+          },
+          {
+            "word": "hose",
+            "start": 38.35,
+            "end": 38.67
+          },
+          {
+            "word": "that",
+            "start": 38.67,
+            "end": 38.83
+          },
+          {
+            "word": "sprays",
+            "start": 38.83,
+            "end": 39.39
+          },
+          {
+            "word": "straight",
+            "start": 39.39,
+            "end": 39.71
+          },
+          {
+            "word": "out",
+            "start": 39.71,
+            "end": 39.87
+          },
+          {
+            "word": "into",
+            "start": 39.87,
+            "end": 40.07
+          },
+          {
+            "word": "space.",
+            "start": 40.11,
+            "end": 40.55
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 73,
+          "timestamp": 39.031,
+          "filename": "keyframe_0073_00-39-030.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 40.67,
+        "end": 43.99,
+        "text": "And every flush kicks the ship sideways like a tiny rocket.",
+        "words": [
+          {
+            "word": "And",
+            "start": 40.67,
+            "end": 40.83
+          },
+          {
+            "word": "every",
+            "start": 40.83,
+            "end": 41.03
+          },
+          {
+            "word": "flush",
+            "start": 41.07,
+            "end": 41.55
+          },
+          {
+            "word": "kicks",
+            "start": 41.55,
+            "end": 41.87
+          },
+          {
+            "word": "the",
+            "start": 41.87,
+            "end": 41.95
+          },
+          {
+            "word": "ship",
+            "start": 41.95,
+            "end": 42.31
+          },
+          {
+            "word": "sideways",
+            "start": 42.35,
+            "end": 42.79
+          },
+          {
+            "word": "like",
+            "start": 42.83,
+            "end": 42.99
+          },
+          {
+            "word": "a",
+            "start": 42.99,
+            "end": 43.07
+          },
+          {
+            "word": "tiny",
+            "start": 43.07,
+            "end": 43.39
+          },
+          {
+            "word": "rocket.",
+            "start": 43.39,
+            "end": 43.99
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 79,
+          "timestamp": 42.231,
+          "filename": "keyframe_0079_00-42-230.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 44.03,
+        "end": 51.83,
+        "text": "The second that spray hits space, it boils and freezes into millions of tiny ice crystals that catch the sun and glitter right beside the ship.",
+        "words": [
+          {
+            "word": "The",
+            "start": 44.03,
+            "end": 44.19
+          },
+          {
+            "word": "second",
+            "start": 44.19,
+            "end": 44.51
+          },
+          {
+            "word": "that",
+            "start": 44.51,
+            "end": 44.67
+          },
+          {
+            "word": "spray",
+            "start": 44.67,
+            "end": 45.07
+          },
+          {
+            "word": "hits",
+            "start": 45.07,
+            "end": 45.31
+          },
+          {
+            "word": "space,",
+            "start": 45.31,
+            "end": 45.75
+          },
+          {
+            "word": "it",
+            "start": 45.79,
+            "end": 45.95
+          },
+          {
+            "word": "boils",
+            "start": 45.95,
+            "end": 46.43
+          },
+          {
+            "word": "and",
+            "start": 46.43,
+            "end": 46.59
+          },
+          {
+            "word": "freezes",
+            "start": 46.59,
+            "end": 47.15
+          },
+          {
+            "word": "into",
+            "start": 47.15,
+            "end": 47.35
+          },
+          {
+            "word": "millions",
+            "start": 47.39,
+            "end": 47.87
+          },
+          {
+            "word": "of",
+            "start": 47.87,
+            "end": 48.03
+          },
+          {
+            "word": "tiny",
+            "start": 48.03,
+            "end": 48.43
+          },
+          {
+            "word": "ice",
+            "start": 48.43,
+            "end": 48.67
+          },
+          {
+            "word": "crystals",
+            "start": 48.67,
+            "end": 49.15
+          },
+          {
+            "word": "that",
+            "start": 49.15,
+            "end": 49.31
+          },
+          {
+            "word": "catch",
+            "start": 49.31,
+            "end": 49.63
+          },
+          {
+            "word": "the",
+            "start": 49.63,
+            "end": 49.79
+          },
+          {
+            "word": "sun",
+            "start": 49.79,
+            "end": 50.11
+          },
+          {
+            "word": "and",
+            "start": 50.11,
+            "end": 50.27
+          },
+          {
+            "word": "glitter",
+            "start": 50.27,
+            "end": 50.75
+          },
+          {
+            "word": "right",
+            "start": 50.75,
+            "end": 50.95
+          },
+          {
+            "word": "beside",
+            "start": 50.99,
+            "end": 51.31
+          },
+          {
+            "word": "the",
+            "start": 51.31,
+            "end": 51.39
+          },
+          {
+            "word": "ship.",
+            "start": 51.39,
+            "end": 51.83
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 90,
+          "timestamp": 48.097,
+          "filename": "keyframe_0090_00-48-096.png"
+        }
+      },
+      {
+        "id": 17,
+        "start": 52.12,
+        "end": 55.68,
+        "text": "So much like stars that even astronauts can't tell which ones are real.",
+        "words": [
+          {
+            "word": "So",
+            "start": 52.12,
+            "end": 52.28
+          },
+          {
+            "word": "much",
+            "start": 52.28,
+            "end": 52.44
+          },
+          {
+            "word": "like",
+            "start": 52.44,
+            "end": 52.64
+          },
+          {
+            "word": "stars",
+            "start": 52.68,
+            "end": 53.12
+          },
+          {
+            "word": "that",
+            "start": 53.16,
+            "end": 53.32
+          },
+          {
+            "word": "even",
+            "start": 53.32,
+            "end": 53.52
+          },
+          {
+            "word": "astronauts",
+            "start": 53.56,
+            "end": 54.2
+          },
+          {
+            "word": "can't",
+            "start": 54.2,
+            "end": 54.52
+          },
+          {
+            "word": "tell",
+            "start": 54.52,
+            "end": 54.68
+          },
+          {
+            "word": "which",
+            "start": 54.68,
+            "end": 54.84
+          },
+          {
+            "word": "ones",
+            "start": 54.84,
+            "end": 55.08
+          },
+          {
+            "word": "are",
+            "start": 55.08,
+            "end": 55.24
+          },
+          {
+            "word": "real.",
+            "start": 55.24,
+            "end": 55.68
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 101,
+          "timestamp": 53.963,
+          "filename": "keyframe_0101_00-53-963.png"
+        }
+      },
+      {
+        "id": 18,
+        "start": 55.72,
+        "end": 61.12,
+        "text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+        "words": [
+          {
+            "word": "And",
+            "start": 55.72,
+            "end": 55.88
+          },
+          {
+            "word": "because",
+            "start": 55.88,
+            "end": 56.08
+          },
+          {
+            "word": "there's",
+            "start": 56.12,
+            "end": 56.36
+          },
+          {
+            "word": "no",
+            "start": 56.36,
+            "end": 56.52
+          },
+          {
+            "word": "GPS",
+            "start": 56.52,
+            "end": 57.16
+          },
+          {
+            "word": "out",
+            "start": 57.16,
+            "end": 57.32
+          },
+          {
+            "word": "here,",
+            "start": 57.32,
+            "end": 57.68
+          },
+          {
+            "word": "the",
+            "start": 57.72,
+            "end": 57.88
+          },
+          {
+            "word": "only",
+            "start": 57.88,
+            "end": 58.08
+          },
+          {
+            "word": "way",
+            "start": 58.12,
+            "end": 58.28
+          },
+          {
+            "word": "to",
+            "start": 58.28,
+            "end": 58.36
+          },
+          {
+            "word": "find",
+            "start": 58.36,
+            "end": 58.56
+          },
+          {
+            "word": "home",
+            "start": 58.6,
+            "end": 58.96
+          },
+          {
+            "word": "is",
+            "start": 59.0,
+            "end": 59.16
+          },
+          {
+            "word": "by",
+            "start": 59.16,
+            "end": 59.32
+          },
+          {
+            "word": "lining",
+            "start": 59.32,
+            "end": 59.8
+          },
+          {
+            "word": "up",
+            "start": 59.8,
+            "end": 59.96
+          },
+          {
+            "word": "the",
+            "start": 59.96,
+            "end": 60.12
+          },
+          {
+            "word": "real",
+            "start": 60.12,
+            "end": 60.32
+          },
+          {
+            "word": "stars.",
+            "start": 60.52,
+            "end": 61.12
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 109,
+          "timestamp": 58.43,
+          "filename": "keyframe_0109_00-58-429.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:19",
+    "transcription": "00:00:10",
+    "total": "00:00:29",
+    "keyframes_extraction_seconds": 19.45,
+    "transcription_seconds": 10.16,
+    "total_seconds": 29.61
+  }
+}
