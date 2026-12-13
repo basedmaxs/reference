@@ -1,0 +1,1254 @@
+{
+  "language": "en",
+  "full_text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones. In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew. The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage. But the Navy had a nastier idea called Hot Shot. They shoveled cannonballs into a furnace until they glowed red. Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early. The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern. Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch. Eventually, ships advanced. From wood to iron, and the fireballs just bounced off. So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.92,
+      "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+      "words": [
+        {
+          "word": "If",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "your",
+          "start": 0.24,
+          "end": 0.4
+        },
+        {
+          "word": "ship",
+          "start": 0.4,
+          "end": 0.72
+        },
+        {
+          "word": "got",
+          "start": 0.72,
+          "end": 0.88
+        },
+        {
+          "word": "hit",
+          "start": 0.88,
+          "end": 1.04
+        },
+        {
+          "word": "by",
+          "start": 1.04,
+          "end": 1.2
+        },
+        {
+          "word": "a",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "word": "cannonball,",
+          "start": 1.36,
+          "end": 2.08
+        },
+        {
+          "word": "you'd",
+          "start": 2.08,
+          "end": 2.4
+        },
+        {
+          "word": "actually",
+          "start": 2.4,
+          "end": 2.6
+        },
+        {
+          "word": "be",
+          "start": 2.64,
+          "end": 2.8
+        },
+        {
+          "word": "one",
+          "start": 2.8,
+          "end": 2.96
+        },
+        {
+          "word": "of",
+          "start": 2.96,
+          "end": 3.04
+        },
+        {
+          "word": "the",
+          "start": 3.04,
+          "end": 3.12
+        },
+        {
+          "word": "lucky",
+          "start": 3.12,
+          "end": 3.52
+        },
+        {
+          "word": "ones.",
+          "start": 3.52,
+          "end": 3.92
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 4,
+        "timestamp": 2.133,
+        "filename": "keyframe_0004_00-02-133.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.92,
+      "end": 11.88,
+      "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+      "words": [
+        {
+          "word": "In",
+          "start": 3.92,
+          "end": 4.08
+        },
+        {
+          "word": "the",
+          "start": 4.08,
+          "end": 4.16
+        },
+        {
+          "word": "1700s,",
+          "start": 4.16,
+          "end": 5.12
+        },
+        {
+          "word": "the",
+          "start": 5.12,
+          "end": 5.2
+        },
+        {
+          "word": "Navy's",
+          "start": 5.2,
+          "end": 5.68
+        },
+        {
+          "word": "round",
+          "start": 5.68,
+          "end": 6.0
+        },
+        {
+          "word": "shot",
+          "start": 6.0,
+          "end": 6.4
+        },
+        {
+          "word": "would",
+          "start": 6.4,
+          "end": 6.56
+        },
+        {
+          "word": "smash",
+          "start": 6.56,
+          "end": 6.96
+        },
+        {
+          "word": "through",
+          "start": 6.96,
+          "end": 7.12
+        },
+        {
+          "word": "a",
+          "start": 7.12,
+          "end": 7.2
+        },
+        {
+          "word": "pirate",
+          "start": 7.2,
+          "end": 7.6
+        },
+        {
+          "word": "ship's",
+          "start": 7.6,
+          "end": 7.92
+        },
+        {
+          "word": "wall",
+          "start": 7.92,
+          "end": 8.24
+        },
+        {
+          "word": "and",
+          "start": 8.24,
+          "end": 8.4
+        },
+        {
+          "word": "turn",
+          "start": 8.4,
+          "end": 8.64
+        },
+        {
+          "word": "it",
+          "start": 8.64,
+          "end": 8.72
+        },
+        {
+          "word": "into",
+          "start": 8.72,
+          "end": 8.92
+        },
+        {
+          "word": "a",
+          "start": 8.96,
+          "end": 9.12
+        },
+        {
+          "word": "storm",
+          "start": 9.12,
+          "end": 9.44
+        },
+        {
+          "word": "of",
+          "start": 9.44,
+          "end": 9.6
+        },
+        {
+          "word": "splinters",
+          "start": 9.6,
+          "end": 10.24
+        },
+        {
+          "word": "that",
+          "start": 10.24,
+          "end": 10.4
+        },
+        {
+          "word": "tore",
+          "start": 10.4,
+          "end": 10.76
+        },
+        {
+          "word": "through",
+          "start": 10.8,
+          "end": 11.0
+        },
+        {
+          "word": "half",
+          "start": 11.04,
+          "end": 11.28
+        },
+        {
+          "word": "the",
+          "start": 11.28,
+          "end": 11.36
+        },
+        {
+          "word": "crew.",
+          "start": 11.36,
+          "end": 11.88
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 15,
+        "timestamp": 8.0,
+        "filename": "keyframe_0015_00-07-999.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.92,
+      "end": 18.08,
+      "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+      "words": [
+        {
+          "word": "The",
+          "start": 11.92,
+          "end": 12.0
+        },
+        {
+          "word": "pirates",
+          "start": 12.0,
+          "end": 12.4
+        },
+        {
+          "word": "couldn't",
+          "start": 12.4,
+          "end": 12.64
+        },
+        {
+          "word": "afford",
+          "start": 12.64,
+          "end": 12.96
+        },
+        {
+          "word": "proper",
+          "start": 12.96,
+          "end": 13.2
+        },
+        {
+          "word": "ammo,",
+          "start": 13.2,
+          "end": 13.76
+        },
+        {
+          "word": "so",
+          "start": 13.76,
+          "end": 13.92
+        },
+        {
+          "word": "they",
+          "start": 13.92,
+          "end": 14.08
+        },
+        {
+          "word": "fired",
+          "start": 14.08,
+          "end": 14.4
+        },
+        {
+          "word": "back",
+          "start": 14.4,
+          "end": 14.56
+        },
+        {
+          "word": "with",
+          "start": 14.56,
+          "end": 14.72
+        },
+        {
+          "word": "Langrage,",
+          "start": 14.72,
+          "end": 15.68
+        },
+        {
+          "word": "which",
+          "start": 15.68,
+          "end": 15.84
+        },
+        {
+          "word": "is",
+          "start": 15.84,
+          "end": 15.92
+        },
+        {
+          "word": "a",
+          "start": 15.92,
+          "end": 16.08
+        },
+        {
+          "word": "fancy",
+          "start": 16.08,
+          "end": 16.48
+        },
+        {
+          "word": "word",
+          "start": 16.48,
+          "end": 16.72
+        },
+        {
+          "word": "for",
+          "start": 16.72,
+          "end": 16.88
+        },
+        {
+          "word": "literal",
+          "start": 16.88,
+          "end": 17.44
+        },
+        {
+          "word": "garbage.",
+          "start": 17.44,
+          "end": 18.08
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 28,
+        "timestamp": 14.933,
+        "filename": "keyframe_0028_00-14-932.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 18.08,
+      "end": 21.04,
+      "text": "But the Navy had a nastier idea called Hot Shot.",
+      "words": [
+        {
+          "word": "But",
+          "start": 18.08,
+          "end": 18.24
+        },
+        {
+          "word": "the",
+          "start": 18.24,
+          "end": 18.32
+        },
+        {
+          "word": "Navy",
+          "start": 18.32,
+          "end": 18.72
+        },
+        {
+          "word": "had",
+          "start": 18.72,
+          "end": 18.88
+        },
+        {
+          "word": "a",
+          "start": 18.88,
+          "end": 18.96
+        },
+        {
+          "word": "nastier",
+          "start": 18.96,
+          "end": 19.6
+        },
+        {
+          "word": "idea",
+          "start": 19.6,
+          "end": 20.0
+        },
+        {
+          "word": "called",
+          "start": 20.0,
+          "end": 20.2
+        },
+        {
+          "word": "Hot",
+          "start": 20.24,
+          "end": 20.6
+        },
+        {
+          "word": "Shot.",
+          "start": 20.64,
+          "end": 21.04
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 37,
+        "timestamp": 19.732,
+        "filename": "keyframe_0037_00-19-732.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 21.04,
+      "end": 24.12,
+      "text": "They shoveled cannonballs into a furnace until they glowed red.",
+      "words": [
+        {
+          "word": "They",
+          "start": 21.04,
+          "end": 21.2
+        },
+        {
+          "word": "shoveled",
+          "start": 21.2,
+          "end": 21.6
+        },
+        {
+          "word": "cannonballs",
+          "start": 21.6,
+          "end": 22.24
+        },
+        {
+          "word": "into",
+          "start": 22.24,
+          "end": 22.4
+        },
+        {
+          "word": "a",
+          "start": 22.4,
+          "end": 22.48
+        },
+        {
+          "word": "furnace",
+          "start": 22.48,
+          "end": 22.96
+        },
+        {
+          "word": "until",
+          "start": 22.96,
+          "end": 23.2
+        },
+        {
+          "word": "they",
+          "start": 23.2,
+          "end": 23.36
+        },
+        {
+          "word": "glowed",
+          "start": 23.36,
+          "end": 23.68
+        },
+        {
+          "word": "red.",
+          "start": 23.68,
+          "end": 24.12
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 42,
+        "timestamp": 22.399,
+        "filename": "keyframe_0042_00-22-398.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.31,
+      "end": 30.11,
+      "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+      "words": [
+        {
+          "word": "Carried",
+          "start": 24.31,
+          "end": 24.63
+        },
+        {
+          "word": "them",
+          "start": 24.63,
+          "end": 24.79
+        },
+        {
+          "word": "over",
+          "start": 24.79,
+          "end": 24.95
+        },
+        {
+          "word": "with",
+          "start": 24.95,
+          "end": 25.11
+        },
+        {
+          "word": "giant",
+          "start": 25.11,
+          "end": 25.51
+        },
+        {
+          "word": "tongs",
+          "start": 25.51,
+          "end": 26.03
+        },
+        {
+          "word": "and",
+          "start": 26.07,
+          "end": 26.15
+        },
+        {
+          "word": "dropped",
+          "start": 26.15,
+          "end": 26.55
+        },
+        {
+          "word": "them",
+          "start": 26.55,
+          "end": 26.71
+        },
+        {
+          "word": "in",
+          "start": 26.71,
+          "end": 26.87
+        },
+        {
+          "word": "behind",
+          "start": 26.87,
+          "end": 27.11
+        },
+        {
+          "word": "a",
+          "start": 27.11,
+          "end": 27.19
+        },
+        {
+          "word": "soaking",
+          "start": 27.19,
+          "end": 27.63
+        },
+        {
+          "word": "wet",
+          "start": 27.67,
+          "end": 27.91
+        },
+        {
+          "word": "plug",
+          "start": 27.91,
+          "end": 28.27
+        },
+        {
+          "word": "so",
+          "start": 28.31,
+          "end": 28.47
+        },
+        {
+          "word": "the",
+          "start": 28.47,
+          "end": 28.55
+        },
+        {
+          "word": "gunpowder",
+          "start": 28.55,
+          "end": 29.11
+        },
+        {
+          "word": "wouldn't",
+          "start": 29.11,
+          "end": 29.35
+        },
+        {
+          "word": "go",
+          "start": 29.35,
+          "end": 29.51
+        },
+        {
+          "word": "off",
+          "start": 29.51,
+          "end": 29.67
+        },
+        {
+          "word": "early.",
+          "start": 29.67,
+          "end": 30.11
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 51,
+        "timestamp": 27.199,
+        "filename": "keyframe_0051_00-27-198.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 30.15,
+      "end": 37.15,
+      "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+      "words": [
+        {
+          "word": "The",
+          "start": 30.15,
+          "end": 30.23
+        },
+        {
+          "word": "ball",
+          "start": 30.23,
+          "end": 30.59
+        },
+        {
+          "word": "buried",
+          "start": 30.63,
+          "end": 30.95
+        },
+        {
+          "word": "itself",
+          "start": 30.95,
+          "end": 31.31
+        },
+        {
+          "word": "deep",
+          "start": 31.35,
+          "end": 31.59
+        },
+        {
+          "word": "in",
+          "start": 31.59,
+          "end": 31.75
+        },
+        {
+          "word": "the",
+          "start": 31.75,
+          "end": 31.83
+        },
+        {
+          "word": "pirate",
+          "start": 31.83,
+          "end": 32.15
+        },
+        {
+          "word": "ship's",
+          "start": 32.15,
+          "end": 32.47
+        },
+        {
+          "word": "hull,",
+          "start": 32.47,
+          "end": 32.87
+        },
+        {
+          "word": "and",
+          "start": 32.87,
+          "end": 32.95
+        },
+        {
+          "word": "a",
+          "start": 32.95,
+          "end": 33.03
+        },
+        {
+          "word": "few",
+          "start": 33.03,
+          "end": 33.19
+        },
+        {
+          "word": "minutes",
+          "start": 33.19,
+          "end": 33.51
+        },
+        {
+          "word": "later,",
+          "start": 33.51,
+          "end": 33.91
+        },
+        {
+          "word": "the",
+          "start": 33.91,
+          "end": 33.99
+        },
+        {
+          "word": "whole",
+          "start": 33.99,
+          "end": 34.31
+        },
+        {
+          "word": "ship",
+          "start": 34.31,
+          "end": 34.63
+        },
+        {
+          "word": "lit",
+          "start": 34.63,
+          "end": 34.95
+        },
+        {
+          "word": "up",
+          "start": 34.95,
+          "end": 35.11
+        },
+        {
+          "word": "from",
+          "start": 35.11,
+          "end": 35.27
+        },
+        {
+          "word": "the",
+          "start": 35.27,
+          "end": 35.43
+        },
+        {
+          "word": "inside",
+          "start": 35.43,
+          "end": 35.79
+        },
+        {
+          "word": "like",
+          "start": 35.83,
+          "end": 35.99
+        },
+        {
+          "word": "a",
+          "start": 35.99,
+          "end": 36.15
+        },
+        {
+          "word": "giant",
+          "start": 36.15,
+          "end": 36.47
+        },
+        {
+          "word": "lantern.",
+          "start": 36.47,
+          "end": 37.15
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 62,
+        "timestamp": 33.898,
+        "filename": "keyframe_0062_00-33-898.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 37.19,
+      "end": 48.91,
+      "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+      "words": [
+        {
+          "word": "Not",
+          "start": 37.19,
+          "end": 37.35
+        },
+        {
+          "word": "to",
+          "start": 37.35,
+          "end": 37.43
+        },
+        {
+          "word": "be",
+          "start": 37.43,
+          "end": 37.59
+        },
+        {
+          "word": "outdone,",
+          "start": 37.59,
+          "end": 38.23
+        },
+        {
+          "word": "the",
+          "start": 38.23,
+          "end": 38.31
+        },
+        {
+          "word": "pirates",
+          "start": 38.31,
+          "end": 38.75
+        },
+        {
+          "word": "fired",
+          "start": 38.79,
+          "end": 39.19
+        },
+        {
+          "word": "back",
+          "start": 39.19,
+          "end": 39.35
+        },
+        {
+          "word": "with",
+          "start": 39.35,
+          "end": 39.55
+        },
+        {
+          "word": "the",
+          "start": 39.59,
+          "end": 39.79
+        },
+        {
+          "word": "carcass,",
+          "start": 39.83,
+          "end": 40.55
+        },
+        {
+          "word": "a",
+          "start": 40.55,
+          "end": 40.71
+        },
+        {
+          "word": "hollow",
+          "start": 40.71,
+          "end": 41.03
+        },
+        {
+          "word": "cannonball",
+          "start": 41.03,
+          "end": 41.71
+        },
+        {
+          "word": "packed",
+          "start": 41.75,
+          "end": 41.99
+        },
+        {
+          "word": "with",
+          "start": 41.99,
+          "end": 42.15
+        },
+        {
+          "word": "burning",
+          "start": 42.15,
+          "end": 42.47
+        },
+        {
+          "word": "tar",
+          "start": 42.47,
+          "end": 42.83
+        },
+        {
+          "word": "and",
+          "start": 42.87,
+          "end": 43.03
+        },
+        {
+          "word": "punched",
+          "start": 43.03,
+          "end": 43.51
+        },
+        {
+          "word": "full",
+          "start": 43.51,
+          "end": 43.67
+        },
+        {
+          "word": "of",
+          "start": 43.67,
+          "end": 43.83
+        },
+        {
+          "word": "holes,",
+          "start": 43.83,
+          "end": 44.31
+        },
+        {
+          "word": "so",
+          "start": 44.31,
+          "end": 44.47
+        },
+        {
+          "word": "it",
+          "start": 44.47,
+          "end": 44.63
+        },
+        {
+          "word": "spat",
+          "start": 44.63,
+          "end": 44.99
+        },
+        {
+          "word": "fire",
+          "start": 45.03,
+          "end": 45.39
+        },
+        {
+          "word": "the",
+          "start": 45.43,
+          "end": 45.59
+        },
+        {
+          "word": "whole",
+          "start": 45.59,
+          "end": 45.83
+        },
+        {
+          "word": "way",
+          "start": 45.83,
+          "end": 45.99
+        },
+        {
+          "word": "over",
+          "start": 45.99,
+          "end": 46.19
+        },
+        {
+          "word": "and",
+          "start": 46.31,
+          "end": 46.47
+        },
+        {
+          "word": "turned",
+          "start": 46.47,
+          "end": 46.71
+        },
+        {
+          "word": "the",
+          "start": 46.71,
+          "end": 46.87
+        },
+        {
+          "word": "entire",
+          "start": 46.87,
+          "end": 47.23
+        },
+        {
+          "word": "Navy",
+          "start": 47.27,
+          "end": 47.67
+        },
+        {
+          "word": "ship",
+          "start": 47.67,
+          "end": 47.99
+        },
+        {
+          "word": "into",
+          "start": 47.99,
+          "end": 48.15
+        },
+        {
+          "word": "a",
+          "start": 48.15,
+          "end": 48.31
+        },
+        {
+          "word": "torch.",
+          "start": 48.31,
+          "end": 48.91
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 78,
+        "timestamp": 43.065,
+        "filename": "keyframe_0078_00-43-064.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 48.95,
+      "end": 50.27,
+      "text": "Eventually, ships advanced.",
+      "words": [
+        {
+          "word": "Eventually,",
+          "start": 48.95,
+          "end": 49.43
+        },
+        {
+          "word": "ships",
+          "start": 49.43,
+          "end": 49.75
+        },
+        {
+          "word": "advanced.",
+          "start": 49.75,
+          "end": 50.27
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 90,
+        "timestamp": 49.664,
+        "filename": "keyframe_0090_00-49-664.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 50.38,
+      "end": 53.38,
+      "text": "From wood to iron, and the fireballs just bounced off.",
+      "words": [
+        {
+          "word": "From",
+          "start": 50.38,
+          "end": 50.62
+        },
+        {
+          "word": "wood",
+          "start": 50.62,
+          "end": 50.86
+        },
+        {
+          "word": "to",
+          "start": 50.86,
+          "end": 51.02
+        },
+        {
+          "word": "iron,",
+          "start": 51.02,
+          "end": 51.5
+        },
+        {
+          "word": "and",
+          "start": 51.5,
+          "end": 51.66
+        },
+        {
+          "word": "the",
+          "start": 51.66,
+          "end": 51.74
+        },
+        {
+          "word": "fireballs",
+          "start": 51.74,
+          "end": 52.38
+        },
+        {
+          "word": "just",
+          "start": 52.38,
+          "end": 52.54
+        },
+        {
+          "word": "bounced",
+          "start": 52.54,
+          "end": 52.94
+        },
+        {
+          "word": "off.",
+          "start": 52.94,
+          "end": 53.38
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 94,
+        "timestamp": 51.798,
+        "filename": "keyframe_0094_00-51-797.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.42,
+      "end": 63.46,
+      "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+      "words": [
+        {
+          "word": "So,",
+          "start": 53.42,
+          "end": 53.74
+        },
+        {
+          "word": "America",
+          "start": 53.74,
+          "end": 54.3
+        },
+        {
+          "word": "built",
+          "start": 54.3,
+          "end": 54.54
+        },
+        {
+          "word": "the",
+          "start": 54.54,
+          "end": 54.7
+        },
+        {
+          "word": "Rodman",
+          "start": 54.7,
+          "end": 55.34
+        },
+        {
+          "word": "Gun,",
+          "start": 55.34,
+          "end": 55.74
+        },
+        {
+          "word": "a",
+          "start": 55.74,
+          "end": 55.82
+        },
+        {
+          "word": "cannon",
+          "start": 55.82,
+          "end": 56.14
+        },
+        {
+          "word": "that",
+          "start": 56.14,
+          "end": 56.3
+        },
+        {
+          "word": "fired",
+          "start": 56.3,
+          "end": 56.62
+        },
+        {
+          "word": "a",
+          "start": 56.62,
+          "end": 56.78
+        },
+        {
+          "word": "single",
+          "start": 56.78,
+          "end": 57.1
+        },
+        {
+          "word": "ball",
+          "start": 57.1,
+          "end": 57.46
+        },
+        {
+          "word": "weighing",
+          "start": 57.5,
+          "end": 57.82
+        },
+        {
+          "word": "over",
+          "start": 57.82,
+          "end": 58.02
+        },
+        {
+          "word": "a",
+          "start": 58.06,
+          "end": 58.22
+        },
+        {
+          "word": "thousand",
+          "start": 58.22,
+          "end": 58.7
+        },
+        {
+          "word": "pounds,",
+          "start": 58.7,
+          "end": 59.3
+        },
+        {
+          "word": "made",
+          "start": 59.34,
+          "end": 59.5
+        },
+        {
+          "word": "to",
+          "start": 59.5,
+          "end": 59.66
+        },
+        {
+          "word": "punch",
+          "start": 59.66,
+          "end": 59.98
+        },
+        {
+          "word": "a",
+          "start": 59.98,
+          "end": 60.06
+        },
+        {
+          "word": "hole",
+          "start": 60.06,
+          "end": 60.3
+        },
+        {
+          "word": "in",
+          "start": 60.3,
+          "end": 60.46
+        },
+        {
+          "word": "an",
+          "start": 60.46,
+          "end": 60.54
+        },
+        {
+          "word": "iron",
+          "start": 60.54,
+          "end": 60.86
+        },
+        {
+          "word": "warship",
+          "start": 60.86,
+          "end": 61.46
+        },
+        {
+          "word": "big",
+          "start": 61.5,
+          "end": 61.66
+        },
+        {
+          "word": "enough",
+          "start": 61.66,
+          "end": 61.9
+        },
+        {
+          "word": "to",
+          "start": 61.9,
+          "end": 62.06
+        },
+        {
+          "word": "sink",
+          "start": 62.06,
+          "end": 62.38
+        },
+        {
+          "word": "it",
+          "start": 62.38,
+          "end": 62.54
+        },
+        {
+          "word": "in",
+          "start": 62.54,
+          "end": 62.74
+        },
+        {
+          "word": "one",
+          "start": 62.78,
+          "end": 62.98
+        },
+        {
+          "word": "shot.",
+          "start": 63.02,
+          "end": 63.46
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 106,
+        "timestamp": 58.197,
+        "filename": "keyframe_0106_00-58-197.png"
+      }
+    }
+  ]
+}

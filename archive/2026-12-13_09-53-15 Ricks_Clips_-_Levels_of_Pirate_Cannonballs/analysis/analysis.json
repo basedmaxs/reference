@@ -1,0 +1,3633 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_Levels_of_Pirate_Cannonballs.webm",
+  "analysis_time": "2026-12-13T09:50:22.022691",
+  "video_info": {
+    "duration": 62.997,
+    "keyframe_count": 116,
+    "segment_count": 11
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 29.27,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 19.83,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 24.38,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 23.7,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 27.65,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 15.07,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 8.26,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.266,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 26.28,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 44.46,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.333,
+      "timestamp_formatted": "00:05.333",
+      "filename": "keyframe_0010_00-05-333.png",
+      "filepath": "keyframes/keyframe_0010_00-05-333.png",
+      "change_percentage": 13.63,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.866,
+      "timestamp_formatted": "00:05.866",
+      "filename": "keyframe_0011_00-05-866.png",
+      "filepath": "keyframes/keyframe_0011_00-05-866.png",
+      "change_percentage": 6.64,
+      "transcript_context": [
+        {
+          "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+          "start": 0.0,
+          "end": 3.92
+        },
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.4,
+      "timestamp_formatted": "00:06.399",
+      "filename": "keyframe_0012_00-06-399.png",
+      "filepath": "keyframes/keyframe_0012_00-06-399.png",
+      "change_percentage": 15.09,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 6.933,
+      "timestamp_formatted": "00:06.933",
+      "filename": "keyframe_0013_00-06-933.png",
+      "filepath": "keyframes/keyframe_0013_00-06-933.png",
+      "change_percentage": 31.16,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.466,
+      "timestamp_formatted": "00:07.466",
+      "filename": "keyframe_0014_00-07-466.png",
+      "filepath": "keyframes/keyframe_0014_00-07-466.png",
+      "change_percentage": 23.49,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.0,
+      "timestamp_formatted": "00:07.999",
+      "filename": "keyframe_0015_00-07-999.png",
+      "filepath": "keyframes/keyframe_0015_00-07-999.png",
+      "change_percentage": 31.42,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.533,
+      "timestamp_formatted": "00:08.532",
+      "filename": "keyframe_0016_00-08-532.png",
+      "filepath": "keyframes/keyframe_0016_00-08-532.png",
+      "change_percentage": 32.22,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.066,
+      "timestamp_formatted": "00:09.066",
+      "filename": "keyframe_0017_00-09-066.png",
+      "filepath": "keyframes/keyframe_0017_00-09-066.png",
+      "change_percentage": 23.24,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.6,
+      "timestamp_formatted": "00:09.599",
+      "filename": "keyframe_0018_00-09-599.png",
+      "filepath": "keyframes/keyframe_0018_00-09-599.png",
+      "change_percentage": 23.06,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.133,
+      "timestamp_formatted": "00:10.132",
+      "filename": "keyframe_0019_00-10-132.png",
+      "filepath": "keyframes/keyframe_0019_00-10-132.png",
+      "change_percentage": 34.45,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.666,
+      "timestamp_formatted": "00:10.666",
+      "filename": "keyframe_0020_00-10-666.png",
+      "filepath": "keyframes/keyframe_0020_00-10-666.png",
+      "change_percentage": 17.62,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.199,
+      "timestamp_formatted": "00:11.199",
+      "filename": "keyframe_0021_00-11-199.png",
+      "filepath": "keyframes/keyframe_0021_00-11-199.png",
+      "change_percentage": 4.02,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.733,
+      "timestamp_formatted": "00:11.732",
+      "filename": "keyframe_0022_00-11-732.png",
+      "filepath": "keyframes/keyframe_0022_00-11-732.png",
+      "change_percentage": 10.31,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.266,
+      "timestamp_formatted": "00:12.266",
+      "filename": "keyframe_0023_00-12-266.png",
+      "filepath": "keyframes/keyframe_0023_00-12-266.png",
+      "change_percentage": 33.67,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.799,
+      "timestamp_formatted": "00:12.799",
+      "filename": "keyframe_0024_00-12-799.png",
+      "filepath": "keyframes/keyframe_0024_00-12-799.png",
+      "change_percentage": 13.98,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.333,
+      "timestamp_formatted": "00:13.332",
+      "filename": "keyframe_0025_00-13-332.png",
+      "filepath": "keyframes/keyframe_0025_00-13-332.png",
+      "change_percentage": 20.71,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.866,
+      "timestamp_formatted": "00:13.866",
+      "filename": "keyframe_0026_00-13-866.png",
+      "filepath": "keyframes/keyframe_0026_00-13-866.png",
+      "change_percentage": 25.17,
+      "transcript_context": [
+        {
+          "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+          "start": 3.92,
+          "end": 11.88
+        },
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.399,
+      "timestamp_formatted": "00:14.399",
+      "filename": "keyframe_0027_00-14-399.png",
+      "filepath": "keyframes/keyframe_0027_00-14-399.png",
+      "change_percentage": 14.93,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 14.933,
+      "timestamp_formatted": "00:14.932",
+      "filename": "keyframe_0028_00-14-932.png",
+      "filepath": "keyframes/keyframe_0028_00-14-932.png",
+      "change_percentage": 6.76,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.466,
+      "timestamp_formatted": "00:15.465",
+      "filename": "keyframe_0029_00-15-465.png",
+      "filepath": "keyframes/keyframe_0029_00-15-465.png",
+      "change_percentage": 12.24,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 15.999,
+      "timestamp_formatted": "00:15.999",
+      "filename": "keyframe_0030_00-15-999.png",
+      "filepath": "keyframes/keyframe_0030_00-15-999.png",
+      "change_percentage": 23.72,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.533,
+      "timestamp_formatted": "00:16.532",
+      "filename": "keyframe_0031_00-16-532.png",
+      "filepath": "keyframes/keyframe_0031_00-16-532.png",
+      "change_percentage": 11.37,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.066,
+      "timestamp_formatted": "00:17.065",
+      "filename": "keyframe_0032_00-17-065.png",
+      "filepath": "keyframes/keyframe_0032_00-17-065.png",
+      "change_percentage": 19.8,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.599,
+      "timestamp_formatted": "00:17.599",
+      "filename": "keyframe_0033_00-17-599.png",
+      "filepath": "keyframes/keyframe_0033_00-17-599.png",
+      "change_percentage": 16.63,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.132,
+      "timestamp_formatted": "00:18.132",
+      "filename": "keyframe_0034_00-18-132.png",
+      "filepath": "keyframes/keyframe_0034_00-18-132.png",
+      "change_percentage": 32.98,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.666,
+      "timestamp_formatted": "00:18.665",
+      "filename": "keyframe_0035_00-18-665.png",
+      "filepath": "keyframes/keyframe_0035_00-18-665.png",
+      "change_percentage": 13.02,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.199,
+      "timestamp_formatted": "00:19.199",
+      "filename": "keyframe_0036_00-19-199.png",
+      "filepath": "keyframes/keyframe_0036_00-19-199.png",
+      "change_percentage": 27.48,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.732,
+      "timestamp_formatted": "00:19.732",
+      "filename": "keyframe_0037_00-19-732.png",
+      "filepath": "keyframes/keyframe_0037_00-19-732.png",
+      "change_percentage": 32.1,
+      "transcript_context": [
+        {
+          "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+          "start": 11.92,
+          "end": 18.08
+        },
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.266,
+      "timestamp_formatted": "00:20.265",
+      "filename": "keyframe_0038_00-20-265.png",
+      "filepath": "keyframes/keyframe_0038_00-20-265.png",
+      "change_percentage": 34.94,
+      "transcript_context": [
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.799,
+      "timestamp_formatted": "00:20.799",
+      "filename": "keyframe_0039_00-20-799.png",
+      "filepath": "keyframes/keyframe_0039_00-20-799.png",
+      "change_percentage": 19.63,
+      "transcript_context": [
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.332,
+      "timestamp_formatted": "00:21.332",
+      "filename": "keyframe_0040_00-21-332.png",
+      "filepath": "keyframes/keyframe_0040_00-21-332.png",
+      "change_percentage": 45.32,
+      "transcript_context": [
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.866,
+      "timestamp_formatted": "00:21.865",
+      "filename": "keyframe_0041_00-21-865.png",
+      "filepath": "keyframes/keyframe_0041_00-21-865.png",
+      "change_percentage": 29.31,
+      "transcript_context": [
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.399,
+      "timestamp_formatted": "00:22.398",
+      "filename": "keyframe_0042_00-22-398.png",
+      "filepath": "keyframes/keyframe_0042_00-22-398.png",
+      "change_percentage": 31.86,
+      "transcript_context": [
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 22.932,
+      "timestamp_formatted": "00:22.932",
+      "filename": "keyframe_0043_00-22-932.png",
+      "filepath": "keyframes/keyframe_0043_00-22-932.png",
+      "change_percentage": 47.61,
+      "transcript_context": [
+        {
+          "text": "But the Navy had a nastier idea called Hot Shot.",
+          "start": 18.08,
+          "end": 21.04
+        },
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.466,
+      "timestamp_formatted": "00:23.465",
+      "filename": "keyframe_0044_00-23-465.png",
+      "filepath": "keyframes/keyframe_0044_00-23-465.png",
+      "change_percentage": 22.48,
+      "transcript_context": [
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 23.999,
+      "timestamp_formatted": "00:23.998",
+      "filename": "keyframe_0045_00-23-998.png",
+      "filepath": "keyframes/keyframe_0045_00-23-998.png",
+      "change_percentage": 29.4,
+      "transcript_context": [
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.532,
+      "timestamp_formatted": "00:24.532",
+      "filename": "keyframe_0046_00-24-532.png",
+      "filepath": "keyframes/keyframe_0046_00-24-532.png",
+      "change_percentage": 53.44,
+      "transcript_context": [
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.065,
+      "timestamp_formatted": "00:25.065",
+      "filename": "keyframe_0047_00-25-065.png",
+      "filepath": "keyframes/keyframe_0047_00-25-065.png",
+      "change_percentage": 21.58,
+      "transcript_context": [
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.599,
+      "timestamp_formatted": "00:25.598",
+      "filename": "keyframe_0048_00-25-598.png",
+      "filepath": "keyframes/keyframe_0048_00-25-598.png",
+      "change_percentage": 14.87,
+      "transcript_context": [
+        {
+          "text": "They shoveled cannonballs into a furnace until they glowed red.",
+          "start": 21.04,
+          "end": 24.12
+        },
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.132,
+      "timestamp_formatted": "00:26.132",
+      "filename": "keyframe_0049_00-26-132.png",
+      "filepath": "keyframes/keyframe_0049_00-26-132.png",
+      "change_percentage": 8.06,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.665,
+      "timestamp_formatted": "00:26.665",
+      "filename": "keyframe_0050_00-26-665.png",
+      "filepath": "keyframes/keyframe_0050_00-26-665.png",
+      "change_percentage": 37.96,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.199,
+      "timestamp_formatted": "00:27.198",
+      "filename": "keyframe_0051_00-27-198.png",
+      "filepath": "keyframes/keyframe_0051_00-27-198.png",
+      "change_percentage": 7.17,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.732,
+      "timestamp_formatted": "00:27.732",
+      "filename": "keyframe_0052_00-27-732.png",
+      "filepath": "keyframes/keyframe_0052_00-27-732.png",
+      "change_percentage": 6.18,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.265,
+      "timestamp_formatted": "00:28.265",
+      "filename": "keyframe_0053_00-28-265.png",
+      "filepath": "keyframes/keyframe_0053_00-28-265.png",
+      "change_percentage": 17.25,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.799,
+      "timestamp_formatted": "00:28.798",
+      "filename": "keyframe_0054_00-28-798.png",
+      "filepath": "keyframes/keyframe_0054_00-28-798.png",
+      "change_percentage": 6.36,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.332,
+      "timestamp_formatted": "00:29.331",
+      "filename": "keyframe_0055_00-29-331.png",
+      "filepath": "keyframes/keyframe_0055_00-29-331.png",
+      "change_percentage": 2.21,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 29.865,
+      "timestamp_formatted": "00:29.865",
+      "filename": "keyframe_0056_00-29-865.png",
+      "filepath": "keyframes/keyframe_0056_00-29-865.png",
+      "change_percentage": 2.59,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.399,
+      "timestamp_formatted": "00:30.398",
+      "filename": "keyframe_0057_00-30-398.png",
+      "filepath": "keyframes/keyframe_0057_00-30-398.png",
+      "change_percentage": 34.0,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 30.932,
+      "timestamp_formatted": "00:30.931",
+      "filename": "keyframe_0058_00-30-931.png",
+      "filepath": "keyframes/keyframe_0058_00-30-931.png",
+      "change_percentage": 9.35,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.632,
+      "timestamp_formatted": "00:31.631",
+      "filename": "keyframe_0059_00-31-631.png",
+      "filepath": "keyframes/keyframe_0059_00-31-631.png",
+      "change_percentage": 2.41,
+      "transcript_context": [
+        {
+          "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+          "start": 24.31,
+          "end": 30.11
+        },
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.165,
+      "timestamp_formatted": "00:32.165",
+      "filename": "keyframe_0060_00-32-165.png",
+      "filepath": "keyframes/keyframe_0060_00-32-165.png",
+      "change_percentage": 18.72,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 33.365,
+      "timestamp_formatted": "00:33.365",
+      "filename": "keyframe_0061_00-33-365.png",
+      "filepath": "keyframes/keyframe_0061_00-33-365.png",
+      "change_percentage": 1.63,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.898,
+      "timestamp_formatted": "00:33.898",
+      "filename": "keyframe_0062_00-33-898.png",
+      "filepath": "keyframes/keyframe_0062_00-33-898.png",
+      "change_percentage": 2.99,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 34.432,
+      "timestamp_formatted": "00:34.431",
+      "filename": "keyframe_0063_00-34-431.png",
+      "filepath": "keyframes/keyframe_0063_00-34-431.png",
+      "change_percentage": 2.56,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.965,
+      "timestamp_formatted": "00:34.965",
+      "filename": "keyframe_0064_00-34-965.png",
+      "filepath": "keyframes/keyframe_0064_00-34-965.png",
+      "change_percentage": 3.01,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 35.498,
+      "timestamp_formatted": "00:35.498",
+      "filename": "keyframe_0065_00-35-498.png",
+      "filepath": "keyframes/keyframe_0065_00-35-498.png",
+      "change_percentage": 2.97,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 36.032,
+      "timestamp_formatted": "00:36.031",
+      "filename": "keyframe_0066_00-36-031.png",
+      "filepath": "keyframes/keyframe_0066_00-36-031.png",
+      "change_percentage": 1.87,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 37.198,
+      "timestamp_formatted": "00:37.198",
+      "filename": "keyframe_0067_00-37-198.png",
+      "filepath": "keyframes/keyframe_0067_00-37-198.png",
+      "change_percentage": 2.6,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 37.732,
+      "timestamp_formatted": "00:37.731",
+      "filename": "keyframe_0068_00-37-731.png",
+      "filepath": "keyframes/keyframe_0068_00-37-731.png",
+      "change_percentage": 9.85,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 38.265,
+      "timestamp_formatted": "00:38.264",
+      "filename": "keyframe_0069_00-38-264.png",
+      "filepath": "keyframes/keyframe_0069_00-38-264.png",
+      "change_percentage": 8.86,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 38.798,
+      "timestamp_formatted": "00:38.798",
+      "filename": "keyframe_0070_00-38-798.png",
+      "filepath": "keyframes/keyframe_0070_00-38-798.png",
+      "change_percentage": 24.25,
+      "transcript_context": [
+        {
+          "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+          "start": 30.15,
+          "end": 37.15
+        },
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 39.331,
+      "timestamp_formatted": "00:39.331",
+      "filename": "keyframe_0071_00-39-331.png",
+      "filepath": "keyframes/keyframe_0071_00-39-331.png",
+      "change_percentage": 18.48,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 39.865,
+      "timestamp_formatted": "00:39.864",
+      "filename": "keyframe_0072_00-39-864.png",
+      "filepath": "keyframes/keyframe_0072_00-39-864.png",
+      "change_percentage": 11.72,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 40.398,
+      "timestamp_formatted": "00:40.398",
+      "filename": "keyframe_0073_00-40-398.png",
+      "filepath": "keyframes/keyframe_0073_00-40-398.png",
+      "change_percentage": 15.88,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 40.931,
+      "timestamp_formatted": "00:40.931",
+      "filename": "keyframe_0074_00-40-931.png",
+      "filepath": "keyframes/keyframe_0074_00-40-931.png",
+      "change_percentage": 17.56,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 41.465,
+      "timestamp_formatted": "00:41.464",
+      "filename": "keyframe_0075_00-41-464.png",
+      "filepath": "keyframes/keyframe_0075_00-41-464.png",
+      "change_percentage": 18.23,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 41.998,
+      "timestamp_formatted": "00:41.998",
+      "filename": "keyframe_0076_00-41-998.png",
+      "filepath": "keyframes/keyframe_0076_00-41-998.png",
+      "change_percentage": 13.23,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 42.531,
+      "timestamp_formatted": "00:42.531",
+      "filename": "keyframe_0077_00-42-531.png",
+      "filepath": "keyframes/keyframe_0077_00-42-531.png",
+      "change_percentage": 13.16,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 43.065,
+      "timestamp_formatted": "00:43.064",
+      "filename": "keyframe_0078_00-43-064.png",
+      "filepath": "keyframes/keyframe_0078_00-43-064.png",
+      "change_percentage": 21.64,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 43.598,
+      "timestamp_formatted": "00:43.597",
+      "filename": "keyframe_0079_00-43-597.png",
+      "filepath": "keyframes/keyframe_0079_00-43-597.png",
+      "change_percentage": 13.84,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 44.131,
+      "timestamp_formatted": "00:44.131",
+      "filename": "keyframe_0080_00-44-131.png",
+      "filepath": "keyframes/keyframe_0080_00-44-131.png",
+      "change_percentage": 5.65,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 44.665,
+      "timestamp_formatted": "00:44.664",
+      "filename": "keyframe_0081_00-44-664.png",
+      "filepath": "keyframes/keyframe_0081_00-44-664.png",
+      "change_percentage": 20.98,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 45.198,
+      "timestamp_formatted": "00:45.197",
+      "filename": "keyframe_0082_00-45-197.png",
+      "filepath": "keyframes/keyframe_0082_00-45-197.png",
+      "change_percentage": 15.48,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 45.731,
+      "timestamp_formatted": "00:45.731",
+      "filename": "keyframe_0083_00-45-731.png",
+      "filepath": "keyframes/keyframe_0083_00-45-731.png",
+      "change_percentage": 5.74,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 46.464,
+      "timestamp_formatted": "00:46.464",
+      "filename": "keyframe_0084_00-46-464.png",
+      "filepath": "keyframes/keyframe_0084_00-46-464.png",
+      "change_percentage": 2.01,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 46.998,
+      "timestamp_formatted": "00:46.997",
+      "filename": "keyframe_0085_00-46-997.png",
+      "filepath": "keyframes/keyframe_0085_00-46-997.png",
+      "change_percentage": 18.47,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 47.531,
+      "timestamp_formatted": "00:47.531",
+      "filename": "keyframe_0086_00-47-531.png",
+      "filepath": "keyframes/keyframe_0086_00-47-531.png",
+      "change_percentage": 1.53,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 48.064,
+      "timestamp_formatted": "00:48.064",
+      "filename": "keyframe_0087_00-48-064.png",
+      "filepath": "keyframes/keyframe_0087_00-48-064.png",
+      "change_percentage": 2.91,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 48.598,
+      "timestamp_formatted": "00:48.597",
+      "filename": "keyframe_0088_00-48-597.png",
+      "filepath": "keyframes/keyframe_0088_00-48-597.png",
+      "change_percentage": 2.59,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 49.131,
+      "timestamp_formatted": "00:49.131",
+      "filename": "keyframe_0089_00-49-131.png",
+      "filepath": "keyframes/keyframe_0089_00-49-131.png",
+      "change_percentage": 1.27,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 49.664,
+      "timestamp_formatted": "00:49.664",
+      "filename": "keyframe_0090_00-49-664.png",
+      "filepath": "keyframes/keyframe_0090_00-49-664.png",
+      "change_percentage": 1.2,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 50.198,
+      "timestamp_formatted": "00:50.197",
+      "filename": "keyframe_0091_00-50-197.png",
+      "filepath": "keyframes/keyframe_0091_00-50-197.png",
+      "change_percentage": 1.04,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 50.731,
+      "timestamp_formatted": "00:50.730",
+      "filename": "keyframe_0092_00-50-730.png",
+      "filepath": "keyframes/keyframe_0092_00-50-730.png",
+      "change_percentage": 8.38,
+      "transcript_context": [
+        {
+          "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+          "start": 37.19,
+          "end": 48.91
+        },
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 51.264,
+      "timestamp_formatted": "00:51.264",
+      "filename": "keyframe_0093_00-51-264.png",
+      "filepath": "keyframes/keyframe_0093_00-51-264.png",
+      "change_percentage": 14.19,
+      "transcript_context": [
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 51.798,
+      "timestamp_formatted": "00:51.797",
+      "filename": "keyframe_0094_00-51-797.png",
+      "filepath": "keyframes/keyframe_0094_00-51-797.png",
+      "change_percentage": 6.98,
+      "transcript_context": [
+        {
+          "text": "Eventually, ships advanced.",
+          "start": 48.95,
+          "end": 50.27
+        },
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 52.331,
+      "timestamp_formatted": "00:52.330",
+      "filename": "keyframe_0095_00-52-330.png",
+      "filepath": "keyframes/keyframe_0095_00-52-330.png",
+      "change_percentage": 2.01,
+      "transcript_context": [
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 52.864,
+      "timestamp_formatted": "00:52.864",
+      "filename": "keyframe_0096_00-52-864.png",
+      "filepath": "keyframes/keyframe_0096_00-52-864.png",
+      "change_percentage": 4.74,
+      "transcript_context": [
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 53.397,
+      "timestamp_formatted": "00:53.397",
+      "filename": "keyframe_0097_00-53-397.png",
+      "filepath": "keyframes/keyframe_0097_00-53-397.png",
+      "change_percentage": 4.96,
+      "transcript_context": [
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 53.931,
+      "timestamp_formatted": "00:53.930",
+      "filename": "keyframe_0098_00-53-930.png",
+      "filepath": "keyframes/keyframe_0098_00-53-930.png",
+      "change_percentage": 9.92,
+      "transcript_context": [
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 54.464,
+      "timestamp_formatted": "00:54.464",
+      "filename": "keyframe_0099_00-54-464.png",
+      "filepath": "keyframes/keyframe_0099_00-54-464.png",
+      "change_percentage": 20.97,
+      "transcript_context": [
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 54.997,
+      "timestamp_formatted": "00:54.997",
+      "filename": "keyframe_0100_00-54-997.png",
+      "filepath": "keyframes/keyframe_0100_00-54-997.png",
+      "change_percentage": 16.3,
+      "transcript_context": [
+        {
+          "text": "From wood to iron, and the fireballs just bounced off.",
+          "start": 50.38,
+          "end": 53.38
+        },
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 55.531,
+      "timestamp_formatted": "00:55.530",
+      "filename": "keyframe_0101_00-55-530.png",
+      "filepath": "keyframes/keyframe_0101_00-55-530.png",
+      "change_percentage": 14.62,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 56.064,
+      "timestamp_formatted": "00:56.064",
+      "filename": "keyframe_0102_00-56-064.png",
+      "filepath": "keyframes/keyframe_0102_00-56-064.png",
+      "change_percentage": 17.29,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 56.597,
+      "timestamp_formatted": "00:56.597",
+      "filename": "keyframe_0103_00-56-597.png",
+      "filepath": "keyframes/keyframe_0103_00-56-597.png",
+      "change_percentage": 24.1,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 57.131,
+      "timestamp_formatted": "00:57.130",
+      "filename": "keyframe_0104_00-57-130.png",
+      "filepath": "keyframes/keyframe_0104_00-57-130.png",
+      "change_percentage": 19.32,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 57.664,
+      "timestamp_formatted": "00:57.663",
+      "filename": "keyframe_0105_00-57-663.png",
+      "filepath": "keyframes/keyframe_0105_00-57-663.png",
+      "change_percentage": 3.82,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 58.197,
+      "timestamp_formatted": "00:58.197",
+      "filename": "keyframe_0106_00-58-197.png",
+      "filepath": "keyframes/keyframe_0106_00-58-197.png",
+      "change_percentage": 10.55,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 58.731,
+      "timestamp_formatted": "00:58.730",
+      "filename": "keyframe_0107_00-58-730.png",
+      "filepath": "keyframes/keyframe_0107_00-58-730.png",
+      "change_percentage": 13.17,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 59.264,
+      "timestamp_formatted": "00:59.263",
+      "filename": "keyframe_0108_00-59-263.png",
+      "filepath": "keyframes/keyframe_0108_00-59-263.png",
+      "change_percentage": 11.31,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 59.797,
+      "timestamp_formatted": "00:59.797",
+      "filename": "keyframe_0109_00-59-797.png",
+      "filepath": "keyframes/keyframe_0109_00-59-797.png",
+      "change_percentage": 18.14,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 60.33,
+      "timestamp_formatted": "01:00.330",
+      "filename": "keyframe_0110_01-00-330.png",
+      "filepath": "keyframes/keyframe_0110_01-00-330.png",
+      "change_percentage": 16.63,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 60.864,
+      "timestamp_formatted": "01:00.863",
+      "filename": "keyframe_0111_01-00-863.png",
+      "filepath": "keyframes/keyframe_0111_01-00-863.png",
+      "change_percentage": 20.42,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 61.397,
+      "timestamp_formatted": "01:01.397",
+      "filename": "keyframe_0112_01-01-397.png",
+      "filepath": "keyframes/keyframe_0112_01-01-397.png",
+      "change_percentage": 9.01,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "timestamp": 61.93,
+      "timestamp_formatted": "01:01.930",
+      "filename": "keyframe_0113_01-01-930.png",
+      "filepath": "keyframes/keyframe_0113_01-01-930.png",
+      "change_percentage": 8.92,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "timestamp": 62.464,
+      "timestamp_formatted": "01:02.463",
+      "filename": "keyframe_0114_01-02-463.png",
+      "filepath": "keyframes/keyframe_0114_01-02-463.png",
+      "change_percentage": 3.7,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "timestamp": 62.997,
+      "timestamp_formatted": "01:02.997",
+      "filename": "keyframe_0115_01-02-997.png",
+      "filepath": "keyframes/keyframe_0115_01-02-997.png",
+      "change_percentage": 1.55,
+      "transcript_context": [
+        {
+          "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+          "start": 53.42,
+          "end": 63.46
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones. In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew. The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage. But the Navy had a nastier idea called Hot Shot. They shoveled cannonballs into a furnace until they glowed red. Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early. The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern. Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch. Eventually, ships advanced. From wood to iron, and the fireballs just bounced off. So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.92,
+        "text": "If your ship got hit by a cannonball, you'd actually be one of the lucky ones.",
+        "words": [
+          {
+            "word": "If",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "your",
+            "start": 0.24,
+            "end": 0.4
+          },
+          {
+            "word": "ship",
+            "start": 0.4,
+            "end": 0.72
+          },
+          {
+            "word": "got",
+            "start": 0.72,
+            "end": 0.88
+          },
+          {
+            "word": "hit",
+            "start": 0.88,
+            "end": 1.04
+          },
+          {
+            "word": "by",
+            "start": 1.04,
+            "end": 1.2
+          },
+          {
+            "word": "a",
+            "start": 1.2,
+            "end": 1.36
+          },
+          {
+            "word": "cannonball,",
+            "start": 1.36,
+            "end": 2.08
+          },
+          {
+            "word": "you'd",
+            "start": 2.08,
+            "end": 2.4
+          },
+          {
+            "word": "actually",
+            "start": 2.4,
+            "end": 2.6
+          },
+          {
+            "word": "be",
+            "start": 2.64,
+            "end": 2.8
+          },
+          {
+            "word": "one",
+            "start": 2.8,
+            "end": 2.96
+          },
+          {
+            "word": "of",
+            "start": 2.96,
+            "end": 3.04
+          },
+          {
+            "word": "the",
+            "start": 3.04,
+            "end": 3.12
+          },
+          {
+            "word": "lucky",
+            "start": 3.12,
+            "end": 3.52
+          },
+          {
+            "word": "ones.",
+            "start": 3.52,
+            "end": 3.92
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 4,
+          "timestamp": 2.133,
+          "filename": "keyframe_0004_00-02-133.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.92,
+        "end": 11.88,
+        "text": "In the 1700s, the Navy's round shot would smash through a pirate ship's wall and turn it into a storm of splinters that tore through half the crew.",
+        "words": [
+          {
+            "word": "In",
+            "start": 3.92,
+            "end": 4.08
+          },
+          {
+            "word": "the",
+            "start": 4.08,
+            "end": 4.16
+          },
+          {
+            "word": "1700s,",
+            "start": 4.16,
+            "end": 5.12
+          },
+          {
+            "word": "the",
+            "start": 5.12,
+            "end": 5.2
+          },
+          {
+            "word": "Navy's",
+            "start": 5.2,
+            "end": 5.68
+          },
+          {
+            "word": "round",
+            "start": 5.68,
+            "end": 6.0
+          },
+          {
+            "word": "shot",
+            "start": 6.0,
+            "end": 6.4
+          },
+          {
+            "word": "would",
+            "start": 6.4,
+            "end": 6.56
+          },
+          {
+            "word": "smash",
+            "start": 6.56,
+            "end": 6.96
+          },
+          {
+            "word": "through",
+            "start": 6.96,
+            "end": 7.12
+          },
+          {
+            "word": "a",
+            "start": 7.12,
+            "end": 7.2
+          },
+          {
+            "word": "pirate",
+            "start": 7.2,
+            "end": 7.6
+          },
+          {
+            "word": "ship's",
+            "start": 7.6,
+            "end": 7.92
+          },
+          {
+            "word": "wall",
+            "start": 7.92,
+            "end": 8.24
+          },
+          {
+            "word": "and",
+            "start": 8.24,
+            "end": 8.4
+          },
+          {
+            "word": "turn",
+            "start": 8.4,
+            "end": 8.64
+          },
+          {
+            "word": "it",
+            "start": 8.64,
+            "end": 8.72
+          },
+          {
+            "word": "into",
+            "start": 8.72,
+            "end": 8.92
+          },
+          {
+            "word": "a",
+            "start": 8.96,
+            "end": 9.12
+          },
+          {
+            "word": "storm",
+            "start": 9.12,
+            "end": 9.44
+          },
+          {
+            "word": "of",
+            "start": 9.44,
+            "end": 9.6
+          },
+          {
+            "word": "splinters",
+            "start": 9.6,
+            "end": 10.24
+          },
+          {
+            "word": "that",
+            "start": 10.24,
+            "end": 10.4
+          },
+          {
+            "word": "tore",
+            "start": 10.4,
+            "end": 10.76
+          },
+          {
+            "word": "through",
+            "start": 10.8,
+            "end": 11.0
+          },
+          {
+            "word": "half",
+            "start": 11.04,
+            "end": 11.28
+          },
+          {
+            "word": "the",
+            "start": 11.28,
+            "end": 11.36
+          },
+          {
+            "word": "crew.",
+            "start": 11.36,
+            "end": 11.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 15,
+          "timestamp": 8.0,
+          "filename": "keyframe_0015_00-07-999.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 11.92,
+        "end": 18.08,
+        "text": "The pirates couldn't afford proper ammo, so they fired back with Langrage, which is a fancy word for literal garbage.",
+        "words": [
+          {
+            "word": "The",
+            "start": 11.92,
+            "end": 12.0
+          },
+          {
+            "word": "pirates",
+            "start": 12.0,
+            "end": 12.4
+          },
+          {
+            "word": "couldn't",
+            "start": 12.4,
+            "end": 12.64
+          },
+          {
+            "word": "afford",
+            "start": 12.64,
+            "end": 12.96
+          },
+          {
+            "word": "proper",
+            "start": 12.96,
+            "end": 13.2
+          },
+          {
+            "word": "ammo,",
+            "start": 13.2,
+            "end": 13.76
+          },
+          {
+            "word": "so",
+            "start": 13.76,
+            "end": 13.92
+          },
+          {
+            "word": "they",
+            "start": 13.92,
+            "end": 14.08
+          },
+          {
+            "word": "fired",
+            "start": 14.08,
+            "end": 14.4
+          },
+          {
+            "word": "back",
+            "start": 14.4,
+            "end": 14.56
+          },
+          {
+            "word": "with",
+            "start": 14.56,
+            "end": 14.72
+          },
+          {
+            "word": "Langrage,",
+            "start": 14.72,
+            "end": 15.68
+          },
+          {
+            "word": "which",
+            "start": 15.68,
+            "end": 15.84
+          },
+          {
+            "word": "is",
+            "start": 15.84,
+            "end": 15.92
+          },
+          {
+            "word": "a",
+            "start": 15.92,
+            "end": 16.08
+          },
+          {
+            "word": "fancy",
+            "start": 16.08,
+            "end": 16.48
+          },
+          {
+            "word": "word",
+            "start": 16.48,
+            "end": 16.72
+          },
+          {
+            "word": "for",
+            "start": 16.72,
+            "end": 16.88
+          },
+          {
+            "word": "literal",
+            "start": 16.88,
+            "end": 17.44
+          },
+          {
+            "word": "garbage.",
+            "start": 17.44,
+            "end": 18.08
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 28,
+          "timestamp": 14.933,
+          "filename": "keyframe_0028_00-14-932.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 18.08,
+        "end": 21.04,
+        "text": "But the Navy had a nastier idea called Hot Shot.",
+        "words": [
+          {
+            "word": "But",
+            "start": 18.08,
+            "end": 18.24
+          },
+          {
+            "word": "the",
+            "start": 18.24,
+            "end": 18.32
+          },
+          {
+            "word": "Navy",
+            "start": 18.32,
+            "end": 18.72
+          },
+          {
+            "word": "had",
+            "start": 18.72,
+            "end": 18.88
+          },
+          {
+            "word": "a",
+            "start": 18.88,
+            "end": 18.96
+          },
+          {
+            "word": "nastier",
+            "start": 18.96,
+            "end": 19.6
+          },
+          {
+            "word": "idea",
+            "start": 19.6,
+            "end": 20.0
+          },
+          {
+            "word": "called",
+            "start": 20.0,
+            "end": 20.2
+          },
+          {
+            "word": "Hot",
+            "start": 20.24,
+            "end": 20.6
+          },
+          {
+            "word": "Shot.",
+            "start": 20.64,
+            "end": 21.04
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 37,
+          "timestamp": 19.732,
+          "filename": "keyframe_0037_00-19-732.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 21.04,
+        "end": 24.12,
+        "text": "They shoveled cannonballs into a furnace until they glowed red.",
+        "words": [
+          {
+            "word": "They",
+            "start": 21.04,
+            "end": 21.2
+          },
+          {
+            "word": "shoveled",
+            "start": 21.2,
+            "end": 21.6
+          },
+          {
+            "word": "cannonballs",
+            "start": 21.6,
+            "end": 22.24
+          },
+          {
+            "word": "into",
+            "start": 22.24,
+            "end": 22.4
+          },
+          {
+            "word": "a",
+            "start": 22.4,
+            "end": 22.48
+          },
+          {
+            "word": "furnace",
+            "start": 22.48,
+            "end": 22.96
+          },
+          {
+            "word": "until",
+            "start": 22.96,
+            "end": 23.2
+          },
+          {
+            "word": "they",
+            "start": 23.2,
+            "end": 23.36
+          },
+          {
+            "word": "glowed",
+            "start": 23.36,
+            "end": 23.68
+          },
+          {
+            "word": "red.",
+            "start": 23.68,
+            "end": 24.12
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 42,
+          "timestamp": 22.399,
+          "filename": "keyframe_0042_00-22-398.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 24.31,
+        "end": 30.11,
+        "text": "Carried them over with giant tongs and dropped them in behind a soaking wet plug so the gunpowder wouldn't go off early.",
+        "words": [
+          {
+            "word": "Carried",
+            "start": 24.31,
+            "end": 24.63
+          },
+          {
+            "word": "them",
+            "start": 24.63,
+            "end": 24.79
+          },
+          {
+            "word": "over",
+            "start": 24.79,
+            "end": 24.95
+          },
+          {
+            "word": "with",
+            "start": 24.95,
+            "end": 25.11
+          },
+          {
+            "word": "giant",
+            "start": 25.11,
+            "end": 25.51
+          },
+          {
+            "word": "tongs",
+            "start": 25.51,
+            "end": 26.03
+          },
+          {
+            "word": "and",
+            "start": 26.07,
+            "end": 26.15
+          },
+          {
+            "word": "dropped",
+            "start": 26.15,
+            "end": 26.55
+          },
+          {
+            "word": "them",
+            "start": 26.55,
+            "end": 26.71
+          },
+          {
+            "word": "in",
+            "start": 26.71,
+            "end": 26.87
+          },
+          {
+            "word": "behind",
+            "start": 26.87,
+            "end": 27.11
+          },
+          {
+            "word": "a",
+            "start": 27.11,
+            "end": 27.19
+          },
+          {
+            "word": "soaking",
+            "start": 27.19,
+            "end": 27.63
+          },
+          {
+            "word": "wet",
+            "start": 27.67,
+            "end": 27.91
+          },
+          {
+            "word": "plug",
+            "start": 27.91,
+            "end": 28.27
+          },
+          {
+            "word": "so",
+            "start": 28.31,
+            "end": 28.47
+          },
+          {
+            "word": "the",
+            "start": 28.47,
+            "end": 28.55
+          },
+          {
+            "word": "gunpowder",
+            "start": 28.55,
+            "end": 29.11
+          },
+          {
+            "word": "wouldn't",
+            "start": 29.11,
+            "end": 29.35
+          },
+          {
+            "word": "go",
+            "start": 29.35,
+            "end": 29.51
+          },
+          {
+            "word": "off",
+            "start": 29.51,
+            "end": 29.67
+          },
+          {
+            "word": "early.",
+            "start": 29.67,
+            "end": 30.11
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 51,
+          "timestamp": 27.199,
+          "filename": "keyframe_0051_00-27-198.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 30.15,
+        "end": 37.15,
+        "text": "The ball buried itself deep in the pirate ship's hull, and a few minutes later, the whole ship lit up from the inside like a giant lantern.",
+        "words": [
+          {
+            "word": "The",
+            "start": 30.15,
+            "end": 30.23
+          },
+          {
+            "word": "ball",
+            "start": 30.23,
+            "end": 30.59
+          },
+          {
+            "word": "buried",
+            "start": 30.63,
+            "end": 30.95
+          },
+          {
+            "word": "itself",
+            "start": 30.95,
+            "end": 31.31
+          },
+          {
+            "word": "deep",
+            "start": 31.35,
+            "end": 31.59
+          },
+          {
+            "word": "in",
+            "start": 31.59,
+            "end": 31.75
+          },
+          {
+            "word": "the",
+            "start": 31.75,
+            "end": 31.83
+          },
+          {
+            "word": "pirate",
+            "start": 31.83,
+            "end": 32.15
+          },
+          {
+            "word": "ship's",
+            "start": 32.15,
+            "end": 32.47
+          },
+          {
+            "word": "hull,",
+            "start": 32.47,
+            "end": 32.87
+          },
+          {
+            "word": "and",
+            "start": 32.87,
+            "end": 32.95
+          },
+          {
+            "word": "a",
+            "start": 32.95,
+            "end": 33.03
+          },
+          {
+            "word": "few",
+            "start": 33.03,
+            "end": 33.19
+          },
+          {
+            "word": "minutes",
+            "start": 33.19,
+            "end": 33.51
+          },
+          {
+            "word": "later,",
+            "start": 33.51,
+            "end": 33.91
+          },
+          {
+            "word": "the",
+            "start": 33.91,
+            "end": 33.99
+          },
+          {
+            "word": "whole",
+            "start": 33.99,
+            "end": 34.31
+          },
+          {
+            "word": "ship",
+            "start": 34.31,
+            "end": 34.63
+          },
+          {
+            "word": "lit",
+            "start": 34.63,
+            "end": 34.95
+          },
+          {
+            "word": "up",
+            "start": 34.95,
+            "end": 35.11
+          },
+          {
+            "word": "from",
+            "start": 35.11,
+            "end": 35.27
+          },
+          {
+            "word": "the",
+            "start": 35.27,
+            "end": 35.43
+          },
+          {
+            "word": "inside",
+            "start": 35.43,
+            "end": 35.79
+          },
+          {
+            "word": "like",
+            "start": 35.83,
+            "end": 35.99
+          },
+          {
+            "word": "a",
+            "start": 35.99,
+            "end": 36.15
+          },
+          {
+            "word": "giant",
+            "start": 36.15,
+            "end": 36.47
+          },
+          {
+            "word": "lantern.",
+            "start": 36.47,
+            "end": 37.15
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 62,
+          "timestamp": 33.898,
+          "filename": "keyframe_0062_00-33-898.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 37.19,
+        "end": 48.91,
+        "text": "Not to be outdone, the pirates fired back with the carcass, a hollow cannonball packed with burning tar and punched full of holes, so it spat fire the whole way over and turned the entire Navy ship into a torch.",
+        "words": [
+          {
+            "word": "Not",
+            "start": 37.19,
+            "end": 37.35
+          },
+          {
+            "word": "to",
+            "start": 37.35,
+            "end": 37.43
+          },
+          {
+            "word": "be",
+            "start": 37.43,
+            "end": 37.59
+          },
+          {
+            "word": "outdone,",
+            "start": 37.59,
+            "end": 38.23
+          },
+          {
+            "word": "the",
+            "start": 38.23,
+            "end": 38.31
+          },
+          {
+            "word": "pirates",
+            "start": 38.31,
+            "end": 38.75
+          },
+          {
+            "word": "fired",
+            "start": 38.79,
+            "end": 39.19
+          },
+          {
+            "word": "back",
+            "start": 39.19,
+            "end": 39.35
+          },
+          {
+            "word": "with",
+            "start": 39.35,
+            "end": 39.55
+          },
+          {
+            "word": "the",
+            "start": 39.59,
+            "end": 39.79
+          },
+          {
+            "word": "carcass,",
+            "start": 39.83,
+            "end": 40.55
+          },
+          {
+            "word": "a",
+            "start": 40.55,
+            "end": 40.71
+          },
+          {
+            "word": "hollow",
+            "start": 40.71,
+            "end": 41.03
+          },
+          {
+            "word": "cannonball",
+            "start": 41.03,
+            "end": 41.71
+          },
+          {
+            "word": "packed",
+            "start": 41.75,
+            "end": 41.99
+          },
+          {
+            "word": "with",
+            "start": 41.99,
+            "end": 42.15
+          },
+          {
+            "word": "burning",
+            "start": 42.15,
+            "end": 42.47
+          },
+          {
+            "word": "tar",
+            "start": 42.47,
+            "end": 42.83
+          },
+          {
+            "word": "and",
+            "start": 42.87,
+            "end": 43.03
+          },
+          {
+            "word": "punched",
+            "start": 43.03,
+            "end": 43.51
+          },
+          {
+            "word": "full",
+            "start": 43.51,
+            "end": 43.67
+          },
+          {
+            "word": "of",
+            "start": 43.67,
+            "end": 43.83
+          },
+          {
+            "word": "holes,",
+            "start": 43.83,
+            "end": 44.31
+          },
+          {
+            "word": "so",
+            "start": 44.31,
+            "end": 44.47
+          },
+          {
+            "word": "it",
+            "start": 44.47,
+            "end": 44.63
+          },
+          {
+            "word": "spat",
+            "start": 44.63,
+            "end": 44.99
+          },
+          {
+            "word": "fire",
+            "start": 45.03,
+            "end": 45.39
+          },
+          {
+            "word": "the",
+            "start": 45.43,
+            "end": 45.59
+          },
+          {
+            "word": "whole",
+            "start": 45.59,
+            "end": 45.83
+          },
+          {
+            "word": "way",
+            "start": 45.83,
+            "end": 45.99
+          },
+          {
+            "word": "over",
+            "start": 45.99,
+            "end": 46.19
+          },
+          {
+            "word": "and",
+            "start": 46.31,
+            "end": 46.47
+          },
+          {
+            "word": "turned",
+            "start": 46.47,
+            "end": 46.71
+          },
+          {
+            "word": "the",
+            "start": 46.71,
+            "end": 46.87
+          },
+          {
+            "word": "entire",
+            "start": 46.87,
+            "end": 47.23
+          },
+          {
+            "word": "Navy",
+            "start": 47.27,
+            "end": 47.67
+          },
+          {
+            "word": "ship",
+            "start": 47.67,
+            "end": 47.99
+          },
+          {
+            "word": "into",
+            "start": 47.99,
+            "end": 48.15
+          },
+          {
+            "word": "a",
+            "start": 48.15,
+            "end": 48.31
+          },
+          {
+            "word": "torch.",
+            "start": 48.31,
+            "end": 48.91
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 78,
+          "timestamp": 43.065,
+          "filename": "keyframe_0078_00-43-064.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 48.95,
+        "end": 50.27,
+        "text": "Eventually, ships advanced.",
+        "words": [
+          {
+            "word": "Eventually,",
+            "start": 48.95,
+            "end": 49.43
+          },
+          {
+            "word": "ships",
+            "start": 49.43,
+            "end": 49.75
+          },
+          {
+            "word": "advanced.",
+            "start": 49.75,
+            "end": 50.27
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 90,
+          "timestamp": 49.664,
+          "filename": "keyframe_0090_00-49-664.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 50.38,
+        "end": 53.38,
+        "text": "From wood to iron, and the fireballs just bounced off.",
+        "words": [
+          {
+            "word": "From",
+            "start": 50.38,
+            "end": 50.62
+          },
+          {
+            "word": "wood",
+            "start": 50.62,
+            "end": 50.86
+          },
+          {
+            "word": "to",
+            "start": 50.86,
+            "end": 51.02
+          },
+          {
+            "word": "iron,",
+            "start": 51.02,
+            "end": 51.5
+          },
+          {
+            "word": "and",
+            "start": 51.5,
+            "end": 51.66
+          },
+          {
+            "word": "the",
+            "start": 51.66,
+            "end": 51.74
+          },
+          {
+            "word": "fireballs",
+            "start": 51.74,
+            "end": 52.38
+          },
+          {
+            "word": "just",
+            "start": 52.38,
+            "end": 52.54
+          },
+          {
+            "word": "bounced",
+            "start": 52.54,
+            "end": 52.94
+          },
+          {
+            "word": "off.",
+            "start": 52.94,
+            "end": 53.38
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 94,
+          "timestamp": 51.798,
+          "filename": "keyframe_0094_00-51-797.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 53.42,
+        "end": 63.46,
+        "text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+        "words": [
+          {
+            "word": "So,",
+            "start": 53.42,
+            "end": 53.74
+          },
+          {
+            "word": "America",
+            "start": 53.74,
+            "end": 54.3
+          },
+          {
+            "word": "built",
+            "start": 54.3,
+            "end": 54.54
+          },
+          {
+            "word": "the",
+            "start": 54.54,
+            "end": 54.7
+          },
+          {
+            "word": "Rodman",
+            "start": 54.7,
+            "end": 55.34
+          },
+          {
+            "word": "Gun,",
+            "start": 55.34,
+            "end": 55.74
+          },
+          {
+            "word": "a",
+            "start": 55.74,
+            "end": 55.82
+          },
+          {
+            "word": "cannon",
+            "start": 55.82,
+            "end": 56.14
+          },
+          {
+            "word": "that",
+            "start": 56.14,
+            "end": 56.3
+          },
+          {
+            "word": "fired",
+            "start": 56.3,
+            "end": 56.62
+          },
+          {
+            "word": "a",
+            "start": 56.62,
+            "end": 56.78
+          },
+          {
+            "word": "single",
+            "start": 56.78,
+            "end": 57.1
+          },
+          {
+            "word": "ball",
+            "start": 57.1,
+            "end": 57.46
+          },
+          {
+            "word": "weighing",
+            "start": 57.5,
+            "end": 57.82
+          },
+          {
+            "word": "over",
+            "start": 57.82,
+            "end": 58.02
+          },
+          {
+            "word": "a",
+            "start": 58.06,
+            "end": 58.22
+          },
+          {
+            "word": "thousand",
+            "start": 58.22,
+            "end": 58.7
+          },
+          {
+            "word": "pounds,",
+            "start": 58.7,
+            "end": 59.3
+          },
+          {
+            "word": "made",
+            "start": 59.34,
+            "end": 59.5
+          },
+          {
+            "word": "to",
+            "start": 59.5,
+            "end": 59.66
+          },
+          {
+            "word": "punch",
+            "start": 59.66,
+            "end": 59.98
+          },
+          {
+            "word": "a",
+            "start": 59.98,
+            "end": 60.06
+          },
+          {
+            "word": "hole",
+            "start": 60.06,
+            "end": 60.3
+          },
+          {
+            "word": "in",
+            "start": 60.3,
+            "end": 60.46
+          },
+          {
+            "word": "an",
+            "start": 60.46,
+            "end": 60.54
+          },
+          {
+            "word": "iron",
+            "start": 60.54,
+            "end": 60.86
+          },
+          {
+            "word": "warship",
+            "start": 60.86,
+            "end": 61.46
+          },
+          {
+            "word": "big",
+            "start": 61.5,
+            "end": 61.66
+          },
+          {
+            "word": "enough",
+            "start": 61.66,
+            "end": 61.9
+          },
+          {
+            "word": "to",
+            "start": 61.9,
+            "end": 62.06
+          },
+          {
+            "word": "sink",
+            "start": 62.06,
+            "end": 62.38
+          },
+          {
+            "word": "it",
+            "start": 62.38,
+            "end": 62.54
+          },
+          {
+            "word": "in",
+            "start": 62.54,
+            "end": 62.74
+          },
+          {
+            "word": "one",
+            "start": 62.78,
+            "end": 62.98
+          },
+          {
+            "word": "shot.",
+            "start": 63.02,
+            "end": 63.46
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 106,
+          "timestamp": 58.197,
+          "filename": "keyframe_0106_00-58-197.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:18",
+    "transcription": "00:00:10",
+    "total": "00:00:28",
+    "keyframes_extraction_seconds": 18.4,
+    "transcription_seconds": 10.44,
+    "total_seconds": 28.84
+  }
+}
