@@ -1,0 +1,3672 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_The_Prisoner_Who_Tunneled_Into_a_Bank.webm",
+  "analysis_time": "2026-12-12T12:15:31.097363",
+  "video_info": {
+    "duration": 54.664,
+    "keyframe_count": 103,
+    "segment_count": 14
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 6.78,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 7.36,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 6.03,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 18.37,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 8.0,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 12.13,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 12.46,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.266,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 11.66,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 24.25,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.466,
+      "timestamp_formatted": "00:05.466",
+      "filename": "keyframe_0010_00-05-466.png",
+      "filepath": "keyframes/keyframe_0010_00-05-466.png",
+      "change_percentage": 9.65,
+      "transcript_context": [
+        {
+          "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+          "start": 0.0,
+          "end": 3.96
+        },
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 6.0,
+      "timestamp_formatted": "00:05.999",
+      "filename": "keyframe_0011_00-05-999.png",
+      "filepath": "keyframes/keyframe_0011_00-05-999.png",
+      "change_percentage": 50.13,
+      "transcript_context": [
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.533,
+      "timestamp_formatted": "00:06.532",
+      "filename": "keyframe_0012_00-06-532.png",
+      "filepath": "keyframes/keyframe_0012_00-06-532.png",
+      "change_percentage": 26.26,
+      "transcript_context": [
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 7.066,
+      "timestamp_formatted": "00:07.066",
+      "filename": "keyframe_0013_00-07-066.png",
+      "filepath": "keyframes/keyframe_0013_00-07-066.png",
+      "change_percentage": 4.27,
+      "transcript_context": [
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.6,
+      "timestamp_formatted": "00:07.599",
+      "filename": "keyframe_0014_00-07-599.png",
+      "filepath": "keyframes/keyframe_0014_00-07-599.png",
+      "change_percentage": 8.23,
+      "transcript_context": [
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.133,
+      "timestamp_formatted": "00:08.132",
+      "filename": "keyframe_0015_00-08-132.png",
+      "filepath": "keyframes/keyframe_0015_00-08-132.png",
+      "change_percentage": 13.83,
+      "transcript_context": [
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.666,
+      "timestamp_formatted": "00:08.666",
+      "filename": "keyframe_0016_00-08-666.png",
+      "filepath": "keyframes/keyframe_0016_00-08-666.png",
+      "change_percentage": 16.91,
+      "transcript_context": [
+        {
+          "text": "It came up right inside the vault of the bank across the street.",
+          "start": 4.0,
+          "end": 7.16
+        },
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.2,
+      "timestamp_formatted": "00:09.199",
+      "filename": "keyframe_0017_00-09-199.png",
+      "filepath": "keyframes/keyframe_0017_00-09-199.png",
+      "change_percentage": 20.49,
+      "transcript_context": [
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.733,
+      "timestamp_formatted": "00:09.732",
+      "filename": "keyframe_0018_00-09-732.png",
+      "filepath": "keyframes/keyframe_0018_00-09-732.png",
+      "change_percentage": 19.47,
+      "transcript_context": [
+        {
+          "text": "But why?",
+          "start": 7.2,
+          "end": 7.88
+        },
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.266,
+      "timestamp_formatted": "00:10.266",
+      "filename": "keyframe_0019_00-10-266.png",
+      "filepath": "keyframes/keyframe_0019_00-10-266.png",
+      "change_percentage": 6.66,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.799,
+      "timestamp_formatted": "00:10.799",
+      "filename": "keyframe_0020_00-10-799.png",
+      "filepath": "keyframes/keyframe_0020_00-10-799.png",
+      "change_percentage": 1.85,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.333,
+      "timestamp_formatted": "00:11.332",
+      "filename": "keyframe_0021_00-11-332.png",
+      "filepath": "keyframes/keyframe_0021_00-11-332.png",
+      "change_percentage": 12.95,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.866,
+      "timestamp_formatted": "00:11.866",
+      "filename": "keyframe_0022_00-11-866.png",
+      "filepath": "keyframes/keyframe_0022_00-11-866.png",
+      "change_percentage": 12.3,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.399,
+      "timestamp_formatted": "00:12.399",
+      "filename": "keyframe_0023_00-12-399.png",
+      "filepath": "keyframes/keyframe_0023_00-12-399.png",
+      "change_percentage": 6.96,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.933,
+      "timestamp_formatted": "00:12.932",
+      "filename": "keyframe_0024_00-12-932.png",
+      "filepath": "keyframes/keyframe_0024_00-12-932.png",
+      "change_percentage": 15.03,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.466,
+      "timestamp_formatted": "00:13.465",
+      "filename": "keyframe_0025_00-13-465.png",
+      "filepath": "keyframes/keyframe_0025_00-13-465.png",
+      "change_percentage": 17.52,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.999,
+      "timestamp_formatted": "00:13.999",
+      "filename": "keyframe_0026_00-13-999.png",
+      "filepath": "keyframes/keyframe_0026_00-13-999.png",
+      "change_percentage": 14.62,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.533,
+      "timestamp_formatted": "00:14.532",
+      "filename": "keyframe_0027_00-14-532.png",
+      "filepath": "keyframes/keyframe_0027_00-14-532.png",
+      "change_percentage": 21.82,
+      "transcript_context": [
+        {
+          "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+          "start": 8.0,
+          "end": 12.76
+        },
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 15.066,
+      "timestamp_formatted": "00:15.065",
+      "filename": "keyframe_0028_00-15-065.png",
+      "filepath": "keyframes/keyframe_0028_00-15-065.png",
+      "change_percentage": 2.2,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.599,
+      "timestamp_formatted": "00:15.599",
+      "filename": "keyframe_0029_00-15-599.png",
+      "filepath": "keyframes/keyframe_0029_00-15-599.png",
+      "change_percentage": 6.18,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.132,
+      "timestamp_formatted": "00:16.132",
+      "filename": "keyframe_0030_00-16-132.png",
+      "filepath": "keyframes/keyframe_0030_00-16-132.png",
+      "change_percentage": 5.17,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.666,
+      "timestamp_formatted": "00:16.665",
+      "filename": "keyframe_0031_00-16-665.png",
+      "filepath": "keyframes/keyframe_0031_00-16-665.png",
+      "change_percentage": 8.9,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.199,
+      "timestamp_formatted": "00:17.199",
+      "filename": "keyframe_0032_00-17-199.png",
+      "filepath": "keyframes/keyframe_0032_00-17-199.png",
+      "change_percentage": 9.05,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.732,
+      "timestamp_formatted": "00:17.732",
+      "filename": "keyframe_0033_00-17-732.png",
+      "filepath": "keyframes/keyframe_0033_00-17-732.png",
+      "change_percentage": 6.29,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.266,
+      "timestamp_formatted": "00:18.265",
+      "filename": "keyframe_0034_00-18-265.png",
+      "filepath": "keyframes/keyframe_0034_00-18-265.png",
+      "change_percentage": 6.59,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.799,
+      "timestamp_formatted": "00:18.798",
+      "filename": "keyframe_0035_00-18-798.png",
+      "filepath": "keyframes/keyframe_0035_00-18-798.png",
+      "change_percentage": 7.57,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.332,
+      "timestamp_formatted": "00:19.332",
+      "filename": "keyframe_0036_00-19-332.png",
+      "filepath": "keyframes/keyframe_0036_00-19-332.png",
+      "change_percentage": 4.68,
+      "transcript_context": [
+        {
+          "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+          "start": 12.8,
+          "end": 17.8
+        },
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.866,
+      "timestamp_formatted": "00:19.865",
+      "filename": "keyframe_0037_00-19-865.png",
+      "filepath": "keyframes/keyframe_0037_00-19-865.png",
+      "change_percentage": 5.02,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.399,
+      "timestamp_formatted": "00:20.398",
+      "filename": "keyframe_0038_00-20-398.png",
+      "filepath": "keyframes/keyframe_0038_00-20-398.png",
+      "change_percentage": 29.45,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.932,
+      "timestamp_formatted": "00:20.932",
+      "filename": "keyframe_0039_00-20-932.png",
+      "filepath": "keyframes/keyframe_0039_00-20-932.png",
+      "change_percentage": 15.27,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.466,
+      "timestamp_formatted": "00:21.465",
+      "filename": "keyframe_0040_00-21-465.png",
+      "filepath": "keyframes/keyframe_0040_00-21-465.png",
+      "change_percentage": 11.7,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.999,
+      "timestamp_formatted": "00:21.998",
+      "filename": "keyframe_0041_00-21-998.png",
+      "filepath": "keyframes/keyframe_0041_00-21-998.png",
+      "change_percentage": 12.36,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.532,
+      "timestamp_formatted": "00:22.532",
+      "filename": "keyframe_0042_00-22-532.png",
+      "filepath": "keyframes/keyframe_0042_00-22-532.png",
+      "change_percentage": 3.81,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 23.065,
+      "timestamp_formatted": "00:23.065",
+      "filename": "keyframe_0043_00-23-065.png",
+      "filepath": "keyframes/keyframe_0043_00-23-065.png",
+      "change_percentage": 11.58,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.599,
+      "timestamp_formatted": "00:23.598",
+      "filename": "keyframe_0044_00-23-598.png",
+      "filepath": "keyframes/keyframe_0044_00-23-598.png",
+      "change_percentage": 11.56,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.132,
+      "timestamp_formatted": "00:24.132",
+      "filename": "keyframe_0045_00-24-132.png",
+      "filepath": "keyframes/keyframe_0045_00-24-132.png",
+      "change_percentage": 8.08,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.799,
+      "timestamp_formatted": "00:24.798",
+      "filename": "keyframe_0046_00-24-798.png",
+      "filepath": "keyframes/keyframe_0046_00-24-798.png",
+      "change_percentage": 1.19,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.332,
+      "timestamp_formatted": "00:25.331",
+      "filename": "keyframe_0047_00-25-331.png",
+      "filepath": "keyframes/keyframe_0047_00-25-331.png",
+      "change_percentage": 1.4,
+      "transcript_context": [
+        {
+          "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+          "start": 17.84,
+          "end": 23.44
+        },
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.865,
+      "timestamp_formatted": "00:25.865",
+      "filename": "keyframe_0048_00-25-865.png",
+      "filepath": "keyframes/keyframe_0048_00-25-865.png",
+      "change_percentage": 2.97,
+      "transcript_context": [
+        {
+          "text": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        },
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.399,
+      "timestamp_formatted": "00:26.398",
+      "filename": "keyframe_0049_00-26-398.png",
+      "filepath": "keyframes/keyframe_0049_00-26-398.png",
+      "change_percentage": 7.43,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.932,
+      "timestamp_formatted": "00:26.931",
+      "filename": "keyframe_0050_00-26-931.png",
+      "filepath": "keyframes/keyframe_0050_00-26-931.png",
+      "change_percentage": 6.63,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.465,
+      "timestamp_formatted": "00:27.465",
+      "filename": "keyframe_0051_00-27-465.png",
+      "filepath": "keyframes/keyframe_0051_00-27-465.png",
+      "change_percentage": 5.82,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.998,
+      "timestamp_formatted": "00:27.998",
+      "filename": "keyframe_0052_00-27-998.png",
+      "filepath": "keyframes/keyframe_0052_00-27-998.png",
+      "change_percentage": 13.22,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.532,
+      "timestamp_formatted": "00:28.531",
+      "filename": "keyframe_0053_00-28-531.png",
+      "filepath": "keyframes/keyframe_0053_00-28-531.png",
+      "change_percentage": 13.81,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 29.065,
+      "timestamp_formatted": "00:29.065",
+      "filename": "keyframe_0054_00-29-065.png",
+      "filepath": "keyframes/keyframe_0054_00-29-065.png",
+      "change_percentage": 10.56,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.598,
+      "timestamp_formatted": "00:29.598",
+      "filename": "keyframe_0055_00-29-598.png",
+      "filepath": "keyframes/keyframe_0055_00-29-598.png",
+      "change_percentage": 12.67,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 30.132,
+      "timestamp_formatted": "00:30.131",
+      "filename": "keyframe_0056_00-30-131.png",
+      "filepath": "keyframes/keyframe_0056_00-30-131.png",
+      "change_percentage": 8.7,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.665,
+      "timestamp_formatted": "00:30.665",
+      "filename": "keyframe_0057_00-30-665.png",
+      "filepath": "keyframes/keyframe_0057_00-30-665.png",
+      "change_percentage": 5.42,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.198,
+      "timestamp_formatted": "00:31.198",
+      "filename": "keyframe_0058_00-31-198.png",
+      "filepath": "keyframes/keyframe_0058_00-31-198.png",
+      "change_percentage": 8.24,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.732,
+      "timestamp_formatted": "00:31.731",
+      "filename": "keyframe_0059_00-31-731.png",
+      "filepath": "keyframes/keyframe_0059_00-31-731.png",
+      "change_percentage": 10.26,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.265,
+      "timestamp_formatted": "00:32.264",
+      "filename": "keyframe_0060_00-32-264.png",
+      "filepath": "keyframes/keyframe_0060_00-32-264.png",
+      "change_percentage": 6.68,
+      "transcript_context": [
+        {
+          "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+          "start": 24.08,
+          "end": 30.29
+        },
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.798,
+      "timestamp_formatted": "00:32.798",
+      "filename": "keyframe_0061_00-32-798.png",
+      "filepath": "keyframes/keyframe_0061_00-32-798.png",
+      "change_percentage": 31.49,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.332,
+      "timestamp_formatted": "00:33.331",
+      "filename": "keyframe_0062_00-33-331.png",
+      "filepath": "keyframes/keyframe_0062_00-33-331.png",
+      "change_percentage": 14.13,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.865,
+      "timestamp_formatted": "00:33.864",
+      "filename": "keyframe_0063_00-33-864.png",
+      "filepath": "keyframes/keyframe_0063_00-33-864.png",
+      "change_percentage": 10.4,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.398,
+      "timestamp_formatted": "00:34.398",
+      "filename": "keyframe_0064_00-34-398.png",
+      "filepath": "keyframes/keyframe_0064_00-34-398.png",
+      "change_percentage": 10.41,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.931,
+      "timestamp_formatted": "00:34.931",
+      "filename": "keyframe_0065_00-34-931.png",
+      "filepath": "keyframes/keyframe_0065_00-34-931.png",
+      "change_percentage": 7.58,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.465,
+      "timestamp_formatted": "00:35.464",
+      "filename": "keyframe_0066_00-35-464.png",
+      "filepath": "keyframes/keyframe_0066_00-35-464.png",
+      "change_percentage": 25.46,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.998,
+      "timestamp_formatted": "00:35.998",
+      "filename": "keyframe_0067_00-35-998.png",
+      "filepath": "keyframes/keyframe_0067_00-35-998.png",
+      "change_percentage": 37.29,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.531,
+      "timestamp_formatted": "00:36.531",
+      "filename": "keyframe_0068_00-36-531.png",
+      "filepath": "keyframes/keyframe_0068_00-36-531.png",
+      "change_percentage": 31.82,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 37.065,
+      "timestamp_formatted": "00:37.064",
+      "filename": "keyframe_0069_00-37-064.png",
+      "filepath": "keyframes/keyframe_0069_00-37-064.png",
+      "change_percentage": 29.03,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.598,
+      "timestamp_formatted": "00:37.597",
+      "filename": "keyframe_0070_00-37-597.png",
+      "filepath": "keyframes/keyframe_0070_00-37-597.png",
+      "change_percentage": 27.11,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 38.131,
+      "timestamp_formatted": "00:38.131",
+      "filename": "keyframe_0071_00-38-131.png",
+      "filepath": "keyframes/keyframe_0071_00-38-131.png",
+      "change_percentage": 15.85,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.665,
+      "timestamp_formatted": "00:38.664",
+      "filename": "keyframe_0072_00-38-664.png",
+      "filepath": "keyframes/keyframe_0072_00-38-664.png",
+      "change_percentage": 14.92,
+      "transcript_context": [
+        {
+          "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+          "start": 30.33,
+          "end": 37.17
+        },
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.198,
+      "timestamp_formatted": "00:39.197",
+      "filename": "keyframe_0073_00-39-197.png",
+      "filepath": "keyframes/keyframe_0073_00-39-197.png",
+      "change_percentage": 1.2,
+      "transcript_context": [
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.731,
+      "timestamp_formatted": "00:39.731",
+      "filename": "keyframe_0074_00-39-731.png",
+      "filepath": "keyframes/keyframe_0074_00-39-731.png",
+      "change_percentage": 23.03,
+      "transcript_context": [
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.264,
+      "timestamp_formatted": "00:40.264",
+      "filename": "keyframe_0075_00-40-264.png",
+      "filepath": "keyframes/keyframe_0075_00-40-264.png",
+      "change_percentage": 8.6,
+      "transcript_context": [
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.798,
+      "timestamp_formatted": "00:40.797",
+      "filename": "keyframe_0076_00-40-797.png",
+      "filepath": "keyframes/keyframe_0076_00-40-797.png",
+      "change_percentage": 23.97,
+      "transcript_context": [
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.331,
+      "timestamp_formatted": "00:41.331",
+      "filename": "keyframe_0077_00-41-331.png",
+      "filepath": "keyframes/keyframe_0077_00-41-331.png",
+      "change_percentage": 51.09,
+      "transcript_context": [
+        {
+          "text": "They flip the mattress, and there's nothing under it.",
+          "start": 37.21,
+          "end": 39.49
+        },
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.864,
+      "timestamp_formatted": "00:41.864",
+      "filename": "keyframe_0078_00-41-864.png",
+      "filepath": "keyframes/keyframe_0078_00-41-864.png",
+      "change_percentage": 13.04,
+      "transcript_context": [
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.398,
+      "timestamp_formatted": "00:42.397",
+      "filename": "keyframe_0079_00-42-397.png",
+      "filepath": "keyframes/keyframe_0079_00-42-397.png",
+      "change_percentage": 16.85,
+      "transcript_context": [
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.931,
+      "timestamp_formatted": "00:42.931",
+      "filename": "keyframe_0080_00-42-931.png",
+      "filepath": "keyframes/keyframe_0080_00-42-931.png",
+      "change_percentage": 11.88,
+      "transcript_context": [
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.464,
+      "timestamp_formatted": "00:43.464",
+      "filename": "keyframe_0081_00-43-464.png",
+      "filepath": "keyframes/keyframe_0081_00-43-464.png",
+      "change_percentage": 13.03,
+      "transcript_context": [
+        {
+          "text": "Clean, says the guard, and moves on.",
+          "start": 39.53,
+          "end": 41.49
+        },
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 43.998,
+      "timestamp_formatted": "00:43.997",
+      "filename": "keyframe_0082_00-43-997.png",
+      "filepath": "keyframes/keyframe_0082_00-43-997.png",
+      "change_percentage": 5.03,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.531,
+      "timestamp_formatted": "00:44.530",
+      "filename": "keyframe_0083_00-44-530.png",
+      "filepath": "keyframes/keyframe_0083_00-44-530.png",
+      "change_percentage": 16.99,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 45.064,
+      "timestamp_formatted": "00:45.064",
+      "filename": "keyframe_0084_00-45-064.png",
+      "filepath": "keyframes/keyframe_0084_00-45-064.png",
+      "change_percentage": 15.99,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.598,
+      "timestamp_formatted": "00:45.597",
+      "filename": "keyframe_0085_00-45-597.png",
+      "filepath": "keyframes/keyframe_0085_00-45-597.png",
+      "change_percentage": 12.53,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 46.131,
+      "timestamp_formatted": "00:46.130",
+      "filename": "keyframe_0086_00-46-130.png",
+      "filepath": "keyframes/keyframe_0086_00-46-130.png",
+      "change_percentage": 14.52,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.664,
+      "timestamp_formatted": "00:46.664",
+      "filename": "keyframe_0087_00-46-664.png",
+      "filepath": "keyframes/keyframe_0087_00-46-664.png",
+      "change_percentage": 14.74,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.197,
+      "timestamp_formatted": "00:47.197",
+      "filename": "keyframe_0088_00-47-197.png",
+      "filepath": "keyframes/keyframe_0088_00-47-197.png",
+      "change_percentage": 13.62,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.731,
+      "timestamp_formatted": "00:47.730",
+      "filename": "keyframe_0089_00-47-730.png",
+      "filepath": "keyframes/keyframe_0089_00-47-730.png",
+      "change_percentage": 8.95,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.264,
+      "timestamp_formatted": "00:48.264",
+      "filename": "keyframe_0090_00-48-264.png",
+      "filepath": "keyframes/keyframe_0090_00-48-264.png",
+      "change_percentage": 8.62,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.797,
+      "timestamp_formatted": "00:48.797",
+      "filename": "keyframe_0091_00-48-797.png",
+      "filepath": "keyframes/keyframe_0091_00-48-797.png",
+      "change_percentage": 9.26,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.331,
+      "timestamp_formatted": "00:49.330",
+      "filename": "keyframe_0092_00-49-330.png",
+      "filepath": "keyframes/keyframe_0092_00-49-330.png",
+      "change_percentage": 9.07,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 49.864,
+      "timestamp_formatted": "00:49.863",
+      "filename": "keyframe_0093_00-49-863.png",
+      "filepath": "keyframes/keyframe_0093_00-49-863.png",
+      "change_percentage": 12.29,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.397,
+      "timestamp_formatted": "00:50.397",
+      "filename": "keyframe_0094_00-50-397.png",
+      "filepath": "keyframes/keyframe_0094_00-50-397.png",
+      "change_percentage": 16.19,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 50.931,
+      "timestamp_formatted": "00:50.930",
+      "filename": "keyframe_0095_00-50-930.png",
+      "filepath": "keyframes/keyframe_0095_00-50-930.png",
+      "change_percentage": 15.27,
+      "transcript_context": [
+        {
+          "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+          "start": 41.53,
+          "end": 48.98
+        },
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.464,
+      "timestamp_formatted": "00:51.463",
+      "filename": "keyframe_0096_00-51-463.png",
+      "filepath": "keyframes/keyframe_0096_00-51-463.png",
+      "change_percentage": 14.47,
+      "transcript_context": [
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 51.997,
+      "timestamp_formatted": "00:51.997",
+      "filename": "keyframe_0097_00-51-997.png",
+      "filepath": "keyframes/keyframe_0097_00-51-997.png",
+      "change_percentage": 11.75,
+      "transcript_context": [
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.53,
+      "timestamp_formatted": "00:52.530",
+      "filename": "keyframe_0098_00-52-530.png",
+      "filepath": "keyframes/keyframe_0098_00-52-530.png",
+      "change_percentage": 8.04,
+      "transcript_context": [
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 53.064,
+      "timestamp_formatted": "00:53.063",
+      "filename": "keyframe_0099_00-53-063.png",
+      "filepath": "keyframes/keyframe_0099_00-53-063.png",
+      "change_percentage": 19.12,
+      "transcript_context": [
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.597,
+      "timestamp_formatted": "00:53.597",
+      "filename": "keyframe_0100_00-53-597.png",
+      "filepath": "keyframes/keyframe_0100_00-53-597.png",
+      "change_percentage": 21.25,
+      "transcript_context": [
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 54.13,
+      "timestamp_formatted": "00:54.130",
+      "filename": "keyframe_0101_00-54-130.png",
+      "filepath": "keyframes/keyframe_0101_00-54-130.png",
+      "change_percentage": 19.89,
+      "transcript_context": [
+        {
+          "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+          "start": 49.02,
+          "end": 52.58
+        },
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.664,
+      "timestamp_formatted": "00:54.663",
+      "filename": "keyframe_0102_00-54-663.png",
+      "filepath": "keyframes/keyframe_0102_00-54-663.png",
+      "change_percentage": 8.16,
+      "transcript_context": [
+        {
+          "text": "Half for them and half for him to collect the day he gets out.",
+          "start": 52.62,
+          "end": 55.3
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom. It came up right inside the vault of the bank across the street. But why? Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell. He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill. Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him. Congrats! You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more. Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his. They flip the mattress, and there's nothing under it. Clean, says the guard, and moves on. You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them. So every morning, his cash rides out the front gate in their lunchboxes. Half for them and half for him to collect the day he gets out.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.96,
+        "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+        "words": [
+          {
+            "word": "He",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "dug",
+            "start": 0.24,
+            "end": 0.48
+          },
+          {
+            "word": "a",
+            "start": 0.48,
+            "end": 0.56
+          },
+          {
+            "word": "tunnel",
+            "start": 0.56,
+            "end": 0.96
+          },
+          {
+            "word": "under",
+            "start": 0.96,
+            "end": 1.16
+          },
+          {
+            "word": "his",
+            "start": 1.2,
+            "end": 1.36
+          },
+          {
+            "word": "prison",
+            "start": 1.36,
+            "end": 1.76
+          },
+          {
+            "word": "cell,",
+            "start": 1.76,
+            "end": 2.24
+          },
+          {
+            "word": "yet",
+            "start": 2.24,
+            "end": 2.48
+          },
+          {
+            "word": "it",
+            "start": 2.48,
+            "end": 2.64
+          },
+          {
+            "word": "didn't",
+            "start": 2.64,
+            "end": 2.88
+          },
+          {
+            "word": "lead",
+            "start": 2.88,
+            "end": 3.12
+          },
+          {
+            "word": "out",
+            "start": 3.12,
+            "end": 3.28
+          },
+          {
+            "word": "to",
+            "start": 3.28,
+            "end": 3.36
+          },
+          {
+            "word": "freedom.",
+            "start": 3.36,
+            "end": 3.96
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 4,
+          "timestamp": 2.133,
+          "filename": "keyframe_0004_00-02-133.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 4.0,
+        "end": 7.16,
+        "text": "It came up right inside the vault of the bank across the street.",
+        "words": [
+          {
+            "word": "It",
+            "start": 4.0,
+            "end": 4.16
+          },
+          {
+            "word": "came",
+            "start": 4.16,
+            "end": 4.4
+          },
+          {
+            "word": "up",
+            "start": 4.4,
+            "end": 4.56
+          },
+          {
+            "word": "right",
+            "start": 4.56,
+            "end": 4.76
+          },
+          {
+            "word": "inside",
+            "start": 4.8,
+            "end": 5.12
+          },
+          {
+            "word": "the",
+            "start": 5.12,
+            "end": 5.28
+          },
+          {
+            "word": "vault",
+            "start": 5.28,
+            "end": 5.6
+          },
+          {
+            "word": "of",
+            "start": 5.6,
+            "end": 5.76
+          },
+          {
+            "word": "the",
+            "start": 5.76,
+            "end": 5.84
+          },
+          {
+            "word": "bank",
+            "start": 5.84,
+            "end": 6.24
+          },
+          {
+            "word": "across",
+            "start": 6.24,
+            "end": 6.56
+          },
+          {
+            "word": "the",
+            "start": 6.56,
+            "end": 6.64
+          },
+          {
+            "word": "street.",
+            "start": 6.64,
+            "end": 7.16
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 10,
+          "timestamp": 5.466,
+          "filename": "keyframe_0010_00-05-466.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 7.2,
+        "end": 7.88,
+        "text": "But why?",
+        "words": [
+          {
+            "word": "But",
+            "start": 7.2,
+            "end": 7.4
+          },
+          {
+            "word": "why?",
+            "start": 7.44,
+            "end": 7.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 14,
+          "timestamp": 7.6,
+          "filename": "keyframe_0014_00-07-599.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 8.0,
+        "end": 12.76,
+        "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+        "words": [
+          {
+            "word": "Even",
+            "start": 8.0,
+            "end": 8.16
+          },
+          {
+            "word": "if",
+            "start": 8.16,
+            "end": 8.32
+          },
+          {
+            "word": "he",
+            "start": 8.32,
+            "end": 8.48
+          },
+          {
+            "word": "robs",
+            "start": 8.48,
+            "end": 8.8
+          },
+          {
+            "word": "it,",
+            "start": 8.8,
+            "end": 9.12
+          },
+          {
+            "word": "he's",
+            "start": 9.12,
+            "end": 9.36
+          },
+          {
+            "word": "still",
+            "start": 9.36,
+            "end": 9.56
+          },
+          {
+            "word": "locked",
+            "start": 9.6,
+            "end": 9.92
+          },
+          {
+            "word": "in",
+            "start": 9.92,
+            "end": 10.0
+          },
+          {
+            "word": "the",
+            "start": 10.0,
+            "end": 10.08
+          },
+          {
+            "word": "vault,",
+            "start": 10.08,
+            "end": 10.56
+          },
+          {
+            "word": "with",
+            "start": 10.56,
+            "end": 10.72
+          },
+          {
+            "word": "a",
+            "start": 10.72,
+            "end": 10.8
+          },
+          {
+            "word": "tunnel",
+            "start": 10.8,
+            "end": 11.2
+          },
+          {
+            "word": "that",
+            "start": 11.2,
+            "end": 11.36
+          },
+          {
+            "word": "only",
+            "start": 11.36,
+            "end": 11.56
+          },
+          {
+            "word": "leads",
+            "start": 11.6,
+            "end": 11.92
+          },
+          {
+            "word": "back",
+            "start": 11.92,
+            "end": 12.08
+          },
+          {
+            "word": "to",
+            "start": 12.08,
+            "end": 12.24
+          },
+          {
+            "word": "his",
+            "start": 12.24,
+            "end": 12.32
+          },
+          {
+            "word": "cell.",
+            "start": 12.32,
+            "end": 12.76
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 19,
+          "timestamp": 10.266,
+          "filename": "keyframe_0019_00-10-266.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 12.8,
+        "end": 17.8,
+        "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+        "words": [
+          {
+            "word": "He",
+            "start": 12.8,
+            "end": 12.96
+          },
+          {
+            "word": "can't",
+            "start": 12.96,
+            "end": 13.2
+          },
+          {
+            "word": "spend",
+            "start": 13.2,
+            "end": 13.44
+          },
+          {
+            "word": "a",
+            "start": 13.44,
+            "end": 13.6
+          },
+          {
+            "word": "dime",
+            "start": 13.6,
+            "end": 13.92
+          },
+          {
+            "word": "in",
+            "start": 13.92,
+            "end": 14.08
+          },
+          {
+            "word": "prison,",
+            "start": 14.08,
+            "end": 14.52
+          },
+          {
+            "word": "and",
+            "start": 14.56,
+            "end": 14.64
+          },
+          {
+            "word": "the",
+            "start": 14.64,
+            "end": 14.8
+          },
+          {
+            "word": "first",
+            "start": 14.8,
+            "end": 14.96
+          },
+          {
+            "word": "time",
+            "start": 14.96,
+            "end": 15.12
+          },
+          {
+            "word": "the",
+            "start": 15.12,
+            "end": 15.2
+          },
+          {
+            "word": "guards",
+            "start": 15.2,
+            "end": 15.52
+          },
+          {
+            "word": "search",
+            "start": 15.52,
+            "end": 15.84
+          },
+          {
+            "word": "his",
+            "start": 15.84,
+            "end": 16.0
+          },
+          {
+            "word": "cell,",
+            "start": 16.0,
+            "end": 16.32
+          },
+          {
+            "word": "they'll",
+            "start": 16.32,
+            "end": 16.72
+          },
+          {
+            "word": "find",
+            "start": 16.72,
+            "end": 16.92
+          },
+          {
+            "word": "every",
+            "start": 16.96,
+            "end": 17.16
+          },
+          {
+            "word": "bill.",
+            "start": 17.2,
+            "end": 17.8
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 28,
+          "timestamp": 15.066,
+          "filename": "keyframe_0028_00-15-065.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 17.84,
+        "end": 23.44,
+        "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+        "words": [
+          {
+            "word": "Still,",
+            "start": 17.84,
+            "end": 18.24
+          },
+          {
+            "word": "he",
+            "start": 18.24,
+            "end": 18.4
+          },
+          {
+            "word": "grabs",
+            "start": 18.4,
+            "end": 18.8
+          },
+          {
+            "word": "all",
+            "start": 18.8,
+            "end": 18.96
+          },
+          {
+            "word": "the",
+            "start": 18.96,
+            "end": 19.12
+          },
+          {
+            "word": "cash",
+            "start": 19.12,
+            "end": 19.44
+          },
+          {
+            "word": "he",
+            "start": 19.44,
+            "end": 19.6
+          },
+          {
+            "word": "can",
+            "start": 19.6,
+            "end": 19.76
+          },
+          {
+            "word": "carry",
+            "start": 19.76,
+            "end": 20.08
+          },
+          {
+            "word": "and",
+            "start": 20.08,
+            "end": 20.24
+          },
+          {
+            "word": "crawls",
+            "start": 20.24,
+            "end": 20.72
+          },
+          {
+            "word": "all",
+            "start": 20.72,
+            "end": 20.92
+          },
+          {
+            "word": "the",
+            "start": 20.96,
+            "end": 21.12
+          },
+          {
+            "word": "way",
+            "start": 21.12,
+            "end": 21.28
+          },
+          {
+            "word": "back,",
+            "start": 21.28,
+            "end": 21.6
+          },
+          {
+            "word": "where",
+            "start": 21.6,
+            "end": 21.8
+          },
+          {
+            "word": "his",
+            "start": 21.84,
+            "end": 22.0
+          },
+          {
+            "word": "cellmate",
+            "start": 22.0,
+            "end": 22.48
+          },
+          {
+            "word": "just",
+            "start": 22.48,
+            "end": 22.64
+          },
+          {
+            "word": "stares",
+            "start": 22.64,
+            "end": 23.04
+          },
+          {
+            "word": "at",
+            "start": 23.04,
+            "end": 23.12
+          },
+          {
+            "word": "him.",
+            "start": 23.12,
+            "end": 23.44
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 38,
+          "timestamp": 20.399,
+          "filename": "keyframe_0038_00-20-398.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 23.44,
+        "end": 24.08,
+        "text": "Congrats!",
+        "words": [
+          {
+            "word": "Congrats!",
+            "start": 23.44,
+            "end": 24.08
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 44,
+          "timestamp": 23.599,
+          "filename": "keyframe_0044_00-23-598.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 24.08,
+        "end": 30.29,
+        "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+        "words": [
+          {
+            "word": "You're",
+            "start": 24.08,
+            "end": 24.24
+          },
+          {
+            "word": "the",
+            "start": 24.24,
+            "end": 24.32
+          },
+          {
+            "word": "first",
+            "start": 24.32,
+            "end": 24.48
+          },
+          {
+            "word": "guy",
+            "start": 24.48,
+            "end": 24.72
+          },
+          {
+            "word": "to",
+            "start": 24.72,
+            "end": 24.92
+          },
+          {
+            "word": "Ever",
+            "start": 25.21,
+            "end": 25.45
+          },
+          {
+            "word": "break",
+            "start": 25.45,
+            "end": 25.77
+          },
+          {
+            "word": "back",
+            "start": 25.77,
+            "end": 25.93
+          },
+          {
+            "word": "in,",
+            "start": 25.93,
+            "end": 26.29
+          },
+          {
+            "word": "but",
+            "start": 26.33,
+            "end": 26.53
+          },
+          {
+            "word": "he",
+            "start": 26.57,
+            "end": 26.73
+          },
+          {
+            "word": "just",
+            "start": 26.73,
+            "end": 26.89
+          },
+          {
+            "word": "tucks",
+            "start": 26.89,
+            "end": 27.21
+          },
+          {
+            "word": "it",
+            "start": 27.21,
+            "end": 27.37
+          },
+          {
+            "word": "under",
+            "start": 27.37,
+            "end": 27.53
+          },
+          {
+            "word": "his",
+            "start": 27.53,
+            "end": 27.69
+          },
+          {
+            "word": "mattress,",
+            "start": 27.69,
+            "end": 28.25
+          },
+          {
+            "word": "and",
+            "start": 28.25,
+            "end": 28.41
+          },
+          {
+            "word": "the",
+            "start": 28.41,
+            "end": 28.57
+          },
+          {
+            "word": "next",
+            "start": 28.57,
+            "end": 28.73
+          },
+          {
+            "word": "night",
+            "start": 28.73,
+            "end": 29.01
+          },
+          {
+            "word": "he",
+            "start": 29.05,
+            "end": 29.21
+          },
+          {
+            "word": "goes",
+            "start": 29.21,
+            "end": 29.45
+          },
+          {
+            "word": "back",
+            "start": 29.45,
+            "end": 29.65
+          },
+          {
+            "word": "for",
+            "start": 29.69,
+            "end": 29.85
+          },
+          {
+            "word": "more.",
+            "start": 29.85,
+            "end": 30.29
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 50,
+          "timestamp": 26.932,
+          "filename": "keyframe_0050_00-26-931.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 30.33,
+        "end": 37.17,
+        "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+        "words": [
+          {
+            "word": "Then,",
+            "start": 30.33,
+            "end": 30.65
+          },
+          {
+            "word": "one",
+            "start": 30.65,
+            "end": 30.85
+          },
+          {
+            "word": "morning,",
+            "start": 30.89,
+            "end": 31.29
+          },
+          {
+            "word": "the",
+            "start": 31.29,
+            "end": 31.37
+          },
+          {
+            "word": "guards",
+            "start": 31.37,
+            "end": 31.77
+          },
+          {
+            "word": "storm",
+            "start": 31.77,
+            "end": 32.13
+          },
+          {
+            "word": "the",
+            "start": 32.17,
+            "end": 32.33
+          },
+          {
+            "word": "block",
+            "start": 32.33,
+            "end": 32.65
+          },
+          {
+            "word": "for",
+            "start": 32.65,
+            "end": 32.73
+          },
+          {
+            "word": "a",
+            "start": 32.73,
+            "end": 32.81
+          },
+          {
+            "word": "surprise",
+            "start": 32.81,
+            "end": 33.29
+          },
+          {
+            "word": "search,",
+            "start": 33.29,
+            "end": 33.77
+          },
+          {
+            "word": "ripping",
+            "start": 33.77,
+            "end": 34.17
+          },
+          {
+            "word": "it",
+            "start": 34.17,
+            "end": 34.25
+          },
+          {
+            "word": "apart",
+            "start": 34.25,
+            "end": 34.65
+          },
+          {
+            "word": "bunk",
+            "start": 34.65,
+            "end": 35.05
+          },
+          {
+            "word": "by",
+            "start": 35.05,
+            "end": 35.21
+          },
+          {
+            "word": "bunk",
+            "start": 35.21,
+            "end": 35.61
+          },
+          {
+            "word": "until",
+            "start": 35.61,
+            "end": 35.85
+          },
+          {
+            "word": "they",
+            "start": 35.85,
+            "end": 36.01
+          },
+          {
+            "word": "finally",
+            "start": 36.01,
+            "end": 36.37
+          },
+          {
+            "word": "get",
+            "start": 36.41,
+            "end": 36.57
+          },
+          {
+            "word": "to",
+            "start": 36.57,
+            "end": 36.73
+          },
+          {
+            "word": "his.",
+            "start": 36.73,
+            "end": 37.17
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 63,
+          "timestamp": 33.865,
+          "filename": "keyframe_0063_00-33-864.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 37.21,
+        "end": 39.49,
+        "text": "They flip the mattress, and there's nothing under it.",
+        "words": [
+          {
+            "word": "They",
+            "start": 37.21,
+            "end": 37.37
+          },
+          {
+            "word": "flip",
+            "start": 37.37,
+            "end": 37.61
+          },
+          {
+            "word": "the",
+            "start": 37.61,
+            "end": 37.69
+          },
+          {
+            "word": "mattress,",
+            "start": 37.69,
+            "end": 38.25
+          },
+          {
+            "word": "and",
+            "start": 38.25,
+            "end": 38.41
+          },
+          {
+            "word": "there's",
+            "start": 38.41,
+            "end": 38.65
+          },
+          {
+            "word": "nothing",
+            "start": 38.65,
+            "end": 38.97
+          },
+          {
+            "word": "under",
+            "start": 38.97,
+            "end": 39.17
+          },
+          {
+            "word": "it.",
+            "start": 39.21,
+            "end": 39.49
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 71,
+          "timestamp": 38.131,
+          "filename": "keyframe_0071_00-38-131.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 39.53,
+        "end": 41.49,
+        "text": "Clean, says the guard, and moves on.",
+        "words": [
+          {
+            "word": "Clean,",
+            "start": 39.53,
+            "end": 40.09
+          },
+          {
+            "word": "says",
+            "start": 40.09,
+            "end": 40.25
+          },
+          {
+            "word": "the",
+            "start": 40.25,
+            "end": 40.33
+          },
+          {
+            "word": "guard,",
+            "start": 40.33,
+            "end": 40.73
+          },
+          {
+            "word": "and",
+            "start": 40.73,
+            "end": 40.89
+          },
+          {
+            "word": "moves",
+            "start": 40.89,
+            "end": 41.13
+          },
+          {
+            "word": "on.",
+            "start": 41.13,
+            "end": 41.49
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 75,
+          "timestamp": 40.264,
+          "filename": "keyframe_0075_00-40-264.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 41.53,
+        "end": 48.98,
+        "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+        "words": [
+          {
+            "word": "You",
+            "start": 41.53,
+            "end": 41.69
+          },
+          {
+            "word": "see,",
+            "start": 41.69,
+            "end": 41.93
+          },
+          {
+            "word": "some",
+            "start": 41.93,
+            "end": 42.13
+          },
+          {
+            "word": "prison",
+            "start": 42.17,
+            "end": 42.49
+          },
+          {
+            "word": "guards",
+            "start": 42.49,
+            "end": 42.89
+          },
+          {
+            "word": "figured",
+            "start": 42.89,
+            "end": 43.21
+          },
+          {
+            "word": "out",
+            "start": 43.21,
+            "end": 43.37
+          },
+          {
+            "word": "that",
+            "start": 43.37,
+            "end": 43.53
+          },
+          {
+            "word": "if",
+            "start": 43.53,
+            "end": 43.61
+          },
+          {
+            "word": "they",
+            "start": 43.61,
+            "end": 43.77
+          },
+          {
+            "word": "slipped",
+            "start": 43.77,
+            "end": 44.17
+          },
+          {
+            "word": "a",
+            "start": 44.17,
+            "end": 44.25
+          },
+          {
+            "word": "prisoner",
+            "start": 44.25,
+            "end": 44.65
+          },
+          {
+            "word": "a",
+            "start": 44.65,
+            "end": 44.73
+          },
+          {
+            "word": "shovel",
+            "start": 44.73,
+            "end": 45.17
+          },
+          {
+            "word": "and",
+            "start": 45.21,
+            "end": 45.29
+          },
+          {
+            "word": "skipped",
+            "start": 45.29,
+            "end": 45.61
+          },
+          {
+            "word": "his",
+            "start": 45.61,
+            "end": 45.69
+          },
+          {
+            "word": "bunk",
+            "start": 45.69,
+            "end": 46.01
+          },
+          {
+            "word": "at",
+            "start": 46.01,
+            "end": 46.21
+          },
+          {
+            "word": "every",
+            "start": 46.46,
+            "end": 46.62
+          },
+          {
+            "word": "headcount,",
+            "start": 46.62,
+            "end": 47.26
+          },
+          {
+            "word": "he'd",
+            "start": 47.26,
+            "end": 47.58
+          },
+          {
+            "word": "do",
+            "start": 47.58,
+            "end": 47.74
+          },
+          {
+            "word": "all",
+            "start": 47.74,
+            "end": 47.9
+          },
+          {
+            "word": "the",
+            "start": 47.9,
+            "end": 48.06
+          },
+          {
+            "word": "digging",
+            "start": 48.06,
+            "end": 48.46
+          },
+          {
+            "word": "for",
+            "start": 48.46,
+            "end": 48.62
+          },
+          {
+            "word": "them.",
+            "start": 48.62,
+            "end": 48.98
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 84,
+          "timestamp": 45.064,
+          "filename": "keyframe_0084_00-45-064.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 49.02,
+        "end": 52.58,
+        "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+        "words": [
+          {
+            "word": "So",
+            "start": 49.02,
+            "end": 49.18
+          },
+          {
+            "word": "every",
+            "start": 49.18,
+            "end": 49.38
+          },
+          {
+            "word": "morning,",
+            "start": 49.42,
+            "end": 49.82
+          },
+          {
+            "word": "his",
+            "start": 49.82,
+            "end": 50.02
+          },
+          {
+            "word": "cash",
+            "start": 50.06,
+            "end": 50.46
+          },
+          {
+            "word": "rides",
+            "start": 50.46,
+            "end": 50.78
+          },
+          {
+            "word": "out",
+            "start": 50.78,
+            "end": 50.94
+          },
+          {
+            "word": "the",
+            "start": 50.94,
+            "end": 51.02
+          },
+          {
+            "word": "front",
+            "start": 51.02,
+            "end": 51.26
+          },
+          {
+            "word": "gate",
+            "start": 51.26,
+            "end": 51.5
+          },
+          {
+            "word": "in",
+            "start": 51.5,
+            "end": 51.66
+          },
+          {
+            "word": "their",
+            "start": 51.66,
+            "end": 51.74
+          },
+          {
+            "word": "lunchboxes.",
+            "start": 51.74,
+            "end": 52.58
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 95,
+          "timestamp": 50.931,
+          "filename": "keyframe_0095_00-50-930.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 52.62,
+        "end": 55.3,
+        "text": "Half for them and half for him to collect the day he gets out.",
+        "words": [
+          {
+            "word": "Half",
+            "start": 52.62,
+            "end": 52.86
+          },
+          {
+            "word": "for",
+            "start": 52.86,
+            "end": 53.02
+          },
+          {
+            "word": "them",
+            "start": 53.02,
+            "end": 53.18
+          },
+          {
+            "word": "and",
+            "start": 53.18,
+            "end": 53.34
+          },
+          {
+            "word": "half",
+            "start": 53.34,
+            "end": 53.58
+          },
+          {
+            "word": "for",
+            "start": 53.58,
+            "end": 53.74
+          },
+          {
+            "word": "him",
+            "start": 53.74,
+            "end": 53.9
+          },
+          {
+            "word": "to",
+            "start": 53.9,
+            "end": 54.06
+          },
+          {
+            "word": "collect",
+            "start": 54.06,
+            "end": 54.46
+          },
+          {
+            "word": "the",
+            "start": 54.46,
+            "end": 54.54
+          },
+          {
+            "word": "day",
+            "start": 54.54,
+            "end": 54.7
+          },
+          {
+            "word": "he",
+            "start": 54.7,
+            "end": 54.78
+          },
+          {
+            "word": "gets",
+            "start": 54.78,
+            "end": 54.94
+          },
+          {
+            "word": "out.",
+            "start": 54.94,
+            "end": 55.3
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 101,
+          "timestamp": 54.13,
+          "filename": "keyframe_0101_00-54-130.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:17",
+    "transcription": "00:00:09",
+    "total": "00:00:26",
+    "keyframes_extraction_seconds": 17.61,
+    "transcription_seconds": 9.33,
+    "total_seconds": 26.94
+  }
+}

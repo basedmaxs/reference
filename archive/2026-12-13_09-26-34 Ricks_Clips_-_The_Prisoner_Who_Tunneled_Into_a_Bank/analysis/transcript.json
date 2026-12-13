@@ -1,0 +1,1268 @@
+{
+  "language": "en",
+  "full_text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom. It came up right inside the vault of the bank across the street. But why? Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell. He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill. Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him. Congrats! You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more. Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his. They flip the mattress, and there's nothing under it. Clean, says the guard, and moves on. You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them. So every morning, his cash rides out the front gate in their lunchboxes. Half for them and half for him to collect the day he gets out.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.96,
+      "text": "He dug a tunnel under his prison cell, yet it didn't lead out to freedom.",
+      "words": [
+        {
+          "word": "He",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "dug",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "word": "a",
+          "start": 0.48,
+          "end": 0.56
+        },
+        {
+          "word": "tunnel",
+          "start": 0.56,
+          "end": 0.96
+        },
+        {
+          "word": "under",
+          "start": 0.96,
+          "end": 1.16
+        },
+        {
+          "word": "his",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "word": "prison",
+          "start": 1.36,
+          "end": 1.76
+        },
+        {
+          "word": "cell,",
+          "start": 1.76,
+          "end": 2.24
+        },
+        {
+          "word": "yet",
+          "start": 2.24,
+          "end": 2.48
+        },
+        {
+          "word": "it",
+          "start": 2.48,
+          "end": 2.64
+        },
+        {
+          "word": "didn't",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "word": "lead",
+          "start": 2.88,
+          "end": 3.12
+        },
+        {
+          "word": "out",
+          "start": 3.12,
+          "end": 3.28
+        },
+        {
+          "word": "to",
+          "start": 3.28,
+          "end": 3.36
+        },
+        {
+          "word": "freedom.",
+          "start": 3.36,
+          "end": 3.96
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 4,
+        "timestamp": 2.133,
+        "filename": "keyframe_0004_00-02-133.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 4.0,
+      "end": 7.16,
+      "text": "It came up right inside the vault of the bank across the street.",
+      "words": [
+        {
+          "word": "It",
+          "start": 4.0,
+          "end": 4.16
+        },
+        {
+          "word": "came",
+          "start": 4.16,
+          "end": 4.4
+        },
+        {
+          "word": "up",
+          "start": 4.4,
+          "end": 4.56
+        },
+        {
+          "word": "right",
+          "start": 4.56,
+          "end": 4.76
+        },
+        {
+          "word": "inside",
+          "start": 4.8,
+          "end": 5.12
+        },
+        {
+          "word": "the",
+          "start": 5.12,
+          "end": 5.28
+        },
+        {
+          "word": "vault",
+          "start": 5.28,
+          "end": 5.6
+        },
+        {
+          "word": "of",
+          "start": 5.6,
+          "end": 5.76
+        },
+        {
+          "word": "the",
+          "start": 5.76,
+          "end": 5.84
+        },
+        {
+          "word": "bank",
+          "start": 5.84,
+          "end": 6.24
+        },
+        {
+          "word": "across",
+          "start": 6.24,
+          "end": 6.56
+        },
+        {
+          "word": "the",
+          "start": 6.56,
+          "end": 6.64
+        },
+        {
+          "word": "street.",
+          "start": 6.64,
+          "end": 7.16
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 10,
+        "timestamp": 5.466,
+        "filename": "keyframe_0010_00-05-466.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 7.2,
+      "end": 7.88,
+      "text": "But why?",
+      "words": [
+        {
+          "word": "But",
+          "start": 7.2,
+          "end": 7.4
+        },
+        {
+          "word": "why?",
+          "start": 7.44,
+          "end": 7.88
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 14,
+        "timestamp": 7.6,
+        "filename": "keyframe_0014_00-07-599.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 8.0,
+      "end": 12.76,
+      "text": "Even if he robs it, he's still locked in the vault, with a tunnel that only leads back to his cell.",
+      "words": [
+        {
+          "word": "Even",
+          "start": 8.0,
+          "end": 8.16
+        },
+        {
+          "word": "if",
+          "start": 8.16,
+          "end": 8.32
+        },
+        {
+          "word": "he",
+          "start": 8.32,
+          "end": 8.48
+        },
+        {
+          "word": "robs",
+          "start": 8.48,
+          "end": 8.8
+        },
+        {
+          "word": "it,",
+          "start": 8.8,
+          "end": 9.12
+        },
+        {
+          "word": "he's",
+          "start": 9.12,
+          "end": 9.36
+        },
+        {
+          "word": "still",
+          "start": 9.36,
+          "end": 9.56
+        },
+        {
+          "word": "locked",
+          "start": 9.6,
+          "end": 9.92
+        },
+        {
+          "word": "in",
+          "start": 9.92,
+          "end": 10.0
+        },
+        {
+          "word": "the",
+          "start": 10.0,
+          "end": 10.08
+        },
+        {
+          "word": "vault,",
+          "start": 10.08,
+          "end": 10.56
+        },
+        {
+          "word": "with",
+          "start": 10.56,
+          "end": 10.72
+        },
+        {
+          "word": "a",
+          "start": 10.72,
+          "end": 10.8
+        },
+        {
+          "word": "tunnel",
+          "start": 10.8,
+          "end": 11.2
+        },
+        {
+          "word": "that",
+          "start": 11.2,
+          "end": 11.36
+        },
+        {
+          "word": "only",
+          "start": 11.36,
+          "end": 11.56
+        },
+        {
+          "word": "leads",
+          "start": 11.6,
+          "end": 11.92
+        },
+        {
+          "word": "back",
+          "start": 11.92,
+          "end": 12.08
+        },
+        {
+          "word": "to",
+          "start": 12.08,
+          "end": 12.24
+        },
+        {
+          "word": "his",
+          "start": 12.24,
+          "end": 12.32
+        },
+        {
+          "word": "cell.",
+          "start": 12.32,
+          "end": 12.76
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 19,
+        "timestamp": 10.266,
+        "filename": "keyframe_0019_00-10-266.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 12.8,
+      "end": 17.8,
+      "text": "He can't spend a dime in prison, and the first time the guards search his cell, they'll find every bill.",
+      "words": [
+        {
+          "word": "He",
+          "start": 12.8,
+          "end": 12.96
+        },
+        {
+          "word": "can't",
+          "start": 12.96,
+          "end": 13.2
+        },
+        {
+          "word": "spend",
+          "start": 13.2,
+          "end": 13.44
+        },
+        {
+          "word": "a",
+          "start": 13.44,
+          "end": 13.6
+        },
+        {
+          "word": "dime",
+          "start": 13.6,
+          "end": 13.92
+        },
+        {
+          "word": "in",
+          "start": 13.92,
+          "end": 14.08
+        },
+        {
+          "word": "prison,",
+          "start": 14.08,
+          "end": 14.52
+        },
+        {
+          "word": "and",
+          "start": 14.56,
+          "end": 14.64
+        },
+        {
+          "word": "the",
+          "start": 14.64,
+          "end": 14.8
+        },
+        {
+          "word": "first",
+          "start": 14.8,
+          "end": 14.96
+        },
+        {
+          "word": "time",
+          "start": 14.96,
+          "end": 15.12
+        },
+        {
+          "word": "the",
+          "start": 15.12,
+          "end": 15.2
+        },
+        {
+          "word": "guards",
+          "start": 15.2,
+          "end": 15.52
+        },
+        {
+          "word": "search",
+          "start": 15.52,
+          "end": 15.84
+        },
+        {
+          "word": "his",
+          "start": 15.84,
+          "end": 16.0
+        },
+        {
+          "word": "cell,",
+          "start": 16.0,
+          "end": 16.32
+        },
+        {
+          "word": "they'll",
+          "start": 16.32,
+          "end": 16.72
+        },
+        {
+          "word": "find",
+          "start": 16.72,
+          "end": 16.92
+        },
+        {
+          "word": "every",
+          "start": 16.96,
+          "end": 17.16
+        },
+        {
+          "word": "bill.",
+          "start": 17.2,
+          "end": 17.8
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 28,
+        "timestamp": 15.066,
+        "filename": "keyframe_0028_00-15-065.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 17.84,
+      "end": 23.44,
+      "text": "Still, he grabs all the cash he can carry and crawls all the way back, where his cellmate just stares at him.",
+      "words": [
+        {
+          "word": "Still,",
+          "start": 17.84,
+          "end": 18.24
+        },
+        {
+          "word": "he",
+          "start": 18.24,
+          "end": 18.4
+        },
+        {
+          "word": "grabs",
+          "start": 18.4,
+          "end": 18.8
+        },
+        {
+          "word": "all",
+          "start": 18.8,
+          "end": 18.96
+        },
+        {
+          "word": "the",
+          "start": 18.96,
+          "end": 19.12
+        },
+        {
+          "word": "cash",
+          "start": 19.12,
+          "end": 19.44
+        },
+        {
+          "word": "he",
+          "start": 19.44,
+          "end": 19.6
+        },
+        {
+          "word": "can",
+          "start": 19.6,
+          "end": 19.76
+        },
+        {
+          "word": "carry",
+          "start": 19.76,
+          "end": 20.08
+        },
+        {
+          "word": "and",
+          "start": 20.08,
+          "end": 20.24
+        },
+        {
+          "word": "crawls",
+          "start": 20.24,
+          "end": 20.72
+        },
+        {
+          "word": "all",
+          "start": 20.72,
+          "end": 20.92
+        },
+        {
+          "word": "the",
+          "start": 20.96,
+          "end": 21.12
+        },
+        {
+          "word": "way",
+          "start": 21.12,
+          "end": 21.28
+        },
+        {
+          "word": "back,",
+          "start": 21.28,
+          "end": 21.6
+        },
+        {
+          "word": "where",
+          "start": 21.6,
+          "end": 21.8
+        },
+        {
+          "word": "his",
+          "start": 21.84,
+          "end": 22.0
+        },
+        {
+          "word": "cellmate",
+          "start": 22.0,
+          "end": 22.48
+        },
+        {
+          "word": "just",
+          "start": 22.48,
+          "end": 22.64
+        },
+        {
+          "word": "stares",
+          "start": 22.64,
+          "end": 23.04
+        },
+        {
+          "word": "at",
+          "start": 23.04,
+          "end": 23.12
+        },
+        {
+          "word": "him.",
+          "start": 23.12,
+          "end": 23.44
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 38,
+        "timestamp": 20.399,
+        "filename": "keyframe_0038_00-20-398.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 23.44,
+      "end": 24.08,
+      "text": "Congrats!",
+      "words": [
+        {
+          "word": "Congrats!",
+          "start": 23.44,
+          "end": 24.08
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 44,
+        "timestamp": 23.599,
+        "filename": "keyframe_0044_00-23-598.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 24.08,
+      "end": 30.29,
+      "text": "You're the first guy to Ever break back in, but he just tucks it under his mattress, and the next night he goes back for more.",
+      "words": [
+        {
+          "word": "You're",
+          "start": 24.08,
+          "end": 24.24
+        },
+        {
+          "word": "the",
+          "start": 24.24,
+          "end": 24.32
+        },
+        {
+          "word": "first",
+          "start": 24.32,
+          "end": 24.48
+        },
+        {
+          "word": "guy",
+          "start": 24.48,
+          "end": 24.72
+        },
+        {
+          "word": "to",
+          "start": 24.72,
+          "end": 24.92
+        },
+        {
+          "word": "Ever",
+          "start": 25.21,
+          "end": 25.45
+        },
+        {
+          "word": "break",
+          "start": 25.45,
+          "end": 25.77
+        },
+        {
+          "word": "back",
+          "start": 25.77,
+          "end": 25.93
+        },
+        {
+          "word": "in,",
+          "start": 25.93,
+          "end": 26.29
+        },
+        {
+          "word": "but",
+          "start": 26.33,
+          "end": 26.53
+        },
+        {
+          "word": "he",
+          "start": 26.57,
+          "end": 26.73
+        },
+        {
+          "word": "just",
+          "start": 26.73,
+          "end": 26.89
+        },
+        {
+          "word": "tucks",
+          "start": 26.89,
+          "end": 27.21
+        },
+        {
+          "word": "it",
+          "start": 27.21,
+          "end": 27.37
+        },
+        {
+          "word": "under",
+          "start": 27.37,
+          "end": 27.53
+        },
+        {
+          "word": "his",
+          "start": 27.53,
+          "end": 27.69
+        },
+        {
+          "word": "mattress,",
+          "start": 27.69,
+          "end": 28.25
+        },
+        {
+          "word": "and",
+          "start": 28.25,
+          "end": 28.41
+        },
+        {
+          "word": "the",
+          "start": 28.41,
+          "end": 28.57
+        },
+        {
+          "word": "next",
+          "start": 28.57,
+          "end": 28.73
+        },
+        {
+          "word": "night",
+          "start": 28.73,
+          "end": 29.01
+        },
+        {
+          "word": "he",
+          "start": 29.05,
+          "end": 29.21
+        },
+        {
+          "word": "goes",
+          "start": 29.21,
+          "end": 29.45
+        },
+        {
+          "word": "back",
+          "start": 29.45,
+          "end": 29.65
+        },
+        {
+          "word": "for",
+          "start": 29.69,
+          "end": 29.85
+        },
+        {
+          "word": "more.",
+          "start": 29.85,
+          "end": 30.29
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 50,
+        "timestamp": 26.932,
+        "filename": "keyframe_0050_00-26-931.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 30.33,
+      "end": 37.17,
+      "text": "Then, one morning, the guards storm the block for a surprise search, ripping it apart bunk by bunk until they finally get to his.",
+      "words": [
+        {
+          "word": "Then,",
+          "start": 30.33,
+          "end": 30.65
+        },
+        {
+          "word": "one",
+          "start": 30.65,
+          "end": 30.85
+        },
+        {
+          "word": "morning,",
+          "start": 30.89,
+          "end": 31.29
+        },
+        {
+          "word": "the",
+          "start": 31.29,
+          "end": 31.37
+        },
+        {
+          "word": "guards",
+          "start": 31.37,
+          "end": 31.77
+        },
+        {
+          "word": "storm",
+          "start": 31.77,
+          "end": 32.13
+        },
+        {
+          "word": "the",
+          "start": 32.17,
+          "end": 32.33
+        },
+        {
+          "word": "block",
+          "start": 32.33,
+          "end": 32.65
+        },
+        {
+          "word": "for",
+          "start": 32.65,
+          "end": 32.73
+        },
+        {
+          "word": "a",
+          "start": 32.73,
+          "end": 32.81
+        },
+        {
+          "word": "surprise",
+          "start": 32.81,
+          "end": 33.29
+        },
+        {
+          "word": "search,",
+          "start": 33.29,
+          "end": 33.77
+        },
+        {
+          "word": "ripping",
+          "start": 33.77,
+          "end": 34.17
+        },
+        {
+          "word": "it",
+          "start": 34.17,
+          "end": 34.25
+        },
+        {
+          "word": "apart",
+          "start": 34.25,
+          "end": 34.65
+        },
+        {
+          "word": "bunk",
+          "start": 34.65,
+          "end": 35.05
+        },
+        {
+          "word": "by",
+          "start": 35.05,
+          "end": 35.21
+        },
+        {
+          "word": "bunk",
+          "start": 35.21,
+          "end": 35.61
+        },
+        {
+          "word": "until",
+          "start": 35.61,
+          "end": 35.85
+        },
+        {
+          "word": "they",
+          "start": 35.85,
+          "end": 36.01
+        },
+        {
+          "word": "finally",
+          "start": 36.01,
+          "end": 36.37
+        },
+        {
+          "word": "get",
+          "start": 36.41,
+          "end": 36.57
+        },
+        {
+          "word": "to",
+          "start": 36.57,
+          "end": 36.73
+        },
+        {
+          "word": "his.",
+          "start": 36.73,
+          "end": 37.17
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 63,
+        "timestamp": 33.865,
+        "filename": "keyframe_0063_00-33-864.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 37.21,
+      "end": 39.49,
+      "text": "They flip the mattress, and there's nothing under it.",
+      "words": [
+        {
+          "word": "They",
+          "start": 37.21,
+          "end": 37.37
+        },
+        {
+          "word": "flip",
+          "start": 37.37,
+          "end": 37.61
+        },
+        {
+          "word": "the",
+          "start": 37.61,
+          "end": 37.69
+        },
+        {
+          "word": "mattress,",
+          "start": 37.69,
+          "end": 38.25
+        },
+        {
+          "word": "and",
+          "start": 38.25,
+          "end": 38.41
+        },
+        {
+          "word": "there's",
+          "start": 38.41,
+          "end": 38.65
+        },
+        {
+          "word": "nothing",
+          "start": 38.65,
+          "end": 38.97
+        },
+        {
+          "word": "under",
+          "start": 38.97,
+          "end": 39.17
+        },
+        {
+          "word": "it.",
+          "start": 39.21,
+          "end": 39.49
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 71,
+        "timestamp": 38.131,
+        "filename": "keyframe_0071_00-38-131.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 39.53,
+      "end": 41.49,
+      "text": "Clean, says the guard, and moves on.",
+      "words": [
+        {
+          "word": "Clean,",
+          "start": 39.53,
+          "end": 40.09
+        },
+        {
+          "word": "says",
+          "start": 40.09,
+          "end": 40.25
+        },
+        {
+          "word": "the",
+          "start": 40.25,
+          "end": 40.33
+        },
+        {
+          "word": "guard,",
+          "start": 40.33,
+          "end": 40.73
+        },
+        {
+          "word": "and",
+          "start": 40.73,
+          "end": 40.89
+        },
+        {
+          "word": "moves",
+          "start": 40.89,
+          "end": 41.13
+        },
+        {
+          "word": "on.",
+          "start": 41.13,
+          "end": 41.49
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 75,
+        "timestamp": 40.264,
+        "filename": "keyframe_0075_00-40-264.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 41.53,
+      "end": 48.98,
+      "text": "You see, some prison guards figured out that if they slipped a prisoner a shovel and skipped his bunk at every headcount, he'd do all the digging for them.",
+      "words": [
+        {
+          "word": "You",
+          "start": 41.53,
+          "end": 41.69
+        },
+        {
+          "word": "see,",
+          "start": 41.69,
+          "end": 41.93
+        },
+        {
+          "word": "some",
+          "start": 41.93,
+          "end": 42.13
+        },
+        {
+          "word": "prison",
+          "start": 42.17,
+          "end": 42.49
+        },
+        {
+          "word": "guards",
+          "start": 42.49,
+          "end": 42.89
+        },
+        {
+          "word": "figured",
+          "start": 42.89,
+          "end": 43.21
+        },
+        {
+          "word": "out",
+          "start": 43.21,
+          "end": 43.37
+        },
+        {
+          "word": "that",
+          "start": 43.37,
+          "end": 43.53
+        },
+        {
+          "word": "if",
+          "start": 43.53,
+          "end": 43.61
+        },
+        {
+          "word": "they",
+          "start": 43.61,
+          "end": 43.77
+        },
+        {
+          "word": "slipped",
+          "start": 43.77,
+          "end": 44.17
+        },
+        {
+          "word": "a",
+          "start": 44.17,
+          "end": 44.25
+        },
+        {
+          "word": "prisoner",
+          "start": 44.25,
+          "end": 44.65
+        },
+        {
+          "word": "a",
+          "start": 44.65,
+          "end": 44.73
+        },
+        {
+          "word": "shovel",
+          "start": 44.73,
+          "end": 45.17
+        },
+        {
+          "word": "and",
+          "start": 45.21,
+          "end": 45.29
+        },
+        {
+          "word": "skipped",
+          "start": 45.29,
+          "end": 45.61
+        },
+        {
+          "word": "his",
+          "start": 45.61,
+          "end": 45.69
+        },
+        {
+          "word": "bunk",
+          "start": 45.69,
+          "end": 46.01
+        },
+        {
+          "word": "at",
+          "start": 46.01,
+          "end": 46.21
+        },
+        {
+          "word": "every",
+          "start": 46.46,
+          "end": 46.62
+        },
+        {
+          "word": "headcount,",
+          "start": 46.62,
+          "end": 47.26
+        },
+        {
+          "word": "he'd",
+          "start": 47.26,
+          "end": 47.58
+        },
+        {
+          "word": "do",
+          "start": 47.58,
+          "end": 47.74
+        },
+        {
+          "word": "all",
+          "start": 47.74,
+          "end": 47.9
+        },
+        {
+          "word": "the",
+          "start": 47.9,
+          "end": 48.06
+        },
+        {
+          "word": "digging",
+          "start": 48.06,
+          "end": 48.46
+        },
+        {
+          "word": "for",
+          "start": 48.46,
+          "end": 48.62
+        },
+        {
+          "word": "them.",
+          "start": 48.62,
+          "end": 48.98
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 84,
+        "timestamp": 45.064,
+        "filename": "keyframe_0084_00-45-064.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 49.02,
+      "end": 52.58,
+      "text": "So every morning, his cash rides out the front gate in their lunchboxes.",
+      "words": [
+        {
+          "word": "So",
+          "start": 49.02,
+          "end": 49.18
+        },
+        {
+          "word": "every",
+          "start": 49.18,
+          "end": 49.38
+        },
+        {
+          "word": "morning,",
+          "start": 49.42,
+          "end": 49.82
+        },
+        {
+          "word": "his",
+          "start": 49.82,
+          "end": 50.02
+        },
+        {
+          "word": "cash",
+          "start": 50.06,
+          "end": 50.46
+        },
+        {
+          "word": "rides",
+          "start": 50.46,
+          "end": 50.78
+        },
+        {
+          "word": "out",
+          "start": 50.78,
+          "end": 50.94
+        },
+        {
+          "word": "the",
+          "start": 50.94,
+          "end": 51.02
+        },
+        {
+          "word": "front",
+          "start": 51.02,
+          "end": 51.26
+        },
+        {
+          "word": "gate",
+          "start": 51.26,
+          "end": 51.5
+        },
+        {
+          "word": "in",
+          "start": 51.5,
+          "end": 51.66
+        },
+        {
+          "word": "their",
+          "start": 51.66,
+          "end": 51.74
+        },
+        {
+          "word": "lunchboxes.",
+          "start": 51.74,
+          "end": 52.58
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 95,
+        "timestamp": 50.931,
+        "filename": "keyframe_0095_00-50-930.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 52.62,
+      "end": 55.3,
+      "text": "Half for them and half for him to collect the day he gets out.",
+      "words": [
+        {
+          "word": "Half",
+          "start": 52.62,
+          "end": 52.86
+        },
+        {
+          "word": "for",
+          "start": 52.86,
+          "end": 53.02
+        },
+        {
+          "word": "them",
+          "start": 53.02,
+          "end": 53.18
+        },
+        {
+          "word": "and",
+          "start": 53.18,
+          "end": 53.34
+        },
+        {
+          "word": "half",
+          "start": 53.34,
+          "end": 53.58
+        },
+        {
+          "word": "for",
+          "start": 53.58,
+          "end": 53.74
+        },
+        {
+          "word": "him",
+          "start": 53.74,
+          "end": 53.9
+        },
+        {
+          "word": "to",
+          "start": 53.9,
+          "end": 54.06
+        },
+        {
+          "word": "collect",
+          "start": 54.06,
+          "end": 54.46
+        },
+        {
+          "word": "the",
+          "start": 54.46,
+          "end": 54.54
+        },
+        {
+          "word": "day",
+          "start": 54.54,
+          "end": 54.7
+        },
+        {
+          "word": "he",
+          "start": 54.7,
+          "end": 54.78
+        },
+        {
+          "word": "gets",
+          "start": 54.78,
+          "end": 54.94
+        },
+        {
+          "word": "out.",
+          "start": 54.94,
+          "end": 55.3
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 101,
+        "timestamp": 54.13,
+        "filename": "keyframe_0101_00-54-130.png"
+      }
+    }
+  ]
+}
