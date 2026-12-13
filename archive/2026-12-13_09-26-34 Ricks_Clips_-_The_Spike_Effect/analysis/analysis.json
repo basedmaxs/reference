@@ -1,0 +1,4096 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_The_Spike_Effect.webm",
+  "analysis_time": "2026-12-12T12:12:27.005262",
+  "video_info": {
+    "duration": 60.098,
+    "keyframe_count": 113,
+    "segment_count": 17
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 31.28,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 10.95,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 7.34,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 23.85,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 30.91,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 1.32,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.767,
+      "timestamp_formatted": "00:03.766",
+      "filename": "keyframe_0007_00-03-766.png",
+      "filepath": "keyframes/keyframe_0007_00-03-766.png",
+      "change_percentage": 2.52,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.3,
+      "timestamp_formatted": "00:04.299",
+      "filename": "keyframe_0008_00-04-299.png",
+      "filepath": "keyframes/keyframe_0008_00-04-299.png",
+      "change_percentage": 41.28,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.833,
+      "timestamp_formatted": "00:04.833",
+      "filename": "keyframe_0009_00-04-833.png",
+      "filepath": "keyframes/keyframe_0009_00-04-833.png",
+      "change_percentage": 46.93,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.366,
+      "timestamp_formatted": "00:05.366",
+      "filename": "keyframe_0010_00-05-366.png",
+      "filepath": "keyframes/keyframe_0010_00-05-366.png",
+      "change_percentage": 37.47,
+      "transcript_context": [
+        {
+          "text": "If every car had a spike on the steering wheel, fewer people would die.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.9,
+      "timestamp_formatted": "00:05.899",
+      "filename": "keyframe_0011_00-05-899.png",
+      "filepath": "keyframes/keyframe_0011_00-05-899.png",
+      "change_percentage": 27.25,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.433,
+      "timestamp_formatted": "00:06.433",
+      "filename": "keyframe_0012_00-06-433.png",
+      "filepath": "keyframes/keyframe_0012_00-06-433.png",
+      "change_percentage": 2.06,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 6.966,
+      "timestamp_formatted": "00:06.966",
+      "filename": "keyframe_0013_00-06-966.png",
+      "filepath": "keyframes/keyframe_0013_00-06-966.png",
+      "change_percentage": 26.66,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.5,
+      "timestamp_formatted": "00:07.499",
+      "filename": "keyframe_0014_00-07-499.png",
+      "filepath": "keyframes/keyframe_0014_00-07-499.png",
+      "change_percentage": 10.5,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.033,
+      "timestamp_formatted": "00:08.033",
+      "filename": "keyframe_0015_00-08-033.png",
+      "filepath": "keyframes/keyframe_0015_00-08-033.png",
+      "change_percentage": 21.56,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.566,
+      "timestamp_formatted": "00:08.566",
+      "filename": "keyframe_0016_00-08-566.png",
+      "filepath": "keyframes/keyframe_0016_00-08-566.png",
+      "change_percentage": 26.94,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.1,
+      "timestamp_formatted": "00:09.099",
+      "filename": "keyframe_0017_00-09-099.png",
+      "filepath": "keyframes/keyframe_0017_00-09-099.png",
+      "change_percentage": 26.43,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.633,
+      "timestamp_formatted": "00:09.633",
+      "filename": "keyframe_0018_00-09-633.png",
+      "filepath": "keyframes/keyframe_0018_00-09-633.png",
+      "change_percentage": 4.26,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.166,
+      "timestamp_formatted": "00:10.166",
+      "filename": "keyframe_0019_00-10-166.png",
+      "filepath": "keyframes/keyframe_0019_00-10-166.png",
+      "change_percentage": 4.54,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.7,
+      "timestamp_formatted": "00:10.699",
+      "filename": "keyframe_0020_00-10-699.png",
+      "filepath": "keyframes/keyframe_0020_00-10-699.png",
+      "change_percentage": 46.71,
+      "transcript_context": [
+        {
+          "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+          "start": 3.84,
+          "end": 8.84
+        },
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.233,
+      "timestamp_formatted": "00:11.232",
+      "filename": "keyframe_0021_00-11-232.png",
+      "filepath": "keyframes/keyframe_0021_00-11-232.png",
+      "change_percentage": 18.37,
+      "transcript_context": [
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.766,
+      "timestamp_formatted": "00:11.766",
+      "filename": "keyframe_0022_00-11-766.png",
+      "filepath": "keyframes/keyframe_0022_00-11-766.png",
+      "change_percentage": 8.12,
+      "transcript_context": [
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.3,
+      "timestamp_formatted": "00:12.299",
+      "filename": "keyframe_0023_00-12-299.png",
+      "filepath": "keyframes/keyframe_0023_00-12-299.png",
+      "change_percentage": 6.65,
+      "transcript_context": [
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.833,
+      "timestamp_formatted": "00:12.832",
+      "filename": "keyframe_0024_00-12-832.png",
+      "filepath": "keyframes/keyframe_0024_00-12-832.png",
+      "change_percentage": 10.21,
+      "transcript_context": [
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.366,
+      "timestamp_formatted": "00:13.366",
+      "filename": "keyframe_0025_00-13-366.png",
+      "filepath": "keyframes/keyframe_0025_00-13-366.png",
+      "change_percentage": 14.31,
+      "transcript_context": [
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.9,
+      "timestamp_formatted": "00:13.899",
+      "filename": "keyframe_0026_00-13-899.png",
+      "filepath": "keyframes/keyframe_0026_00-13-899.png",
+      "change_percentage": 7.48,
+      "transcript_context": [
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.433,
+      "timestamp_formatted": "00:14.432",
+      "filename": "keyframe_0027_00-14-432.png",
+      "filepath": "keyframes/keyframe_0027_00-14-432.png",
+      "change_percentage": 13.28,
+      "transcript_context": [
+        {
+          "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+          "start": 8.88,
+          "end": 12.52
+        },
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 14.966,
+      "timestamp_formatted": "00:14.966",
+      "filename": "keyframe_0028_00-14-966.png",
+      "filepath": "keyframes/keyframe_0028_00-14-966.png",
+      "change_percentage": 15.8,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.499,
+      "timestamp_formatted": "00:15.499",
+      "filename": "keyframe_0029_00-15-499.png",
+      "filepath": "keyframes/keyframe_0029_00-15-499.png",
+      "change_percentage": 22.69,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.033,
+      "timestamp_formatted": "00:16.032",
+      "filename": "keyframe_0030_00-16-032.png",
+      "filepath": "keyframes/keyframe_0030_00-16-032.png",
+      "change_percentage": 16.55,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.566,
+      "timestamp_formatted": "00:16.566",
+      "filename": "keyframe_0031_00-16-566.png",
+      "filepath": "keyframes/keyframe_0031_00-16-566.png",
+      "change_percentage": 4.35,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.099,
+      "timestamp_formatted": "00:17.099",
+      "filename": "keyframe_0032_00-17-099.png",
+      "filepath": "keyframes/keyframe_0032_00-17-099.png",
+      "change_percentage": 23.78,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.633,
+      "timestamp_formatted": "00:17.632",
+      "filename": "keyframe_0033_00-17-632.png",
+      "filepath": "keyframes/keyframe_0033_00-17-632.png",
+      "change_percentage": 4.93,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.166,
+      "timestamp_formatted": "00:18.166",
+      "filename": "keyframe_0034_00-18-166.png",
+      "filepath": "keyframes/keyframe_0034_00-18-166.png",
+      "change_percentage": 4.03,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.699,
+      "timestamp_formatted": "00:18.699",
+      "filename": "keyframe_0035_00-18-699.png",
+      "filepath": "keyframes/keyframe_0035_00-18-699.png",
+      "change_percentage": 9.0,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.233,
+      "timestamp_formatted": "00:19.232",
+      "filename": "keyframe_0036_00-19-232.png",
+      "filepath": "keyframes/keyframe_0036_00-19-232.png",
+      "change_percentage": 10.22,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.766,
+      "timestamp_formatted": "00:19.766",
+      "filename": "keyframe_0037_00-19-766.png",
+      "filepath": "keyframes/keyframe_0037_00-19-766.png",
+      "change_percentage": 10.88,
+      "transcript_context": [
+        {
+          "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+          "start": 12.56,
+          "end": 17.88
+        },
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.299,
+      "timestamp_formatted": "00:20.299",
+      "filename": "keyframe_0038_00-20-299.png",
+      "filepath": "keyframes/keyframe_0038_00-20-299.png",
+      "change_percentage": 2.49,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.866,
+      "timestamp_formatted": "00:20.865",
+      "filename": "keyframe_0039_00-20-865.png",
+      "filepath": "keyframes/keyframe_0039_00-20-865.png",
+      "change_percentage": 8.52,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.399,
+      "timestamp_formatted": "00:21.399",
+      "filename": "keyframe_0040_00-21-399.png",
+      "filepath": "keyframes/keyframe_0040_00-21-399.png",
+      "change_percentage": 12.09,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.933,
+      "timestamp_formatted": "00:21.932",
+      "filename": "keyframe_0041_00-21-932.png",
+      "filepath": "keyframes/keyframe_0041_00-21-932.png",
+      "change_percentage": 3.11,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.466,
+      "timestamp_formatted": "00:22.465",
+      "filename": "keyframe_0042_00-22-465.png",
+      "filepath": "keyframes/keyframe_0042_00-22-465.png",
+      "change_percentage": 8.72,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 22.999,
+      "timestamp_formatted": "00:22.999",
+      "filename": "keyframe_0043_00-22-999.png",
+      "filepath": "keyframes/keyframe_0043_00-22-999.png",
+      "change_percentage": 9.18,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.533,
+      "timestamp_formatted": "00:23.532",
+      "filename": "keyframe_0044_00-23-532.png",
+      "filepath": "keyframes/keyframe_0044_00-23-532.png",
+      "change_percentage": 5.17,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.066,
+      "timestamp_formatted": "00:24.065",
+      "filename": "keyframe_0045_00-24-065.png",
+      "filepath": "keyframes/keyframe_0045_00-24-065.png",
+      "change_percentage": 10.38,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.599,
+      "timestamp_formatted": "00:24.599",
+      "filename": "keyframe_0046_00-24-599.png",
+      "filepath": "keyframes/keyframe_0046_00-24-599.png",
+      "change_percentage": 8.34,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.132,
+      "timestamp_formatted": "00:25.132",
+      "filename": "keyframe_0047_00-25-132.png",
+      "filepath": "keyframes/keyframe_0047_00-25-132.png",
+      "change_percentage": 8.72,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.666,
+      "timestamp_formatted": "00:25.665",
+      "filename": "keyframe_0048_00-25-665.png",
+      "filepath": "keyframes/keyframe_0048_00-25-665.png",
+      "change_percentage": 6.49,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.199,
+      "timestamp_formatted": "00:26.199",
+      "filename": "keyframe_0049_00-26-199.png",
+      "filepath": "keyframes/keyframe_0049_00-26-199.png",
+      "change_percentage": 6.07,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.732,
+      "timestamp_formatted": "00:26.732",
+      "filename": "keyframe_0050_00-26-732.png",
+      "filepath": "keyframes/keyframe_0050_00-26-732.png",
+      "change_percentage": 4.73,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.266,
+      "timestamp_formatted": "00:27.265",
+      "filename": "keyframe_0051_00-27-265.png",
+      "filepath": "keyframes/keyframe_0051_00-27-265.png",
+      "change_percentage": 31.28,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.799,
+      "timestamp_formatted": "00:27.799",
+      "filename": "keyframe_0052_00-27-799.png",
+      "filepath": "keyframes/keyframe_0052_00-27-799.png",
+      "change_percentage": 3.49,
+      "transcript_context": [
+        {
+          "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+          "start": 18.0,
+          "end": 25.81
+        },
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.332,
+      "timestamp_formatted": "00:28.332",
+      "filename": "keyframe_0053_00-28-332.png",
+      "filepath": "keyframes/keyframe_0053_00-28-332.png",
+      "change_percentage": 4.63,
+      "transcript_context": [
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.866,
+      "timestamp_formatted": "00:28.865",
+      "filename": "keyframe_0054_00-28-865.png",
+      "filepath": "keyframes/keyframe_0054_00-28-865.png",
+      "change_percentage": 5.34,
+      "transcript_context": [
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.399,
+      "timestamp_formatted": "00:29.399",
+      "filename": "keyframe_0055_00-29-399.png",
+      "filepath": "keyframes/keyframe_0055_00-29-399.png",
+      "change_percentage": 19.85,
+      "transcript_context": [
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 29.932,
+      "timestamp_formatted": "00:29.932",
+      "filename": "keyframe_0056_00-29-932.png",
+      "filepath": "keyframes/keyframe_0056_00-29-932.png",
+      "change_percentage": 3.16,
+      "transcript_context": [
+        {
+          "text": "By morning, there's a crowd outside his office.",
+          "start": 25.85,
+          "end": 28.05
+        },
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.466,
+      "timestamp_formatted": "00:30.465",
+      "filename": "keyframe_0057_00-30-465.png",
+      "filepath": "keyframes/keyframe_0057_00-30-465.png",
+      "change_percentage": 47.12,
+      "transcript_context": [
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 30.999,
+      "timestamp_formatted": "00:30.998",
+      "filename": "keyframe_0058_00-30-998.png",
+      "filepath": "keyframes/keyframe_0058_00-30-998.png",
+      "change_percentage": 43.62,
+      "transcript_context": [
+        {
+          "text": "Are you insane?",
+          "start": 28.09,
+          "end": 29.05
+        },
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.532,
+      "timestamp_formatted": "00:31.532",
+      "filename": "keyframe_0059_00-31-532.png",
+      "filepath": "keyframes/keyframe_0059_00-31-532.png",
+      "change_percentage": 5.36,
+      "transcript_context": [
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.066,
+      "timestamp_formatted": "00:32.065",
+      "filename": "keyframe_0060_00-32-065.png",
+      "filepath": "keyframes/keyframe_0060_00-32-065.png",
+      "change_percentage": 36.23,
+      "transcript_context": [
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.599,
+      "timestamp_formatted": "00:32.598",
+      "filename": "keyframe_0061_00-32-598.png",
+      "filepath": "keyframes/keyframe_0061_00-32-598.png",
+      "change_percentage": 18.33,
+      "transcript_context": [
+        {
+          "text": "And he just says, give it a month.",
+          "start": 29.05,
+          "end": 30.65
+        },
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.132,
+      "timestamp_formatted": "00:33.132",
+      "filename": "keyframe_0062_00-33-132.png",
+      "filepath": "keyframes/keyframe_0062_00-33-132.png",
+      "change_percentage": 33.18,
+      "transcript_context": [
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.666,
+      "timestamp_formatted": "00:33.665",
+      "filename": "keyframe_0063_00-33-665.png",
+      "filepath": "keyframes/keyframe_0063_00-33-665.png",
+      "change_percentage": 27.89,
+      "transcript_context": [
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.199,
+      "timestamp_formatted": "00:34.198",
+      "filename": "keyframe_0064_00-34-198.png",
+      "filepath": "keyframes/keyframe_0064_00-34-198.png",
+      "change_percentage": 11.84,
+      "transcript_context": [
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.732,
+      "timestamp_formatted": "00:34.732",
+      "filename": "keyframe_0065_00-34-732.png",
+      "filepath": "keyframes/keyframe_0065_00-34-732.png",
+      "change_percentage": 1.45,
+      "transcript_context": [
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.265,
+      "timestamp_formatted": "00:35.265",
+      "filename": "keyframe_0066_00-35-265.png",
+      "filepath": "keyframes/keyframe_0066_00-35-265.png",
+      "change_percentage": 10.69,
+      "transcript_context": [
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.799,
+      "timestamp_formatted": "00:35.798",
+      "filename": "keyframe_0067_00-35-798.png",
+      "filepath": "keyframes/keyframe_0067_00-35-798.png",
+      "change_percentage": 21.91,
+      "transcript_context": [
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.332,
+      "timestamp_formatted": "00:36.332",
+      "filename": "keyframe_0068_00-36-332.png",
+      "filepath": "keyframes/keyframe_0068_00-36-332.png",
+      "change_percentage": 11.16,
+      "transcript_context": [
+        {
+          "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+          "start": 30.65,
+          "end": 34.57
+        },
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 36.865,
+      "timestamp_formatted": "00:36.865",
+      "filename": "keyframe_0069_00-36-865.png",
+      "filepath": "keyframes/keyframe_0069_00-36-865.png",
+      "change_percentage": 14.28,
+      "transcript_context": [
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.399,
+      "timestamp_formatted": "00:37.398",
+      "filename": "keyframe_0070_00-37-398.png",
+      "filepath": "keyframes/keyframe_0070_00-37-398.png",
+      "change_percentage": 14.06,
+      "transcript_context": [
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 37.999,
+      "timestamp_formatted": "00:37.998",
+      "filename": "keyframe_0071_00-37-998.png",
+      "filepath": "keyframes/keyframe_0071_00-37-998.png",
+      "change_percentage": 1.31,
+      "transcript_context": [
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.665,
+      "timestamp_formatted": "00:38.665",
+      "filename": "keyframe_0072_00-38-665.png",
+      "filepath": "keyframes/keyframe_0072_00-38-665.png",
+      "change_percentage": 2.69,
+      "transcript_context": [
+        {
+          "text": "And for 20 years, it said zero.",
+          "start": 34.57,
+          "end": 36.77
+        },
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.199,
+      "timestamp_formatted": "00:39.198",
+      "filename": "keyframe_0073_00-39-198.png",
+      "filepath": "keyframes/keyframe_0073_00-39-198.png",
+      "change_percentage": 46.92,
+      "transcript_context": [
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.732,
+      "timestamp_formatted": "00:39.732",
+      "filename": "keyframe_0074_00-39-732.png",
+      "filepath": "keyframes/keyframe_0074_00-39-732.png",
+      "change_percentage": 46.24,
+      "transcript_context": [
+        {
+          "text": "Now it starts ticking up.",
+          "start": 36.81,
+          "end": 38.25
+        },
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.265,
+      "timestamp_formatted": "00:40.265",
+      "filename": "keyframe_0075_00-40-265.png",
+      "filepath": "keyframes/keyframe_0075_00-40-265.png",
+      "change_percentage": 30.91,
+      "transcript_context": [
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.799,
+      "timestamp_formatted": "00:40.798",
+      "filename": "keyframe_0076_00-40-798.png",
+      "filepath": "keyframes/keyframe_0076_00-40-798.png",
+      "change_percentage": 22.07,
+      "transcript_context": [
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.332,
+      "timestamp_formatted": "00:41.331",
+      "filename": "keyframe_0077_00-41-331.png",
+      "filepath": "keyframes/keyframe_0077_00-41-331.png",
+      "change_percentage": 15.7,
+      "transcript_context": [
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.865,
+      "timestamp_formatted": "00:41.865",
+      "filename": "keyframe_0078_00-41-865.png",
+      "filepath": "keyframes/keyframe_0078_00-41-865.png",
+      "change_percentage": 3.28,
+      "transcript_context": [
+        {
+          "text": "One, then two, then thirty.",
+          "start": 38.25,
+          "end": 39.97
+        },
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.399,
+      "timestamp_formatted": "00:42.398",
+      "filename": "keyframe_0079_00-42-398.png",
+      "filepath": "keyframes/keyframe_0079_00-42-398.png",
+      "change_percentage": 10.99,
+      "transcript_context": [
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.932,
+      "timestamp_formatted": "00:42.931",
+      "filename": "keyframe_0080_00-42-931.png",
+      "filepath": "keyframes/keyframe_0080_00-42-931.png",
+      "change_percentage": 3.75,
+      "transcript_context": [
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.465,
+      "timestamp_formatted": "00:43.465",
+      "filename": "keyframe_0081_00-43-465.png",
+      "filepath": "keyframes/keyframe_0081_00-43-465.png",
+      "change_percentage": 1.22,
+      "transcript_context": [
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 43.999,
+      "timestamp_formatted": "00:43.998",
+      "filename": "keyframe_0082_00-43-998.png",
+      "filepath": "keyframes/keyframe_0082_00-43-998.png",
+      "change_percentage": 11.34,
+      "transcript_context": [
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.532,
+      "timestamp_formatted": "00:44.531",
+      "filename": "keyframe_0083_00-44-531.png",
+      "filepath": "keyframes/keyframe_0083_00-44-531.png",
+      "change_percentage": 10.64,
+      "transcript_context": [
+        {
+          "text": "You see, every safety feature makes you feel a little safer.",
+          "start": 40.01,
+          "end": 43.01
+        },
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 45.065,
+      "timestamp_formatted": "00:45.065",
+      "filename": "keyframe_0084_00-45-065.png",
+      "filepath": "keyframes/keyframe_0084_00-45-065.png",
+      "change_percentage": 5.55,
+      "transcript_context": [
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.632,
+      "timestamp_formatted": "00:45.631",
+      "filename": "keyframe_0085_00-45-631.png",
+      "filepath": "keyframes/keyframe_0085_00-45-631.png",
+      "change_percentage": 1.12,
+      "transcript_context": [
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 46.165,
+      "timestamp_formatted": "00:46.165",
+      "filename": "keyframe_0086_00-46-165.png",
+      "filepath": "keyframes/keyframe_0086_00-46-165.png",
+      "change_percentage": 26.7,
+      "transcript_context": [
+        {
+          "text": "Also, you drive a little worse.",
+          "start": 43.1,
+          "end": 44.54
+        },
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.698,
+      "timestamp_formatted": "00:46.698",
+      "filename": "keyframe_0087_00-46-698.png",
+      "filepath": "keyframes/keyframe_0087_00-46-698.png",
+      "change_percentage": 23.74,
+      "transcript_context": [
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.232,
+      "timestamp_formatted": "00:47.231",
+      "filename": "keyframe_0088_00-47-231.png",
+      "filepath": "keyframes/keyframe_0088_00-47-231.png",
+      "change_percentage": 22.44,
+      "transcript_context": [
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.765,
+      "timestamp_formatted": "00:47.765",
+      "filename": "keyframe_0089_00-47-765.png",
+      "filepath": "keyframes/keyframe_0089_00-47-765.png",
+      "change_percentage": 9.81,
+      "transcript_context": [
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.298,
+      "timestamp_formatted": "00:48.298",
+      "filename": "keyframe_0090_00-48-298.png",
+      "filepath": "keyframes/keyframe_0090_00-48-298.png",
+      "change_percentage": 36.5,
+      "transcript_context": [
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.832,
+      "timestamp_formatted": "00:48.831",
+      "filename": "keyframe_0091_00-48-831.png",
+      "filepath": "keyframes/keyframe_0091_00-48-831.png",
+      "change_percentage": 2.46,
+      "transcript_context": [
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.365,
+      "timestamp_formatted": "00:49.365",
+      "filename": "keyframe_0092_00-49-365.png",
+      "filepath": "keyframes/keyframe_0092_00-49-365.png",
+      "change_percentage": 8.19,
+      "transcript_context": [
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 49.898,
+      "timestamp_formatted": "00:49.898",
+      "filename": "keyframe_0093_00-49-898.png",
+      "filepath": "keyframes/keyframe_0093_00-49-898.png",
+      "change_percentage": 10.73,
+      "transcript_context": [
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.432,
+      "timestamp_formatted": "00:50.431",
+      "filename": "keyframe_0094_00-50-431.png",
+      "filepath": "keyframes/keyframe_0094_00-50-431.png",
+      "change_percentage": 5.28,
+      "transcript_context": [
+        {
+          "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+          "start": 44.54,
+          "end": 48.94
+        },
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 50.965,
+      "timestamp_formatted": "00:50.964",
+      "filename": "keyframe_0095_00-50-964.png",
+      "filepath": "keyframes/keyframe_0095_00-50-964.png",
+      "change_percentage": 15.36,
+      "transcript_context": [
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.498,
+      "timestamp_formatted": "00:51.498",
+      "filename": "keyframe_0096_00-51-498.png",
+      "filepath": "keyframes/keyframe_0096_00-51-498.png",
+      "change_percentage": 27.51,
+      "transcript_context": [
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 52.032,
+      "timestamp_formatted": "00:52.031",
+      "filename": "keyframe_0097_00-52-031.png",
+      "filepath": "keyframes/keyframe_0097_00-52-031.png",
+      "change_percentage": 5.85,
+      "transcript_context": [
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.565,
+      "timestamp_formatted": "00:52.564",
+      "filename": "keyframe_0098_00-52-564.png",
+      "filepath": "keyframes/keyframe_0098_00-52-564.png",
+      "change_percentage": 5.69,
+      "transcript_context": [
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 53.098,
+      "timestamp_formatted": "00:53.098",
+      "filename": "keyframe_0099_00-53-098.png",
+      "filepath": "keyframes/keyframe_0099_00-53-098.png",
+      "change_percentage": 1.55,
+      "transcript_context": [
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.698,
+      "timestamp_formatted": "00:53.698",
+      "filename": "keyframe_0100_00-53-698.png",
+      "filepath": "keyframes/keyframe_0100_00-53-698.png",
+      "change_percentage": 1.07,
+      "transcript_context": [
+        {
+          "text": "But with a spike pointed at your chest, nobody tailgates.",
+          "start": 48.94,
+          "end": 51.98
+        },
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 54.232,
+      "timestamp_formatted": "00:54.231",
+      "filename": "keyframe_0101_00-54-231.png",
+      "filepath": "keyframes/keyframe_0101_00-54-231.png",
+      "change_percentage": 20.86,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.765,
+      "timestamp_formatted": "00:54.764",
+      "filename": "keyframe_0102_00-54-764.png",
+      "filepath": "keyframes/keyframe_0102_00-54-764.png",
+      "change_percentage": 34.15,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 55.298,
+      "timestamp_formatted": "00:55.298",
+      "filename": "keyframe_0103_00-55-298.png",
+      "filepath": "keyframes/keyframe_0103_00-55-298.png",
+      "change_percentage": 2.29,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.831,
+      "timestamp_formatted": "00:55.831",
+      "filename": "keyframe_0104_00-55-831.png",
+      "filepath": "keyframes/keyframe_0104_00-55-831.png",
+      "change_percentage": 38.44,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.365,
+      "timestamp_formatted": "00:56.364",
+      "filename": "keyframe_0105_00-56-364.png",
+      "filepath": "keyframes/keyframe_0105_00-56-364.png",
+      "change_percentage": 20.71,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 56.898,
+      "timestamp_formatted": "00:56.898",
+      "filename": "keyframe_0106_00-56-898.png",
+      "filepath": "keyframes/keyframe_0106_00-56-898.png",
+      "change_percentage": 4.11,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.431,
+      "timestamp_formatted": "00:57.431",
+      "filename": "keyframe_0107_00-57-431.png",
+      "filepath": "keyframes/keyframe_0107_00-57-431.png",
+      "change_percentage": 3.45,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 57.965,
+      "timestamp_formatted": "00:57.964",
+      "filename": "keyframe_0108_00-57-964.png",
+      "filepath": "keyframes/keyframe_0108_00-57-964.png",
+      "change_percentage": 2.26,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.498,
+      "timestamp_formatted": "00:58.498",
+      "filename": "keyframe_0109_00-58-498.png",
+      "filepath": "keyframes/keyframe_0109_00-58-498.png",
+      "change_percentage": 34.77,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 59.031,
+      "timestamp_formatted": "00:59.031",
+      "filename": "keyframe_0110_00-59-031.png",
+      "filepath": "keyframes/keyframe_0110_00-59-031.png",
+      "change_percentage": 26.59,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 59.565,
+      "timestamp_formatted": "00:59.564",
+      "filename": "keyframe_0111_00-59-564.png",
+      "filepath": "keyframes/keyframe_0111_00-59-564.png",
+      "change_percentage": 11.72,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 60.098,
+      "timestamp_formatted": "01:00.097",
+      "filename": "keyframe_0112_01-00-097.png",
+      "filepath": "keyframes/keyframe_0112_01-00-097.png",
+      "change_percentage": 9.19,
+      "transcript_context": [
+        {
+          "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+          "start": 51.98,
+          "end": 60.02
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "If every car had a spike on the steering wheel, fewer people would die. You see, this city has the worst drivers in the country, and their traffic chief had tried everything. He made everyone buckle up, and somehow, the crashes didn't budge. So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before. So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest. By morning, there's a crowd outside his office. Are you insane? And he just says, give it a month. But right above that crowd, there's a sign that counts the days since the last crash. And for 20 years, it said zero. Now it starts ticking up. One, then two, then thirty. You see, every safety feature makes you feel a little safer. Also, you drive a little worse. Those seatbelts made people speed, and the taxis with better brakes just slammed on them later. But with a spike pointed at your chest, nobody tailgates. People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.72,
+        "text": "If every car had a spike on the steering wheel, fewer people would die.",
+        "words": [
+          {
+            "word": "If",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "every",
+            "start": 0.24,
+            "end": 0.44
+          },
+          {
+            "word": "car",
+            "start": 0.56,
+            "end": 0.76
+          },
+          {
+            "word": "had",
+            "start": 0.8,
+            "end": 0.96
+          },
+          {
+            "word": "a",
+            "start": 0.96,
+            "end": 1.12
+          },
+          {
+            "word": "spike",
+            "start": 1.12,
+            "end": 1.48
+          },
+          {
+            "word": "on",
+            "start": 1.52,
+            "end": 1.6
+          },
+          {
+            "word": "the",
+            "start": 1.6,
+            "end": 1.68
+          },
+          {
+            "word": "steering",
+            "start": 1.68,
+            "end": 2.08
+          },
+          {
+            "word": "wheel,",
+            "start": 2.08,
+            "end": 2.48
+          },
+          {
+            "word": "fewer",
+            "start": 2.48,
+            "end": 2.88
+          },
+          {
+            "word": "people",
+            "start": 2.88,
+            "end": 3.04
+          },
+          {
+            "word": "would",
+            "start": 3.04,
+            "end": 3.2
+          },
+          {
+            "word": "die.",
+            "start": 3.2,
+            "end": 3.72
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 3,
+          "timestamp": 1.6,
+          "filename": "keyframe_0003_00-01-599.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.84,
+        "end": 8.84,
+        "text": "You see, this city has the worst drivers in the country, and their traffic chief had tried everything.",
+        "words": [
+          {
+            "word": "You",
+            "start": 3.84,
+            "end": 4.0
+          },
+          {
+            "word": "see,",
+            "start": 4.0,
+            "end": 4.24
+          },
+          {
+            "word": "this",
+            "start": 4.24,
+            "end": 4.44
+          },
+          {
+            "word": "city",
+            "start": 4.48,
+            "end": 4.8
+          },
+          {
+            "word": "has",
+            "start": 4.8,
+            "end": 4.96
+          },
+          {
+            "word": "the",
+            "start": 4.96,
+            "end": 5.16
+          },
+          {
+            "word": "worst",
+            "start": 5.2,
+            "end": 5.52
+          },
+          {
+            "word": "drivers",
+            "start": 5.52,
+            "end": 6.04
+          },
+          {
+            "word": "in",
+            "start": 6.08,
+            "end": 6.16
+          },
+          {
+            "word": "the",
+            "start": 6.16,
+            "end": 6.24
+          },
+          {
+            "word": "country,",
+            "start": 6.24,
+            "end": 6.72
+          },
+          {
+            "word": "and",
+            "start": 6.72,
+            "end": 6.88
+          },
+          {
+            "word": "their",
+            "start": 6.88,
+            "end": 7.04
+          },
+          {
+            "word": "traffic",
+            "start": 7.04,
+            "end": 7.36
+          },
+          {
+            "word": "chief",
+            "start": 7.36,
+            "end": 7.68
+          },
+          {
+            "word": "had",
+            "start": 7.68,
+            "end": 7.88
+          },
+          {
+            "word": "tried",
+            "start": 7.92,
+            "end": 8.32
+          },
+          {
+            "word": "everything.",
+            "start": 8.32,
+            "end": 8.84
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 12,
+          "timestamp": 6.433,
+          "filename": "keyframe_0012_00-06-433.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 8.88,
+        "end": 12.52,
+        "text": "He made everyone buckle up, and somehow, the crashes didn't budge.",
+        "words": [
+          {
+            "word": "He",
+            "start": 8.88,
+            "end": 9.04
+          },
+          {
+            "word": "made",
+            "start": 9.04,
+            "end": 9.24
+          },
+          {
+            "word": "everyone",
+            "start": 9.28,
+            "end": 9.68
+          },
+          {
+            "word": "buckle",
+            "start": 9.68,
+            "end": 10.16
+          },
+          {
+            "word": "up,",
+            "start": 10.16,
+            "end": 10.48
+          },
+          {
+            "word": "and",
+            "start": 10.48,
+            "end": 10.64
+          },
+          {
+            "word": "somehow,",
+            "start": 10.64,
+            "end": 11.12
+          },
+          {
+            "word": "the",
+            "start": 11.12,
+            "end": 11.28
+          },
+          {
+            "word": "crashes",
+            "start": 11.28,
+            "end": 11.76
+          },
+          {
+            "word": "didn't",
+            "start": 11.76,
+            "end": 12.0
+          },
+          {
+            "word": "budge.",
+            "start": 12.0,
+            "end": 12.52
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 20,
+          "timestamp": 10.7,
+          "filename": "keyframe_0020_00-10-699.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 12.56,
+        "end": 17.88,
+        "text": "So he gave every taxi in the city brand new brakes, and those taxis crashed just as much as before.",
+        "words": [
+          {
+            "word": "So",
+            "start": 12.56,
+            "end": 12.76
+          },
+          {
+            "word": "he",
+            "start": 12.8,
+            "end": 12.88
+          },
+          {
+            "word": "gave",
+            "start": 12.88,
+            "end": 13.2
+          },
+          {
+            "word": "every",
+            "start": 13.2,
+            "end": 13.4
+          },
+          {
+            "word": "taxi",
+            "start": 13.44,
+            "end": 13.92
+          },
+          {
+            "word": "in",
+            "start": 13.92,
+            "end": 14.0
+          },
+          {
+            "word": "the",
+            "start": 14.0,
+            "end": 14.08
+          },
+          {
+            "word": "city",
+            "start": 14.08,
+            "end": 14.44
+          },
+          {
+            "word": "brand",
+            "start": 14.48,
+            "end": 14.8
+          },
+          {
+            "word": "new",
+            "start": 14.8,
+            "end": 14.96
+          },
+          {
+            "word": "brakes,",
+            "start": 14.96,
+            "end": 15.52
+          },
+          {
+            "word": "and",
+            "start": 15.52,
+            "end": 15.68
+          },
+          {
+            "word": "those",
+            "start": 15.68,
+            "end": 15.84
+          },
+          {
+            "word": "taxis",
+            "start": 15.84,
+            "end": 16.32
+          },
+          {
+            "word": "crashed",
+            "start": 16.32,
+            "end": 16.72
+          },
+          {
+            "word": "just",
+            "start": 16.72,
+            "end": 16.92
+          },
+          {
+            "word": "as",
+            "start": 16.96,
+            "end": 17.12
+          },
+          {
+            "word": "much",
+            "start": 17.12,
+            "end": 17.28
+          },
+          {
+            "word": "as",
+            "start": 17.28,
+            "end": 17.44
+          },
+          {
+            "word": "before.",
+            "start": 17.44,
+            "end": 17.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 28,
+          "timestamp": 14.966,
+          "filename": "keyframe_0028_00-14-966.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 18.0,
+        "end": 25.81,
+        "text": "So one night, he goes through the city car by car and bolts a long steel spike to the middle of Every steering wheel, pointing right at the driver's chest.",
+        "words": [
+          {
+            "word": "So",
+            "start": 18.0,
+            "end": 18.16
+          },
+          {
+            "word": "one",
+            "start": 18.16,
+            "end": 18.32
+          },
+          {
+            "word": "night,",
+            "start": 18.32,
+            "end": 18.64
+          },
+          {
+            "word": "he",
+            "start": 18.64,
+            "end": 18.8
+          },
+          {
+            "word": "goes",
+            "start": 18.8,
+            "end": 19.04
+          },
+          {
+            "word": "through",
+            "start": 19.04,
+            "end": 19.2
+          },
+          {
+            "word": "the",
+            "start": 19.2,
+            "end": 19.28
+          },
+          {
+            "word": "city",
+            "start": 19.28,
+            "end": 19.6
+          },
+          {
+            "word": "car",
+            "start": 19.6,
+            "end": 19.8
+          },
+          {
+            "word": "by",
+            "start": 19.92,
+            "end": 20.12
+          },
+          {
+            "word": "car",
+            "start": 20.16,
+            "end": 20.36
+          },
+          {
+            "word": "and",
+            "start": 20.4,
+            "end": 20.56
+          },
+          {
+            "word": "bolts",
+            "start": 20.56,
+            "end": 21.04
+          },
+          {
+            "word": "a",
+            "start": 21.04,
+            "end": 21.2
+          },
+          {
+            "word": "long",
+            "start": 21.2,
+            "end": 21.4
+          },
+          {
+            "word": "steel",
+            "start": 21.44,
+            "end": 21.84
+          },
+          {
+            "word": "spike",
+            "start": 21.84,
+            "end": 22.2
+          },
+          {
+            "word": "to",
+            "start": 22.24,
+            "end": 22.32
+          },
+          {
+            "word": "the",
+            "start": 22.32,
+            "end": 22.4
+          },
+          {
+            "word": "middle",
+            "start": 22.4,
+            "end": 22.64
+          },
+          {
+            "word": "of",
+            "start": 22.64,
+            "end": 22.84
+          },
+          {
+            "word": "Every",
+            "start": 23.21,
+            "end": 23.45
+          },
+          {
+            "word": "steering",
+            "start": 23.45,
+            "end": 23.85
+          },
+          {
+            "word": "wheel,",
+            "start": 23.85,
+            "end": 24.17
+          },
+          {
+            "word": "pointing",
+            "start": 24.17,
+            "end": 24.49
+          },
+          {
+            "word": "right",
+            "start": 24.49,
+            "end": 24.69
+          },
+          {
+            "word": "at",
+            "start": 24.73,
+            "end": 24.81
+          },
+          {
+            "word": "the",
+            "start": 24.81,
+            "end": 24.89
+          },
+          {
+            "word": "driver's",
+            "start": 24.89,
+            "end": 25.37
+          },
+          {
+            "word": "chest.",
+            "start": 25.37,
+            "end": 25.81
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 41,
+          "timestamp": 21.933,
+          "filename": "keyframe_0041_00-21-932.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 25.85,
+        "end": 28.05,
+        "text": "By morning, there's a crowd outside his office.",
+        "words": [
+          {
+            "word": "By",
+            "start": 25.85,
+            "end": 26.01
+          },
+          {
+            "word": "morning,",
+            "start": 26.01,
+            "end": 26.41
+          },
+          {
+            "word": "there's",
+            "start": 26.41,
+            "end": 26.65
+          },
+          {
+            "word": "a",
+            "start": 26.65,
+            "end": 26.73
+          },
+          {
+            "word": "crowd",
+            "start": 26.73,
+            "end": 27.05
+          },
+          {
+            "word": "outside",
+            "start": 27.05,
+            "end": 27.45
+          },
+          {
+            "word": "his",
+            "start": 27.45,
+            "end": 27.61
+          },
+          {
+            "word": "office.",
+            "start": 27.61,
+            "end": 28.05
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 50,
+          "timestamp": 26.732,
+          "filename": "keyframe_0050_00-26-732.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 28.09,
+        "end": 29.05,
+        "text": "Are you insane?",
+        "words": [
+          {
+            "word": "Are",
+            "start": 28.09,
+            "end": 28.25
+          },
+          {
+            "word": "you",
+            "start": 28.25,
+            "end": 28.41
+          },
+          {
+            "word": "insane?",
+            "start": 28.41,
+            "end": 29.05
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 53,
+          "timestamp": 28.332,
+          "filename": "keyframe_0053_00-28-332.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 29.05,
+        "end": 30.65,
+        "text": "And he just says, give it a month.",
+        "words": [
+          {
+            "word": "And",
+            "start": 29.05,
+            "end": 29.21
+          },
+          {
+            "word": "he",
+            "start": 29.21,
+            "end": 29.37
+          },
+          {
+            "word": "just",
+            "start": 29.37,
+            "end": 29.45
+          },
+          {
+            "word": "says,",
+            "start": 29.45,
+            "end": 29.85
+          },
+          {
+            "word": "give",
+            "start": 29.85,
+            "end": 30.01
+          },
+          {
+            "word": "it",
+            "start": 30.01,
+            "end": 30.17
+          },
+          {
+            "word": "a",
+            "start": 30.17,
+            "end": 30.25
+          },
+          {
+            "word": "month.",
+            "start": 30.25,
+            "end": 30.65
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 56,
+          "timestamp": 29.932,
+          "filename": "keyframe_0056_00-29-932.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 30.65,
+        "end": 34.57,
+        "text": "But right above that crowd, there's a sign that counts the days since the last crash.",
+        "words": [
+          {
+            "word": "But",
+            "start": 30.65,
+            "end": 30.81
+          },
+          {
+            "word": "right",
+            "start": 30.81,
+            "end": 30.97
+          },
+          {
+            "word": "above",
+            "start": 30.97,
+            "end": 31.29
+          },
+          {
+            "word": "that",
+            "start": 31.29,
+            "end": 31.45
+          },
+          {
+            "word": "crowd,",
+            "start": 31.45,
+            "end": 31.93
+          },
+          {
+            "word": "there's",
+            "start": 31.93,
+            "end": 32.09
+          },
+          {
+            "word": "a",
+            "start": 32.09,
+            "end": 32.17
+          },
+          {
+            "word": "sign",
+            "start": 32.17,
+            "end": 32.49
+          },
+          {
+            "word": "that",
+            "start": 32.49,
+            "end": 32.65
+          },
+          {
+            "word": "counts",
+            "start": 32.65,
+            "end": 32.97
+          },
+          {
+            "word": "the",
+            "start": 32.97,
+            "end": 33.13
+          },
+          {
+            "word": "days",
+            "start": 33.13,
+            "end": 33.45
+          },
+          {
+            "word": "since",
+            "start": 33.45,
+            "end": 33.69
+          },
+          {
+            "word": "the",
+            "start": 33.69,
+            "end": 33.85
+          },
+          {
+            "word": "last",
+            "start": 33.85,
+            "end": 34.01
+          },
+          {
+            "word": "crash.",
+            "start": 34.01,
+            "end": 34.57
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 61,
+          "timestamp": 32.599,
+          "filename": "keyframe_0061_00-32-598.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 34.57,
+        "end": 36.77,
+        "text": "And for 20 years, it said zero.",
+        "words": [
+          {
+            "word": "And",
+            "start": 34.57,
+            "end": 34.73
+          },
+          {
+            "word": "for",
+            "start": 34.73,
+            "end": 34.89
+          },
+          {
+            "word": "20",
+            "start": 34.89,
+            "end": 35.29
+          },
+          {
+            "word": "years,",
+            "start": 35.29,
+            "end": 35.61
+          },
+          {
+            "word": "it",
+            "start": 35.61,
+            "end": 35.81
+          },
+          {
+            "word": "said",
+            "start": 35.85,
+            "end": 36.05
+          },
+          {
+            "word": "zero.",
+            "start": 36.09,
+            "end": 36.77
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 67,
+          "timestamp": 35.799,
+          "filename": "keyframe_0067_00-35-798.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 36.81,
+        "end": 38.25,
+        "text": "Now it starts ticking up.",
+        "words": [
+          {
+            "word": "Now",
+            "start": 36.81,
+            "end": 37.01
+          },
+          {
+            "word": "it",
+            "start": 37.05,
+            "end": 37.25
+          },
+          {
+            "word": "starts",
+            "start": 37.29,
+            "end": 37.53
+          },
+          {
+            "word": "ticking",
+            "start": 37.53,
+            "end": 37.93
+          },
+          {
+            "word": "up.",
+            "start": 37.93,
+            "end": 38.25
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 70,
+          "timestamp": 37.399,
+          "filename": "keyframe_0070_00-37-398.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 38.25,
+        "end": 39.97,
+        "text": "One, then two, then thirty.",
+        "words": [
+          {
+            "word": "One,",
+            "start": 38.25,
+            "end": 38.65
+          },
+          {
+            "word": "then",
+            "start": 38.65,
+            "end": 38.85
+          },
+          {
+            "word": "two,",
+            "start": 38.89,
+            "end": 39.29
+          },
+          {
+            "word": "then",
+            "start": 39.29,
+            "end": 39.45
+          },
+          {
+            "word": "thirty.",
+            "start": 39.45,
+            "end": 39.97
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 73,
+          "timestamp": 39.199,
+          "filename": "keyframe_0073_00-39-198.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 40.01,
+        "end": 43.01,
+        "text": "You see, every safety feature makes you feel a little safer.",
+        "words": [
+          {
+            "word": "You",
+            "start": 40.01,
+            "end": 40.17
+          },
+          {
+            "word": "see,",
+            "start": 40.17,
+            "end": 40.41
+          },
+          {
+            "word": "every",
+            "start": 40.41,
+            "end": 40.61
+          },
+          {
+            "word": "safety",
+            "start": 40.65,
+            "end": 41.05
+          },
+          {
+            "word": "feature",
+            "start": 41.05,
+            "end": 41.45
+          },
+          {
+            "word": "makes",
+            "start": 41.45,
+            "end": 41.69
+          },
+          {
+            "word": "you",
+            "start": 41.69,
+            "end": 41.85
+          },
+          {
+            "word": "feel",
+            "start": 41.85,
+            "end": 42.05
+          },
+          {
+            "word": "a",
+            "start": 42.09,
+            "end": 42.25
+          },
+          {
+            "word": "little",
+            "start": 42.25,
+            "end": 42.45
+          },
+          {
+            "word": "safer.",
+            "start": 42.49,
+            "end": 43.01
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 77,
+          "timestamp": 41.332,
+          "filename": "keyframe_0077_00-41-331.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 43.1,
+        "end": 44.54,
+        "text": "Also, you drive a little worse.",
+        "words": [
+          {
+            "word": "Also,",
+            "start": 43.1,
+            "end": 43.42
+          },
+          {
+            "word": "you",
+            "start": 43.42,
+            "end": 43.58
+          },
+          {
+            "word": "drive",
+            "start": 43.58,
+            "end": 43.9
+          },
+          {
+            "word": "a",
+            "start": 43.9,
+            "end": 43.98
+          },
+          {
+            "word": "little",
+            "start": 43.98,
+            "end": 44.14
+          },
+          {
+            "word": "worse.",
+            "start": 44.14,
+            "end": 44.54
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 82,
+          "timestamp": 43.999,
+          "filename": "keyframe_0082_00-43-998.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 44.54,
+        "end": 48.94,
+        "text": "Those seatbelts made people speed, and the taxis with better brakes just slammed on them later.",
+        "words": [
+          {
+            "word": "Those",
+            "start": 44.54,
+            "end": 44.7
+          },
+          {
+            "word": "seatbelts",
+            "start": 44.7,
+            "end": 45.42
+          },
+          {
+            "word": "made",
+            "start": 45.42,
+            "end": 45.58
+          },
+          {
+            "word": "people",
+            "start": 45.58,
+            "end": 45.78
+          },
+          {
+            "word": "speed,",
+            "start": 45.82,
+            "end": 46.3
+          },
+          {
+            "word": "and",
+            "start": 46.3,
+            "end": 46.46
+          },
+          {
+            "word": "the",
+            "start": 46.46,
+            "end": 46.54
+          },
+          {
+            "word": "taxis",
+            "start": 46.54,
+            "end": 46.94
+          },
+          {
+            "word": "with",
+            "start": 46.94,
+            "end": 47.1
+          },
+          {
+            "word": "better",
+            "start": 47.1,
+            "end": 47.26
+          },
+          {
+            "word": "brakes",
+            "start": 47.26,
+            "end": 47.74
+          },
+          {
+            "word": "just",
+            "start": 47.74,
+            "end": 47.9
+          },
+          {
+            "word": "slammed",
+            "start": 47.9,
+            "end": 48.3
+          },
+          {
+            "word": "on",
+            "start": 48.3,
+            "end": 48.46
+          },
+          {
+            "word": "them",
+            "start": 48.46,
+            "end": 48.62
+          },
+          {
+            "word": "later.",
+            "start": 48.62,
+            "end": 48.94
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 87,
+          "timestamp": 46.698,
+          "filename": "keyframe_0087_00-46-698.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 48.94,
+        "end": 51.98,
+        "text": "But with a spike pointed at your chest, nobody tailgates.",
+        "words": [
+          {
+            "word": "But",
+            "start": 48.94,
+            "end": 49.1
+          },
+          {
+            "word": "with",
+            "start": 49.1,
+            "end": 49.26
+          },
+          {
+            "word": "a",
+            "start": 49.26,
+            "end": 49.34
+          },
+          {
+            "word": "spike",
+            "start": 49.34,
+            "end": 49.7
+          },
+          {
+            "word": "pointed",
+            "start": 49.74,
+            "end": 50.06
+          },
+          {
+            "word": "at",
+            "start": 50.06,
+            "end": 50.14
+          },
+          {
+            "word": "your",
+            "start": 50.14,
+            "end": 50.3
+          },
+          {
+            "word": "chest,",
+            "start": 50.3,
+            "end": 50.74
+          },
+          {
+            "word": "nobody",
+            "start": 50.78,
+            "end": 51.14
+          },
+          {
+            "word": "tailgates.",
+            "start": 51.18,
+            "end": 51.98
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 94,
+          "timestamp": 50.432,
+          "filename": "keyframe_0094_00-50-431.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 51.98,
+        "end": 60.02,
+        "text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+        "words": [
+          {
+            "word": "People",
+            "start": 51.98,
+            "end": 52.14
+          },
+          {
+            "word": "stop",
+            "start": 52.14,
+            "end": 52.38
+          },
+          {
+            "word": "at",
+            "start": 52.38,
+            "end": 52.54
+          },
+          {
+            "word": "yellow",
+            "start": 52.54,
+            "end": 52.78
+          },
+          {
+            "word": "lights",
+            "start": 52.78,
+            "end": 53.1
+          },
+          {
+            "word": "like",
+            "start": 53.1,
+            "end": 53.26
+          },
+          {
+            "word": "they're",
+            "start": 53.26,
+            "end": 53.42
+          },
+          {
+            "word": "red,",
+            "start": 53.42,
+            "end": 53.82
+          },
+          {
+            "word": "and",
+            "start": 53.82,
+            "end": 53.9
+          },
+          {
+            "word": "the",
+            "start": 53.9,
+            "end": 53.98
+          },
+          {
+            "word": "guy",
+            "start": 53.98,
+            "end": 54.14
+          },
+          {
+            "word": "who's",
+            "start": 54.14,
+            "end": 54.38
+          },
+          {
+            "word": "texted",
+            "start": 54.38,
+            "end": 54.78
+          },
+          {
+            "word": "behind",
+            "start": 54.78,
+            "end": 55.02
+          },
+          {
+            "word": "the",
+            "start": 55.02,
+            "end": 55.1
+          },
+          {
+            "word": "wheel",
+            "start": 55.1,
+            "end": 55.42
+          },
+          {
+            "word": "for",
+            "start": 55.42,
+            "end": 55.58
+          },
+          {
+            "word": "10",
+            "start": 55.58,
+            "end": 55.82
+          },
+          {
+            "word": "years",
+            "start": 55.82,
+            "end": 56.02
+          },
+          {
+            "word": "is",
+            "start": 56.14,
+            "end": 56.3
+          },
+          {
+            "word": "driving",
+            "start": 56.3,
+            "end": 56.7
+          },
+          {
+            "word": "with",
+            "start": 56.7,
+            "end": 56.86
+          },
+          {
+            "word": "both",
+            "start": 56.86,
+            "end": 57.18
+          },
+          {
+            "word": "hands",
+            "start": 57.18,
+            "end": 57.42
+          },
+          {
+            "word": "at",
+            "start": 57.42,
+            "end": 57.58
+          },
+          {
+            "word": "10",
+            "start": 57.58,
+            "end": 57.82
+          },
+          {
+            "word": "and",
+            "start": 57.82,
+            "end": 57.98
+          },
+          {
+            "word": "2",
+            "start": 57.98,
+            "end": 58.26
+          },
+          {
+            "word": "and",
+            "start": 58.3,
+            "end": 58.46
+          },
+          {
+            "word": "his",
+            "start": 58.46,
+            "end": 58.62
+          },
+          {
+            "word": "seat",
+            "start": 58.62,
+            "end": 58.94
+          },
+          {
+            "word": "pushed",
+            "start": 58.94,
+            "end": 59.26
+          },
+          {
+            "word": "all",
+            "start": 59.26,
+            "end": 59.42
+          },
+          {
+            "word": "the",
+            "start": 59.42,
+            "end": 59.5
+          },
+          {
+            "word": "way",
+            "start": 59.5,
+            "end": 59.66
+          },
+          {
+            "word": "back.",
+            "start": 59.66,
+            "end": 60.02
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 104,
+          "timestamp": 55.831,
+          "filename": "keyframe_0104_00-55-831.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:18",
+    "transcription": "00:00:09",
+    "total": "00:00:28",
+    "keyframes_extraction_seconds": 18.43,
+    "transcription_seconds": 9.61,
+    "total_seconds": 28.04
+  }
+}
