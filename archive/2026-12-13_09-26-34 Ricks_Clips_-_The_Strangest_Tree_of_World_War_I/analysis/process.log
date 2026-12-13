@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_The_Strangest_Tree_of_World_War_I.webm
+Output: /root/video-to-code-skill-storage/analysis/The_Strangest_Tree_of_World_War_I
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 66.70s
+  Extracted 125 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 14 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/The_Strangest_Tree_of_World_War_I/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/The_Strangest_Tree_of_World_War_I/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/The_Strangest_Tree_of_World_War_I/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 125
+  Transcript segments: 14
+  Duration: 66.3s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:23
+    Transcription:        00:00:12
+    Total:                00:00:36

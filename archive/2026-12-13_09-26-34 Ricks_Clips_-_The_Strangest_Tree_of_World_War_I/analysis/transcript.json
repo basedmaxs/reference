@@ -1,0 +1,1403 @@
+{
+  "language": "en",
+  "full_text": "He cut down a tree on the battlefield and put a fake one in its place. You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree. And anybody who sticks his head up out there gets shot. So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same. By sunrise, the enemy's staring right at it, and nobody notices a thing. But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them. So their general sends a patrol to check that dead tree. There's not one footprint in the mud around it. But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud. Bark flies everywhere, and nothing happens. Just a dead tree. You see, that tree was never wood. Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint. And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.64,
+      "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+      "words": [
+        {
+          "word": "He",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "cut",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "word": "down",
+          "start": 0.48,
+          "end": 0.64
+        },
+        {
+          "word": "a",
+          "start": 0.64,
+          "end": 0.72
+        },
+        {
+          "word": "tree",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "word": "on",
+          "start": 0.96,
+          "end": 1.12
+        },
+        {
+          "word": "the",
+          "start": 1.12,
+          "end": 1.2
+        },
+        {
+          "word": "battlefield",
+          "start": 1.2,
+          "end": 1.92
+        },
+        {
+          "word": "and",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "word": "put",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "word": "a",
+          "start": 2.24,
+          "end": 2.32
+        },
+        {
+          "word": "fake",
+          "start": 2.32,
+          "end": 2.64
+        },
+        {
+          "word": "one",
+          "start": 2.64,
+          "end": 2.84
+        },
+        {
+          "word": "in",
+          "start": 2.88,
+          "end": 3.04
+        },
+        {
+          "word": "its",
+          "start": 3.04,
+          "end": 3.2
+        },
+        {
+          "word": "place.",
+          "start": 3.2,
+          "end": 3.64
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 3,
+        "timestamp": 1.6,
+        "filename": "keyframe_0003_00-01-599.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.76,
+      "end": 9.48,
+      "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+      "words": [
+        {
+          "word": "You",
+          "start": 3.76,
+          "end": 3.92
+        },
+        {
+          "word": "see,",
+          "start": 3.92,
+          "end": 4.24
+        },
+        {
+          "word": "between",
+          "start": 4.24,
+          "end": 4.44
+        },
+        {
+          "word": "the",
+          "start": 4.48,
+          "end": 4.64
+        },
+        {
+          "word": "two",
+          "start": 4.64,
+          "end": 4.8
+        },
+        {
+          "word": "armies'",
+          "start": 4.8,
+          "end": 5.28
+        },
+        {
+          "word": "trenches,",
+          "start": 5.28,
+          "end": 5.84
+        },
+        {
+          "word": "there's",
+          "start": 5.84,
+          "end": 6.08
+        },
+        {
+          "word": "a",
+          "start": 6.08,
+          "end": 6.16
+        },
+        {
+          "word": "strip",
+          "start": 6.16,
+          "end": 6.48
+        },
+        {
+          "word": "of",
+          "start": 6.48,
+          "end": 6.64
+        },
+        {
+          "word": "mud",
+          "start": 6.64,
+          "end": 6.96
+        },
+        {
+          "word": "where",
+          "start": 6.96,
+          "end": 7.16
+        },
+        {
+          "word": "nothing's",
+          "start": 7.2,
+          "end": 7.68
+        },
+        {
+          "word": "alive",
+          "start": 7.68,
+          "end": 8.04
+        },
+        {
+          "word": "except",
+          "start": 8.08,
+          "end": 8.4
+        },
+        {
+          "word": "one",
+          "start": 8.4,
+          "end": 8.6
+        },
+        {
+          "word": "dead",
+          "start": 8.64,
+          "end": 8.96
+        },
+        {
+          "word": "tree.",
+          "start": 8.96,
+          "end": 9.48
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 12,
+        "timestamp": 6.4,
+        "filename": "keyframe_0012_00-06-399.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.52,
+      "end": 12.2,
+      "text": "And anybody who sticks his head up out there gets shot.",
+      "words": [
+        {
+          "word": "And",
+          "start": 9.52,
+          "end": 9.68
+        },
+        {
+          "word": "anybody",
+          "start": 9.68,
+          "end": 10.08
+        },
+        {
+          "word": "who",
+          "start": 10.08,
+          "end": 10.16
+        },
+        {
+          "word": "sticks",
+          "start": 10.16,
+          "end": 10.48
+        },
+        {
+          "word": "his",
+          "start": 10.48,
+          "end": 10.64
+        },
+        {
+          "word": "head",
+          "start": 10.64,
+          "end": 10.8
+        },
+        {
+          "word": "up",
+          "start": 10.8,
+          "end": 10.96
+        },
+        {
+          "word": "out",
+          "start": 10.96,
+          "end": 11.12
+        },
+        {
+          "word": "there",
+          "start": 11.12,
+          "end": 11.32
+        },
+        {
+          "word": "gets",
+          "start": 11.36,
+          "end": 11.68
+        },
+        {
+          "word": "shot.",
+          "start": 11.68,
+          "end": 12.2
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 20,
+        "timestamp": 10.8,
+        "filename": "keyframe_0020_00-10-799.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.24,
+      "end": 22.85,
+      "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+      "words": [
+        {
+          "word": "So,",
+          "start": 12.24,
+          "end": 12.56
+        },
+        {
+          "word": "one",
+          "start": 12.56,
+          "end": 12.72
+        },
+        {
+          "word": "night,",
+          "start": 12.72,
+          "end": 13.12
+        },
+        {
+          "word": "while",
+          "start": 13.12,
+          "end": 13.36
+        },
+        {
+          "word": "his",
+          "start": 13.36,
+          "end": 13.52
+        },
+        {
+          "word": "side",
+          "start": 13.52,
+          "end": 13.84
+        },
+        {
+          "word": "fires",
+          "start": 13.84,
+          "end": 14.44
+        },
+        {
+          "word": "they've",
+          "start": 14.96,
+          "end": 15.2
+        },
+        {
+          "word": "got",
+          "start": 15.2,
+          "end": 15.36
+        },
+        {
+          "word": "to",
+          "start": 15.36,
+          "end": 15.52
+        },
+        {
+          "word": "cover",
+          "start": 15.52,
+          "end": 15.76
+        },
+        {
+          "word": "the",
+          "start": 15.76,
+          "end": 15.84
+        },
+        {
+          "word": "noise,",
+          "start": 15.84,
+          "end": 16.36
+        },
+        {
+          "word": "he",
+          "start": 16.4,
+          "end": 16.56
+        },
+        {
+          "word": "and",
+          "start": 16.56,
+          "end": 16.64
+        },
+        {
+          "word": "his",
+          "start": 16.64,
+          "end": 16.8
+        },
+        {
+          "word": "men",
+          "start": 16.8,
+          "end": 17.04
+        },
+        {
+          "word": "crawl",
+          "start": 17.04,
+          "end": 17.44
+        },
+        {
+          "word": "out,",
+          "start": 17.44,
+          "end": 17.76
+        },
+        {
+          "word": "saw",
+          "start": 17.76,
+          "end": 18.08
+        },
+        {
+          "word": "the",
+          "start": 18.08,
+          "end": 18.16
+        },
+        {
+          "word": "real",
+          "start": 18.16,
+          "end": 18.36
+        },
+        {
+          "word": "tree",
+          "start": 18.4,
+          "end": 18.72
+        },
+        {
+          "word": "down,",
+          "start": 18.72,
+          "end": 19.04
+        },
+        {
+          "word": "and",
+          "start": 19.04,
+          "end": 19.12
+        },
+        {
+          "word": "put",
+          "start": 19.12,
+          "end": 19.28
+        },
+        {
+          "word": "up",
+          "start": 19.28,
+          "end": 19.44
+        },
+        {
+          "word": "a",
+          "start": 19.44,
+          "end": 19.52
+        },
+        {
+          "word": "copy,",
+          "start": 19.52,
+          "end": 20.08
+        },
+        {
+          "word": "with",
+          "start": 20.08,
+          "end": 20.24
+        },
+        {
+          "word": "every",
+          "start": 20.24,
+          "end": 20.44
+        },
+        {
+          "word": "crack",
+          "start": 20.48,
+          "end": 20.88
+        },
+        {
+          "word": "in",
+          "start": 20.88,
+          "end": 20.96
+        },
+        {
+          "word": "the",
+          "start": 20.96,
+          "end": 21.04
+        },
+        {
+          "word": "bark",
+          "start": 21.04,
+          "end": 21.44
+        },
+        {
+          "word": "painted",
+          "start": 21.44,
+          "end": 21.92
+        },
+        {
+          "word": "exactly",
+          "start": 21.92,
+          "end": 22.4
+        },
+        {
+          "word": "the",
+          "start": 22.4,
+          "end": 22.56
+        },
+        {
+          "word": "same.",
+          "start": 22.56,
+          "end": 22.85
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 33,
+        "timestamp": 17.733,
+        "filename": "keyframe_0033_00-17-732.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.85,
+      "end": 26.97,
+      "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+      "words": [
+        {
+          "word": "By",
+          "start": 22.85,
+          "end": 23.25
+        },
+        {
+          "word": "sunrise,",
+          "start": 23.25,
+          "end": 23.81
+        },
+        {
+          "word": "the",
+          "start": 23.81,
+          "end": 23.89
+        },
+        {
+          "word": "enemy's",
+          "start": 23.89,
+          "end": 24.37
+        },
+        {
+          "word": "staring",
+          "start": 24.37,
+          "end": 24.77
+        },
+        {
+          "word": "right",
+          "start": 24.77,
+          "end": 24.93
+        },
+        {
+          "word": "at",
+          "start": 24.93,
+          "end": 25.09
+        },
+        {
+          "word": "it,",
+          "start": 25.09,
+          "end": 25.41
+        },
+        {
+          "word": "and",
+          "start": 25.41,
+          "end": 25.57
+        },
+        {
+          "word": "nobody",
+          "start": 25.57,
+          "end": 25.97
+        },
+        {
+          "word": "notices",
+          "start": 25.97,
+          "end": 26.45
+        },
+        {
+          "word": "a",
+          "start": 26.45,
+          "end": 26.61
+        },
+        {
+          "word": "thing.",
+          "start": 26.61,
+          "end": 26.97
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 46,
+        "timestamp": 24.666,
+        "filename": "keyframe_0046_00-24-665.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.01,
+      "end": 34.37,
+      "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+      "words": [
+        {
+          "word": "But",
+          "start": 27.01,
+          "end": 27.17
+        },
+        {
+          "word": "from",
+          "start": 27.17,
+          "end": 27.33
+        },
+        {
+          "word": "that",
+          "start": 27.33,
+          "end": 27.49
+        },
+        {
+          "word": "day",
+          "start": 27.49,
+          "end": 27.69
+        },
+        {
+          "word": "on,",
+          "start": 27.73,
+          "end": 28.05
+        },
+        {
+          "word": "they",
+          "start": 28.05,
+          "end": 28.21
+        },
+        {
+          "word": "plan",
+          "start": 28.21,
+          "end": 28.61
+        },
+        {
+          "word": "every",
+          "start": 28.61,
+          "end": 28.81
+        },
+        {
+          "word": "attack",
+          "start": 28.85,
+          "end": 29.29
+        },
+        {
+          "word": "in",
+          "start": 29.33,
+          "end": 29.41
+        },
+        {
+          "word": "a",
+          "start": 29.41,
+          "end": 29.57
+        },
+        {
+          "word": "locked",
+          "start": 29.57,
+          "end": 29.89
+        },
+        {
+          "word": "bunker",
+          "start": 29.89,
+          "end": 30.37
+        },
+        {
+          "word": "20",
+          "start": 30.37,
+          "end": 30.69
+        },
+        {
+          "word": "feet",
+          "start": 30.69,
+          "end": 30.93
+        },
+        {
+          "word": "underground,",
+          "start": 30.93,
+          "end": 31.57
+        },
+        {
+          "word": "and",
+          "start": 31.57,
+          "end": 31.73
+        },
+        {
+          "word": "somehow,",
+          "start": 31.73,
+          "end": 32.29
+        },
+        {
+          "word": "the",
+          "start": 32.29,
+          "end": 32.45
+        },
+        {
+          "word": "other",
+          "start": 32.45,
+          "end": 32.61
+        },
+        {
+          "word": "side",
+          "start": 32.61,
+          "end": 32.93
+        },
+        {
+          "word": "is",
+          "start": 32.93,
+          "end": 33.13
+        },
+        {
+          "word": "always",
+          "start": 33.17,
+          "end": 33.37
+        },
+        {
+          "word": "waiting",
+          "start": 33.49,
+          "end": 33.89
+        },
+        {
+          "word": "for",
+          "start": 33.89,
+          "end": 34.05
+        },
+        {
+          "word": "them.",
+          "start": 34.05,
+          "end": 34.37
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 57,
+        "timestamp": 30.532,
+        "filename": "keyframe_0057_00-30-532.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 34.37,
+      "end": 37.09,
+      "text": "So their general sends a patrol to check that dead tree.",
+      "words": [
+        {
+          "word": "So",
+          "start": 34.37,
+          "end": 34.53
+        },
+        {
+          "word": "their",
+          "start": 34.53,
+          "end": 34.69
+        },
+        {
+          "word": "general",
+          "start": 34.69,
+          "end": 35.01
+        },
+        {
+          "word": "sends",
+          "start": 35.01,
+          "end": 35.33
+        },
+        {
+          "word": "a",
+          "start": 35.33,
+          "end": 35.41
+        },
+        {
+          "word": "patrol",
+          "start": 35.41,
+          "end": 35.89
+        },
+        {
+          "word": "to",
+          "start": 35.89,
+          "end": 35.97
+        },
+        {
+          "word": "check",
+          "start": 35.97,
+          "end": 36.21
+        },
+        {
+          "word": "that",
+          "start": 36.21,
+          "end": 36.37
+        },
+        {
+          "word": "dead",
+          "start": 36.37,
+          "end": 36.69
+        },
+        {
+          "word": "tree.",
+          "start": 36.69,
+          "end": 37.09
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 67,
+        "timestamp": 35.865,
+        "filename": "keyframe_0067_00-35-865.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 37.09,
+      "end": 39.33,
+      "text": "There's not one footprint in the mud around it.",
+      "words": [
+        {
+          "word": "There's",
+          "start": 37.09,
+          "end": 37.41
+        },
+        {
+          "word": "not",
+          "start": 37.41,
+          "end": 37.57
+        },
+        {
+          "word": "one",
+          "start": 37.57,
+          "end": 37.77
+        },
+        {
+          "word": "footprint",
+          "start": 37.81,
+          "end": 38.37
+        },
+        {
+          "word": "in",
+          "start": 38.37,
+          "end": 38.45
+        },
+        {
+          "word": "the",
+          "start": 38.45,
+          "end": 38.53
+        },
+        {
+          "word": "mud",
+          "start": 38.53,
+          "end": 38.85
+        },
+        {
+          "word": "around",
+          "start": 38.85,
+          "end": 39.01
+        },
+        {
+          "word": "it.",
+          "start": 39.01,
+          "end": 39.33
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 71,
+        "timestamp": 37.998,
+        "filename": "keyframe_0071_00-37-998.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 39.33,
+      "end": 43.89,
+      "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+      "words": [
+        {
+          "word": "But",
+          "start": 39.33,
+          "end": 39.53
+        },
+        {
+          "word": "just",
+          "start": 39.57,
+          "end": 39.73
+        },
+        {
+          "word": "to",
+          "start": 39.73,
+          "end": 39.81
+        },
+        {
+          "word": "be",
+          "start": 39.81,
+          "end": 40.01
+        },
+        {
+          "word": "sure,",
+          "start": 40.05,
+          "end": 40.37
+        },
+        {
+          "word": "their",
+          "start": 40.37,
+          "end": 40.53
+        },
+        {
+          "word": "best",
+          "start": 40.53,
+          "end": 40.77
+        },
+        {
+          "word": "sniper",
+          "start": 40.77,
+          "end": 41.33
+        },
+        {
+          "word": "puts",
+          "start": 41.33,
+          "end": 41.57
+        },
+        {
+          "word": "20",
+          "start": 41.57,
+          "end": 41.89
+        },
+        {
+          "word": "rounds",
+          "start": 41.89,
+          "end": 42.29
+        },
+        {
+          "word": "into",
+          "start": 42.29,
+          "end": 42.45
+        },
+        {
+          "word": "the",
+          "start": 42.45,
+          "end": 42.61
+        },
+        {
+          "word": "trunk",
+          "start": 42.61,
+          "end": 42.93
+        },
+        {
+          "word": "from",
+          "start": 42.93,
+          "end": 43.09
+        },
+        {
+          "word": "across",
+          "start": 43.09,
+          "end": 43.33
+        },
+        {
+          "word": "the",
+          "start": 43.33,
+          "end": 43.49
+        },
+        {
+          "word": "mud.",
+          "start": 43.49,
+          "end": 43.89
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 78,
+        "timestamp": 41.732,
+        "filename": "keyframe_0078_00-41-731.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 43.89,
+      "end": 46.25,
+      "text": "Bark flies everywhere, and nothing happens.",
+      "words": [
+        {
+          "word": "Bark",
+          "start": 43.89,
+          "end": 44.25
+        },
+        {
+          "word": "flies",
+          "start": 44.29,
+          "end": 44.61
+        },
+        {
+          "word": "everywhere,",
+          "start": 44.61,
+          "end": 45.25
+        },
+        {
+          "word": "and",
+          "start": 45.25,
+          "end": 45.41
+        },
+        {
+          "word": "nothing",
+          "start": 45.41,
+          "end": 45.73
+        },
+        {
+          "word": "happens.",
+          "start": 45.73,
+          "end": 46.25
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 84,
+        "timestamp": 44.932,
+        "filename": "keyframe_0084_00-44-931.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 46.46,
+      "end": 47.46,
+      "text": "Just a dead tree.",
+      "words": [
+        {
+          "word": "Just",
+          "start": 46.46,
+          "end": 46.62
+        },
+        {
+          "word": "a",
+          "start": 46.62,
+          "end": 46.78
+        },
+        {
+          "word": "dead",
+          "start": 46.78,
+          "end": 47.02
+        },
+        {
+          "word": "tree.",
+          "start": 47.02,
+          "end": 47.46
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 88,
+        "timestamp": 47.065,
+        "filename": "keyframe_0088_00-47-064.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 47.5,
+      "end": 49.58,
+      "text": "You see, that tree was never wood.",
+      "words": [
+        {
+          "word": "You",
+          "start": 47.5,
+          "end": 47.66
+        },
+        {
+          "word": "see,",
+          "start": 47.66,
+          "end": 47.9
+        },
+        {
+          "word": "that",
+          "start": 47.9,
+          "end": 48.1
+        },
+        {
+          "word": "tree",
+          "start": 48.14,
+          "end": 48.5
+        },
+        {
+          "word": "was",
+          "start": 48.54,
+          "end": 48.74
+        },
+        {
+          "word": "never",
+          "start": 48.78,
+          "end": 48.98
+        },
+        {
+          "word": "wood.",
+          "start": 49.02,
+          "end": 49.58
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 91,
+        "timestamp": 48.665,
+        "filename": "keyframe_0091_00-48-664.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 49.58,
+      "end": 56.94,
+      "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+      "words": [
+        {
+          "word": "Under",
+          "start": 49.58,
+          "end": 49.82
+        },
+        {
+          "word": "the",
+          "start": 49.82,
+          "end": 49.9
+        },
+        {
+          "word": "bark,",
+          "start": 49.9,
+          "end": 50.3
+        },
+        {
+          "word": "it's",
+          "start": 50.3,
+          "end": 50.54
+        },
+        {
+          "word": "a",
+          "start": 50.54,
+          "end": 50.62
+        },
+        {
+          "word": "hollow",
+          "start": 50.62,
+          "end": 51.02
+        },
+        {
+          "word": "tube",
+          "start": 51.02,
+          "end": 51.34
+        },
+        {
+          "word": "of",
+          "start": 51.34,
+          "end": 51.5
+        },
+        {
+          "word": "armored",
+          "start": 51.5,
+          "end": 51.98
+        },
+        {
+          "word": "steel,",
+          "start": 51.98,
+          "end": 52.46
+        },
+        {
+          "word": "with",
+          "start": 52.46,
+          "end": 52.62
+        },
+        {
+          "word": "a",
+          "start": 52.62,
+          "end": 52.7
+        },
+        {
+          "word": "tunnel",
+          "start": 52.7,
+          "end": 53.1
+        },
+        {
+          "word": "underneath",
+          "start": 53.1,
+          "end": 53.58
+        },
+        {
+          "word": "running",
+          "start": 53.58,
+          "end": 53.82
+        },
+        {
+          "word": "back",
+          "start": 53.82,
+          "end": 53.98
+        },
+        {
+          "word": "to",
+          "start": 53.98,
+          "end": 54.14
+        },
+        {
+          "word": "his",
+          "start": 54.14,
+          "end": 54.3
+        },
+        {
+          "word": "own",
+          "start": 54.3,
+          "end": 54.5
+        },
+        {
+          "word": "trench,",
+          "start": 54.54,
+          "end": 55.02
+        },
+        {
+          "word": "so",
+          "start": 55.02,
+          "end": 55.22
+        },
+        {
+          "word": "nobody",
+          "start": 55.26,
+          "end": 55.62
+        },
+        {
+          "word": "ever",
+          "start": 55.66,
+          "end": 55.9
+        },
+        {
+          "word": "leaves",
+          "start": 55.9,
+          "end": 56.22
+        },
+        {
+          "word": "a",
+          "start": 56.22,
+          "end": 56.3
+        },
+        {
+          "word": "footprint.",
+          "start": 56.3,
+          "end": 56.94
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 100,
+        "timestamp": 53.465,
+        "filename": "keyframe_0100_00-53-464.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 56.94,
+      "end": 66.66,
+      "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+      "words": [
+        {
+          "word": "And",
+          "start": 56.94,
+          "end": 57.1
+        },
+        {
+          "word": "inside,",
+          "start": 57.1,
+          "end": 57.58
+        },
+        {
+          "word": "a",
+          "start": 57.58,
+          "end": 57.74
+        },
+        {
+          "word": "soldier",
+          "start": 57.74,
+          "end": 58.14
+        },
+        {
+          "word": "sits",
+          "start": 58.14,
+          "end": 58.46
+        },
+        {
+          "word": "on",
+          "start": 58.46,
+          "end": 58.62
+        },
+        {
+          "word": "a",
+          "start": 58.62,
+          "end": 58.7
+        },
+        {
+          "word": "little",
+          "start": 58.7,
+          "end": 58.9
+        },
+        {
+          "word": "seat",
+          "start": 58.94,
+          "end": 59.26
+        },
+        {
+          "word": "at",
+          "start": 59.26,
+          "end": 59.34
+        },
+        {
+          "word": "the",
+          "start": 59.34,
+          "end": 59.42
+        },
+        {
+          "word": "top",
+          "start": 59.42,
+          "end": 59.74
+        },
+        {
+          "word": "with",
+          "start": 59.74,
+          "end": 59.9
+        },
+        {
+          "word": "a",
+          "start": 59.9,
+          "end": 59.98
+        },
+        {
+          "word": "pair",
+          "start": 59.98,
+          "end": 60.14
+        },
+        {
+          "word": "of",
+          "start": 60.14,
+          "end": 60.22
+        },
+        {
+          "word": "binoculars,",
+          "start": 60.22,
+          "end": 60.98
+        },
+        {
+          "word": "peeking",
+          "start": 61.02,
+          "end": 61.34
+        },
+        {
+          "word": "out",
+          "start": 61.34,
+          "end": 61.5
+        },
+        {
+          "word": "through",
+          "start": 61.5,
+          "end": 61.66
+        },
+        {
+          "word": "tiny",
+          "start": 61.66,
+          "end": 62.06
+        },
+        {
+          "word": "holes",
+          "start": 62.06,
+          "end": 62.38
+        },
+        {
+          "word": "in",
+          "start": 62.38,
+          "end": 62.46
+        },
+        {
+          "word": "the",
+          "start": 62.46,
+          "end": 62.54
+        },
+        {
+          "word": "bark",
+          "start": 62.54,
+          "end": 62.94
+        },
+        {
+          "word": "and",
+          "start": 62.94,
+          "end": 63.1
+        },
+        {
+          "word": "watching",
+          "start": 63.1,
+          "end": 63.42
+        },
+        {
+          "word": "them",
+          "start": 63.42,
+          "end": 63.58
+        },
+        {
+          "word": "haul",
+          "start": 63.58,
+          "end": 63.9
+        },
+        {
+          "word": "ladders",
+          "start": 63.9,
+          "end": 64.3
+        },
+        {
+          "word": "and",
+          "start": 64.3,
+          "end": 64.46
+        },
+        {
+          "word": "cannons",
+          "start": 64.46,
+          "end": 64.86
+        },
+        {
+          "word": "to",
+          "start": 64.86,
+          "end": 65.02
+        },
+        {
+          "word": "the",
+          "start": 65.02,
+          "end": 65.1
+        },
+        {
+          "word": "front",
+          "start": 65.1,
+          "end": 65.5
+        },
+        {
+          "word": "before",
+          "start": 65.5,
+          "end": 65.7
+        },
+        {
+          "word": "every",
+          "start": 65.74,
+          "end": 65.94
+        },
+        {
+          "word": "attack.",
+          "start": 66.06,
+          "end": 66.66
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 116,
+        "timestamp": 61.998,
+        "filename": "keyframe_0116_01-01-997.png"
+      }
+    }
+  ]
+}

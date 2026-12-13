@@ -1,0 +1,4137 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_The_Strangest_Tree_of_World_War_I.webm",
+  "analysis_time": "2026-12-12T12:15:03.980100",
+  "video_info": {
+    "duration": 66.264,
+    "keyframe_count": 125,
+    "segment_count": 14
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 6.92,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 25.3,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 16.18,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 1.82,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 19.72,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 13.62,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 38.21,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.266,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 20.25,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 20.64,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.333,
+      "timestamp_formatted": "00:05.333",
+      "filename": "keyframe_0010_00-05-333.png",
+      "filepath": "keyframes/keyframe_0010_00-05-333.png",
+      "change_percentage": 2.47,
+      "transcript_context": [
+        {
+          "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.866,
+      "timestamp_formatted": "00:05.866",
+      "filename": "keyframe_0011_00-05-866.png",
+      "filepath": "keyframes/keyframe_0011_00-05-866.png",
+      "change_percentage": 69.47,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.4,
+      "timestamp_formatted": "00:06.399",
+      "filename": "keyframe_0012_00-06-399.png",
+      "filepath": "keyframes/keyframe_0012_00-06-399.png",
+      "change_percentage": 7.22,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 6.933,
+      "timestamp_formatted": "00:06.933",
+      "filename": "keyframe_0013_00-06-933.png",
+      "filepath": "keyframes/keyframe_0013_00-06-933.png",
+      "change_percentage": 8.56,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.466,
+      "timestamp_formatted": "00:07.466",
+      "filename": "keyframe_0014_00-07-466.png",
+      "filepath": "keyframes/keyframe_0014_00-07-466.png",
+      "change_percentage": 9.36,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.0,
+      "timestamp_formatted": "00:07.999",
+      "filename": "keyframe_0015_00-07-999.png",
+      "filepath": "keyframes/keyframe_0015_00-07-999.png",
+      "change_percentage": 23.36,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.533,
+      "timestamp_formatted": "00:08.532",
+      "filename": "keyframe_0016_00-08-532.png",
+      "filepath": "keyframes/keyframe_0016_00-08-532.png",
+      "change_percentage": 20.99,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.066,
+      "timestamp_formatted": "00:09.066",
+      "filename": "keyframe_0017_00-09-066.png",
+      "filepath": "keyframes/keyframe_0017_00-09-066.png",
+      "change_percentage": 4.72,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.733,
+      "timestamp_formatted": "00:09.732",
+      "filename": "keyframe_0018_00-09-732.png",
+      "filepath": "keyframes/keyframe_0018_00-09-732.png",
+      "change_percentage": 3.04,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.266,
+      "timestamp_formatted": "00:10.266",
+      "filename": "keyframe_0019_00-10-266.png",
+      "filepath": "keyframes/keyframe_0019_00-10-266.png",
+      "change_percentage": 16.07,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.8,
+      "timestamp_formatted": "00:10.799",
+      "filename": "keyframe_0020_00-10-799.png",
+      "filepath": "keyframes/keyframe_0020_00-10-799.png",
+      "change_percentage": 3.76,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.333,
+      "timestamp_formatted": "00:11.332",
+      "filename": "keyframe_0021_00-11-332.png",
+      "filepath": "keyframes/keyframe_0021_00-11-332.png",
+      "change_percentage": 4.73,
+      "transcript_context": [
+        {
+          "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+          "start": 3.76,
+          "end": 9.48
+        },
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.866,
+      "timestamp_formatted": "00:11.866",
+      "filename": "keyframe_0022_00-11-866.png",
+      "filepath": "keyframes/keyframe_0022_00-11-866.png",
+      "change_percentage": 17.92,
+      "transcript_context": [
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.4,
+      "timestamp_formatted": "00:12.399",
+      "filename": "keyframe_0023_00-12-399.png",
+      "filepath": "keyframes/keyframe_0023_00-12-399.png",
+      "change_percentage": 8.64,
+      "transcript_context": [
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.933,
+      "timestamp_formatted": "00:12.932",
+      "filename": "keyframe_0024_00-12-932.png",
+      "filepath": "keyframes/keyframe_0024_00-12-932.png",
+      "change_percentage": 24.97,
+      "transcript_context": [
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.466,
+      "timestamp_formatted": "00:13.466",
+      "filename": "keyframe_0025_00-13-466.png",
+      "filepath": "keyframes/keyframe_0025_00-13-466.png",
+      "change_percentage": 29.89,
+      "transcript_context": [
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.999,
+      "timestamp_formatted": "00:13.999",
+      "filename": "keyframe_0026_00-13-999.png",
+      "filepath": "keyframes/keyframe_0026_00-13-999.png",
+      "change_percentage": 22.93,
+      "transcript_context": [
+        {
+          "text": "And anybody who sticks his head up out there gets shot.",
+          "start": 9.52,
+          "end": 12.2
+        },
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.533,
+      "timestamp_formatted": "00:14.532",
+      "filename": "keyframe_0027_00-14-532.png",
+      "filepath": "keyframes/keyframe_0027_00-14-532.png",
+      "change_percentage": 18.86,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 15.066,
+      "timestamp_formatted": "00:15.066",
+      "filename": "keyframe_0028_00-15-066.png",
+      "filepath": "keyframes/keyframe_0028_00-15-066.png",
+      "change_percentage": 11.86,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.599,
+      "timestamp_formatted": "00:15.599",
+      "filename": "keyframe_0029_00-15-599.png",
+      "filepath": "keyframes/keyframe_0029_00-15-599.png",
+      "change_percentage": 9.42,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.133,
+      "timestamp_formatted": "00:16.132",
+      "filename": "keyframe_0030_00-16-132.png",
+      "filepath": "keyframes/keyframe_0030_00-16-132.png",
+      "change_percentage": 4.73,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.666,
+      "timestamp_formatted": "00:16.665",
+      "filename": "keyframe_0031_00-16-665.png",
+      "filepath": "keyframes/keyframe_0031_00-16-665.png",
+      "change_percentage": 5.36,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.199,
+      "timestamp_formatted": "00:17.199",
+      "filename": "keyframe_0032_00-17-199.png",
+      "filepath": "keyframes/keyframe_0032_00-17-199.png",
+      "change_percentage": 8.33,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.733,
+      "timestamp_formatted": "00:17.732",
+      "filename": "keyframe_0033_00-17-732.png",
+      "filepath": "keyframes/keyframe_0033_00-17-732.png",
+      "change_percentage": 3.19,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.266,
+      "timestamp_formatted": "00:18.265",
+      "filename": "keyframe_0034_00-18-265.png",
+      "filepath": "keyframes/keyframe_0034_00-18-265.png",
+      "change_percentage": 10.21,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.799,
+      "timestamp_formatted": "00:18.799",
+      "filename": "keyframe_0035_00-18-799.png",
+      "filepath": "keyframes/keyframe_0035_00-18-799.png",
+      "change_percentage": 7.39,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.333,
+      "timestamp_formatted": "00:19.332",
+      "filename": "keyframe_0036_00-19-332.png",
+      "filepath": "keyframes/keyframe_0036_00-19-332.png",
+      "change_percentage": 9.58,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.866,
+      "timestamp_formatted": "00:19.865",
+      "filename": "keyframe_0037_00-19-865.png",
+      "filepath": "keyframes/keyframe_0037_00-19-865.png",
+      "change_percentage": 3.74,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.399,
+      "timestamp_formatted": "00:20.399",
+      "filename": "keyframe_0038_00-20-399.png",
+      "filepath": "keyframes/keyframe_0038_00-20-399.png",
+      "change_percentage": 34.87,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.932,
+      "timestamp_formatted": "00:20.932",
+      "filename": "keyframe_0039_00-20-932.png",
+      "filepath": "keyframes/keyframe_0039_00-20-932.png",
+      "change_percentage": 39.44,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.466,
+      "timestamp_formatted": "00:21.465",
+      "filename": "keyframe_0040_00-21-465.png",
+      "filepath": "keyframes/keyframe_0040_00-21-465.png",
+      "change_percentage": 33.25,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.999,
+      "timestamp_formatted": "00:21.999",
+      "filename": "keyframe_0041_00-21-999.png",
+      "filepath": "keyframes/keyframe_0041_00-21-999.png",
+      "change_percentage": 35.89,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.532,
+      "timestamp_formatted": "00:22.532",
+      "filename": "keyframe_0042_00-22-532.png",
+      "filepath": "keyframes/keyframe_0042_00-22-532.png",
+      "change_percentage": 45.33,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 23.066,
+      "timestamp_formatted": "00:23.065",
+      "filename": "keyframe_0043_00-23-065.png",
+      "filepath": "keyframes/keyframe_0043_00-23-065.png",
+      "change_percentage": 22.68,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.599,
+      "timestamp_formatted": "00:23.599",
+      "filename": "keyframe_0044_00-23-599.png",
+      "filepath": "keyframes/keyframe_0044_00-23-599.png",
+      "change_percentage": 28.39,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.132,
+      "timestamp_formatted": "00:24.132",
+      "filename": "keyframe_0045_00-24-132.png",
+      "filepath": "keyframes/keyframe_0045_00-24-132.png",
+      "change_percentage": 27.28,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.666,
+      "timestamp_formatted": "00:24.665",
+      "filename": "keyframe_0046_00-24-665.png",
+      "filepath": "keyframes/keyframe_0046_00-24-665.png",
+      "change_percentage": 1.46,
+      "transcript_context": [
+        {
+          "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+          "start": 12.24,
+          "end": 22.85
+        },
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.199,
+      "timestamp_formatted": "00:25.198",
+      "filename": "keyframe_0047_00-25-198.png",
+      "filepath": "keyframes/keyframe_0047_00-25-198.png",
+      "change_percentage": 4.34,
+      "transcript_context": [
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.732,
+      "timestamp_formatted": "00:25.732",
+      "filename": "keyframe_0048_00-25-732.png",
+      "filepath": "keyframes/keyframe_0048_00-25-732.png",
+      "change_percentage": 3.57,
+      "transcript_context": [
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.266,
+      "timestamp_formatted": "00:26.265",
+      "filename": "keyframe_0049_00-26-265.png",
+      "filepath": "keyframes/keyframe_0049_00-26-265.png",
+      "change_percentage": 52.72,
+      "transcript_context": [
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.799,
+      "timestamp_formatted": "00:26.798",
+      "filename": "keyframe_0050_00-26-798.png",
+      "filepath": "keyframes/keyframe_0050_00-26-798.png",
+      "change_percentage": 13.43,
+      "transcript_context": [
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.332,
+      "timestamp_formatted": "00:27.332",
+      "filename": "keyframe_0051_00-27-332.png",
+      "filepath": "keyframes/keyframe_0051_00-27-332.png",
+      "change_percentage": 20.01,
+      "transcript_context": [
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.866,
+      "timestamp_formatted": "00:27.865",
+      "filename": "keyframe_0052_00-27-865.png",
+      "filepath": "keyframes/keyframe_0052_00-27-865.png",
+      "change_percentage": 6.88,
+      "transcript_context": [
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.399,
+      "timestamp_formatted": "00:28.398",
+      "filename": "keyframe_0053_00-28-398.png",
+      "filepath": "keyframes/keyframe_0053_00-28-398.png",
+      "change_percentage": 6.18,
+      "transcript_context": [
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.932,
+      "timestamp_formatted": "00:28.932",
+      "filename": "keyframe_0054_00-28-932.png",
+      "filepath": "keyframes/keyframe_0054_00-28-932.png",
+      "change_percentage": 11.7,
+      "transcript_context": [
+        {
+          "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+          "start": 22.85,
+          "end": 26.97
+        },
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.465,
+      "timestamp_formatted": "00:29.465",
+      "filename": "keyframe_0055_00-29-465.png",
+      "filepath": "keyframes/keyframe_0055_00-29-465.png",
+      "change_percentage": 17.62,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 29.999,
+      "timestamp_formatted": "00:29.998",
+      "filename": "keyframe_0056_00-29-998.png",
+      "filepath": "keyframes/keyframe_0056_00-29-998.png",
+      "change_percentage": 3.05,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.532,
+      "timestamp_formatted": "00:30.532",
+      "filename": "keyframe_0057_00-30-532.png",
+      "filepath": "keyframes/keyframe_0057_00-30-532.png",
+      "change_percentage": 16.78,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.065,
+      "timestamp_formatted": "00:31.065",
+      "filename": "keyframe_0058_00-31-065.png",
+      "filepath": "keyframes/keyframe_0058_00-31-065.png",
+      "change_percentage": 39.24,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.599,
+      "timestamp_formatted": "00:31.598",
+      "filename": "keyframe_0059_00-31-598.png",
+      "filepath": "keyframes/keyframe_0059_00-31-598.png",
+      "change_percentage": 21.12,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.132,
+      "timestamp_formatted": "00:32.132",
+      "filename": "keyframe_0060_00-32-132.png",
+      "filepath": "keyframes/keyframe_0060_00-32-132.png",
+      "change_percentage": 8.47,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.665,
+      "timestamp_formatted": "00:32.665",
+      "filename": "keyframe_0061_00-32-665.png",
+      "filepath": "keyframes/keyframe_0061_00-32-665.png",
+      "change_percentage": 5.79,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.199,
+      "timestamp_formatted": "00:33.198",
+      "filename": "keyframe_0062_00-33-198.png",
+      "filepath": "keyframes/keyframe_0062_00-33-198.png",
+      "change_percentage": 1.79,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.732,
+      "timestamp_formatted": "00:33.731",
+      "filename": "keyframe_0063_00-33-731.png",
+      "filepath": "keyframes/keyframe_0063_00-33-731.png",
+      "change_percentage": 6.87,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.265,
+      "timestamp_formatted": "00:34.265",
+      "filename": "keyframe_0064_00-34-265.png",
+      "filepath": "keyframes/keyframe_0064_00-34-265.png",
+      "change_percentage": 7.02,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.799,
+      "timestamp_formatted": "00:34.798",
+      "filename": "keyframe_0065_00-34-798.png",
+      "filepath": "keyframes/keyframe_0065_00-34-798.png",
+      "change_percentage": 9.06,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.332,
+      "timestamp_formatted": "00:35.331",
+      "filename": "keyframe_0066_00-35-331.png",
+      "filepath": "keyframes/keyframe_0066_00-35-331.png",
+      "change_percentage": 22.76,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.865,
+      "timestamp_formatted": "00:35.865",
+      "filename": "keyframe_0067_00-35-865.png",
+      "filepath": "keyframes/keyframe_0067_00-35-865.png",
+      "change_percentage": 2.8,
+      "transcript_context": [
+        {
+          "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+          "start": 27.01,
+          "end": 34.37
+        },
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.399,
+      "timestamp_formatted": "00:36.398",
+      "filename": "keyframe_0068_00-36-398.png",
+      "filepath": "keyframes/keyframe_0068_00-36-398.png",
+      "change_percentage": 6.02,
+      "transcript_context": [
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 36.932,
+      "timestamp_formatted": "00:36.931",
+      "filename": "keyframe_0069_00-36-931.png",
+      "filepath": "keyframes/keyframe_0069_00-36-931.png",
+      "change_percentage": 34.88,
+      "transcript_context": [
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.465,
+      "timestamp_formatted": "00:37.465",
+      "filename": "keyframe_0070_00-37-465.png",
+      "filepath": "keyframes/keyframe_0070_00-37-465.png",
+      "change_percentage": 30.94,
+      "transcript_context": [
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 37.998,
+      "timestamp_formatted": "00:37.998",
+      "filename": "keyframe_0071_00-37-998.png",
+      "filepath": "keyframes/keyframe_0071_00-37-998.png",
+      "change_percentage": 4.87,
+      "transcript_context": [
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.532,
+      "timestamp_formatted": "00:38.531",
+      "filename": "keyframe_0072_00-38-531.png",
+      "filepath": "keyframes/keyframe_0072_00-38-531.png",
+      "change_percentage": 3.51,
+      "transcript_context": [
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.065,
+      "timestamp_formatted": "00:39.065",
+      "filename": "keyframe_0073_00-39-065.png",
+      "filepath": "keyframes/keyframe_0073_00-39-065.png",
+      "change_percentage": 17.6,
+      "transcript_context": [
+        {
+          "text": "So their general sends a patrol to check that dead tree.",
+          "start": 34.37,
+          "end": 37.09
+        },
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.598,
+      "timestamp_formatted": "00:39.598",
+      "filename": "keyframe_0074_00-39-598.png",
+      "filepath": "keyframes/keyframe_0074_00-39-598.png",
+      "change_percentage": 24.59,
+      "transcript_context": [
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.132,
+      "timestamp_formatted": "00:40.131",
+      "filename": "keyframe_0075_00-40-131.png",
+      "filepath": "keyframes/keyframe_0075_00-40-131.png",
+      "change_percentage": 18.86,
+      "transcript_context": [
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.665,
+      "timestamp_formatted": "00:40.665",
+      "filename": "keyframe_0076_00-40-665.png",
+      "filepath": "keyframes/keyframe_0076_00-40-665.png",
+      "change_percentage": 4.06,
+      "transcript_context": [
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.198,
+      "timestamp_formatted": "00:41.198",
+      "filename": "keyframe_0077_00-41-198.png",
+      "filepath": "keyframes/keyframe_0077_00-41-198.png",
+      "change_percentage": 10.19,
+      "transcript_context": [
+        {
+          "text": "There's not one footprint in the mud around it.",
+          "start": 37.09,
+          "end": 39.33
+        },
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.732,
+      "timestamp_formatted": "00:41.731",
+      "filename": "keyframe_0078_00-41-731.png",
+      "filepath": "keyframes/keyframe_0078_00-41-731.png",
+      "change_percentage": 8.74,
+      "transcript_context": [
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.265,
+      "timestamp_formatted": "00:42.264",
+      "filename": "keyframe_0079_00-42-264.png",
+      "filepath": "keyframes/keyframe_0079_00-42-264.png",
+      "change_percentage": 60.75,
+      "transcript_context": [
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.798,
+      "timestamp_formatted": "00:42.798",
+      "filename": "keyframe_0080_00-42-798.png",
+      "filepath": "keyframes/keyframe_0080_00-42-798.png",
+      "change_percentage": 23.65,
+      "transcript_context": [
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.332,
+      "timestamp_formatted": "00:43.331",
+      "filename": "keyframe_0081_00-43-331.png",
+      "filepath": "keyframes/keyframe_0081_00-43-331.png",
+      "change_percentage": 27.68,
+      "transcript_context": [
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 43.865,
+      "timestamp_formatted": "00:43.864",
+      "filename": "keyframe_0082_00-43-864.png",
+      "filepath": "keyframes/keyframe_0082_00-43-864.png",
+      "change_percentage": 25.26,
+      "transcript_context": [
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.398,
+      "timestamp_formatted": "00:44.398",
+      "filename": "keyframe_0083_00-44-398.png",
+      "filepath": "keyframes/keyframe_0083_00-44-398.png",
+      "change_percentage": 4.23,
+      "transcript_context": [
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 44.932,
+      "timestamp_formatted": "00:44.931",
+      "filename": "keyframe_0084_00-44-931.png",
+      "filepath": "keyframes/keyframe_0084_00-44-931.png",
+      "change_percentage": 3.28,
+      "transcript_context": [
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.465,
+      "timestamp_formatted": "00:45.464",
+      "filename": "keyframe_0085_00-45-464.png",
+      "filepath": "keyframes/keyframe_0085_00-45-464.png",
+      "change_percentage": 1.93,
+      "transcript_context": [
+        {
+          "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+          "start": 39.33,
+          "end": 43.89
+        },
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 45.998,
+      "timestamp_formatted": "00:45.998",
+      "filename": "keyframe_0086_00-45-998.png",
+      "filepath": "keyframes/keyframe_0086_00-45-998.png",
+      "change_percentage": 17.74,
+      "transcript_context": [
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.531,
+      "timestamp_formatted": "00:46.531",
+      "filename": "keyframe_0087_00-46-531.png",
+      "filepath": "keyframes/keyframe_0087_00-46-531.png",
+      "change_percentage": 5.54,
+      "transcript_context": [
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.065,
+      "timestamp_formatted": "00:47.064",
+      "filename": "keyframe_0088_00-47-064.png",
+      "filepath": "keyframes/keyframe_0088_00-47-064.png",
+      "change_percentage": 6.95,
+      "transcript_context": [
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.598,
+      "timestamp_formatted": "00:47.598",
+      "filename": "keyframe_0089_00-47-598.png",
+      "filepath": "keyframes/keyframe_0089_00-47-598.png",
+      "change_percentage": 8.99,
+      "transcript_context": [
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.131,
+      "timestamp_formatted": "00:48.131",
+      "filename": "keyframe_0090_00-48-131.png",
+      "filepath": "keyframes/keyframe_0090_00-48-131.png",
+      "change_percentage": 21.02,
+      "transcript_context": [
+        {
+          "text": "Bark flies everywhere, and nothing happens.",
+          "start": 43.89,
+          "end": 46.25
+        },
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.665,
+      "timestamp_formatted": "00:48.664",
+      "filename": "keyframe_0091_00-48-664.png",
+      "filepath": "keyframes/keyframe_0091_00-48-664.png",
+      "change_percentage": 41.2,
+      "transcript_context": [
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.198,
+      "timestamp_formatted": "00:49.198",
+      "filename": "keyframe_0092_00-49-198.png",
+      "filepath": "keyframes/keyframe_0092_00-49-198.png",
+      "change_percentage": 34.11,
+      "transcript_context": [
+        {
+          "text": "Just a dead tree.",
+          "start": 46.46,
+          "end": 47.46
+        },
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 49.731,
+      "timestamp_formatted": "00:49.731",
+      "filename": "keyframe_0093_00-49-731.png",
+      "filepath": "keyframes/keyframe_0093_00-49-731.png",
+      "change_percentage": 22.55,
+      "transcript_context": [
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.265,
+      "timestamp_formatted": "00:50.264",
+      "filename": "keyframe_0094_00-50-264.png",
+      "filepath": "keyframes/keyframe_0094_00-50-264.png",
+      "change_percentage": 42.14,
+      "transcript_context": [
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 50.798,
+      "timestamp_formatted": "00:50.797",
+      "filename": "keyframe_0095_00-50-797.png",
+      "filepath": "keyframes/keyframe_0095_00-50-797.png",
+      "change_percentage": 18.77,
+      "transcript_context": [
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.331,
+      "timestamp_formatted": "00:51.331",
+      "filename": "keyframe_0096_00-51-331.png",
+      "filepath": "keyframes/keyframe_0096_00-51-331.png",
+      "change_percentage": 10.13,
+      "transcript_context": [
+        {
+          "text": "You see, that tree was never wood.",
+          "start": 47.5,
+          "end": 49.58
+        },
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 51.865,
+      "timestamp_formatted": "00:51.864",
+      "filename": "keyframe_0097_00-51-864.png",
+      "filepath": "keyframes/keyframe_0097_00-51-864.png",
+      "change_percentage": 9.9,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.398,
+      "timestamp_formatted": "00:52.397",
+      "filename": "keyframe_0098_00-52-397.png",
+      "filepath": "keyframes/keyframe_0098_00-52-397.png",
+      "change_percentage": 17.51,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 52.931,
+      "timestamp_formatted": "00:52.931",
+      "filename": "keyframe_0099_00-52-931.png",
+      "filepath": "keyframes/keyframe_0099_00-52-931.png",
+      "change_percentage": 22.6,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.465,
+      "timestamp_formatted": "00:53.464",
+      "filename": "keyframe_0100_00-53-464.png",
+      "filepath": "keyframes/keyframe_0100_00-53-464.png",
+      "change_percentage": 18.37,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 53.998,
+      "timestamp_formatted": "00:53.997",
+      "filename": "keyframe_0101_00-53-997.png",
+      "filepath": "keyframes/keyframe_0101_00-53-997.png",
+      "change_percentage": 14.51,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.531,
+      "timestamp_formatted": "00:54.531",
+      "filename": "keyframe_0102_00-54-531.png",
+      "filepath": "keyframes/keyframe_0102_00-54-531.png",
+      "change_percentage": 11.32,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 55.064,
+      "timestamp_formatted": "00:55.064",
+      "filename": "keyframe_0103_00-55-064.png",
+      "filepath": "keyframes/keyframe_0103_00-55-064.png",
+      "change_percentage": 13.95,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.598,
+      "timestamp_formatted": "00:55.597",
+      "filename": "keyframe_0104_00-55-597.png",
+      "filepath": "keyframes/keyframe_0104_00-55-597.png",
+      "change_percentage": 14.01,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.131,
+      "timestamp_formatted": "00:56.131",
+      "filename": "keyframe_0105_00-56-131.png",
+      "filepath": "keyframes/keyframe_0105_00-56-131.png",
+      "change_percentage": 11.22,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 56.664,
+      "timestamp_formatted": "00:56.664",
+      "filename": "keyframe_0106_00-56-664.png",
+      "filepath": "keyframes/keyframe_0106_00-56-664.png",
+      "change_percentage": 17.73,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.198,
+      "timestamp_formatted": "00:57.197",
+      "filename": "keyframe_0107_00-57-197.png",
+      "filepath": "keyframes/keyframe_0107_00-57-197.png",
+      "change_percentage": 29.02,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 57.731,
+      "timestamp_formatted": "00:57.731",
+      "filename": "keyframe_0108_00-57-731.png",
+      "filepath": "keyframes/keyframe_0108_00-57-731.png",
+      "change_percentage": 20.4,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.264,
+      "timestamp_formatted": "00:58.264",
+      "filename": "keyframe_0109_00-58-264.png",
+      "filepath": "keyframes/keyframe_0109_00-58-264.png",
+      "change_percentage": 8.72,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 58.798,
+      "timestamp_formatted": "00:58.797",
+      "filename": "keyframe_0110_00-58-797.png",
+      "filepath": "keyframes/keyframe_0110_00-58-797.png",
+      "change_percentage": 6.52,
+      "transcript_context": [
+        {
+          "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+          "start": 49.58,
+          "end": 56.94
+        },
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 59.331,
+      "timestamp_formatted": "00:59.330",
+      "filename": "keyframe_0111_00-59-330.png",
+      "filepath": "keyframes/keyframe_0111_00-59-330.png",
+      "change_percentage": 4.09,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 59.864,
+      "timestamp_formatted": "00:59.864",
+      "filename": "keyframe_0112_00-59-864.png",
+      "filepath": "keyframes/keyframe_0112_00-59-864.png",
+      "change_percentage": 12.85,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "timestamp": 60.398,
+      "timestamp_formatted": "01:00.397",
+      "filename": "keyframe_0113_01-00-397.png",
+      "filepath": "keyframes/keyframe_0113_01-00-397.png",
+      "change_percentage": 6.62,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "timestamp": 60.931,
+      "timestamp_formatted": "01:00.930",
+      "filename": "keyframe_0114_01-00-930.png",
+      "filepath": "keyframes/keyframe_0114_01-00-930.png",
+      "change_percentage": 1.53,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "timestamp": 61.464,
+      "timestamp_formatted": "01:01.464",
+      "filename": "keyframe_0115_01-01-464.png",
+      "filepath": "keyframes/keyframe_0115_01-01-464.png",
+      "change_percentage": 14.3,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "timestamp": 61.998,
+      "timestamp_formatted": "01:01.997",
+      "filename": "keyframe_0116_01-01-997.png",
+      "filepath": "keyframes/keyframe_0116_01-01-997.png",
+      "change_percentage": 18.27,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "timestamp": 62.531,
+      "timestamp_formatted": "01:02.530",
+      "filename": "keyframe_0117_01-02-530.png",
+      "filepath": "keyframes/keyframe_0117_01-02-530.png",
+      "change_percentage": 20.11,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "timestamp": 63.064,
+      "timestamp_formatted": "01:03.064",
+      "filename": "keyframe_0118_01-03-064.png",
+      "filepath": "keyframes/keyframe_0118_01-03-064.png",
+      "change_percentage": 17.92,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "timestamp": 63.597,
+      "timestamp_formatted": "01:03.597",
+      "filename": "keyframe_0119_01-03-597.png",
+      "filepath": "keyframes/keyframe_0119_01-03-597.png",
+      "change_percentage": 15.02,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "timestamp": 64.131,
+      "timestamp_formatted": "01:04.130",
+      "filename": "keyframe_0120_01-04-130.png",
+      "filepath": "keyframes/keyframe_0120_01-04-130.png",
+      "change_percentage": 14.59,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "timestamp": 64.664,
+      "timestamp_formatted": "01:04.664",
+      "filename": "keyframe_0121_01-04-664.png",
+      "filepath": "keyframes/keyframe_0121_01-04-664.png",
+      "change_percentage": 8.51,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "timestamp": 65.197,
+      "timestamp_formatted": "01:05.197",
+      "filename": "keyframe_0122_01-05-197.png",
+      "filepath": "keyframes/keyframe_0122_01-05-197.png",
+      "change_percentage": 26.98,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "timestamp": 65.731,
+      "timestamp_formatted": "01:05.730",
+      "filename": "keyframe_0123_01-05-730.png",
+      "filepath": "keyframes/keyframe_0123_01-05-730.png",
+      "change_percentage": 24.43,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    },
+    {
+      "index": 124,
+      "timestamp": 66.264,
+      "timestamp_formatted": "01:06.264",
+      "filename": "keyframe_0124_01-06-264.png",
+      "filepath": "keyframes/keyframe_0124_01-06-264.png",
+      "change_percentage": 1.62,
+      "transcript_context": [
+        {
+          "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+          "start": 56.94,
+          "end": 66.66
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "He cut down a tree on the battlefield and put a fake one in its place. You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree. And anybody who sticks his head up out there gets shot. So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same. By sunrise, the enemy's staring right at it, and nobody notices a thing. But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them. So their general sends a patrol to check that dead tree. There's not one footprint in the mud around it. But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud. Bark flies everywhere, and nothing happens. Just a dead tree. You see, that tree was never wood. Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint. And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.64,
+        "text": "He cut down a tree on the battlefield and put a fake one in its place.",
+        "words": [
+          {
+            "word": "He",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "cut",
+            "start": 0.24,
+            "end": 0.48
+          },
+          {
+            "word": "down",
+            "start": 0.48,
+            "end": 0.64
+          },
+          {
+            "word": "a",
+            "start": 0.64,
+            "end": 0.72
+          },
+          {
+            "word": "tree",
+            "start": 0.72,
+            "end": 0.96
+          },
+          {
+            "word": "on",
+            "start": 0.96,
+            "end": 1.12
+          },
+          {
+            "word": "the",
+            "start": 1.12,
+            "end": 1.2
+          },
+          {
+            "word": "battlefield",
+            "start": 1.2,
+            "end": 1.92
+          },
+          {
+            "word": "and",
+            "start": 1.92,
+            "end": 2.08
+          },
+          {
+            "word": "put",
+            "start": 2.08,
+            "end": 2.24
+          },
+          {
+            "word": "a",
+            "start": 2.24,
+            "end": 2.32
+          },
+          {
+            "word": "fake",
+            "start": 2.32,
+            "end": 2.64
+          },
+          {
+            "word": "one",
+            "start": 2.64,
+            "end": 2.84
+          },
+          {
+            "word": "in",
+            "start": 2.88,
+            "end": 3.04
+          },
+          {
+            "word": "its",
+            "start": 3.04,
+            "end": 3.2
+          },
+          {
+            "word": "place.",
+            "start": 3.2,
+            "end": 3.64
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 3,
+          "timestamp": 1.6,
+          "filename": "keyframe_0003_00-01-599.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.76,
+        "end": 9.48,
+        "text": "You see, between the two armies' trenches, there's a strip of mud where nothing's alive except one dead tree.",
+        "words": [
+          {
+            "word": "You",
+            "start": 3.76,
+            "end": 3.92
+          },
+          {
+            "word": "see,",
+            "start": 3.92,
+            "end": 4.24
+          },
+          {
+            "word": "between",
+            "start": 4.24,
+            "end": 4.44
+          },
+          {
+            "word": "the",
+            "start": 4.48,
+            "end": 4.64
+          },
+          {
+            "word": "two",
+            "start": 4.64,
+            "end": 4.8
+          },
+          {
+            "word": "armies'",
+            "start": 4.8,
+            "end": 5.28
+          },
+          {
+            "word": "trenches,",
+            "start": 5.28,
+            "end": 5.84
+          },
+          {
+            "word": "there's",
+            "start": 5.84,
+            "end": 6.08
+          },
+          {
+            "word": "a",
+            "start": 6.08,
+            "end": 6.16
+          },
+          {
+            "word": "strip",
+            "start": 6.16,
+            "end": 6.48
+          },
+          {
+            "word": "of",
+            "start": 6.48,
+            "end": 6.64
+          },
+          {
+            "word": "mud",
+            "start": 6.64,
+            "end": 6.96
+          },
+          {
+            "word": "where",
+            "start": 6.96,
+            "end": 7.16
+          },
+          {
+            "word": "nothing's",
+            "start": 7.2,
+            "end": 7.68
+          },
+          {
+            "word": "alive",
+            "start": 7.68,
+            "end": 8.04
+          },
+          {
+            "word": "except",
+            "start": 8.08,
+            "end": 8.4
+          },
+          {
+            "word": "one",
+            "start": 8.4,
+            "end": 8.6
+          },
+          {
+            "word": "dead",
+            "start": 8.64,
+            "end": 8.96
+          },
+          {
+            "word": "tree.",
+            "start": 8.96,
+            "end": 9.48
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 12,
+          "timestamp": 6.4,
+          "filename": "keyframe_0012_00-06-399.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 9.52,
+        "end": 12.2,
+        "text": "And anybody who sticks his head up out there gets shot.",
+        "words": [
+          {
+            "word": "And",
+            "start": 9.52,
+            "end": 9.68
+          },
+          {
+            "word": "anybody",
+            "start": 9.68,
+            "end": 10.08
+          },
+          {
+            "word": "who",
+            "start": 10.08,
+            "end": 10.16
+          },
+          {
+            "word": "sticks",
+            "start": 10.16,
+            "end": 10.48
+          },
+          {
+            "word": "his",
+            "start": 10.48,
+            "end": 10.64
+          },
+          {
+            "word": "head",
+            "start": 10.64,
+            "end": 10.8
+          },
+          {
+            "word": "up",
+            "start": 10.8,
+            "end": 10.96
+          },
+          {
+            "word": "out",
+            "start": 10.96,
+            "end": 11.12
+          },
+          {
+            "word": "there",
+            "start": 11.12,
+            "end": 11.32
+          },
+          {
+            "word": "gets",
+            "start": 11.36,
+            "end": 11.68
+          },
+          {
+            "word": "shot.",
+            "start": 11.68,
+            "end": 12.2
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 20,
+          "timestamp": 10.8,
+          "filename": "keyframe_0020_00-10-799.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 12.24,
+        "end": 22.85,
+        "text": "So, one night, while his side fires they've got to cover the noise, he and his men crawl out, saw the real tree down, and put up a copy, with every crack in the bark painted exactly the same.",
+        "words": [
+          {
+            "word": "So,",
+            "start": 12.24,
+            "end": 12.56
+          },
+          {
+            "word": "one",
+            "start": 12.56,
+            "end": 12.72
+          },
+          {
+            "word": "night,",
+            "start": 12.72,
+            "end": 13.12
+          },
+          {
+            "word": "while",
+            "start": 13.12,
+            "end": 13.36
+          },
+          {
+            "word": "his",
+            "start": 13.36,
+            "end": 13.52
+          },
+          {
+            "word": "side",
+            "start": 13.52,
+            "end": 13.84
+          },
+          {
+            "word": "fires",
+            "start": 13.84,
+            "end": 14.44
+          },
+          {
+            "word": "they've",
+            "start": 14.96,
+            "end": 15.2
+          },
+          {
+            "word": "got",
+            "start": 15.2,
+            "end": 15.36
+          },
+          {
+            "word": "to",
+            "start": 15.36,
+            "end": 15.52
+          },
+          {
+            "word": "cover",
+            "start": 15.52,
+            "end": 15.76
+          },
+          {
+            "word": "the",
+            "start": 15.76,
+            "end": 15.84
+          },
+          {
+            "word": "noise,",
+            "start": 15.84,
+            "end": 16.36
+          },
+          {
+            "word": "he",
+            "start": 16.4,
+            "end": 16.56
+          },
+          {
+            "word": "and",
+            "start": 16.56,
+            "end": 16.64
+          },
+          {
+            "word": "his",
+            "start": 16.64,
+            "end": 16.8
+          },
+          {
+            "word": "men",
+            "start": 16.8,
+            "end": 17.04
+          },
+          {
+            "word": "crawl",
+            "start": 17.04,
+            "end": 17.44
+          },
+          {
+            "word": "out,",
+            "start": 17.44,
+            "end": 17.76
+          },
+          {
+            "word": "saw",
+            "start": 17.76,
+            "end": 18.08
+          },
+          {
+            "word": "the",
+            "start": 18.08,
+            "end": 18.16
+          },
+          {
+            "word": "real",
+            "start": 18.16,
+            "end": 18.36
+          },
+          {
+            "word": "tree",
+            "start": 18.4,
+            "end": 18.72
+          },
+          {
+            "word": "down,",
+            "start": 18.72,
+            "end": 19.04
+          },
+          {
+            "word": "and",
+            "start": 19.04,
+            "end": 19.12
+          },
+          {
+            "word": "put",
+            "start": 19.12,
+            "end": 19.28
+          },
+          {
+            "word": "up",
+            "start": 19.28,
+            "end": 19.44
+          },
+          {
+            "word": "a",
+            "start": 19.44,
+            "end": 19.52
+          },
+          {
+            "word": "copy,",
+            "start": 19.52,
+            "end": 20.08
+          },
+          {
+            "word": "with",
+            "start": 20.08,
+            "end": 20.24
+          },
+          {
+            "word": "every",
+            "start": 20.24,
+            "end": 20.44
+          },
+          {
+            "word": "crack",
+            "start": 20.48,
+            "end": 20.88
+          },
+          {
+            "word": "in",
+            "start": 20.88,
+            "end": 20.96
+          },
+          {
+            "word": "the",
+            "start": 20.96,
+            "end": 21.04
+          },
+          {
+            "word": "bark",
+            "start": 21.04,
+            "end": 21.44
+          },
+          {
+            "word": "painted",
+            "start": 21.44,
+            "end": 21.92
+          },
+          {
+            "word": "exactly",
+            "start": 21.92,
+            "end": 22.4
+          },
+          {
+            "word": "the",
+            "start": 22.4,
+            "end": 22.56
+          },
+          {
+            "word": "same.",
+            "start": 22.56,
+            "end": 22.85
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 33,
+          "timestamp": 17.733,
+          "filename": "keyframe_0033_00-17-732.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 22.85,
+        "end": 26.97,
+        "text": "By sunrise, the enemy's staring right at it, and nobody notices a thing.",
+        "words": [
+          {
+            "word": "By",
+            "start": 22.85,
+            "end": 23.25
+          },
+          {
+            "word": "sunrise,",
+            "start": 23.25,
+            "end": 23.81
+          },
+          {
+            "word": "the",
+            "start": 23.81,
+            "end": 23.89
+          },
+          {
+            "word": "enemy's",
+            "start": 23.89,
+            "end": 24.37
+          },
+          {
+            "word": "staring",
+            "start": 24.37,
+            "end": 24.77
+          },
+          {
+            "word": "right",
+            "start": 24.77,
+            "end": 24.93
+          },
+          {
+            "word": "at",
+            "start": 24.93,
+            "end": 25.09
+          },
+          {
+            "word": "it,",
+            "start": 25.09,
+            "end": 25.41
+          },
+          {
+            "word": "and",
+            "start": 25.41,
+            "end": 25.57
+          },
+          {
+            "word": "nobody",
+            "start": 25.57,
+            "end": 25.97
+          },
+          {
+            "word": "notices",
+            "start": 25.97,
+            "end": 26.45
+          },
+          {
+            "word": "a",
+            "start": 26.45,
+            "end": 26.61
+          },
+          {
+            "word": "thing.",
+            "start": 26.61,
+            "end": 26.97
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 46,
+          "timestamp": 24.666,
+          "filename": "keyframe_0046_00-24-665.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 27.01,
+        "end": 34.37,
+        "text": "But from that day on, they plan every attack in a locked bunker 20 feet underground, and somehow, the other side is always waiting for them.",
+        "words": [
+          {
+            "word": "But",
+            "start": 27.01,
+            "end": 27.17
+          },
+          {
+            "word": "from",
+            "start": 27.17,
+            "end": 27.33
+          },
+          {
+            "word": "that",
+            "start": 27.33,
+            "end": 27.49
+          },
+          {
+            "word": "day",
+            "start": 27.49,
+            "end": 27.69
+          },
+          {
+            "word": "on,",
+            "start": 27.73,
+            "end": 28.05
+          },
+          {
+            "word": "they",
+            "start": 28.05,
+            "end": 28.21
+          },
+          {
+            "word": "plan",
+            "start": 28.21,
+            "end": 28.61
+          },
+          {
+            "word": "every",
+            "start": 28.61,
+            "end": 28.81
+          },
+          {
+            "word": "attack",
+            "start": 28.85,
+            "end": 29.29
+          },
+          {
+            "word": "in",
+            "start": 29.33,
+            "end": 29.41
+          },
+          {
+            "word": "a",
+            "start": 29.41,
+            "end": 29.57
+          },
+          {
+            "word": "locked",
+            "start": 29.57,
+            "end": 29.89
+          },
+          {
+            "word": "bunker",
+            "start": 29.89,
+            "end": 30.37
+          },
+          {
+            "word": "20",
+            "start": 30.37,
+            "end": 30.69
+          },
+          {
+            "word": "feet",
+            "start": 30.69,
+            "end": 30.93
+          },
+          {
+            "word": "underground,",
+            "start": 30.93,
+            "end": 31.57
+          },
+          {
+            "word": "and",
+            "start": 31.57,
+            "end": 31.73
+          },
+          {
+            "word": "somehow,",
+            "start": 31.73,
+            "end": 32.29
+          },
+          {
+            "word": "the",
+            "start": 32.29,
+            "end": 32.45
+          },
+          {
+            "word": "other",
+            "start": 32.45,
+            "end": 32.61
+          },
+          {
+            "word": "side",
+            "start": 32.61,
+            "end": 32.93
+          },
+          {
+            "word": "is",
+            "start": 32.93,
+            "end": 33.13
+          },
+          {
+            "word": "always",
+            "start": 33.17,
+            "end": 33.37
+          },
+          {
+            "word": "waiting",
+            "start": 33.49,
+            "end": 33.89
+          },
+          {
+            "word": "for",
+            "start": 33.89,
+            "end": 34.05
+          },
+          {
+            "word": "them.",
+            "start": 34.05,
+            "end": 34.37
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 57,
+          "timestamp": 30.532,
+          "filename": "keyframe_0057_00-30-532.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 34.37,
+        "end": 37.09,
+        "text": "So their general sends a patrol to check that dead tree.",
+        "words": [
+          {
+            "word": "So",
+            "start": 34.37,
+            "end": 34.53
+          },
+          {
+            "word": "their",
+            "start": 34.53,
+            "end": 34.69
+          },
+          {
+            "word": "general",
+            "start": 34.69,
+            "end": 35.01
+          },
+          {
+            "word": "sends",
+            "start": 35.01,
+            "end": 35.33
+          },
+          {
+            "word": "a",
+            "start": 35.33,
+            "end": 35.41
+          },
+          {
+            "word": "patrol",
+            "start": 35.41,
+            "end": 35.89
+          },
+          {
+            "word": "to",
+            "start": 35.89,
+            "end": 35.97
+          },
+          {
+            "word": "check",
+            "start": 35.97,
+            "end": 36.21
+          },
+          {
+            "word": "that",
+            "start": 36.21,
+            "end": 36.37
+          },
+          {
+            "word": "dead",
+            "start": 36.37,
+            "end": 36.69
+          },
+          {
+            "word": "tree.",
+            "start": 36.69,
+            "end": 37.09
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 67,
+          "timestamp": 35.865,
+          "filename": "keyframe_0067_00-35-865.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 37.09,
+        "end": 39.33,
+        "text": "There's not one footprint in the mud around it.",
+        "words": [
+          {
+            "word": "There's",
+            "start": 37.09,
+            "end": 37.41
+          },
+          {
+            "word": "not",
+            "start": 37.41,
+            "end": 37.57
+          },
+          {
+            "word": "one",
+            "start": 37.57,
+            "end": 37.77
+          },
+          {
+            "word": "footprint",
+            "start": 37.81,
+            "end": 38.37
+          },
+          {
+            "word": "in",
+            "start": 38.37,
+            "end": 38.45
+          },
+          {
+            "word": "the",
+            "start": 38.45,
+            "end": 38.53
+          },
+          {
+            "word": "mud",
+            "start": 38.53,
+            "end": 38.85
+          },
+          {
+            "word": "around",
+            "start": 38.85,
+            "end": 39.01
+          },
+          {
+            "word": "it.",
+            "start": 39.01,
+            "end": 39.33
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 71,
+          "timestamp": 37.998,
+          "filename": "keyframe_0071_00-37-998.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 39.33,
+        "end": 43.89,
+        "text": "But just to be sure, their best sniper puts 20 rounds into the trunk from across the mud.",
+        "words": [
+          {
+            "word": "But",
+            "start": 39.33,
+            "end": 39.53
+          },
+          {
+            "word": "just",
+            "start": 39.57,
+            "end": 39.73
+          },
+          {
+            "word": "to",
+            "start": 39.73,
+            "end": 39.81
+          },
+          {
+            "word": "be",
+            "start": 39.81,
+            "end": 40.01
+          },
+          {
+            "word": "sure,",
+            "start": 40.05,
+            "end": 40.37
+          },
+          {
+            "word": "their",
+            "start": 40.37,
+            "end": 40.53
+          },
+          {
+            "word": "best",
+            "start": 40.53,
+            "end": 40.77
+          },
+          {
+            "word": "sniper",
+            "start": 40.77,
+            "end": 41.33
+          },
+          {
+            "word": "puts",
+            "start": 41.33,
+            "end": 41.57
+          },
+          {
+            "word": "20",
+            "start": 41.57,
+            "end": 41.89
+          },
+          {
+            "word": "rounds",
+            "start": 41.89,
+            "end": 42.29
+          },
+          {
+            "word": "into",
+            "start": 42.29,
+            "end": 42.45
+          },
+          {
+            "word": "the",
+            "start": 42.45,
+            "end": 42.61
+          },
+          {
+            "word": "trunk",
+            "start": 42.61,
+            "end": 42.93
+          },
+          {
+            "word": "from",
+            "start": 42.93,
+            "end": 43.09
+          },
+          {
+            "word": "across",
+            "start": 43.09,
+            "end": 43.33
+          },
+          {
+            "word": "the",
+            "start": 43.33,
+            "end": 43.49
+          },
+          {
+            "word": "mud.",
+            "start": 43.49,
+            "end": 43.89
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 78,
+          "timestamp": 41.732,
+          "filename": "keyframe_0078_00-41-731.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 43.89,
+        "end": 46.25,
+        "text": "Bark flies everywhere, and nothing happens.",
+        "words": [
+          {
+            "word": "Bark",
+            "start": 43.89,
+            "end": 44.25
+          },
+          {
+            "word": "flies",
+            "start": 44.29,
+            "end": 44.61
+          },
+          {
+            "word": "everywhere,",
+            "start": 44.61,
+            "end": 45.25
+          },
+          {
+            "word": "and",
+            "start": 45.25,
+            "end": 45.41
+          },
+          {
+            "word": "nothing",
+            "start": 45.41,
+            "end": 45.73
+          },
+          {
+            "word": "happens.",
+            "start": 45.73,
+            "end": 46.25
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 84,
+          "timestamp": 44.932,
+          "filename": "keyframe_0084_00-44-931.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 46.46,
+        "end": 47.46,
+        "text": "Just a dead tree.",
+        "words": [
+          {
+            "word": "Just",
+            "start": 46.46,
+            "end": 46.62
+          },
+          {
+            "word": "a",
+            "start": 46.62,
+            "end": 46.78
+          },
+          {
+            "word": "dead",
+            "start": 46.78,
+            "end": 47.02
+          },
+          {
+            "word": "tree.",
+            "start": 47.02,
+            "end": 47.46
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 88,
+          "timestamp": 47.065,
+          "filename": "keyframe_0088_00-47-064.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 47.5,
+        "end": 49.58,
+        "text": "You see, that tree was never wood.",
+        "words": [
+          {
+            "word": "You",
+            "start": 47.5,
+            "end": 47.66
+          },
+          {
+            "word": "see,",
+            "start": 47.66,
+            "end": 47.9
+          },
+          {
+            "word": "that",
+            "start": 47.9,
+            "end": 48.1
+          },
+          {
+            "word": "tree",
+            "start": 48.14,
+            "end": 48.5
+          },
+          {
+            "word": "was",
+            "start": 48.54,
+            "end": 48.74
+          },
+          {
+            "word": "never",
+            "start": 48.78,
+            "end": 48.98
+          },
+          {
+            "word": "wood.",
+            "start": 49.02,
+            "end": 49.58
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 91,
+          "timestamp": 48.665,
+          "filename": "keyframe_0091_00-48-664.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 49.58,
+        "end": 56.94,
+        "text": "Under the bark, it's a hollow tube of armored steel, with a tunnel underneath running back to his own trench, so nobody ever leaves a footprint.",
+        "words": [
+          {
+            "word": "Under",
+            "start": 49.58,
+            "end": 49.82
+          },
+          {
+            "word": "the",
+            "start": 49.82,
+            "end": 49.9
+          },
+          {
+            "word": "bark,",
+            "start": 49.9,
+            "end": 50.3
+          },
+          {
+            "word": "it's",
+            "start": 50.3,
+            "end": 50.54
+          },
+          {
+            "word": "a",
+            "start": 50.54,
+            "end": 50.62
+          },
+          {
+            "word": "hollow",
+            "start": 50.62,
+            "end": 51.02
+          },
+          {
+            "word": "tube",
+            "start": 51.02,
+            "end": 51.34
+          },
+          {
+            "word": "of",
+            "start": 51.34,
+            "end": 51.5
+          },
+          {
+            "word": "armored",
+            "start": 51.5,
+            "end": 51.98
+          },
+          {
+            "word": "steel,",
+            "start": 51.98,
+            "end": 52.46
+          },
+          {
+            "word": "with",
+            "start": 52.46,
+            "end": 52.62
+          },
+          {
+            "word": "a",
+            "start": 52.62,
+            "end": 52.7
+          },
+          {
+            "word": "tunnel",
+            "start": 52.7,
+            "end": 53.1
+          },
+          {
+            "word": "underneath",
+            "start": 53.1,
+            "end": 53.58
+          },
+          {
+            "word": "running",
+            "start": 53.58,
+            "end": 53.82
+          },
+          {
+            "word": "back",
+            "start": 53.82,
+            "end": 53.98
+          },
+          {
+            "word": "to",
+            "start": 53.98,
+            "end": 54.14
+          },
+          {
+            "word": "his",
+            "start": 54.14,
+            "end": 54.3
+          },
+          {
+            "word": "own",
+            "start": 54.3,
+            "end": 54.5
+          },
+          {
+            "word": "trench,",
+            "start": 54.54,
+            "end": 55.02
+          },
+          {
+            "word": "so",
+            "start": 55.02,
+            "end": 55.22
+          },
+          {
+            "word": "nobody",
+            "start": 55.26,
+            "end": 55.62
+          },
+          {
+            "word": "ever",
+            "start": 55.66,
+            "end": 55.9
+          },
+          {
+            "word": "leaves",
+            "start": 55.9,
+            "end": 56.22
+          },
+          {
+            "word": "a",
+            "start": 56.22,
+            "end": 56.3
+          },
+          {
+            "word": "footprint.",
+            "start": 56.3,
+            "end": 56.94
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 100,
+          "timestamp": 53.465,
+          "filename": "keyframe_0100_00-53-464.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 56.94,
+        "end": 66.66,
+        "text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+        "words": [
+          {
+            "word": "And",
+            "start": 56.94,
+            "end": 57.1
+          },
+          {
+            "word": "inside,",
+            "start": 57.1,
+            "end": 57.58
+          },
+          {
+            "word": "a",
+            "start": 57.58,
+            "end": 57.74
+          },
+          {
+            "word": "soldier",
+            "start": 57.74,
+            "end": 58.14
+          },
+          {
+            "word": "sits",
+            "start": 58.14,
+            "end": 58.46
+          },
+          {
+            "word": "on",
+            "start": 58.46,
+            "end": 58.62
+          },
+          {
+            "word": "a",
+            "start": 58.62,
+            "end": 58.7
+          },
+          {
+            "word": "little",
+            "start": 58.7,
+            "end": 58.9
+          },
+          {
+            "word": "seat",
+            "start": 58.94,
+            "end": 59.26
+          },
+          {
+            "word": "at",
+            "start": 59.26,
+            "end": 59.34
+          },
+          {
+            "word": "the",
+            "start": 59.34,
+            "end": 59.42
+          },
+          {
+            "word": "top",
+            "start": 59.42,
+            "end": 59.74
+          },
+          {
+            "word": "with",
+            "start": 59.74,
+            "end": 59.9
+          },
+          {
+            "word": "a",
+            "start": 59.9,
+            "end": 59.98
+          },
+          {
+            "word": "pair",
+            "start": 59.98,
+            "end": 60.14
+          },
+          {
+            "word": "of",
+            "start": 60.14,
+            "end": 60.22
+          },
+          {
+            "word": "binoculars,",
+            "start": 60.22,
+            "end": 60.98
+          },
+          {
+            "word": "peeking",
+            "start": 61.02,
+            "end": 61.34
+          },
+          {
+            "word": "out",
+            "start": 61.34,
+            "end": 61.5
+          },
+          {
+            "word": "through",
+            "start": 61.5,
+            "end": 61.66
+          },
+          {
+            "word": "tiny",
+            "start": 61.66,
+            "end": 62.06
+          },
+          {
+            "word": "holes",
+            "start": 62.06,
+            "end": 62.38
+          },
+          {
+            "word": "in",
+            "start": 62.38,
+            "end": 62.46
+          },
+          {
+            "word": "the",
+            "start": 62.46,
+            "end": 62.54
+          },
+          {
+            "word": "bark",
+            "start": 62.54,
+            "end": 62.94
+          },
+          {
+            "word": "and",
+            "start": 62.94,
+            "end": 63.1
+          },
+          {
+            "word": "watching",
+            "start": 63.1,
+            "end": 63.42
+          },
+          {
+            "word": "them",
+            "start": 63.42,
+            "end": 63.58
+          },
+          {
+            "word": "haul",
+            "start": 63.58,
+            "end": 63.9
+          },
+          {
+            "word": "ladders",
+            "start": 63.9,
+            "end": 64.3
+          },
+          {
+            "word": "and",
+            "start": 64.3,
+            "end": 64.46
+          },
+          {
+            "word": "cannons",
+            "start": 64.46,
+            "end": 64.86
+          },
+          {
+            "word": "to",
+            "start": 64.86,
+            "end": 65.02
+          },
+          {
+            "word": "the",
+            "start": 65.02,
+            "end": 65.1
+          },
+          {
+            "word": "front",
+            "start": 65.1,
+            "end": 65.5
+          },
+          {
+            "word": "before",
+            "start": 65.5,
+            "end": 65.7
+          },
+          {
+            "word": "every",
+            "start": 65.74,
+            "end": 65.94
+          },
+          {
+            "word": "attack.",
+            "start": 66.06,
+            "end": 66.66
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 116,
+          "timestamp": 61.998,
+          "filename": "keyframe_0116_01-01-997.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:23",
+    "transcription": "00:00:12",
+    "total": "00:00:36",
+    "keyframes_extraction_seconds": 23.65,
+    "transcription_seconds": 12.46,
+    "total_seconds": 36.11
+  }
+}
