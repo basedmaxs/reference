@@ -1,0 +1,1340 @@
+{
+  "language": "en",
+  "full_text": "They buried a man alive with a bell tied to his finger. You see, people were so scared of waking up in a coffin that graves came with a little bell on top, tied by a string to the body's finger. Except, when his bell starts ringing at 2 in the morning, the guy next door decides it's probably the wind. Then it rings faster, and now the whole street is out on their porches going, You go check! No, you go check! Somebody drags the doctor out of bed, and he goes, Body's twitch. He's dead. I signed the paper myself. But his wife isn't on her porch. She's sitting in the dark with a shovel by the door because she knows that ring. Three short, one long. The exact signal they practiced. Wait, practiced? Well, he was never dead. He owed money to half the town, so he faked his death. And the second that bell rang, she was supposed to grab the shovel, dig him up, and skip town with him. Instead, she just sits there all night, listening to it ring fast, then slow, then once every few minutes, until sunrise, when it finally stops. You see, with him in the ground, every debt got buried right along with him, and the house was all hers.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.16,
+      "text": "They buried a man alive with a bell tied to his finger.",
+      "words": [
+        {
+          "word": "They",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "buried",
+          "start": 0.32,
+          "end": 0.72
+        },
+        {
+          "word": "a",
+          "start": 0.72,
+          "end": 0.88
+        },
+        {
+          "word": "man",
+          "start": 0.88,
+          "end": 1.04
+        },
+        {
+          "word": "alive",
+          "start": 1.04,
+          "end": 1.4
+        },
+        {
+          "word": "with",
+          "start": 1.44,
+          "end": 1.6
+        },
+        {
+          "word": "a",
+          "start": 1.6,
+          "end": 1.76
+        },
+        {
+          "word": "bell",
+          "start": 1.76,
+          "end": 2.12
+        },
+        {
+          "word": "tied",
+          "start": 2.16,
+          "end": 2.4
+        },
+        {
+          "word": "to",
+          "start": 2.4,
+          "end": 2.48
+        },
+        {
+          "word": "his",
+          "start": 2.48,
+          "end": 2.64
+        },
+        {
+          "word": "finger.",
+          "start": 2.64,
+          "end": 3.16
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 3,
+        "timestamp": 1.6,
+        "filename": "keyframe_0003_00-01-599.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.2,
+      "end": 10.12,
+      "text": "You see, people were so scared of waking up in a coffin that graves came with a little bell on top, tied by a string to the body's finger.",
+      "words": [
+        {
+          "word": "You",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "word": "see,",
+          "start": 3.36,
+          "end": 3.68
+        },
+        {
+          "word": "people",
+          "start": 3.68,
+          "end": 3.88
+        },
+        {
+          "word": "were",
+          "start": 3.92,
+          "end": 4.12
+        },
+        {
+          "word": "so",
+          "start": 4.16,
+          "end": 4.32
+        },
+        {
+          "word": "scared",
+          "start": 4.32,
+          "end": 4.72
+        },
+        {
+          "word": "of",
+          "start": 4.72,
+          "end": 4.88
+        },
+        {
+          "word": "waking",
+          "start": 4.88,
+          "end": 5.2
+        },
+        {
+          "word": "up",
+          "start": 5.2,
+          "end": 5.36
+        },
+        {
+          "word": "in",
+          "start": 5.36,
+          "end": 5.44
+        },
+        {
+          "word": "a",
+          "start": 5.44,
+          "end": 5.52
+        },
+        {
+          "word": "coffin",
+          "start": 5.52,
+          "end": 6.0
+        },
+        {
+          "word": "that",
+          "start": 6.0,
+          "end": 6.16
+        },
+        {
+          "word": "graves",
+          "start": 6.16,
+          "end": 6.68
+        },
+        {
+          "word": "came",
+          "start": 6.72,
+          "end": 6.88
+        },
+        {
+          "word": "with",
+          "start": 6.88,
+          "end": 7.04
+        },
+        {
+          "word": "a",
+          "start": 7.04,
+          "end": 7.12
+        },
+        {
+          "word": "little",
+          "start": 7.12,
+          "end": 7.28
+        },
+        {
+          "word": "bell",
+          "start": 7.28,
+          "end": 7.6
+        },
+        {
+          "word": "on",
+          "start": 7.6,
+          "end": 7.8
+        },
+        {
+          "word": "top,",
+          "start": 7.84,
+          "end": 8.16
+        },
+        {
+          "word": "tied",
+          "start": 8.16,
+          "end": 8.48
+        },
+        {
+          "word": "by",
+          "start": 8.48,
+          "end": 8.64
+        },
+        {
+          "word": "a",
+          "start": 8.64,
+          "end": 8.72
+        },
+        {
+          "word": "string",
+          "start": 8.72,
+          "end": 9.04
+        },
+        {
+          "word": "to",
+          "start": 9.04,
+          "end": 9.12
+        },
+        {
+          "word": "the",
+          "start": 9.12,
+          "end": 9.2
+        },
+        {
+          "word": "body's",
+          "start": 9.2,
+          "end": 9.6
+        },
+        {
+          "word": "finger.",
+          "start": 9.6,
+          "end": 10.12
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 12,
+        "timestamp": 6.433,
+        "filename": "keyframe_0012_00-06-433.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.16,
+      "end": 15.32,
+      "text": "Except, when his bell starts ringing at 2 in the morning, the guy next door decides it's probably the wind.",
+      "words": [
+        {
+          "word": "Except,",
+          "start": 10.16,
+          "end": 10.48
+        },
+        {
+          "word": "when",
+          "start": 10.48,
+          "end": 10.64
+        },
+        {
+          "word": "his",
+          "start": 10.64,
+          "end": 10.84
+        },
+        {
+          "word": "bell",
+          "start": 10.88,
+          "end": 11.2
+        },
+        {
+          "word": "starts",
+          "start": 11.2,
+          "end": 11.44
+        },
+        {
+          "word": "ringing",
+          "start": 11.44,
+          "end": 11.76
+        },
+        {
+          "word": "at",
+          "start": 11.76,
+          "end": 11.92
+        },
+        {
+          "word": "2",
+          "start": 11.92,
+          "end": 12.16
+        },
+        {
+          "word": "in",
+          "start": 12.16,
+          "end": 12.24
+        },
+        {
+          "word": "the",
+          "start": 12.24,
+          "end": 12.32
+        },
+        {
+          "word": "morning,",
+          "start": 12.32,
+          "end": 12.76
+        },
+        {
+          "word": "the",
+          "start": 12.8,
+          "end": 12.88
+        },
+        {
+          "word": "guy",
+          "start": 12.88,
+          "end": 13.2
+        },
+        {
+          "word": "next",
+          "start": 13.2,
+          "end": 13.36
+        },
+        {
+          "word": "door",
+          "start": 13.36,
+          "end": 13.68
+        },
+        {
+          "word": "decides",
+          "start": 13.68,
+          "end": 14.08
+        },
+        {
+          "word": "it's",
+          "start": 14.08,
+          "end": 14.4
+        },
+        {
+          "word": "probably",
+          "start": 14.4,
+          "end": 14.6
+        },
+        {
+          "word": "the",
+          "start": 14.72,
+          "end": 14.8
+        },
+        {
+          "word": "wind.",
+          "start": 14.8,
+          "end": 15.32
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 24,
+        "timestamp": 12.833,
+        "filename": "keyframe_0024_00-12-832.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.36,
+      "end": 20.4,
+      "text": "Then it rings faster, and now the whole street is out on their porches going, You go check!",
+      "words": [
+        {
+          "word": "Then",
+          "start": 15.36,
+          "end": 15.6
+        },
+        {
+          "word": "it",
+          "start": 15.6,
+          "end": 15.76
+        },
+        {
+          "word": "rings",
+          "start": 15.76,
+          "end": 16.12
+        },
+        {
+          "word": "faster,",
+          "start": 16.16,
+          "end": 16.72
+        },
+        {
+          "word": "and",
+          "start": 16.72,
+          "end": 16.88
+        },
+        {
+          "word": "now",
+          "start": 16.88,
+          "end": 17.08
+        },
+        {
+          "word": "the",
+          "start": 17.12,
+          "end": 17.28
+        },
+        {
+          "word": "whole",
+          "start": 17.28,
+          "end": 17.6
+        },
+        {
+          "word": "street",
+          "start": 17.6,
+          "end": 18.0
+        },
+        {
+          "word": "is",
+          "start": 18.0,
+          "end": 18.16
+        },
+        {
+          "word": "out",
+          "start": 18.16,
+          "end": 18.32
+        },
+        {
+          "word": "on",
+          "start": 18.32,
+          "end": 18.4
+        },
+        {
+          "word": "their",
+          "start": 18.4,
+          "end": 18.56
+        },
+        {
+          "word": "porches",
+          "start": 18.56,
+          "end": 19.0
+        },
+        {
+          "word": "going,",
+          "start": 19.04,
+          "end": 19.44
+        },
+        {
+          "word": "You",
+          "start": 19.44,
+          "end": 19.64
+        },
+        {
+          "word": "go",
+          "start": 19.68,
+          "end": 19.88
+        },
+        {
+          "word": "check!",
+          "start": 19.92,
+          "end": 20.4
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 33,
+        "timestamp": 17.633,
+        "filename": "keyframe_0033_00-17-632.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.4,
+      "end": 21.72,
+      "text": "No, you go check!",
+      "words": [
+        {
+          "word": "No,",
+          "start": 20.4,
+          "end": 20.76
+        },
+        {
+          "word": "you",
+          "start": 20.8,
+          "end": 21.0
+        },
+        {
+          "word": "go",
+          "start": 21.04,
+          "end": 21.2
+        },
+        {
+          "word": "check!",
+          "start": 21.2,
+          "end": 21.72
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 39,
+        "timestamp": 20.833,
+        "filename": "keyframe_0039_00-20-832.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 21.76,
+      "end": 25.12,
+      "text": "Somebody drags the doctor out of bed, and he goes, Body's twitch.",
+      "words": [
+        {
+          "word": "Somebody",
+          "start": 21.76,
+          "end": 22.08
+        },
+        {
+          "word": "drags",
+          "start": 22.08,
+          "end": 22.4
+        },
+        {
+          "word": "the",
+          "start": 22.4,
+          "end": 22.48
+        },
+        {
+          "word": "doctor",
+          "start": 22.48,
+          "end": 22.88
+        },
+        {
+          "word": "out",
+          "start": 22.88,
+          "end": 23.04
+        },
+        {
+          "word": "of",
+          "start": 23.04,
+          "end": 23.12
+        },
+        {
+          "word": "bed,",
+          "start": 23.12,
+          "end": 23.52
+        },
+        {
+          "word": "and",
+          "start": 23.52,
+          "end": 23.6
+        },
+        {
+          "word": "he",
+          "start": 23.6,
+          "end": 23.76
+        },
+        {
+          "word": "goes,",
+          "start": 23.76,
+          "end": 24.12
+        },
+        {
+          "word": "Body's",
+          "start": 24.16,
+          "end": 24.56
+        },
+        {
+          "word": "twitch.",
+          "start": 24.56,
+          "end": 25.12
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 44,
+        "timestamp": 23.499,
+        "filename": "keyframe_0044_00-23-499.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 25.12,
+      "end": 25.72,
+      "text": "He's dead.",
+      "words": [
+        {
+          "word": "He's",
+          "start": 25.12,
+          "end": 25.36
+        },
+        {
+          "word": "dead.",
+          "start": 25.36,
+          "end": 25.72
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 48,
+        "timestamp": 25.632,
+        "filename": "keyframe_0048_00-25-632.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 25.76,
+      "end": 26.92,
+      "text": "I signed the paper myself.",
+      "words": [
+        {
+          "word": "I",
+          "start": 25.76,
+          "end": 25.84
+        },
+        {
+          "word": "signed",
+          "start": 25.84,
+          "end": 26.08
+        },
+        {
+          "word": "the",
+          "start": 26.08,
+          "end": 26.16
+        },
+        {
+          "word": "paper",
+          "start": 26.16,
+          "end": 26.48
+        },
+        {
+          "word": "myself.",
+          "start": 26.48,
+          "end": 26.92
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 49,
+        "timestamp": 26.166,
+        "filename": "keyframe_0049_00-26-165.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 26.95,
+      "end": 28.87,
+      "text": "But his wife isn't on her porch.",
+      "words": [
+        {
+          "word": "But",
+          "start": 26.95,
+          "end": 27.15
+        },
+        {
+          "word": "his",
+          "start": 27.19,
+          "end": 27.39
+        },
+        {
+          "word": "wife",
+          "start": 27.43,
+          "end": 27.75
+        },
+        {
+          "word": "isn't",
+          "start": 27.75,
+          "end": 28.07
+        },
+        {
+          "word": "on",
+          "start": 28.07,
+          "end": 28.23
+        },
+        {
+          "word": "her",
+          "start": 28.23,
+          "end": 28.39
+        },
+        {
+          "word": "porch.",
+          "start": 28.39,
+          "end": 28.87
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 52,
+        "timestamp": 27.766,
+        "filename": "keyframe_0052_00-27-765.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 28.87,
+      "end": 32.71,
+      "text": "She's sitting in the dark with a shovel by the door because she knows that ring.",
+      "words": [
+        {
+          "word": "She's",
+          "start": 28.87,
+          "end": 29.11
+        },
+        {
+          "word": "sitting",
+          "start": 29.11,
+          "end": 29.43
+        },
+        {
+          "word": "in",
+          "start": 29.43,
+          "end": 29.51
+        },
+        {
+          "word": "the",
+          "start": 29.51,
+          "end": 29.59
+        },
+        {
+          "word": "dark",
+          "start": 29.59,
+          "end": 29.91
+        },
+        {
+          "word": "with",
+          "start": 29.91,
+          "end": 30.07
+        },
+        {
+          "word": "a",
+          "start": 30.07,
+          "end": 30.15
+        },
+        {
+          "word": "shovel",
+          "start": 30.15,
+          "end": 30.59
+        },
+        {
+          "word": "by",
+          "start": 30.63,
+          "end": 30.79
+        },
+        {
+          "word": "the",
+          "start": 30.79,
+          "end": 30.87
+        },
+        {
+          "word": "door",
+          "start": 30.87,
+          "end": 31.23
+        },
+        {
+          "word": "because",
+          "start": 31.27,
+          "end": 31.47
+        },
+        {
+          "word": "she",
+          "start": 31.51,
+          "end": 31.67
+        },
+        {
+          "word": "knows",
+          "start": 31.67,
+          "end": 31.99
+        },
+        {
+          "word": "that",
+          "start": 31.99,
+          "end": 32.19
+        },
+        {
+          "word": "ring.",
+          "start": 32.23,
+          "end": 32.71
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 58,
+        "timestamp": 31.099,
+        "filename": "keyframe_0058_00-31-098.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 32.71,
+      "end": 34.11,
+      "text": "Three short, one long.",
+      "words": [
+        {
+          "word": "Three",
+          "start": 32.71,
+          "end": 33.03
+        },
+        {
+          "word": "short,",
+          "start": 33.03,
+          "end": 33.43
+        },
+        {
+          "word": "one",
+          "start": 33.43,
+          "end": 33.63
+        },
+        {
+          "word": "long.",
+          "start": 33.67,
+          "end": 34.11
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 62,
+        "timestamp": 33.232,
+        "filename": "keyframe_0062_00-33-232.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 34.15,
+      "end": 35.91,
+      "text": "The exact signal they practiced.",
+      "words": [
+        {
+          "word": "The",
+          "start": 34.15,
+          "end": 34.31
+        },
+        {
+          "word": "exact",
+          "start": 34.31,
+          "end": 34.63
+        },
+        {
+          "word": "signal",
+          "start": 34.63,
+          "end": 35.11
+        },
+        {
+          "word": "they",
+          "start": 35.11,
+          "end": 35.27
+        },
+        {
+          "word": "practiced.",
+          "start": 35.27,
+          "end": 35.91
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 65,
+        "timestamp": 34.865,
+        "filename": "keyframe_0065_00-34-865.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 35.91,
+      "end": 37.07,
+      "text": "Wait, practiced?",
+      "words": [
+        {
+          "word": "Wait,",
+          "start": 35.91,
+          "end": 36.31
+        },
+        {
+          "word": "practiced?",
+          "start": 36.31,
+          "end": 37.07
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 68,
+        "timestamp": 36.465,
+        "filename": "keyframe_0068_00-36-465.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 37.11,
+      "end": 38.39,
+      "text": "Well, he was never dead.",
+      "words": [
+        {
+          "word": "Well,",
+          "start": 37.11,
+          "end": 37.43
+        },
+        {
+          "word": "he",
+          "start": 37.43,
+          "end": 37.59
+        },
+        {
+          "word": "was",
+          "start": 37.59,
+          "end": 37.79
+        },
+        {
+          "word": "never",
+          "start": 37.83,
+          "end": 37.99
+        },
+        {
+          "word": "dead.",
+          "start": 37.99,
+          "end": 38.39
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 70,
+        "timestamp": 37.532,
+        "filename": "keyframe_0070_00-37-532.png"
+      }
+    },
+    {
+      "id": 14,
+      "start": 38.39,
+      "end": 41.27,
+      "text": "He owed money to half the town, so he faked his death.",
+      "words": [
+        {
+          "word": "He",
+          "start": 38.39,
+          "end": 38.55
+        },
+        {
+          "word": "owed",
+          "start": 38.55,
+          "end": 38.79
+        },
+        {
+          "word": "money",
+          "start": 38.79,
+          "end": 39.03
+        },
+        {
+          "word": "to",
+          "start": 39.03,
+          "end": 39.19
+        },
+        {
+          "word": "half",
+          "start": 39.19,
+          "end": 39.43
+        },
+        {
+          "word": "the",
+          "start": 39.43,
+          "end": 39.59
+        },
+        {
+          "word": "town,",
+          "start": 39.59,
+          "end": 39.99
+        },
+        {
+          "word": "so",
+          "start": 39.99,
+          "end": 40.19
+        },
+        {
+          "word": "he",
+          "start": 40.23,
+          "end": 40.39
+        },
+        {
+          "word": "faked",
+          "start": 40.39,
+          "end": 40.71
+        },
+        {
+          "word": "his",
+          "start": 40.71,
+          "end": 40.87
+        },
+        {
+          "word": "death.",
+          "start": 40.87,
+          "end": 41.27
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 74,
+        "timestamp": 39.665,
+        "filename": "keyframe_0074_00-39-665.png"
+      }
+    },
+    {
+      "id": 15,
+      "start": 41.27,
+      "end": 46.03,
+      "text": "And the second that bell rang, she was supposed to grab the shovel, dig him up, and skip town with him.",
+      "words": [
+        {
+          "word": "And",
+          "start": 41.27,
+          "end": 41.43
+        },
+        {
+          "word": "the",
+          "start": 41.43,
+          "end": 41.51
+        },
+        {
+          "word": "second",
+          "start": 41.51,
+          "end": 41.83
+        },
+        {
+          "word": "that",
+          "start": 41.83,
+          "end": 41.99
+        },
+        {
+          "word": "bell",
+          "start": 41.99,
+          "end": 42.31
+        },
+        {
+          "word": "rang,",
+          "start": 42.31,
+          "end": 42.71
+        },
+        {
+          "word": "she",
+          "start": 42.71,
+          "end": 42.87
+        },
+        {
+          "word": "was",
+          "start": 42.87,
+          "end": 43.03
+        },
+        {
+          "word": "supposed",
+          "start": 43.03,
+          "end": 43.27
+        },
+        {
+          "word": "to",
+          "start": 43.27,
+          "end": 43.35
+        },
+        {
+          "word": "grab",
+          "start": 43.35,
+          "end": 43.67
+        },
+        {
+          "word": "the",
+          "start": 43.67,
+          "end": 43.75
+        },
+        {
+          "word": "shovel,",
+          "start": 43.75,
+          "end": 44.23
+        },
+        {
+          "word": "dig",
+          "start": 44.23,
+          "end": 44.55
+        },
+        {
+          "word": "him",
+          "start": 44.55,
+          "end": 44.63
+        },
+        {
+          "word": "up,",
+          "start": 44.63,
+          "end": 44.87
+        },
+        {
+          "word": "and",
+          "start": 44.87,
+          "end": 45.03
+        },
+        {
+          "word": "skip",
+          "start": 45.03,
+          "end": 45.35
+        },
+        {
+          "word": "town",
+          "start": 45.35,
+          "end": 45.59
+        },
+        {
+          "word": "with",
+          "start": 45.59,
+          "end": 45.75
+        },
+        {
+          "word": "him.",
+          "start": 45.75,
+          "end": 46.03
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 81,
+        "timestamp": 43.399,
+        "filename": "keyframe_0081_00-43-398.png"
+      }
+    },
+    {
+      "id": 16,
+      "start": 46.07,
+      "end": 53.87,
+      "text": "Instead, she just sits there all night, listening to it ring fast, then slow, then once every few minutes, until sunrise, when it finally stops.",
+      "words": [
+        {
+          "word": "Instead,",
+          "start": 46.07,
+          "end": 46.55
+        },
+        {
+          "word": "she",
+          "start": 46.55,
+          "end": 46.71
+        },
+        {
+          "word": "just",
+          "start": 46.71,
+          "end": 46.91
+        },
+        {
+          "word": "sits",
+          "start": 46.95,
+          "end": 47.27
+        },
+        {
+          "word": "there",
+          "start": 47.27,
+          "end": 47.47
+        },
+        {
+          "word": "all",
+          "start": 47.51,
+          "end": 47.67
+        },
+        {
+          "word": "night,",
+          "start": 47.67,
+          "end": 48.07
+        },
+        {
+          "word": "listening",
+          "start": 48.07,
+          "end": 48.47
+        },
+        {
+          "word": "to",
+          "start": 48.47,
+          "end": 48.55
+        },
+        {
+          "word": "it",
+          "start": 48.55,
+          "end": 48.71
+        },
+        {
+          "word": "ring",
+          "start": 48.71,
+          "end": 49.03
+        },
+        {
+          "word": "fast,",
+          "start": 49.03,
+          "end": 49.51
+        },
+        {
+          "word": "then",
+          "start": 49.51,
+          "end": 49.71
+        },
+        {
+          "word": "slow,",
+          "start": 49.75,
+          "end": 50.23
+        },
+        {
+          "word": "then",
+          "start": 50.23,
+          "end": 50.43
+        },
+        {
+          "word": "once",
+          "start": 50.47,
+          "end": 50.71
+        },
+        {
+          "word": "every",
+          "start": 50.71,
+          "end": 50.91
+        },
+        {
+          "word": "few",
+          "start": 50.95,
+          "end": 51.19
+        },
+        {
+          "word": "minutes,",
+          "start": 51.19,
+          "end": 51.67
+        },
+        {
+          "word": "until",
+          "start": 51.67,
+          "end": 51.99
+        },
+        {
+          "word": "sunrise,",
+          "start": 51.99,
+          "end": 52.63
+        },
+        {
+          "word": "when",
+          "start": 52.63,
+          "end": 52.79
+        },
+        {
+          "word": "it",
+          "start": 52.79,
+          "end": 52.95
+        },
+        {
+          "word": "finally",
+          "start": 52.95,
+          "end": 53.31
+        },
+        {
+          "word": "stops.",
+          "start": 53.35,
+          "end": 53.87
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 93,
+        "timestamp": 49.998,
+        "filename": "keyframe_0093_00-49-998.png"
+      }
+    },
+    {
+      "id": 17,
+      "start": 53.9,
+      "end": 59.54,
+      "text": "You see, with him in the ground, every debt got buried right along with him, and the house was all hers.",
+      "words": [
+        {
+          "word": "You",
+          "start": 53.9,
+          "end": 54.1
+        },
+        {
+          "word": "see,",
+          "start": 54.14,
+          "end": 54.38
+        },
+        {
+          "word": "with",
+          "start": 54.38,
+          "end": 54.54
+        },
+        {
+          "word": "him",
+          "start": 54.54,
+          "end": 54.74
+        },
+        {
+          "word": "in",
+          "start": 54.78,
+          "end": 54.94
+        },
+        {
+          "word": "the",
+          "start": 54.94,
+          "end": 55.02
+        },
+        {
+          "word": "ground,",
+          "start": 55.02,
+          "end": 55.54
+        },
+        {
+          "word": "every",
+          "start": 55.58,
+          "end": 55.78
+        },
+        {
+          "word": "debt",
+          "start": 55.82,
+          "end": 56.3
+        },
+        {
+          "word": "got",
+          "start": 56.3,
+          "end": 56.46
+        },
+        {
+          "word": "buried",
+          "start": 56.46,
+          "end": 56.86
+        },
+        {
+          "word": "right",
+          "start": 56.86,
+          "end": 57.06
+        },
+        {
+          "word": "along",
+          "start": 57.1,
+          "end": 57.34
+        },
+        {
+          "word": "with",
+          "start": 57.34,
+          "end": 57.5
+        },
+        {
+          "word": "him,",
+          "start": 57.5,
+          "end": 57.82
+        },
+        {
+          "word": "and",
+          "start": 57.82,
+          "end": 57.98
+        },
+        {
+          "word": "the",
+          "start": 57.98,
+          "end": 58.06
+        },
+        {
+          "word": "house",
+          "start": 58.06,
+          "end": 58.46
+        },
+        {
+          "word": "was",
+          "start": 58.46,
+          "end": 58.66
+        },
+        {
+          "word": "all",
+          "start": 58.7,
+          "end": 58.9
+        },
+        {
+          "word": "hers.",
+          "start": 58.94,
+          "end": 59.54
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 104,
+        "timestamp": 56.831,
+        "filename": "keyframe_0104_00-56-831.png"
+      }
+    }
+  ]
+}
