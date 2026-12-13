@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_He_Could_Spot_Winning_Tickets_Just_by_Looking.webm
+Output: /root/video-to-code-skill-storage/analysis/He_Could_Spot_Winning_Tickets_Just_by_Looking
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 63.30s
+  Extracted 118 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 17 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/He_Could_Spot_Winning_Tickets_Just_by_Looking/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/He_Could_Spot_Winning_Tickets_Just_by_Looking/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/He_Could_Spot_Winning_Tickets_Just_by_Looking/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 118
+  Transcript segments: 17
+  Duration: 62.8s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:19
+    Transcription:        00:00:25
+    Total:                00:00:45

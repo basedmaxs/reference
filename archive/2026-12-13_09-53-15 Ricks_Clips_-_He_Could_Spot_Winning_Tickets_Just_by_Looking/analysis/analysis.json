@@ -1,0 +1,4176 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_He_Could_Spot_Winning_Tickets_Just_by_Looking.webm",
+  "analysis_time": "2026-12-13T09:49:21.722058",
+  "video_info": {
+    "duration": 62.831,
+    "keyframe_count": 118,
+    "segment_count": 17
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "Look at these two scratch cards.",
+          "start": 0.24,
+          "end": 1.68
+        },
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 1.61,
+      "transcript_context": [
+        {
+          "text": "Look at these two scratch cards.",
+          "start": 0.24,
+          "end": 1.68
+        },
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 1.09,
+      "transcript_context": [
+        {
+          "text": "Look at these two scratch cards.",
+          "start": 0.24,
+          "end": 1.68
+        },
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 14.36,
+      "transcript_context": [
+        {
+          "text": "Look at these two scratch cards.",
+          "start": 0.24,
+          "end": 1.68
+        },
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 13.89,
+      "transcript_context": [
+        {
+          "text": "Look at these two scratch cards.",
+          "start": 0.24,
+          "end": 1.68
+        },
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 1.96,
+      "transcript_context": [
+        {
+          "text": "Look at these two scratch cards.",
+          "start": 0.24,
+          "end": 1.68
+        },
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 4.2,
+      "transcript_context": [
+        {
+          "text": "Look at these two scratch cards.",
+          "start": 0.24,
+          "end": 1.68
+        },
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 7.3,
+      "transcript_context": [
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.266,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 2.03,
+      "transcript_context": [
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 11.63,
+      "transcript_context": [
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.333,
+      "timestamp_formatted": "00:05.333",
+      "filename": "keyframe_0010_00-05-333.png",
+      "filepath": "keyframes/keyframe_0010_00-05-333.png",
+      "change_percentage": 10.89,
+      "transcript_context": [
+        {
+          "text": "One's a winner and one's garbage.",
+          "start": 1.68,
+          "end": 3.8
+        },
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.866,
+      "timestamp_formatted": "00:05.866",
+      "filename": "keyframe_0011_00-05-866.png",
+      "filepath": "keyframes/keyframe_0011_00-05-866.png",
+      "change_percentage": 19.51,
+      "transcript_context": [
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.566,
+      "timestamp_formatted": "00:06.566",
+      "filename": "keyframe_0012_00-06-566.png",
+      "filepath": "keyframes/keyframe_0012_00-06-566.png",
+      "change_percentage": 5.06,
+      "transcript_context": [
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 7.1,
+      "timestamp_formatted": "00:07.099",
+      "filename": "keyframe_0013_00-07-099.png",
+      "filepath": "keyframes/keyframe_0013_00-07-099.png",
+      "change_percentage": 25.97,
+      "transcript_context": [
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.633,
+      "timestamp_formatted": "00:07.633",
+      "filename": "keyframe_0014_00-07-633.png",
+      "filepath": "keyframes/keyframe_0014_00-07-633.png",
+      "change_percentage": 22.16,
+      "transcript_context": [
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.166,
+      "timestamp_formatted": "00:08.166",
+      "filename": "keyframe_0015_00-08-166.png",
+      "filepath": "keyframes/keyframe_0015_00-08-166.png",
+      "change_percentage": 2.65,
+      "transcript_context": [
+        {
+          "text": "Yet there's a way to tell without scratching either of them.",
+          "start": 3.84,
+          "end": 6.52
+        },
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.7,
+      "timestamp_formatted": "00:08.699",
+      "filename": "keyframe_0016_00-08-699.png",
+      "filepath": "keyframes/keyframe_0016_00-08-699.png",
+      "change_percentage": 15.2,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.233,
+      "timestamp_formatted": "00:09.232",
+      "filename": "keyframe_0017_00-09-232.png",
+      "filepath": "keyframes/keyframe_0017_00-09-232.png",
+      "change_percentage": 12.43,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.766,
+      "timestamp_formatted": "00:09.766",
+      "filename": "keyframe_0018_00-09-766.png",
+      "filepath": "keyframes/keyframe_0018_00-09-766.png",
+      "change_percentage": 1.95,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.3,
+      "timestamp_formatted": "00:10.299",
+      "filename": "keyframe_0019_00-10-299.png",
+      "filepath": "keyframes/keyframe_0019_00-10-299.png",
+      "change_percentage": 15.79,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.833,
+      "timestamp_formatted": "00:10.832",
+      "filename": "keyframe_0020_00-10-832.png",
+      "filepath": "keyframes/keyframe_0020_00-10-832.png",
+      "change_percentage": 6.91,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.366,
+      "timestamp_formatted": "00:11.366",
+      "filename": "keyframe_0021_00-11-366.png",
+      "filepath": "keyframes/keyframe_0021_00-11-366.png",
+      "change_percentage": 2.69,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.899,
+      "timestamp_formatted": "00:11.899",
+      "filename": "keyframe_0022_00-11-899.png",
+      "filepath": "keyframes/keyframe_0022_00-11-899.png",
+      "change_percentage": 21.48,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.433,
+      "timestamp_formatted": "00:12.432",
+      "filename": "keyframe_0023_00-12-432.png",
+      "filepath": "keyframes/keyframe_0023_00-12-432.png",
+      "change_percentage": 3.66,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.966,
+      "timestamp_formatted": "00:12.966",
+      "filename": "keyframe_0024_00-12-966.png",
+      "filepath": "keyframes/keyframe_0024_00-12-966.png",
+      "change_percentage": 3.01,
+      "transcript_context": [
+        {
+          "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+          "start": 6.56,
+          "end": 11.24
+        },
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.499,
+      "timestamp_formatted": "00:13.499",
+      "filename": "keyframe_0025_00-13-499.png",
+      "filepath": "keyframes/keyframe_0025_00-13-499.png",
+      "change_percentage": 2.1,
+      "transcript_context": [
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 14.033,
+      "timestamp_formatted": "00:14.032",
+      "filename": "keyframe_0026_00-14-032.png",
+      "filepath": "keyframes/keyframe_0026_00-14-032.png",
+      "change_percentage": 1.5,
+      "transcript_context": [
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.566,
+      "timestamp_formatted": "00:14.566",
+      "filename": "keyframe_0027_00-14-566.png",
+      "filepath": "keyframes/keyframe_0027_00-14-566.png",
+      "change_percentage": 1.63,
+      "transcript_context": [
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 15.099,
+      "timestamp_formatted": "00:15.099",
+      "filename": "keyframe_0028_00-15-099.png",
+      "filepath": "keyframes/keyframe_0028_00-15-099.png",
+      "change_percentage": 2.87,
+      "transcript_context": [
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.633,
+      "timestamp_formatted": "00:15.632",
+      "filename": "keyframe_0029_00-15-632.png",
+      "filepath": "keyframes/keyframe_0029_00-15-632.png",
+      "change_percentage": 1.68,
+      "transcript_context": [
+        {
+          "text": "He scratches one and wins his five bucks back.",
+          "start": 11.28,
+          "end": 13.72
+        },
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.166,
+      "timestamp_formatted": "00:16.165",
+      "filename": "keyframe_0030_00-16-165.png",
+      "filepath": "keyframes/keyframe_0030_00-16-165.png",
+      "change_percentage": 1.11,
+      "transcript_context": [
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.699,
+      "timestamp_formatted": "00:16.699",
+      "filename": "keyframe_0031_00-16-699.png",
+      "filepath": "keyframes/keyframe_0031_00-16-699.png",
+      "change_percentage": 7.09,
+      "transcript_context": [
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.233,
+      "timestamp_formatted": "00:17.232",
+      "filename": "keyframe_0032_00-17-232.png",
+      "filepath": "keyframes/keyframe_0032_00-17-232.png",
+      "change_percentage": 29.26,
+      "transcript_context": [
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.799,
+      "timestamp_formatted": "00:17.799",
+      "filename": "keyframe_0033_00-17-799.png",
+      "filepath": "keyframes/keyframe_0033_00-17-799.png",
+      "change_percentage": 3.29,
+      "transcript_context": [
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.333,
+      "timestamp_formatted": "00:18.332",
+      "filename": "keyframe_0034_00-18-332.png",
+      "filepath": "keyframes/keyframe_0034_00-18-332.png",
+      "change_percentage": 35.29,
+      "transcript_context": [
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.866,
+      "timestamp_formatted": "00:18.865",
+      "filename": "keyframe_0035_00-18-865.png",
+      "filepath": "keyframes/keyframe_0035_00-18-865.png",
+      "change_percentage": 38.36,
+      "transcript_context": [
+        {
+          "text": "But instead of celebrating like a normal person, he gets suspicious.",
+          "start": 13.76,
+          "end": 17.24
+        },
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.399,
+      "timestamp_formatted": "00:19.399",
+      "filename": "keyframe_0036_00-19-399.png",
+      "filepath": "keyframes/keyframe_0036_00-19-399.png",
+      "change_percentage": 35.81,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.932,
+      "timestamp_formatted": "00:19.932",
+      "filename": "keyframe_0037_00-19-932.png",
+      "filepath": "keyframes/keyframe_0037_00-19-932.png",
+      "change_percentage": 38.82,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.466,
+      "timestamp_formatted": "00:20.465",
+      "filename": "keyframe_0038_00-20-465.png",
+      "filepath": "keyframes/keyframe_0038_00-20-465.png",
+      "change_percentage": 14.92,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.999,
+      "timestamp_formatted": "00:20.999",
+      "filename": "keyframe_0039_00-20-999.png",
+      "filepath": "keyframes/keyframe_0039_00-20-999.png",
+      "change_percentage": 3.55,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.532,
+      "timestamp_formatted": "00:21.532",
+      "filename": "keyframe_0040_00-21-532.png",
+      "filepath": "keyframes/keyframe_0040_00-21-532.png",
+      "change_percentage": 17.64,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 22.066,
+      "timestamp_formatted": "00:22.065",
+      "filename": "keyframe_0041_00-22-065.png",
+      "filepath": "keyframes/keyframe_0041_00-22-065.png",
+      "change_percentage": 28.17,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.599,
+      "timestamp_formatted": "00:22.599",
+      "filename": "keyframe_0042_00-22-599.png",
+      "filepath": "keyframes/keyframe_0042_00-22-599.png",
+      "change_percentage": 30.27,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 23.132,
+      "timestamp_formatted": "00:23.132",
+      "filename": "keyframe_0043_00-23-132.png",
+      "filepath": "keyframes/keyframe_0043_00-23-132.png",
+      "change_percentage": 10.81,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.666,
+      "timestamp_formatted": "00:23.665",
+      "filename": "keyframe_0044_00-23-665.png",
+      "filepath": "keyframes/keyframe_0044_00-23-665.png",
+      "change_percentage": 20.76,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.199,
+      "timestamp_formatted": "00:24.198",
+      "filename": "keyframe_0045_00-24-198.png",
+      "filepath": "keyframes/keyframe_0045_00-24-198.png",
+      "change_percentage": 4.21,
+      "transcript_context": [
+        {
+          "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+          "start": 17.28,
+          "end": 22.44
+        },
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.732,
+      "timestamp_formatted": "00:24.732",
+      "filename": "keyframe_0046_00-24-732.png",
+      "filepath": "keyframes/keyframe_0046_00-24-732.png",
+      "change_percentage": 7.7,
+      "transcript_context": [
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.266,
+      "timestamp_formatted": "00:25.265",
+      "filename": "keyframe_0047_00-25-265.png",
+      "filepath": "keyframes/keyframe_0047_00-25-265.png",
+      "change_percentage": 5.38,
+      "transcript_context": [
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.799,
+      "timestamp_formatted": "00:25.798",
+      "filename": "keyframe_0048_00-25-798.png",
+      "filepath": "keyframes/keyframe_0048_00-25-798.png",
+      "change_percentage": 2.21,
+      "transcript_context": [
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.399,
+      "timestamp_formatted": "00:26.398",
+      "filename": "keyframe_0049_00-26-398.png",
+      "filepath": "keyframes/keyframe_0049_00-26-398.png",
+      "change_percentage": 8.71,
+      "transcript_context": [
+        {
+          "text": "So he does what any sane person would do.",
+          "start": 22.48,
+          "end": 24.79
+        },
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.932,
+      "timestamp_formatted": "00:26.932",
+      "filename": "keyframe_0050_00-26-932.png",
+      "filepath": "keyframes/keyframe_0050_00-26-932.png",
+      "change_percentage": 22.2,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.466,
+      "timestamp_formatted": "00:27.465",
+      "filename": "keyframe_0051_00-27-465.png",
+      "filepath": "keyframes/keyframe_0051_00-27-465.png",
+      "change_percentage": 21.65,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.999,
+      "timestamp_formatted": "00:27.998",
+      "filename": "keyframe_0052_00-27-998.png",
+      "filepath": "keyframes/keyframe_0052_00-27-998.png",
+      "change_percentage": 12.01,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.532,
+      "timestamp_formatted": "00:28.532",
+      "filename": "keyframe_0053_00-28-532.png",
+      "filepath": "keyframes/keyframe_0053_00-28-532.png",
+      "change_percentage": 16.05,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 29.065,
+      "timestamp_formatted": "00:29.065",
+      "filename": "keyframe_0054_00-29-065.png",
+      "filepath": "keyframes/keyframe_0054_00-29-065.png",
+      "change_percentage": 18.71,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.599,
+      "timestamp_formatted": "00:29.598",
+      "filename": "keyframe_0055_00-29-598.png",
+      "filepath": "keyframes/keyframe_0055_00-29-598.png",
+      "change_percentage": 9.33,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 30.132,
+      "timestamp_formatted": "00:30.132",
+      "filename": "keyframe_0056_00-30-132.png",
+      "filepath": "keyframes/keyframe_0056_00-30-132.png",
+      "change_percentage": 8.77,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.665,
+      "timestamp_formatted": "00:30.665",
+      "filename": "keyframe_0057_00-30-665.png",
+      "filepath": "keyframes/keyframe_0057_00-30-665.png",
+      "change_percentage": 10.15,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.199,
+      "timestamp_formatted": "00:31.198",
+      "filename": "keyframe_0058_00-31-198.png",
+      "filepath": "keyframes/keyframe_0058_00-31-198.png",
+      "change_percentage": 11.06,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.732,
+      "timestamp_formatted": "00:31.731",
+      "filename": "keyframe_0059_00-31-731.png",
+      "filepath": "keyframes/keyframe_0059_00-31-731.png",
+      "change_percentage": 4.66,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.265,
+      "timestamp_formatted": "00:32.265",
+      "filename": "keyframe_0060_00-32-265.png",
+      "filepath": "keyframes/keyframe_0060_00-32-265.png",
+      "change_percentage": 30.83,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.799,
+      "timestamp_formatted": "00:32.798",
+      "filename": "keyframe_0061_00-32-798.png",
+      "filepath": "keyframes/keyframe_0061_00-32-798.png",
+      "change_percentage": 32.42,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.332,
+      "timestamp_formatted": "00:33.331",
+      "filename": "keyframe_0062_00-33-331.png",
+      "filepath": "keyframes/keyframe_0062_00-33-331.png",
+      "change_percentage": 12.5,
+      "transcript_context": [
+        {
+          "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+          "start": 24.79,
+          "end": 31.63
+        },
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.865,
+      "timestamp_formatted": "00:33.865",
+      "filename": "keyframe_0063_00-33-865.png",
+      "filepath": "keyframes/keyframe_0063_00-33-865.png",
+      "change_percentage": 1.01,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.399,
+      "timestamp_formatted": "00:34.398",
+      "filename": "keyframe_0064_00-34-398.png",
+      "filepath": "keyframes/keyframe_0064_00-34-398.png",
+      "change_percentage": 3.25,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.932,
+      "timestamp_formatted": "00:34.931",
+      "filename": "keyframe_0065_00-34-931.png",
+      "filepath": "keyframes/keyframe_0065_00-34-931.png",
+      "change_percentage": 4.55,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.465,
+      "timestamp_formatted": "00:35.465",
+      "filename": "keyframe_0066_00-35-465.png",
+      "filepath": "keyframes/keyframe_0066_00-35-465.png",
+      "change_percentage": 5.28,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.998,
+      "timestamp_formatted": "00:35.998",
+      "filename": "keyframe_0067_00-35-998.png",
+      "filepath": "keyframes/keyframe_0067_00-35-998.png",
+      "change_percentage": 6.49,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.532,
+      "timestamp_formatted": "00:36.531",
+      "filename": "keyframe_0068_00-36-531.png",
+      "filepath": "keyframes/keyframe_0068_00-36-531.png",
+      "change_percentage": 5.77,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 37.065,
+      "timestamp_formatted": "00:37.065",
+      "filename": "keyframe_0069_00-37-065.png",
+      "filepath": "keyframes/keyframe_0069_00-37-065.png",
+      "change_percentage": 3.71,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.598,
+      "timestamp_formatted": "00:37.598",
+      "filename": "keyframe_0070_00-37-598.png",
+      "filepath": "keyframes/keyframe_0070_00-37-598.png",
+      "change_percentage": 4.6,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 38.132,
+      "timestamp_formatted": "00:38.131",
+      "filename": "keyframe_0071_00-38-131.png",
+      "filepath": "keyframes/keyframe_0071_00-38-131.png",
+      "change_percentage": 4.18,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.665,
+      "timestamp_formatted": "00:38.665",
+      "filename": "keyframe_0072_00-38-665.png",
+      "filepath": "keyframes/keyframe_0072_00-38-665.png",
+      "change_percentage": 2.41,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.365,
+      "timestamp_formatted": "00:39.365",
+      "filename": "keyframe_0073_00-39-365.png",
+      "filepath": "keyframes/keyframe_0073_00-39-365.png",
+      "change_percentage": 6.11,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.898,
+      "timestamp_formatted": "00:39.898",
+      "filename": "keyframe_0074_00-39-898.png",
+      "filepath": "keyframes/keyframe_0074_00-39-898.png",
+      "change_percentage": 27.65,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.432,
+      "timestamp_formatted": "00:40.431",
+      "filename": "keyframe_0075_00-40-431.png",
+      "filepath": "keyframes/keyframe_0075_00-40-431.png",
+      "change_percentage": 23.09,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.965,
+      "timestamp_formatted": "00:40.964",
+      "filename": "keyframe_0076_00-40-964.png",
+      "filepath": "keyframes/keyframe_0076_00-40-964.png",
+      "change_percentage": 9.1,
+      "transcript_context": [
+        {
+          "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+          "start": 31.75,
+          "end": 39.15
+        },
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.498,
+      "timestamp_formatted": "00:41.498",
+      "filename": "keyframe_0077_00-41-498.png",
+      "filepath": "keyframes/keyframe_0077_00-41-498.png",
+      "change_percentage": 42.15,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 42.032,
+      "timestamp_formatted": "00:42.031",
+      "filename": "keyframe_0078_00-42-031.png",
+      "filepath": "keyframes/keyframe_0078_00-42-031.png",
+      "change_percentage": 2.73,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.565,
+      "timestamp_formatted": "00:42.564",
+      "filename": "keyframe_0079_00-42-564.png",
+      "filepath": "keyframes/keyframe_0079_00-42-564.png",
+      "change_percentage": 1.59,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 43.098,
+      "timestamp_formatted": "00:43.098",
+      "filename": "keyframe_0080_00-43-098.png",
+      "filepath": "keyframes/keyframe_0080_00-43-098.png",
+      "change_percentage": 16.24,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.631,
+      "timestamp_formatted": "00:43.631",
+      "filename": "keyframe_0081_00-43-631.png",
+      "filepath": "keyframes/keyframe_0081_00-43-631.png",
+      "change_percentage": 18.33,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 44.165,
+      "timestamp_formatted": "00:44.164",
+      "filename": "keyframe_0082_00-44-164.png",
+      "filepath": "keyframes/keyframe_0082_00-44-164.png",
+      "change_percentage": 19.94,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.698,
+      "timestamp_formatted": "00:44.698",
+      "filename": "keyframe_0083_00-44-698.png",
+      "filepath": "keyframes/keyframe_0083_00-44-698.png",
+      "change_percentage": 14.63,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 45.231,
+      "timestamp_formatted": "00:45.231",
+      "filename": "keyframe_0084_00-45-231.png",
+      "filepath": "keyframes/keyframe_0084_00-45-231.png",
+      "change_percentage": 2.96,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.765,
+      "timestamp_formatted": "00:45.764",
+      "filename": "keyframe_0085_00-45-764.png",
+      "filepath": "keyframes/keyframe_0085_00-45-764.png",
+      "change_percentage": 3.87,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 46.298,
+      "timestamp_formatted": "00:46.298",
+      "filename": "keyframe_0086_00-46-298.png",
+      "filepath": "keyframes/keyframe_0086_00-46-298.png",
+      "change_percentage": 5.29,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.831,
+      "timestamp_formatted": "00:46.831",
+      "filename": "keyframe_0087_00-46-831.png",
+      "filepath": "keyframes/keyframe_0087_00-46-831.png",
+      "change_percentage": 3.93,
+      "transcript_context": [
+        {
+          "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+          "start": 39.19,
+          "end": 44.87
+        },
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.365,
+      "timestamp_formatted": "00:47.364",
+      "filename": "keyframe_0088_00-47-364.png",
+      "filepath": "keyframes/keyframe_0088_00-47-364.png",
+      "change_percentage": 13.23,
+      "transcript_context": [
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.898,
+      "timestamp_formatted": "00:47.897",
+      "filename": "keyframe_0089_00-47-897.png",
+      "filepath": "keyframes/keyframe_0089_00-47-897.png",
+      "change_percentage": 4.64,
+      "transcript_context": [
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.431,
+      "timestamp_formatted": "00:48.431",
+      "filename": "keyframe_0090_00-48-431.png",
+      "filepath": "keyframes/keyframe_0090_00-48-431.png",
+      "change_percentage": 5.44,
+      "transcript_context": [
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.965,
+      "timestamp_formatted": "00:48.964",
+      "filename": "keyframe_0091_00-48-964.png",
+      "filepath": "keyframes/keyframe_0091_00-48-964.png",
+      "change_percentage": 1.63,
+      "transcript_context": [
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.498,
+      "timestamp_formatted": "00:49.497",
+      "filename": "keyframe_0092_00-49-497.png",
+      "filepath": "keyframes/keyframe_0092_00-49-497.png",
+      "change_percentage": 3.82,
+      "transcript_context": [
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 50.031,
+      "timestamp_formatted": "00:50.031",
+      "filename": "keyframe_0093_00-50-031.png",
+      "filepath": "keyframes/keyframe_0093_00-50-031.png",
+      "change_percentage": 17.69,
+      "transcript_context": [
+        {
+          "text": "He could walk into every gas station in the state and clean them out.",
+          "start": 44.87,
+          "end": 48.19
+        },
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.565,
+      "timestamp_formatted": "00:50.564",
+      "filename": "keyframe_0094_00-50-564.png",
+      "filepath": "keyframes/keyframe_0094_00-50-564.png",
+      "change_percentage": 21.34,
+      "transcript_context": [
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 51.098,
+      "timestamp_formatted": "00:51.097",
+      "filename": "keyframe_0095_00-51-097.png",
+      "filepath": "keyframes/keyframe_0095_00-51-097.png",
+      "change_percentage": 21.07,
+      "transcript_context": [
+        {
+          "text": "So what does he do?",
+          "start": 48.23,
+          "end": 49.27
+        },
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.631,
+      "timestamp_formatted": "00:51.631",
+      "filename": "keyframe_0096_00-51-631.png",
+      "filepath": "keyframes/keyframe_0096_00-51-631.png",
+      "change_percentage": 4.99,
+      "transcript_context": [
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 52.164,
+      "timestamp_formatted": "00:52.164",
+      "filename": "keyframe_0097_00-52-164.png",
+      "filepath": "keyframes/keyframe_0097_00-52-164.png",
+      "change_percentage": 2.81,
+      "transcript_context": [
+        {
+          "text": "He calls the lottery.",
+          "start": 49.27,
+          "end": 50.39
+        },
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.698,
+      "timestamp_formatted": "00:52.697",
+      "filename": "keyframe_0098_00-52-697.png",
+      "filepath": "keyframes/keyframe_0098_00-52-697.png",
+      "change_percentage": 21.21,
+      "transcript_context": [
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 53.231,
+      "timestamp_formatted": "00:53.231",
+      "filename": "keyframe_0099_00-53-231.png",
+      "filepath": "keyframes/keyframe_0099_00-53-231.png",
+      "change_percentage": 8.51,
+      "transcript_context": [
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.764,
+      "timestamp_formatted": "00:53.764",
+      "filename": "keyframe_0100_00-53-764.png",
+      "filepath": "keyframes/keyframe_0100_00-53-764.png",
+      "change_percentage": 10.1,
+      "transcript_context": [
+        {
+          "text": "Sir, that's impossible.",
+          "start": 50.39,
+          "end": 51.87
+        },
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 54.298,
+      "timestamp_formatted": "00:54.297",
+      "filename": "keyframe_0101_00-54-297.png",
+      "filepath": "keyframes/keyframe_0101_00-54-297.png",
+      "change_percentage": 2.71,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.831,
+      "timestamp_formatted": "00:54.831",
+      "filename": "keyframe_0102_00-54-831.png",
+      "filepath": "keyframes/keyframe_0102_00-54-831.png",
+      "change_percentage": 20.72,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 55.364,
+      "timestamp_formatted": "00:55.364",
+      "filename": "keyframe_0103_00-55-364.png",
+      "filepath": "keyframes/keyframe_0103_00-55-364.png",
+      "change_percentage": 16.83,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.898,
+      "timestamp_formatted": "00:55.897",
+      "filename": "keyframe_0104_00-55-897.png",
+      "filepath": "keyframes/keyframe_0104_00-55-897.png",
+      "change_percentage": 9.11,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.431,
+      "timestamp_formatted": "00:56.430",
+      "filename": "keyframe_0105_00-56-430.png",
+      "filepath": "keyframes/keyframe_0105_00-56-430.png",
+      "change_percentage": 8.28,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 56.964,
+      "timestamp_formatted": "00:56.964",
+      "filename": "keyframe_0106_00-56-964.png",
+      "filepath": "keyframes/keyframe_0106_00-56-964.png",
+      "change_percentage": 3.49,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.498,
+      "timestamp_formatted": "00:57.497",
+      "filename": "keyframe_0107_00-57-497.png",
+      "filepath": "keyframes/keyframe_0107_00-57-497.png",
+      "change_percentage": 3.78,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 58.031,
+      "timestamp_formatted": "00:58.030",
+      "filename": "keyframe_0108_00-58-030.png",
+      "filepath": "keyframes/keyframe_0108_00-58-030.png",
+      "change_percentage": 24.98,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.564,
+      "timestamp_formatted": "00:58.564",
+      "filename": "keyframe_0109_00-58-564.png",
+      "filepath": "keyframes/keyframe_0109_00-58-564.png",
+      "change_percentage": 15.6,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 59.098,
+      "timestamp_formatted": "00:59.097",
+      "filename": "keyframe_0110_00-59-097.png",
+      "filepath": "keyframes/keyframe_0110_00-59-097.png",
+      "change_percentage": 5.05,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 59.631,
+      "timestamp_formatted": "00:59.630",
+      "filename": "keyframe_0111_00-59-630.png",
+      "filepath": "keyframes/keyframe_0111_00-59-630.png",
+      "change_percentage": 4.58,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 60.164,
+      "timestamp_formatted": "01:00.164",
+      "filename": "keyframe_0112_01-00-164.png",
+      "filepath": "keyframes/keyframe_0112_01-00-164.png",
+      "change_percentage": 9.66,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "timestamp": 60.697,
+      "timestamp_formatted": "01:00.697",
+      "filename": "keyframe_0113_01-00-697.png",
+      "filepath": "keyframes/keyframe_0113_01-00-697.png",
+      "change_percentage": 7.12,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "timestamp": 61.231,
+      "timestamp_formatted": "01:01.230",
+      "filename": "keyframe_0114_01-01-230.png",
+      "filepath": "keyframes/keyframe_0114_01-01-230.png",
+      "change_percentage": 2.49,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "timestamp": 61.764,
+      "timestamp_formatted": "01:01.764",
+      "filename": "keyframe_0115_01-01-764.png",
+      "filepath": "keyframes/keyframe_0115_01-01-764.png",
+      "change_percentage": 20.23,
+      "transcript_context": [
+        {
+          "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+          "start": 52.14,
+          "end": 59.98
+        },
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "timestamp": 62.297,
+      "timestamp_formatted": "01:02.297",
+      "filename": "keyframe_0116_01-02-297.png",
+      "filepath": "keyframes/keyframe_0116_01-02-297.png",
+      "change_percentage": 12.18,
+      "transcript_context": [
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "timestamp": 62.831,
+      "timestamp_formatted": "01:02.830",
+      "filename": "keyframe_0117_01-02-830.png",
+      "filepath": "keyframes/keyframe_0117_01-02-830.png",
+      "change_percentage": 1.25,
+      "transcript_context": [
+        {
+          "text": "By the end of the week, the game is gone from every store.",
+          "start": 59.98,
+          "end": 63.14
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "Look at these two scratch cards. One's a winner and one's garbage. Yet there's a way to tell without scratching either of them. It all started when a guy got fired and spent five bucks on two scratch cards on the way home. He scratches one and wins his five bucks back. But instead of celebrating like a normal person, he gets suspicious. If the lottery decides exactly how many winners get printed, how does the machine know which ones they are? So he does what any sane person would do. He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out. Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once. And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery. He could walk into every gas station in the state and clean them out. So what does he do? He calls the lottery. Sir, that's impossible. Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right. By the end of the week, the game is gone from every store.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.24,
+        "end": 1.68,
+        "text": "Look at these two scratch cards.",
+        "words": [
+          {
+            "word": "Look",
+            "start": 0.24,
+            "end": 0.4
+          },
+          {
+            "word": "at",
+            "start": 0.4,
+            "end": 0.48
+          },
+          {
+            "word": "these",
+            "start": 0.48,
+            "end": 0.64
+          },
+          {
+            "word": "two",
+            "start": 0.64,
+            "end": 0.8
+          },
+          {
+            "word": "scratch",
+            "start": 0.8,
+            "end": 1.2
+          },
+          {
+            "word": "cards.",
+            "start": 1.2,
+            "end": 1.68
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 2,
+          "timestamp": 1.067,
+          "filename": "keyframe_0002_00-01-066.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 1.68,
+        "end": 3.8,
+        "text": "One's a winner and one's garbage.",
+        "words": [
+          {
+            "word": "One's",
+            "start": 1.68,
+            "end": 2.0
+          },
+          {
+            "word": "a",
+            "start": 2.0,
+            "end": 2.08
+          },
+          {
+            "word": "winner",
+            "start": 2.08,
+            "end": 2.56
+          },
+          {
+            "word": "and",
+            "start": 2.56,
+            "end": 2.72
+          },
+          {
+            "word": "one's",
+            "start": 2.72,
+            "end": 3.12
+          },
+          {
+            "word": "garbage.",
+            "start": 3.12,
+            "end": 3.8
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 5,
+          "timestamp": 2.667,
+          "filename": "keyframe_0005_00-02-666.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 3.84,
+        "end": 6.52,
+        "text": "Yet there's a way to tell without scratching either of them.",
+        "words": [
+          {
+            "word": "Yet",
+            "start": 3.84,
+            "end": 4.08
+          },
+          {
+            "word": "there's",
+            "start": 4.08,
+            "end": 4.24
+          },
+          {
+            "word": "a",
+            "start": 4.24,
+            "end": 4.32
+          },
+          {
+            "word": "way",
+            "start": 4.32,
+            "end": 4.48
+          },
+          {
+            "word": "to",
+            "start": 4.48,
+            "end": 4.64
+          },
+          {
+            "word": "tell",
+            "start": 4.64,
+            "end": 4.84
+          },
+          {
+            "word": "without",
+            "start": 4.88,
+            "end": 5.2
+          },
+          {
+            "word": "scratching",
+            "start": 5.2,
+            "end": 5.76
+          },
+          {
+            "word": "either",
+            "start": 5.76,
+            "end": 6.08
+          },
+          {
+            "word": "of",
+            "start": 6.08,
+            "end": 6.16
+          },
+          {
+            "word": "them.",
+            "start": 6.16,
+            "end": 6.52
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 10,
+          "timestamp": 5.333,
+          "filename": "keyframe_0010_00-05-333.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 6.56,
+        "end": 11.24,
+        "text": "It all started when a guy got fired and spent five bucks on two scratch cards on the way home.",
+        "words": [
+          {
+            "word": "It",
+            "start": 6.56,
+            "end": 6.72
+          },
+          {
+            "word": "all",
+            "start": 6.72,
+            "end": 6.88
+          },
+          {
+            "word": "started",
+            "start": 6.88,
+            "end": 7.12
+          },
+          {
+            "word": "when",
+            "start": 7.12,
+            "end": 7.32
+          },
+          {
+            "word": "a",
+            "start": 7.36,
+            "end": 7.44
+          },
+          {
+            "word": "guy",
+            "start": 7.44,
+            "end": 7.68
+          },
+          {
+            "word": "got",
+            "start": 7.68,
+            "end": 7.84
+          },
+          {
+            "word": "fired",
+            "start": 7.84,
+            "end": 8.32
+          },
+          {
+            "word": "and",
+            "start": 8.32,
+            "end": 8.48
+          },
+          {
+            "word": "spent",
+            "start": 8.48,
+            "end": 8.8
+          },
+          {
+            "word": "five",
+            "start": 8.8,
+            "end": 9.12
+          },
+          {
+            "word": "bucks",
+            "start": 9.12,
+            "end": 9.44
+          },
+          {
+            "word": "on",
+            "start": 9.44,
+            "end": 9.64
+          },
+          {
+            "word": "two",
+            "start": 9.68,
+            "end": 9.84
+          },
+          {
+            "word": "scratch",
+            "start": 9.84,
+            "end": 10.24
+          },
+          {
+            "word": "cards",
+            "start": 10.24,
+            "end": 10.56
+          },
+          {
+            "word": "on",
+            "start": 10.56,
+            "end": 10.64
+          },
+          {
+            "word": "the",
+            "start": 10.64,
+            "end": 10.72
+          },
+          {
+            "word": "way",
+            "start": 10.72,
+            "end": 10.88
+          },
+          {
+            "word": "home.",
+            "start": 10.88,
+            "end": 11.24
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 16,
+          "timestamp": 8.7,
+          "filename": "keyframe_0016_00-08-699.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 11.28,
+        "end": 13.72,
+        "text": "He scratches one and wins his five bucks back.",
+        "words": [
+          {
+            "word": "He",
+            "start": 11.28,
+            "end": 11.36
+          },
+          {
+            "word": "scratches",
+            "start": 11.36,
+            "end": 11.92
+          },
+          {
+            "word": "one",
+            "start": 11.92,
+            "end": 12.08
+          },
+          {
+            "word": "and",
+            "start": 12.08,
+            "end": 12.24
+          },
+          {
+            "word": "wins",
+            "start": 12.24,
+            "end": 12.56
+          },
+          {
+            "word": "his",
+            "start": 12.56,
+            "end": 12.72
+          },
+          {
+            "word": "five",
+            "start": 12.72,
+            "end": 12.96
+          },
+          {
+            "word": "bucks",
+            "start": 12.96,
+            "end": 13.36
+          },
+          {
+            "word": "back.",
+            "start": 13.36,
+            "end": 13.72
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 23,
+          "timestamp": 12.433,
+          "filename": "keyframe_0023_00-12-432.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 13.76,
+        "end": 17.24,
+        "text": "But instead of celebrating like a normal person, he gets suspicious.",
+        "words": [
+          {
+            "word": "But",
+            "start": 13.76,
+            "end": 13.96
+          },
+          {
+            "word": "instead",
+            "start": 14.0,
+            "end": 14.24
+          },
+          {
+            "word": "of",
+            "start": 14.24,
+            "end": 14.4
+          },
+          {
+            "word": "celebrating",
+            "start": 14.4,
+            "end": 15.04
+          },
+          {
+            "word": "like",
+            "start": 15.04,
+            "end": 15.2
+          },
+          {
+            "word": "a",
+            "start": 15.2,
+            "end": 15.28
+          },
+          {
+            "word": "normal",
+            "start": 15.28,
+            "end": 15.68
+          },
+          {
+            "word": "person,",
+            "start": 15.68,
+            "end": 16.08
+          },
+          {
+            "word": "he",
+            "start": 16.08,
+            "end": 16.24
+          },
+          {
+            "word": "gets",
+            "start": 16.24,
+            "end": 16.48
+          },
+          {
+            "word": "suspicious.",
+            "start": 16.48,
+            "end": 17.24
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 29,
+          "timestamp": 15.633,
+          "filename": "keyframe_0029_00-15-632.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 17.28,
+        "end": 22.44,
+        "text": "If the lottery decides exactly how many winners get printed, how does the machine know which ones they are?",
+        "words": [
+          {
+            "word": "If",
+            "start": 17.28,
+            "end": 17.44
+          },
+          {
+            "word": "the",
+            "start": 17.44,
+            "end": 17.6
+          },
+          {
+            "word": "lottery",
+            "start": 17.6,
+            "end": 18.0
+          },
+          {
+            "word": "decides",
+            "start": 18.0,
+            "end": 18.48
+          },
+          {
+            "word": "exactly",
+            "start": 18.48,
+            "end": 19.04
+          },
+          {
+            "word": "how",
+            "start": 19.04,
+            "end": 19.2
+          },
+          {
+            "word": "many",
+            "start": 19.2,
+            "end": 19.4
+          },
+          {
+            "word": "winners",
+            "start": 19.44,
+            "end": 19.84
+          },
+          {
+            "word": "get",
+            "start": 19.84,
+            "end": 20.0
+          },
+          {
+            "word": "printed,",
+            "start": 20.0,
+            "end": 20.52
+          },
+          {
+            "word": "how",
+            "start": 20.56,
+            "end": 20.64
+          },
+          {
+            "word": "does",
+            "start": 20.64,
+            "end": 20.8
+          },
+          {
+            "word": "the",
+            "start": 20.8,
+            "end": 20.88
+          },
+          {
+            "word": "machine",
+            "start": 20.88,
+            "end": 21.28
+          },
+          {
+            "word": "know",
+            "start": 21.28,
+            "end": 21.44
+          },
+          {
+            "word": "which",
+            "start": 21.44,
+            "end": 21.64
+          },
+          {
+            "word": "ones",
+            "start": 21.68,
+            "end": 21.92
+          },
+          {
+            "word": "they",
+            "start": 21.92,
+            "end": 22.08
+          },
+          {
+            "word": "are?",
+            "start": 22.08,
+            "end": 22.44
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 37,
+          "timestamp": 19.932,
+          "filename": "keyframe_0037_00-19-932.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 22.48,
+        "end": 24.79,
+        "text": "So he does what any sane person would do.",
+        "words": [
+          {
+            "word": "So",
+            "start": 22.48,
+            "end": 22.68
+          },
+          {
+            "word": "he",
+            "start": 22.72,
+            "end": 22.8
+          },
+          {
+            "word": "does",
+            "start": 22.8,
+            "end": 22.96
+          },
+          {
+            "word": "what",
+            "start": 22.96,
+            "end": 23.16
+          },
+          {
+            "word": "any",
+            "start": 23.51,
+            "end": 23.71
+          },
+          {
+            "word": "sane",
+            "start": 23.75,
+            "end": 24.07
+          },
+          {
+            "word": "person",
+            "start": 24.07,
+            "end": 24.27
+          },
+          {
+            "word": "would",
+            "start": 24.31,
+            "end": 24.47
+          },
+          {
+            "word": "do.",
+            "start": 24.47,
+            "end": 24.79
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 44,
+          "timestamp": 23.666,
+          "filename": "keyframe_0044_00-23-665.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 24.79,
+        "end": 31.63,
+        "text": "He blows his entire severance check on a huge stack, spreads them across his apartment floor, and stares until something jumps out.",
+        "words": [
+          {
+            "word": "He",
+            "start": 24.79,
+            "end": 24.95
+          },
+          {
+            "word": "blows",
+            "start": 24.95,
+            "end": 25.27
+          },
+          {
+            "word": "his",
+            "start": 25.27,
+            "end": 25.43
+          },
+          {
+            "word": "entire",
+            "start": 25.43,
+            "end": 25.79
+          },
+          {
+            "word": "severance",
+            "start": 25.83,
+            "end": 26.39
+          },
+          {
+            "word": "check",
+            "start": 26.39,
+            "end": 26.71
+          },
+          {
+            "word": "on",
+            "start": 26.71,
+            "end": 26.87
+          },
+          {
+            "word": "a",
+            "start": 26.87,
+            "end": 27.03
+          },
+          {
+            "word": "huge",
+            "start": 27.03,
+            "end": 27.27
+          },
+          {
+            "word": "stack,",
+            "start": 27.27,
+            "end": 27.79
+          },
+          {
+            "word": "spreads",
+            "start": 27.83,
+            "end": 28.23
+          },
+          {
+            "word": "them",
+            "start": 28.23,
+            "end": 28.39
+          },
+          {
+            "word": "across",
+            "start": 28.39,
+            "end": 28.63
+          },
+          {
+            "word": "his",
+            "start": 28.63,
+            "end": 28.79
+          },
+          {
+            "word": "apartment",
+            "start": 28.79,
+            "end": 29.19
+          },
+          {
+            "word": "floor,",
+            "start": 29.19,
+            "end": 29.67
+          },
+          {
+            "word": "and",
+            "start": 29.67,
+            "end": 29.83
+          },
+          {
+            "word": "stares",
+            "start": 29.83,
+            "end": 30.31
+          },
+          {
+            "word": "until",
+            "start": 30.31,
+            "end": 30.63
+          },
+          {
+            "word": "something",
+            "start": 30.63,
+            "end": 30.83
+          },
+          {
+            "word": "jumps",
+            "start": 30.87,
+            "end": 31.27
+          },
+          {
+            "word": "out.",
+            "start": 31.27,
+            "end": 31.63
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 52,
+          "timestamp": 27.999,
+          "filename": "keyframe_0052_00-27-998.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 31.75,
+        "end": 39.15,
+        "text": "Every card has little grids of numbers printed right on the front, and most of the numbers show up two or three times, but a few only show up once.",
+        "words": [
+          {
+            "word": "Every",
+            "start": 31.75,
+            "end": 31.99
+          },
+          {
+            "word": "card",
+            "start": 31.99,
+            "end": 32.31
+          },
+          {
+            "word": "has",
+            "start": 32.31,
+            "end": 32.47
+          },
+          {
+            "word": "little",
+            "start": 32.47,
+            "end": 32.67
+          },
+          {
+            "word": "grids",
+            "start": 32.71,
+            "end": 33.11
+          },
+          {
+            "word": "of",
+            "start": 33.11,
+            "end": 33.19
+          },
+          {
+            "word": "numbers",
+            "start": 33.19,
+            "end": 33.59
+          },
+          {
+            "word": "printed",
+            "start": 33.59,
+            "end": 33.99
+          },
+          {
+            "word": "right",
+            "start": 33.99,
+            "end": 34.15
+          },
+          {
+            "word": "on",
+            "start": 34.15,
+            "end": 34.23
+          },
+          {
+            "word": "the",
+            "start": 34.23,
+            "end": 34.31
+          },
+          {
+            "word": "front,",
+            "start": 34.31,
+            "end": 34.79
+          },
+          {
+            "word": "and",
+            "start": 34.79,
+            "end": 34.95
+          },
+          {
+            "word": "most",
+            "start": 34.95,
+            "end": 35.11
+          },
+          {
+            "word": "of",
+            "start": 35.11,
+            "end": 35.19
+          },
+          {
+            "word": "the",
+            "start": 35.19,
+            "end": 35.35
+          },
+          {
+            "word": "numbers",
+            "start": 35.35,
+            "end": 35.67
+          },
+          {
+            "word": "show",
+            "start": 35.67,
+            "end": 35.87
+          },
+          {
+            "word": "up",
+            "start": 35.91,
+            "end": 36.07
+          },
+          {
+            "word": "two",
+            "start": 36.07,
+            "end": 36.27
+          },
+          {
+            "word": "or",
+            "start": 36.31,
+            "end": 36.47
+          },
+          {
+            "word": "three",
+            "start": 36.47,
+            "end": 36.63
+          },
+          {
+            "word": "times,",
+            "start": 36.63,
+            "end": 37.07
+          },
+          {
+            "word": "but",
+            "start": 37.19,
+            "end": 37.35
+          },
+          {
+            "word": "a",
+            "start": 37.35,
+            "end": 37.51
+          },
+          {
+            "word": "few",
+            "start": 37.51,
+            "end": 37.91
+          },
+          {
+            "word": "only",
+            "start": 37.91,
+            "end": 38.11
+          },
+          {
+            "word": "show",
+            "start": 38.23,
+            "end": 38.43
+          },
+          {
+            "word": "up",
+            "start": 38.47,
+            "end": 38.63
+          },
+          {
+            "word": "once.",
+            "start": 38.63,
+            "end": 39.15
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 66,
+          "timestamp": 35.465,
+          "filename": "keyframe_0066_00-35-465.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 39.19,
+        "end": 44.87,
+        "text": "And whenever three of those loaners line up in a row, it's a winner, which means this guy just cracked the lottery.",
+        "words": [
+          {
+            "word": "And",
+            "start": 39.19,
+            "end": 39.35
+          },
+          {
+            "word": "whenever",
+            "start": 39.35,
+            "end": 39.67
+          },
+          {
+            "word": "three",
+            "start": 39.67,
+            "end": 39.87
+          },
+          {
+            "word": "of",
+            "start": 39.91,
+            "end": 40.07
+          },
+          {
+            "word": "those",
+            "start": 40.07,
+            "end": 40.23
+          },
+          {
+            "word": "loaners",
+            "start": 40.23,
+            "end": 40.71
+          },
+          {
+            "word": "line",
+            "start": 40.71,
+            "end": 40.95
+          },
+          {
+            "word": "up",
+            "start": 40.95,
+            "end": 41.03
+          },
+          {
+            "word": "in",
+            "start": 41.03,
+            "end": 41.11
+          },
+          {
+            "word": "a",
+            "start": 41.11,
+            "end": 41.19
+          },
+          {
+            "word": "row,",
+            "start": 41.19,
+            "end": 41.59
+          },
+          {
+            "word": "it's",
+            "start": 41.59,
+            "end": 41.83
+          },
+          {
+            "word": "a",
+            "start": 41.83,
+            "end": 41.91
+          },
+          {
+            "word": "winner,",
+            "start": 41.91,
+            "end": 42.51
+          },
+          {
+            "word": "which",
+            "start": 42.55,
+            "end": 42.71
+          },
+          {
+            "word": "means",
+            "start": 42.71,
+            "end": 43.03
+          },
+          {
+            "word": "this",
+            "start": 43.03,
+            "end": 43.23
+          },
+          {
+            "word": "guy",
+            "start": 43.27,
+            "end": 43.59
+          },
+          {
+            "word": "just",
+            "start": 43.59,
+            "end": 43.79
+          },
+          {
+            "word": "cracked",
+            "start": 43.83,
+            "end": 44.23
+          },
+          {
+            "word": "the",
+            "start": 44.23,
+            "end": 44.31
+          },
+          {
+            "word": "lottery.",
+            "start": 44.31,
+            "end": 44.87
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 78,
+          "timestamp": 42.032,
+          "filename": "keyframe_0078_00-42-031.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 44.87,
+        "end": 48.19,
+        "text": "He could walk into every gas station in the state and clean them out.",
+        "words": [
+          {
+            "word": "He",
+            "start": 44.87,
+            "end": 45.03
+          },
+          {
+            "word": "could",
+            "start": 45.03,
+            "end": 45.11
+          },
+          {
+            "word": "walk",
+            "start": 45.11,
+            "end": 45.43
+          },
+          {
+            "word": "into",
+            "start": 45.43,
+            "end": 45.63
+          },
+          {
+            "word": "every",
+            "start": 45.67,
+            "end": 45.87
+          },
+          {
+            "word": "gas",
+            "start": 45.91,
+            "end": 46.23
+          },
+          {
+            "word": "station",
+            "start": 46.23,
+            "end": 46.55
+          },
+          {
+            "word": "in",
+            "start": 46.55,
+            "end": 46.71
+          },
+          {
+            "word": "the",
+            "start": 46.71,
+            "end": 46.87
+          },
+          {
+            "word": "state",
+            "start": 46.87,
+            "end": 47.19
+          },
+          {
+            "word": "and",
+            "start": 47.19,
+            "end": 47.35
+          },
+          {
+            "word": "clean",
+            "start": 47.35,
+            "end": 47.67
+          },
+          {
+            "word": "them",
+            "start": 47.67,
+            "end": 47.83
+          },
+          {
+            "word": "out.",
+            "start": 47.83,
+            "end": 48.19
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 86,
+          "timestamp": 46.298,
+          "filename": "keyframe_0086_00-46-298.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 48.23,
+        "end": 49.27,
+        "text": "So what does he do?",
+        "words": [
+          {
+            "word": "So",
+            "start": 48.23,
+            "end": 48.43
+          },
+          {
+            "word": "what",
+            "start": 48.47,
+            "end": 48.63
+          },
+          {
+            "word": "does",
+            "start": 48.63,
+            "end": 48.79
+          },
+          {
+            "word": "he",
+            "start": 48.79,
+            "end": 48.95
+          },
+          {
+            "word": "do?",
+            "start": 48.95,
+            "end": 49.27
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 91,
+          "timestamp": 48.965,
+          "filename": "keyframe_0091_00-48-964.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 49.27,
+        "end": 50.39,
+        "text": "He calls the lottery.",
+        "words": [
+          {
+            "word": "He",
+            "start": 49.27,
+            "end": 49.43
+          },
+          {
+            "word": "calls",
+            "start": 49.43,
+            "end": 49.67
+          },
+          {
+            "word": "the",
+            "start": 49.67,
+            "end": 49.83
+          },
+          {
+            "word": "lottery.",
+            "start": 49.83,
+            "end": 50.39
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 93,
+          "timestamp": 50.031,
+          "filename": "keyframe_0093_00-50-031.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 50.39,
+        "end": 51.87,
+        "text": "Sir, that's impossible.",
+        "words": [
+          {
+            "word": "Sir,",
+            "start": 50.39,
+            "end": 50.87
+          },
+          {
+            "word": "that's",
+            "start": 50.87,
+            "end": 51.11
+          },
+          {
+            "word": "impossible.",
+            "start": 51.11,
+            "end": 51.87
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 95,
+          "timestamp": 51.098,
+          "filename": "keyframe_0095_00-51-097.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 52.14,
+        "end": 59.98,
+        "text": "Okay, so he walks into their office with a box full of cards he's never scratched, sorted into winners and losers, and gets 90% of them right.",
+        "words": [
+          {
+            "word": "Okay,",
+            "start": 52.14,
+            "end": 52.5
+          },
+          {
+            "word": "so",
+            "start": 52.62,
+            "end": 52.82
+          },
+          {
+            "word": "he",
+            "start": 52.86,
+            "end": 53.02
+          },
+          {
+            "word": "walks",
+            "start": 53.02,
+            "end": 53.42
+          },
+          {
+            "word": "into",
+            "start": 53.42,
+            "end": 53.58
+          },
+          {
+            "word": "their",
+            "start": 53.58,
+            "end": 53.74
+          },
+          {
+            "word": "office",
+            "start": 53.74,
+            "end": 54.06
+          },
+          {
+            "word": "with",
+            "start": 54.06,
+            "end": 54.22
+          },
+          {
+            "word": "a",
+            "start": 54.22,
+            "end": 54.3
+          },
+          {
+            "word": "box",
+            "start": 54.3,
+            "end": 54.62
+          },
+          {
+            "word": "full",
+            "start": 54.62,
+            "end": 54.78
+          },
+          {
+            "word": "of",
+            "start": 54.78,
+            "end": 54.86
+          },
+          {
+            "word": "cards",
+            "start": 54.86,
+            "end": 55.26
+          },
+          {
+            "word": "he's",
+            "start": 55.26,
+            "end": 55.58
+          },
+          {
+            "word": "never",
+            "start": 55.58,
+            "end": 55.78
+          },
+          {
+            "word": "scratched,",
+            "start": 55.82,
+            "end": 56.42
+          },
+          {
+            "word": "sorted",
+            "start": 56.46,
+            "end": 56.86
+          },
+          {
+            "word": "into",
+            "start": 56.86,
+            "end": 57.06
+          },
+          {
+            "word": "winners",
+            "start": 57.1,
+            "end": 57.5
+          },
+          {
+            "word": "and",
+            "start": 57.5,
+            "end": 57.66
+          },
+          {
+            "word": "losers,",
+            "start": 57.66,
+            "end": 58.22
+          },
+          {
+            "word": "and",
+            "start": 58.22,
+            "end": 58.38
+          },
+          {
+            "word": "gets",
+            "start": 58.38,
+            "end": 58.62
+          },
+          {
+            "word": "90%",
+            "start": 58.62,
+            "end": 59.3
+          },
+          {
+            "word": "of",
+            "start": 59.34,
+            "end": 59.42
+          },
+          {
+            "word": "them",
+            "start": 59.42,
+            "end": 59.58
+          },
+          {
+            "word": "right.",
+            "start": 59.58,
+            "end": 59.98
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 104,
+          "timestamp": 55.898,
+          "filename": "keyframe_0104_00-55-897.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 59.98,
+        "end": 63.14,
+        "text": "By the end of the week, the game is gone from every store.",
+        "words": [
+          {
+            "word": "By",
+            "start": 59.98,
+            "end": 60.14
+          },
+          {
+            "word": "the",
+            "start": 60.14,
+            "end": 60.22
+          },
+          {
+            "word": "end",
+            "start": 60.22,
+            "end": 60.38
+          },
+          {
+            "word": "of",
+            "start": 60.38,
+            "end": 60.46
+          },
+          {
+            "word": "the",
+            "start": 60.46,
+            "end": 60.54
+          },
+          {
+            "word": "week,",
+            "start": 60.54,
+            "end": 60.94
+          },
+          {
+            "word": "the",
+            "start": 60.94,
+            "end": 61.1
+          },
+          {
+            "word": "game",
+            "start": 61.1,
+            "end": 61.42
+          },
+          {
+            "word": "is",
+            "start": 61.42,
+            "end": 61.58
+          },
+          {
+            "word": "gone",
+            "start": 61.58,
+            "end": 61.94
+          },
+          {
+            "word": "from",
+            "start": 61.98,
+            "end": 62.18
+          },
+          {
+            "word": "every",
+            "start": 62.22,
+            "end": 62.42
+          },
+          {
+            "word": "store.",
+            "start": 62.54,
+            "end": 63.14
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 115,
+          "timestamp": 61.764,
+          "filename": "keyframe_0115_01-01-764.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:19",
+    "transcription": "00:00:25",
+    "total": "00:00:45",
+    "keyframes_extraction_seconds": 19.91,
+    "transcription_seconds": 25.22,
+    "total_seconds": 45.13
+  }
+}
