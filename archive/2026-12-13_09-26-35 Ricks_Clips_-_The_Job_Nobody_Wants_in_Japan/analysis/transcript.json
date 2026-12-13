@@ -1,0 +1,1347 @@
+{
+  "language": "en",
+  "full_text": "It's impossible to get fired in Japan, but companies found something way worse. Imagine your boss walks you past your desk to a tiny room with no computer and no work. Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation. Your new job, your boss says, is nothing. Just sit here until 6. And you're thinking, wait, I'm getting paid for this? At first, it's paradise. Then, your coworkers start staring when you walk past. The emails stop, and your old desk already has someone else's family photos on it. Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role. Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building. So if they want to pay you to do nothing, fine. You kick your feet up right next to him. Then, one Monday, you walk in and he's gone. His chair is pushed in, his desk is cleared, and nobody will tell you where he went. You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable. So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.36,
+      "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "impossible",
+          "start": 0.32,
+          "end": 0.88
+        },
+        {
+          "word": "to",
+          "start": 0.88,
+          "end": 1.04
+        },
+        {
+          "word": "get",
+          "start": 1.04,
+          "end": 1.2
+        },
+        {
+          "word": "fired",
+          "start": 1.2,
+          "end": 1.6
+        },
+        {
+          "word": "in",
+          "start": 1.6,
+          "end": 1.76
+        },
+        {
+          "word": "Japan,",
+          "start": 1.76,
+          "end": 2.24
+        },
+        {
+          "word": "but",
+          "start": 2.24,
+          "end": 2.4
+        },
+        {
+          "word": "companies",
+          "start": 2.4,
+          "end": 2.88
+        },
+        {
+          "word": "found",
+          "start": 2.88,
+          "end": 3.2
+        },
+        {
+          "word": "something",
+          "start": 3.2,
+          "end": 3.4
+        },
+        {
+          "word": "way",
+          "start": 3.52,
+          "end": 3.72
+        },
+        {
+          "word": "worse.",
+          "start": 3.76,
+          "end": 4.36
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 4,
+        "timestamp": 2.133,
+        "filename": "keyframe_0004_00-02-133.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 4.4,
+      "end": 9.24,
+      "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+      "words": [
+        {
+          "word": "Imagine",
+          "start": 4.4,
+          "end": 4.8
+        },
+        {
+          "word": "your",
+          "start": 4.8,
+          "end": 4.96
+        },
+        {
+          "word": "boss",
+          "start": 4.96,
+          "end": 5.28
+        },
+        {
+          "word": "walks",
+          "start": 5.28,
+          "end": 5.6
+        },
+        {
+          "word": "you",
+          "start": 5.6,
+          "end": 5.76
+        },
+        {
+          "word": "past",
+          "start": 5.76,
+          "end": 6.0
+        },
+        {
+          "word": "your",
+          "start": 6.0,
+          "end": 6.16
+        },
+        {
+          "word": "desk",
+          "start": 6.16,
+          "end": 6.48
+        },
+        {
+          "word": "to",
+          "start": 6.48,
+          "end": 6.64
+        },
+        {
+          "word": "a",
+          "start": 6.64,
+          "end": 6.8
+        },
+        {
+          "word": "tiny",
+          "start": 6.8,
+          "end": 7.12
+        },
+        {
+          "word": "room",
+          "start": 7.12,
+          "end": 7.44
+        },
+        {
+          "word": "with",
+          "start": 7.44,
+          "end": 7.64
+        },
+        {
+          "word": "no",
+          "start": 7.68,
+          "end": 7.84
+        },
+        {
+          "word": "computer",
+          "start": 7.84,
+          "end": 8.4
+        },
+        {
+          "word": "and",
+          "start": 8.4,
+          "end": 8.6
+        },
+        {
+          "word": "no",
+          "start": 8.64,
+          "end": 8.8
+        },
+        {
+          "word": "work.",
+          "start": 8.8,
+          "end": 9.24
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 13,
+        "timestamp": 6.933,
+        "filename": "keyframe_0013_00-06-932.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.28,
+      "end": 13.56,
+      "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+      "words": [
+        {
+          "word": "Just",
+          "start": 9.28,
+          "end": 9.44
+        },
+        {
+          "word": "a",
+          "start": 9.44,
+          "end": 9.6
+        },
+        {
+          "word": "ticking",
+          "start": 9.6,
+          "end": 10.0
+        },
+        {
+          "word": "clock",
+          "start": 10.0,
+          "end": 10.32
+        },
+        {
+          "word": "and",
+          "start": 10.32,
+          "end": 10.4
+        },
+        {
+          "word": "a",
+          "start": 10.4,
+          "end": 10.56
+        },
+        {
+          "word": "guy",
+          "start": 10.56,
+          "end": 10.72
+        },
+        {
+          "word": "with",
+          "start": 10.72,
+          "end": 10.88
+        },
+        {
+          "word": "his",
+          "start": 10.88,
+          "end": 11.04
+        },
+        {
+          "word": "feet",
+          "start": 11.04,
+          "end": 11.28
+        },
+        {
+          "word": "up",
+          "start": 11.28,
+          "end": 11.48
+        },
+        {
+          "word": "scrolling",
+          "start": 11.52,
+          "end": 12.0
+        },
+        {
+          "word": "on",
+          "start": 12.0,
+          "end": 12.08
+        },
+        {
+          "word": "his",
+          "start": 12.08,
+          "end": 12.24
+        },
+        {
+          "word": "phone",
+          "start": 12.24,
+          "end": 12.48
+        },
+        {
+          "word": "like",
+          "start": 12.48,
+          "end": 12.64
+        },
+        {
+          "word": "he's",
+          "start": 12.64,
+          "end": 12.8
+        },
+        {
+          "word": "on",
+          "start": 12.8,
+          "end": 12.96
+        },
+        {
+          "word": "vacation.",
+          "start": 12.96,
+          "end": 13.56
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 21,
+        "timestamp": 11.199,
+        "filename": "keyframe_0021_00-11-199.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 13.6,
+      "end": 16.0,
+      "text": "Your new job, your boss says, is nothing.",
+      "words": [
+        {
+          "word": "Your",
+          "start": 13.6,
+          "end": 13.76
+        },
+        {
+          "word": "new",
+          "start": 13.76,
+          "end": 13.92
+        },
+        {
+          "word": "job,",
+          "start": 13.92,
+          "end": 14.4
+        },
+        {
+          "word": "your",
+          "start": 14.4,
+          "end": 14.56
+        },
+        {
+          "word": "boss",
+          "start": 14.56,
+          "end": 14.88
+        },
+        {
+          "word": "says,",
+          "start": 14.88,
+          "end": 15.28
+        },
+        {
+          "word": "is",
+          "start": 15.28,
+          "end": 15.44
+        },
+        {
+          "word": "nothing.",
+          "start": 15.44,
+          "end": 16.0
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 28,
+        "timestamp": 14.933,
+        "filename": "keyframe_0028_00-14-932.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 16.0,
+      "end": 17.36,
+      "text": "Just sit here until 6.",
+      "words": [
+        {
+          "word": "Just",
+          "start": 16.0,
+          "end": 16.24
+        },
+        {
+          "word": "sit",
+          "start": 16.24,
+          "end": 16.48
+        },
+        {
+          "word": "here",
+          "start": 16.48,
+          "end": 16.64
+        },
+        {
+          "word": "until",
+          "start": 16.64,
+          "end": 16.88
+        },
+        {
+          "word": "6.",
+          "start": 16.88,
+          "end": 17.36
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 31,
+        "timestamp": 16.533,
+        "filename": "keyframe_0031_00-16-532.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 17.36,
+      "end": 19.88,
+      "text": "And you're thinking, wait, I'm getting paid for this?",
+      "words": [
+        {
+          "word": "And",
+          "start": 17.36,
+          "end": 17.52
+        },
+        {
+          "word": "you're",
+          "start": 17.52,
+          "end": 17.68
+        },
+        {
+          "word": "thinking,",
+          "start": 17.68,
+          "end": 18.12
+        },
+        {
+          "word": "wait,",
+          "start": 18.16,
+          "end": 18.56
+        },
+        {
+          "word": "I'm",
+          "start": 18.56,
+          "end": 18.8
+        },
+        {
+          "word": "getting",
+          "start": 18.8,
+          "end": 19.0
+        },
+        {
+          "word": "paid",
+          "start": 19.04,
+          "end": 19.28
+        },
+        {
+          "word": "for",
+          "start": 19.28,
+          "end": 19.48
+        },
+        {
+          "word": "this?",
+          "start": 19.52,
+          "end": 19.88
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 35,
+        "timestamp": 18.666,
+        "filename": "keyframe_0035_00-18-665.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 19.92,
+      "end": 21.64,
+      "text": "At first, it's paradise.",
+      "words": [
+        {
+          "word": "At",
+          "start": 19.92,
+          "end": 20.24
+        },
+        {
+          "word": "first,",
+          "start": 20.24,
+          "end": 20.56
+        },
+        {
+          "word": "it's",
+          "start": 20.56,
+          "end": 20.88
+        },
+        {
+          "word": "paradise.",
+          "start": 20.88,
+          "end": 21.64
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 39,
+        "timestamp": 20.799,
+        "filename": "keyframe_0039_00-20-798.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 21.76,
+      "end": 24.48,
+      "text": "Then, your coworkers start staring when you walk past.",
+      "words": [
+        {
+          "word": "Then,",
+          "start": 21.76,
+          "end": 22.0
+        },
+        {
+          "word": "your",
+          "start": 22.0,
+          "end": 22.16
+        },
+        {
+          "word": "coworkers",
+          "start": 22.16,
+          "end": 22.88
+        },
+        {
+          "word": "start",
+          "start": 22.88,
+          "end": 23.08
+        },
+        {
+          "word": "staring",
+          "start": 23.12,
+          "end": 23.52
+        },
+        {
+          "word": "when",
+          "start": 23.52,
+          "end": 23.68
+        },
+        {
+          "word": "you",
+          "start": 23.68,
+          "end": 23.76
+        },
+        {
+          "word": "walk",
+          "start": 23.76,
+          "end": 24.0
+        },
+        {
+          "word": "past.",
+          "start": 24.0,
+          "end": 24.48
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 43,
+        "timestamp": 22.932,
+        "filename": "keyframe_0043_00-22-932.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 24.48,
+      "end": 28.44,
+      "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+      "words": [
+        {
+          "word": "The",
+          "start": 24.48,
+          "end": 24.64
+        },
+        {
+          "word": "emails",
+          "start": 24.64,
+          "end": 25.04
+        },
+        {
+          "word": "stop,",
+          "start": 25.04,
+          "end": 25.44
+        },
+        {
+          "word": "and",
+          "start": 25.44,
+          "end": 25.6
+        },
+        {
+          "word": "your",
+          "start": 25.6,
+          "end": 25.68
+        },
+        {
+          "word": "old",
+          "start": 25.68,
+          "end": 25.92
+        },
+        {
+          "word": "desk",
+          "start": 25.92,
+          "end": 26.24
+        },
+        {
+          "word": "already",
+          "start": 26.24,
+          "end": 26.56
+        },
+        {
+          "word": "has",
+          "start": 26.56,
+          "end": 26.72
+        },
+        {
+          "word": "someone",
+          "start": 26.72,
+          "end": 26.96
+        },
+        {
+          "word": "else's",
+          "start": 26.96,
+          "end": 27.36
+        },
+        {
+          "word": "family",
+          "start": 27.36,
+          "end": 27.68
+        },
+        {
+          "word": "photos",
+          "start": 27.68,
+          "end": 28.0
+        },
+        {
+          "word": "on",
+          "start": 28.0,
+          "end": 28.08
+        },
+        {
+          "word": "it.",
+          "start": 28.08,
+          "end": 28.44
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 50,
+        "timestamp": 26.699,
+        "filename": "keyframe_0050_00-26-698.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 28.51,
+      "end": 33.19,
+      "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+      "words": [
+        {
+          "word": "Every",
+          "start": 28.51,
+          "end": 28.75
+        },
+        {
+          "word": "Friday,",
+          "start": 28.75,
+          "end": 29.23
+        },
+        {
+          "word": "your",
+          "start": 29.23,
+          "end": 29.39
+        },
+        {
+          "word": "boss",
+          "start": 29.39,
+          "end": 29.71
+        },
+        {
+          "word": "pops",
+          "start": 29.71,
+          "end": 30.03
+        },
+        {
+          "word": "his",
+          "start": 30.03,
+          "end": 30.19
+        },
+        {
+          "word": "head",
+          "start": 30.19,
+          "end": 30.35
+        },
+        {
+          "word": "in",
+          "start": 30.35,
+          "end": 30.51
+        },
+        {
+          "word": "with",
+          "start": 30.51,
+          "end": 30.67
+        },
+        {
+          "word": "a",
+          "start": 30.67,
+          "end": 30.75
+        },
+        {
+          "word": "big",
+          "start": 30.75,
+          "end": 30.95
+        },
+        {
+          "word": "smile",
+          "start": 30.99,
+          "end": 31.35
+        },
+        {
+          "word": "to",
+          "start": 31.39,
+          "end": 31.47
+        },
+        {
+          "word": "ask",
+          "start": 31.47,
+          "end": 31.67
+        },
+        {
+          "word": "how",
+          "start": 31.71,
+          "end": 31.87
+        },
+        {
+          "word": "you're",
+          "start": 31.87,
+          "end": 32.03
+        },
+        {
+          "word": "enjoying",
+          "start": 32.03,
+          "end": 32.43
+        },
+        {
+          "word": "your",
+          "start": 32.43,
+          "end": 32.59
+        },
+        {
+          "word": "new",
+          "start": 32.59,
+          "end": 32.75
+        },
+        {
+          "word": "role.",
+          "start": 32.75,
+          "end": 33.19
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 58,
+        "timestamp": 31.098,
+        "filename": "keyframe_0058_00-31-098.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 33.23,
+      "end": 38.23,
+      "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+      "words": [
+        {
+          "word": "Still,",
+          "start": 33.23,
+          "end": 33.63
+        },
+        {
+          "word": "the",
+          "start": 33.63,
+          "end": 33.71
+        },
+        {
+          "word": "guy",
+          "start": 33.71,
+          "end": 33.95
+        },
+        {
+          "word": "in",
+          "start": 33.95,
+          "end": 34.03
+        },
+        {
+          "word": "the",
+          "start": 34.03,
+          "end": 34.11
+        },
+        {
+          "word": "corner",
+          "start": 34.11,
+          "end": 34.51
+        },
+        {
+          "word": "has",
+          "start": 34.51,
+          "end": 34.67
+        },
+        {
+          "word": "been",
+          "start": 34.67,
+          "end": 34.83
+        },
+        {
+          "word": "doing",
+          "start": 34.83,
+          "end": 34.99
+        },
+        {
+          "word": "this",
+          "start": 34.99,
+          "end": 35.15
+        },
+        {
+          "word": "for",
+          "start": 35.15,
+          "end": 35.35
+        },
+        {
+          "word": "three",
+          "start": 35.39,
+          "end": 35.59
+        },
+        {
+          "word": "years",
+          "start": 35.79,
+          "end": 35.99
+        },
+        {
+          "word": "and",
+          "start": 36.03,
+          "end": 36.23
+        },
+        {
+          "word": "looks",
+          "start": 36.27,
+          "end": 36.51
+        },
+        {
+          "word": "happier",
+          "start": 36.51,
+          "end": 36.99
+        },
+        {
+          "word": "than",
+          "start": 36.99,
+          "end": 37.15
+        },
+        {
+          "word": "anyone",
+          "start": 37.15,
+          "end": 37.47
+        },
+        {
+          "word": "in",
+          "start": 37.47,
+          "end": 37.63
+        },
+        {
+          "word": "the",
+          "start": 37.63,
+          "end": 37.71
+        },
+        {
+          "word": "building.",
+          "start": 37.71,
+          "end": 38.23
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 67,
+        "timestamp": 35.898,
+        "filename": "keyframe_0067_00-35-898.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 38.27,
+      "end": 40.59,
+      "text": "So if they want to pay you to do nothing, fine.",
+      "words": [
+        {
+          "word": "So",
+          "start": 38.27,
+          "end": 38.47
+        },
+        {
+          "word": "if",
+          "start": 38.51,
+          "end": 38.67
+        },
+        {
+          "word": "they",
+          "start": 38.67,
+          "end": 38.83
+        },
+        {
+          "word": "want",
+          "start": 38.83,
+          "end": 38.99
+        },
+        {
+          "word": "to",
+          "start": 38.99,
+          "end": 39.07
+        },
+        {
+          "word": "pay",
+          "start": 39.07,
+          "end": 39.23
+        },
+        {
+          "word": "you",
+          "start": 39.23,
+          "end": 39.39
+        },
+        {
+          "word": "to",
+          "start": 39.39,
+          "end": 39.47
+        },
+        {
+          "word": "do",
+          "start": 39.47,
+          "end": 39.63
+        },
+        {
+          "word": "nothing,",
+          "start": 39.63,
+          "end": 40.07
+        },
+        {
+          "word": "fine.",
+          "start": 40.11,
+          "end": 40.59
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 74,
+        "timestamp": 39.631,
+        "filename": "keyframe_0074_00-39-631.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 40.59,
+      "end": 42.39,
+      "text": "You kick your feet up right next to him.",
+      "words": [
+        {
+          "word": "You",
+          "start": 40.59,
+          "end": 40.75
+        },
+        {
+          "word": "kick",
+          "start": 40.75,
+          "end": 40.99
+        },
+        {
+          "word": "your",
+          "start": 40.99,
+          "end": 41.07
+        },
+        {
+          "word": "feet",
+          "start": 41.07,
+          "end": 41.31
+        },
+        {
+          "word": "up",
+          "start": 41.31,
+          "end": 41.51
+        },
+        {
+          "word": "right",
+          "start": 41.55,
+          "end": 41.71
+        },
+        {
+          "word": "next",
+          "start": 41.71,
+          "end": 41.87
+        },
+        {
+          "word": "to",
+          "start": 41.87,
+          "end": 42.03
+        },
+        {
+          "word": "him.",
+          "start": 42.03,
+          "end": 42.39
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 77,
+        "timestamp": 41.231,
+        "filename": "keyframe_0077_00-41-231.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 42.43,
+      "end": 45.11,
+      "text": "Then, one Monday, you walk in and he's gone.",
+      "words": [
+        {
+          "word": "Then,",
+          "start": 42.43,
+          "end": 42.75
+        },
+        {
+          "word": "one",
+          "start": 42.75,
+          "end": 42.95
+        },
+        {
+          "word": "Monday,",
+          "start": 42.99,
+          "end": 43.55
+        },
+        {
+          "word": "you",
+          "start": 43.55,
+          "end": 43.71
+        },
+        {
+          "word": "walk",
+          "start": 43.71,
+          "end": 44.03
+        },
+        {
+          "word": "in",
+          "start": 44.03,
+          "end": 44.23
+        },
+        {
+          "word": "and",
+          "start": 44.27,
+          "end": 44.43
+        },
+        {
+          "word": "he's",
+          "start": 44.43,
+          "end": 44.67
+        },
+        {
+          "word": "gone.",
+          "start": 44.67,
+          "end": 45.11
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 82,
+        "timestamp": 43.898,
+        "filename": "keyframe_0082_00-43-897.png"
+      }
+    },
+    {
+      "id": 14,
+      "start": 45.15,
+      "end": 49.19,
+      "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+      "words": [
+        {
+          "word": "His",
+          "start": 45.15,
+          "end": 45.31
+        },
+        {
+          "word": "chair",
+          "start": 45.31,
+          "end": 45.55
+        },
+        {
+          "word": "is",
+          "start": 45.55,
+          "end": 45.71
+        },
+        {
+          "word": "pushed",
+          "start": 45.71,
+          "end": 46.03
+        },
+        {
+          "word": "in,",
+          "start": 46.03,
+          "end": 46.35
+        },
+        {
+          "word": "his",
+          "start": 46.35,
+          "end": 46.51
+        },
+        {
+          "word": "desk",
+          "start": 46.51,
+          "end": 46.83
+        },
+        {
+          "word": "is",
+          "start": 46.83,
+          "end": 46.99
+        },
+        {
+          "word": "cleared,",
+          "start": 46.99,
+          "end": 47.47
+        },
+        {
+          "word": "and",
+          "start": 47.47,
+          "end": 47.67
+        },
+        {
+          "word": "nobody",
+          "start": 47.71,
+          "end": 48.03
+        },
+        {
+          "word": "will",
+          "start": 48.03,
+          "end": 48.23
+        },
+        {
+          "word": "tell",
+          "start": 48.27,
+          "end": 48.35
+        },
+        {
+          "word": "you",
+          "start": 48.35,
+          "end": 48.51
+        },
+        {
+          "word": "where",
+          "start": 48.51,
+          "end": 48.67
+        },
+        {
+          "word": "he",
+          "start": 48.67,
+          "end": 48.75
+        },
+        {
+          "word": "went.",
+          "start": 48.75,
+          "end": 49.19
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 88,
+        "timestamp": 47.098,
+        "filename": "keyframe_0088_00-47-097.png"
+      }
+    },
+    {
+      "id": 15,
+      "start": 49.23,
+      "end": 55.0,
+      "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+      "words": [
+        {
+          "word": "You",
+          "start": 49.23,
+          "end": 49.39
+        },
+        {
+          "word": "see,",
+          "start": 49.39,
+          "end": 49.63
+        },
+        {
+          "word": "Japanese",
+          "start": 49.63,
+          "end": 50.19
+        },
+        {
+          "word": "law",
+          "start": 50.19,
+          "end": 50.43
+        },
+        {
+          "word": "makes",
+          "start": 50.43,
+          "end": 50.67
+        },
+        {
+          "word": "it",
+          "start": 50.67,
+          "end": 50.83
+        },
+        {
+          "word": "almost",
+          "start": 50.83,
+          "end": 51.23
+        },
+        {
+          "word": "impossible",
+          "start": 51.23,
+          "end": 51.87
+        },
+        {
+          "word": "to",
+          "start": 51.87,
+          "end": 52.03
+        },
+        {
+          "word": "fire",
+          "start": 52.03,
+          "end": 52.35
+        },
+        {
+          "word": "someone,",
+          "start": 52.35,
+          "end": 52.83
+        },
+        {
+          "word": "but",
+          "start": 52.83,
+          "end": 52.91
+        },
+        {
+          "word": "there's",
+          "start": 52.91,
+          "end": 53.15
+        },
+        {
+          "word": "no",
+          "start": 53.15,
+          "end": 53.31
+        },
+        {
+          "word": "law",
+          "start": 53.31,
+          "end": 53.63
+        },
+        {
+          "word": "against",
+          "start": 53.63,
+          "end": 53.95
+        },
+        {
+          "word": "making",
+          "start": 53.95,
+          "end": 54.19
+        },
+        {
+          "word": "them",
+          "start": 54.19,
+          "end": 54.35
+        },
+        {
+          "word": "miserable.",
+          "start": 54.35,
+          "end": 55.0
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 97,
+        "timestamp": 51.897,
+        "filename": "keyframe_0097_00-51-897.png"
+      }
+    },
+    {
+      "id": 16,
+      "start": 55.0,
+      "end": 60.48,
+      "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+      "words": [
+        {
+          "word": "So,",
+          "start": 55.0,
+          "end": 55.48
+        },
+        {
+          "word": "they",
+          "start": 55.48,
+          "end": 55.64
+        },
+        {
+          "word": "take",
+          "start": 55.64,
+          "end": 55.84
+        },
+        {
+          "word": "away",
+          "start": 55.88,
+          "end": 56.12
+        },
+        {
+          "word": "your",
+          "start": 56.12,
+          "end": 56.28
+        },
+        {
+          "word": "work",
+          "start": 56.28,
+          "end": 56.48
+        },
+        {
+          "word": "and",
+          "start": 56.6,
+          "end": 56.8
+        },
+        {
+          "word": "your",
+          "start": 56.84,
+          "end": 57.0
+        },
+        {
+          "word": "friends",
+          "start": 57.0,
+          "end": 57.44
+        },
+        {
+          "word": "and",
+          "start": 57.56,
+          "end": 57.72
+        },
+        {
+          "word": "just",
+          "start": 57.72,
+          "end": 57.88
+        },
+        {
+          "word": "wait",
+          "start": 57.88,
+          "end": 58.32
+        },
+        {
+          "word": "because",
+          "start": 58.44,
+          "end": 58.64
+        },
+        {
+          "word": "nobody",
+          "start": 58.68,
+          "end": 59.08
+        },
+        {
+          "word": "can",
+          "start": 59.08,
+          "end": 59.28
+        },
+        {
+          "word": "do",
+          "start": 59.32,
+          "end": 59.48
+        },
+        {
+          "word": "nothing",
+          "start": 59.48,
+          "end": 59.84
+        },
+        {
+          "word": "forever.",
+          "start": 59.88,
+          "end": 60.48
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 108,
+        "timestamp": 57.764,
+        "filename": "keyframe_0108_00-57-763.png"
+      }
+    }
+  ]
+}

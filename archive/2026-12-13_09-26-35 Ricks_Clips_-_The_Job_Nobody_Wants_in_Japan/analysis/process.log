@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_The_Job_Nobody_Wants_in_Japan.webm
+Output: /root/video-to-code-skill-storage/analysis/The_Job_Nobody_Wants_in_Japan
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 60.53s
+  Extracted 114 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 17 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/The_Job_Nobody_Wants_in_Japan/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/The_Job_Nobody_Wants_in_Japan/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/The_Job_Nobody_Wants_in_Japan/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 114
+  Transcript segments: 17
+  Duration: 60.4s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:15
+    Transcription:        00:00:10
+    Total:                00:00:26

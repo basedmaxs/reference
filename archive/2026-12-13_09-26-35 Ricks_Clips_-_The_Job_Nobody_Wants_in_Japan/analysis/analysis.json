@@ -1,0 +1,4116 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_The_Job_Nobody_Wants_in_Japan.webm",
+  "analysis_time": "2026-12-12T12:08:51.406507",
+  "video_info": {
+    "duration": 60.43,
+    "keyframe_count": 114,
+    "segment_count": 17
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 4.2,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 40.08,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 14.88,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 33.9,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 8.35,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 3.58,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 8.66,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.266,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 8.08,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 20.99,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.333,
+      "timestamp_formatted": "00:05.333",
+      "filename": "keyframe_0010_00-05-333.png",
+      "filepath": "keyframes/keyframe_0010_00-05-333.png",
+      "change_percentage": 17.98,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.866,
+      "timestamp_formatted": "00:05.866",
+      "filename": "keyframe_0011_00-05-866.png",
+      "filepath": "keyframes/keyframe_0011_00-05-866.png",
+      "change_percentage": 16.07,
+      "transcript_context": [
+        {
+          "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+          "start": 0.0,
+          "end": 4.36
+        },
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.4,
+      "timestamp_formatted": "00:06.399",
+      "filename": "keyframe_0012_00-06-399.png",
+      "filepath": "keyframes/keyframe_0012_00-06-399.png",
+      "change_percentage": 19.85,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 6.933,
+      "timestamp_formatted": "00:06.932",
+      "filename": "keyframe_0013_00-06-932.png",
+      "filepath": "keyframes/keyframe_0013_00-06-932.png",
+      "change_percentage": 16.22,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.466,
+      "timestamp_formatted": "00:07.466",
+      "filename": "keyframe_0014_00-07-466.png",
+      "filepath": "keyframes/keyframe_0014_00-07-466.png",
+      "change_percentage": 18.93,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.0,
+      "timestamp_formatted": "00:07.999",
+      "filename": "keyframe_0015_00-07-999.png",
+      "filepath": "keyframes/keyframe_0015_00-07-999.png",
+      "change_percentage": 14.51,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.533,
+      "timestamp_formatted": "00:08.532",
+      "filename": "keyframe_0016_00-08-532.png",
+      "filepath": "keyframes/keyframe_0016_00-08-532.png",
+      "change_percentage": 12.52,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.066,
+      "timestamp_formatted": "00:09.066",
+      "filename": "keyframe_0017_00-09-066.png",
+      "filepath": "keyframes/keyframe_0017_00-09-066.png",
+      "change_percentage": 12.43,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.6,
+      "timestamp_formatted": "00:09.599",
+      "filename": "keyframe_0018_00-09-599.png",
+      "filepath": "keyframes/keyframe_0018_00-09-599.png",
+      "change_percentage": 3.71,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.133,
+      "timestamp_formatted": "00:10.132",
+      "filename": "keyframe_0019_00-10-132.png",
+      "filepath": "keyframes/keyframe_0019_00-10-132.png",
+      "change_percentage": 20.1,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.666,
+      "timestamp_formatted": "00:10.666",
+      "filename": "keyframe_0020_00-10-666.png",
+      "filepath": "keyframes/keyframe_0020_00-10-666.png",
+      "change_percentage": 20.83,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.199,
+      "timestamp_formatted": "00:11.199",
+      "filename": "keyframe_0021_00-11-199.png",
+      "filepath": "keyframes/keyframe_0021_00-11-199.png",
+      "change_percentage": 12.14,
+      "transcript_context": [
+        {
+          "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+          "start": 4.4,
+          "end": 9.24
+        },
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.733,
+      "timestamp_formatted": "00:11.732",
+      "filename": "keyframe_0022_00-11-732.png",
+      "filepath": "keyframes/keyframe_0022_00-11-732.png",
+      "change_percentage": 5.78,
+      "transcript_context": [
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.266,
+      "timestamp_formatted": "00:12.266",
+      "filename": "keyframe_0023_00-12-266.png",
+      "filepath": "keyframes/keyframe_0023_00-12-266.png",
+      "change_percentage": 8.9,
+      "transcript_context": [
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.799,
+      "timestamp_formatted": "00:12.799",
+      "filename": "keyframe_0024_00-12-799.png",
+      "filepath": "keyframes/keyframe_0024_00-12-799.png",
+      "change_percentage": 7.05,
+      "transcript_context": [
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.333,
+      "timestamp_formatted": "00:13.332",
+      "filename": "keyframe_0025_00-13-332.png",
+      "filepath": "keyframes/keyframe_0025_00-13-332.png",
+      "change_percentage": 4.97,
+      "transcript_context": [
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.866,
+      "timestamp_formatted": "00:13.865",
+      "filename": "keyframe_0026_00-13-865.png",
+      "filepath": "keyframes/keyframe_0026_00-13-865.png",
+      "change_percentage": 3.69,
+      "transcript_context": [
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.399,
+      "timestamp_formatted": "00:14.399",
+      "filename": "keyframe_0027_00-14-399.png",
+      "filepath": "keyframes/keyframe_0027_00-14-399.png",
+      "change_percentage": 3.94,
+      "transcript_context": [
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 14.933,
+      "timestamp_formatted": "00:14.932",
+      "filename": "keyframe_0028_00-14-932.png",
+      "filepath": "keyframes/keyframe_0028_00-14-932.png",
+      "change_percentage": 8.2,
+      "transcript_context": [
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.466,
+      "timestamp_formatted": "00:15.465",
+      "filename": "keyframe_0029_00-15-465.png",
+      "filepath": "keyframes/keyframe_0029_00-15-465.png",
+      "change_percentage": 13.48,
+      "transcript_context": [
+        {
+          "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+          "start": 9.28,
+          "end": 13.56
+        },
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 15.999,
+      "timestamp_formatted": "00:15.999",
+      "filename": "keyframe_0030_00-15-999.png",
+      "filepath": "keyframes/keyframe_0030_00-15-999.png",
+      "change_percentage": 2.24,
+      "transcript_context": [
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.533,
+      "timestamp_formatted": "00:16.532",
+      "filename": "keyframe_0031_00-16-532.png",
+      "filepath": "keyframes/keyframe_0031_00-16-532.png",
+      "change_percentage": 5.35,
+      "transcript_context": [
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.066,
+      "timestamp_formatted": "00:17.065",
+      "filename": "keyframe_0032_00-17-065.png",
+      "filepath": "keyframes/keyframe_0032_00-17-065.png",
+      "change_percentage": 4.56,
+      "transcript_context": [
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.599,
+      "timestamp_formatted": "00:17.599",
+      "filename": "keyframe_0033_00-17-599.png",
+      "filepath": "keyframes/keyframe_0033_00-17-599.png",
+      "change_percentage": 2.62,
+      "transcript_context": [
+        {
+          "text": "Your new job, your boss says, is nothing.",
+          "start": 13.6,
+          "end": 16.0
+        },
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.132,
+      "timestamp_formatted": "00:18.132",
+      "filename": "keyframe_0034_00-18-132.png",
+      "filepath": "keyframes/keyframe_0034_00-18-132.png",
+      "change_percentage": 7.46,
+      "transcript_context": [
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.666,
+      "timestamp_formatted": "00:18.665",
+      "filename": "keyframe_0035_00-18-665.png",
+      "filepath": "keyframes/keyframe_0035_00-18-665.png",
+      "change_percentage": 8.05,
+      "transcript_context": [
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.199,
+      "timestamp_formatted": "00:19.199",
+      "filename": "keyframe_0036_00-19-199.png",
+      "filepath": "keyframes/keyframe_0036_00-19-199.png",
+      "change_percentage": 26.55,
+      "transcript_context": [
+        {
+          "text": "Just sit here until 6.",
+          "start": 16.0,
+          "end": 17.36
+        },
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.732,
+      "timestamp_formatted": "00:19.732",
+      "filename": "keyframe_0037_00-19-732.png",
+      "filepath": "keyframes/keyframe_0037_00-19-732.png",
+      "change_percentage": 3.04,
+      "transcript_context": [
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.266,
+      "timestamp_formatted": "00:20.265",
+      "filename": "keyframe_0038_00-20-265.png",
+      "filepath": "keyframes/keyframe_0038_00-20-265.png",
+      "change_percentage": 5.13,
+      "transcript_context": [
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.799,
+      "timestamp_formatted": "00:20.798",
+      "filename": "keyframe_0039_00-20-798.png",
+      "filepath": "keyframes/keyframe_0039_00-20-798.png",
+      "change_percentage": 6.12,
+      "transcript_context": [
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.332,
+      "timestamp_formatted": "00:21.332",
+      "filename": "keyframe_0040_00-21-332.png",
+      "filepath": "keyframes/keyframe_0040_00-21-332.png",
+      "change_percentage": 5.49,
+      "transcript_context": [
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.866,
+      "timestamp_formatted": "00:21.865",
+      "filename": "keyframe_0041_00-21-865.png",
+      "filepath": "keyframes/keyframe_0041_00-21-865.png",
+      "change_percentage": 8.43,
+      "transcript_context": [
+        {
+          "text": "And you're thinking, wait, I'm getting paid for this?",
+          "start": 17.36,
+          "end": 19.88
+        },
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.399,
+      "timestamp_formatted": "00:22.398",
+      "filename": "keyframe_0042_00-22-398.png",
+      "filepath": "keyframes/keyframe_0042_00-22-398.png",
+      "change_percentage": 7.99,
+      "transcript_context": [
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 22.932,
+      "timestamp_formatted": "00:22.932",
+      "filename": "keyframe_0043_00-22-932.png",
+      "filepath": "keyframes/keyframe_0043_00-22-932.png",
+      "change_percentage": 11.55,
+      "transcript_context": [
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.466,
+      "timestamp_formatted": "00:23.465",
+      "filename": "keyframe_0044_00-23-465.png",
+      "filepath": "keyframes/keyframe_0044_00-23-465.png",
+      "change_percentage": 8.59,
+      "transcript_context": [
+        {
+          "text": "At first, it's paradise.",
+          "start": 19.92,
+          "end": 21.64
+        },
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 23.999,
+      "timestamp_formatted": "00:23.998",
+      "filename": "keyframe_0045_00-23-998.png",
+      "filepath": "keyframes/keyframe_0045_00-23-998.png",
+      "change_percentage": 15.85,
+      "transcript_context": [
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.532,
+      "timestamp_formatted": "00:24.532",
+      "filename": "keyframe_0046_00-24-532.png",
+      "filepath": "keyframes/keyframe_0046_00-24-532.png",
+      "change_percentage": 22.14,
+      "transcript_context": [
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.065,
+      "timestamp_formatted": "00:25.065",
+      "filename": "keyframe_0047_00-25-065.png",
+      "filepath": "keyframes/keyframe_0047_00-25-065.png",
+      "change_percentage": 12.87,
+      "transcript_context": [
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.632,
+      "timestamp_formatted": "00:25.632",
+      "filename": "keyframe_0048_00-25-632.png",
+      "filepath": "keyframes/keyframe_0048_00-25-632.png",
+      "change_percentage": 10.82,
+      "transcript_context": [
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.165,
+      "timestamp_formatted": "00:26.165",
+      "filename": "keyframe_0049_00-26-165.png",
+      "filepath": "keyframes/keyframe_0049_00-26-165.png",
+      "change_percentage": 21.83,
+      "transcript_context": [
+        {
+          "text": "Then, your coworkers start staring when you walk past.",
+          "start": 21.76,
+          "end": 24.48
+        },
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.699,
+      "timestamp_formatted": "00:26.698",
+      "filename": "keyframe_0050_00-26-698.png",
+      "filepath": "keyframes/keyframe_0050_00-26-698.png",
+      "change_percentage": 21.13,
+      "transcript_context": [
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.232,
+      "timestamp_formatted": "00:27.231",
+      "filename": "keyframe_0051_00-27-231.png",
+      "filepath": "keyframes/keyframe_0051_00-27-231.png",
+      "change_percentage": 7.5,
+      "transcript_context": [
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.765,
+      "timestamp_formatted": "00:27.765",
+      "filename": "keyframe_0052_00-27-765.png",
+      "filepath": "keyframes/keyframe_0052_00-27-765.png",
+      "change_percentage": 2.13,
+      "transcript_context": [
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.399,
+      "timestamp_formatted": "00:28.398",
+      "filename": "keyframe_0053_00-28-398.png",
+      "filepath": "keyframes/keyframe_0053_00-28-398.png",
+      "change_percentage": 1.27,
+      "transcript_context": [
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.965,
+      "timestamp_formatted": "00:28.965",
+      "filename": "keyframe_0054_00-28-965.png",
+      "filepath": "keyframes/keyframe_0054_00-28-965.png",
+      "change_percentage": 1.58,
+      "transcript_context": [
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.499,
+      "timestamp_formatted": "00:29.498",
+      "filename": "keyframe_0055_00-29-498.png",
+      "filepath": "keyframes/keyframe_0055_00-29-498.png",
+      "change_percentage": 34.66,
+      "transcript_context": [
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 30.032,
+      "timestamp_formatted": "00:30.031",
+      "filename": "keyframe_0056_00-30-031.png",
+      "filepath": "keyframes/keyframe_0056_00-30-031.png",
+      "change_percentage": 9.12,
+      "transcript_context": [
+        {
+          "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+          "start": 24.48,
+          "end": 28.44
+        },
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.565,
+      "timestamp_formatted": "00:30.565",
+      "filename": "keyframe_0057_00-30-565.png",
+      "filepath": "keyframes/keyframe_0057_00-30-565.png",
+      "change_percentage": 7.35,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.098,
+      "timestamp_formatted": "00:31.098",
+      "filename": "keyframe_0058_00-31-098.png",
+      "filepath": "keyframes/keyframe_0058_00-31-098.png",
+      "change_percentage": 8.54,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.632,
+      "timestamp_formatted": "00:31.631",
+      "filename": "keyframe_0059_00-31-631.png",
+      "filepath": "keyframes/keyframe_0059_00-31-631.png",
+      "change_percentage": 4.49,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.165,
+      "timestamp_formatted": "00:32.165",
+      "filename": "keyframe_0060_00-32-165.png",
+      "filepath": "keyframes/keyframe_0060_00-32-165.png",
+      "change_percentage": 3.16,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.698,
+      "timestamp_formatted": "00:32.698",
+      "filename": "keyframe_0061_00-32-698.png",
+      "filepath": "keyframes/keyframe_0061_00-32-698.png",
+      "change_percentage": 2.47,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.232,
+      "timestamp_formatted": "00:33.231",
+      "filename": "keyframe_0062_00-33-231.png",
+      "filepath": "keyframes/keyframe_0062_00-33-231.png",
+      "change_percentage": 1.96,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.765,
+      "timestamp_formatted": "00:33.764",
+      "filename": "keyframe_0063_00-33-764.png",
+      "filepath": "keyframes/keyframe_0063_00-33-764.png",
+      "change_percentage": 3.62,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.298,
+      "timestamp_formatted": "00:34.298",
+      "filename": "keyframe_0064_00-34-298.png",
+      "filepath": "keyframes/keyframe_0064_00-34-298.png",
+      "change_percentage": 6.45,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.832,
+      "timestamp_formatted": "00:34.831",
+      "filename": "keyframe_0065_00-34-831.png",
+      "filepath": "keyframes/keyframe_0065_00-34-831.png",
+      "change_percentage": 8.64,
+      "transcript_context": [
+        {
+          "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+          "start": 28.51,
+          "end": 33.19
+        },
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.365,
+      "timestamp_formatted": "00:35.364",
+      "filename": "keyframe_0066_00-35-364.png",
+      "filepath": "keyframes/keyframe_0066_00-35-364.png",
+      "change_percentage": 4.87,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.898,
+      "timestamp_formatted": "00:35.898",
+      "filename": "keyframe_0067_00-35-898.png",
+      "filepath": "keyframes/keyframe_0067_00-35-898.png",
+      "change_percentage": 11.78,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.432,
+      "timestamp_formatted": "00:36.431",
+      "filename": "keyframe_0068_00-36-431.png",
+      "filepath": "keyframes/keyframe_0068_00-36-431.png",
+      "change_percentage": 31.15,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 36.965,
+      "timestamp_formatted": "00:36.964",
+      "filename": "keyframe_0069_00-36-964.png",
+      "filepath": "keyframes/keyframe_0069_00-36-964.png",
+      "change_percentage": 21.24,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.498,
+      "timestamp_formatted": "00:37.498",
+      "filename": "keyframe_0070_00-37-498.png",
+      "filepath": "keyframes/keyframe_0070_00-37-498.png",
+      "change_percentage": 18.79,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 38.031,
+      "timestamp_formatted": "00:38.031",
+      "filename": "keyframe_0071_00-38-031.png",
+      "filepath": "keyframes/keyframe_0071_00-38-031.png",
+      "change_percentage": 2.72,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.565,
+      "timestamp_formatted": "00:38.564",
+      "filename": "keyframe_0072_00-38-564.png",
+      "filepath": "keyframes/keyframe_0072_00-38-564.png",
+      "change_percentage": 11.02,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.098,
+      "timestamp_formatted": "00:39.098",
+      "filename": "keyframe_0073_00-39-098.png",
+      "filepath": "keyframes/keyframe_0073_00-39-098.png",
+      "change_percentage": 14.34,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.631,
+      "timestamp_formatted": "00:39.631",
+      "filename": "keyframe_0074_00-39-631.png",
+      "filepath": "keyframes/keyframe_0074_00-39-631.png",
+      "change_percentage": 4.07,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.165,
+      "timestamp_formatted": "00:40.164",
+      "filename": "keyframe_0075_00-40-164.png",
+      "filepath": "keyframes/keyframe_0075_00-40-164.png",
+      "change_percentage": 2.7,
+      "transcript_context": [
+        {
+          "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+          "start": 33.23,
+          "end": 38.23
+        },
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.698,
+      "timestamp_formatted": "00:40.697",
+      "filename": "keyframe_0076_00-40-697.png",
+      "filepath": "keyframes/keyframe_0076_00-40-697.png",
+      "change_percentage": 11.09,
+      "transcript_context": [
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.231,
+      "timestamp_formatted": "00:41.231",
+      "filename": "keyframe_0077_00-41-231.png",
+      "filepath": "keyframes/keyframe_0077_00-41-231.png",
+      "change_percentage": 14.29,
+      "transcript_context": [
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.765,
+      "timestamp_formatted": "00:41.764",
+      "filename": "keyframe_0078_00-41-764.png",
+      "filepath": "keyframes/keyframe_0078_00-41-764.png",
+      "change_percentage": 4.65,
+      "transcript_context": [
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.298,
+      "timestamp_formatted": "00:42.297",
+      "filename": "keyframe_0079_00-42-297.png",
+      "filepath": "keyframes/keyframe_0079_00-42-297.png",
+      "change_percentage": 1.39,
+      "transcript_context": [
+        {
+          "text": "So if they want to pay you to do nothing, fine.",
+          "start": 38.27,
+          "end": 40.59
+        },
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.831,
+      "timestamp_formatted": "00:42.831",
+      "filename": "keyframe_0080_00-42-831.png",
+      "filepath": "keyframes/keyframe_0080_00-42-831.png",
+      "change_percentage": 3.1,
+      "transcript_context": [
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.365,
+      "timestamp_formatted": "00:43.364",
+      "filename": "keyframe_0081_00-43-364.png",
+      "filepath": "keyframes/keyframe_0081_00-43-364.png",
+      "change_percentage": 2.82,
+      "transcript_context": [
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 43.898,
+      "timestamp_formatted": "00:43.897",
+      "filename": "keyframe_0082_00-43-897.png",
+      "filepath": "keyframes/keyframe_0082_00-43-897.png",
+      "change_percentage": 8.51,
+      "transcript_context": [
+        {
+          "text": "You kick your feet up right next to him.",
+          "start": 40.59,
+          "end": 42.39
+        },
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.431,
+      "timestamp_formatted": "00:44.431",
+      "filename": "keyframe_0083_00-44-431.png",
+      "filepath": "keyframes/keyframe_0083_00-44-431.png",
+      "change_percentage": 22.58,
+      "transcript_context": [
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 44.964,
+      "timestamp_formatted": "00:44.964",
+      "filename": "keyframe_0084_00-44-964.png",
+      "filepath": "keyframes/keyframe_0084_00-44-964.png",
+      "change_percentage": 5.48,
+      "transcript_context": [
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.498,
+      "timestamp_formatted": "00:45.497",
+      "filename": "keyframe_0085_00-45-497.png",
+      "filepath": "keyframes/keyframe_0085_00-45-497.png",
+      "change_percentage": 7.69,
+      "transcript_context": [
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 46.031,
+      "timestamp_formatted": "00:46.031",
+      "filename": "keyframe_0086_00-46-031.png",
+      "filepath": "keyframes/keyframe_0086_00-46-031.png",
+      "change_percentage": 11.79,
+      "transcript_context": [
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.564,
+      "timestamp_formatted": "00:46.564",
+      "filename": "keyframe_0087_00-46-564.png",
+      "filepath": "keyframes/keyframe_0087_00-46-564.png",
+      "change_percentage": 6.77,
+      "transcript_context": [
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.098,
+      "timestamp_formatted": "00:47.097",
+      "filename": "keyframe_0088_00-47-097.png",
+      "filepath": "keyframes/keyframe_0088_00-47-097.png",
+      "change_percentage": 6.07,
+      "transcript_context": [
+        {
+          "text": "Then, one Monday, you walk in and he's gone.",
+          "start": 42.43,
+          "end": 45.11
+        },
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.631,
+      "timestamp_formatted": "00:47.630",
+      "filename": "keyframe_0089_00-47-630.png",
+      "filepath": "keyframes/keyframe_0089_00-47-630.png",
+      "change_percentage": 24.12,
+      "transcript_context": [
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.164,
+      "timestamp_formatted": "00:48.164",
+      "filename": "keyframe_0090_00-48-164.png",
+      "filepath": "keyframes/keyframe_0090_00-48-164.png",
+      "change_percentage": 12.58,
+      "transcript_context": [
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.698,
+      "timestamp_formatted": "00:48.697",
+      "filename": "keyframe_0091_00-48-697.png",
+      "filepath": "keyframes/keyframe_0091_00-48-697.png",
+      "change_percentage": 16.26,
+      "transcript_context": [
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.231,
+      "timestamp_formatted": "00:49.230",
+      "filename": "keyframe_0092_00-49-230.png",
+      "filepath": "keyframes/keyframe_0092_00-49-230.png",
+      "change_percentage": 12.87,
+      "transcript_context": [
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 49.764,
+      "timestamp_formatted": "00:49.764",
+      "filename": "keyframe_0093_00-49-764.png",
+      "filepath": "keyframes/keyframe_0093_00-49-764.png",
+      "change_percentage": 6.17,
+      "transcript_context": [
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.298,
+      "timestamp_formatted": "00:50.297",
+      "filename": "keyframe_0094_00-50-297.png",
+      "filepath": "keyframes/keyframe_0094_00-50-297.png",
+      "change_percentage": 9.29,
+      "transcript_context": [
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 50.831,
+      "timestamp_formatted": "00:50.830",
+      "filename": "keyframe_0095_00-50-830.png",
+      "filepath": "keyframes/keyframe_0095_00-50-830.png",
+      "change_percentage": 10.98,
+      "transcript_context": [
+        {
+          "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+          "start": 45.15,
+          "end": 49.19
+        },
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.364,
+      "timestamp_formatted": "00:51.364",
+      "filename": "keyframe_0096_00-51-364.png",
+      "filepath": "keyframes/keyframe_0096_00-51-364.png",
+      "change_percentage": 2.64,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 51.897,
+      "timestamp_formatted": "00:51.897",
+      "filename": "keyframe_0097_00-51-897.png",
+      "filepath": "keyframes/keyframe_0097_00-51-897.png",
+      "change_percentage": 9.47,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.431,
+      "timestamp_formatted": "00:52.430",
+      "filename": "keyframe_0098_00-52-430.png",
+      "filepath": "keyframes/keyframe_0098_00-52-430.png",
+      "change_percentage": 11.74,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 52.964,
+      "timestamp_formatted": "00:52.964",
+      "filename": "keyframe_0099_00-52-964.png",
+      "filepath": "keyframes/keyframe_0099_00-52-964.png",
+      "change_percentage": 4.29,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.497,
+      "timestamp_formatted": "00:53.497",
+      "filename": "keyframe_0100_00-53-497.png",
+      "filepath": "keyframes/keyframe_0100_00-53-497.png",
+      "change_percentage": 6.31,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 54.031,
+      "timestamp_formatted": "00:54.030",
+      "filename": "keyframe_0101_00-54-030.png",
+      "filepath": "keyframes/keyframe_0101_00-54-030.png",
+      "change_percentage": 15.16,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.564,
+      "timestamp_formatted": "00:54.563",
+      "filename": "keyframe_0102_00-54-563.png",
+      "filepath": "keyframes/keyframe_0102_00-54-563.png",
+      "change_percentage": 2.91,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 55.097,
+      "timestamp_formatted": "00:55.097",
+      "filename": "keyframe_0103_00-55-097.png",
+      "filepath": "keyframes/keyframe_0103_00-55-097.png",
+      "change_percentage": 6.06,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.631,
+      "timestamp_formatted": "00:55.630",
+      "filename": "keyframe_0104_00-55-630.png",
+      "filepath": "keyframes/keyframe_0104_00-55-630.png",
+      "change_percentage": 8.43,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.164,
+      "timestamp_formatted": "00:56.163",
+      "filename": "keyframe_0105_00-56-163.png",
+      "filepath": "keyframes/keyframe_0105_00-56-163.png",
+      "change_percentage": 3.01,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 56.697,
+      "timestamp_formatted": "00:56.697",
+      "filename": "keyframe_0106_00-56-697.png",
+      "filepath": "keyframes/keyframe_0106_00-56-697.png",
+      "change_percentage": 1.61,
+      "transcript_context": [
+        {
+          "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+          "start": 49.23,
+          "end": 55.0
+        },
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.23,
+      "timestamp_formatted": "00:57.230",
+      "filename": "keyframe_0107_00-57-230.png",
+      "filepath": "keyframes/keyframe_0107_00-57-230.png",
+      "change_percentage": 10.5,
+      "transcript_context": [
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 57.764,
+      "timestamp_formatted": "00:57.763",
+      "filename": "keyframe_0108_00-57-763.png",
+      "filepath": "keyframes/keyframe_0108_00-57-763.png",
+      "change_percentage": 8.69,
+      "transcript_context": [
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.297,
+      "timestamp_formatted": "00:58.297",
+      "filename": "keyframe_0109_00-58-297.png",
+      "filepath": "keyframes/keyframe_0109_00-58-297.png",
+      "change_percentage": 5.43,
+      "transcript_context": [
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 58.83,
+      "timestamp_formatted": "00:58.830",
+      "filename": "keyframe_0110_00-58-830.png",
+      "filepath": "keyframes/keyframe_0110_00-58-830.png",
+      "change_percentage": 13.13,
+      "transcript_context": [
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 59.364,
+      "timestamp_formatted": "00:59.363",
+      "filename": "keyframe_0111_00-59-363.png",
+      "filepath": "keyframes/keyframe_0111_00-59-363.png",
+      "change_percentage": 12.86,
+      "transcript_context": [
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 59.897,
+      "timestamp_formatted": "00:59.897",
+      "filename": "keyframe_0112_00-59-897.png",
+      "filepath": "keyframes/keyframe_0112_00-59-897.png",
+      "change_percentage": 7.75,
+      "transcript_context": [
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "timestamp": 60.43,
+      "timestamp_formatted": "01:00.430",
+      "filename": "keyframe_0113_01-00-430.png",
+      "filepath": "keyframes/keyframe_0113_01-00-430.png",
+      "change_percentage": 3.89,
+      "transcript_context": [
+        {
+          "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+          "start": 55.0,
+          "end": 60.48
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "It's impossible to get fired in Japan, but companies found something way worse. Imagine your boss walks you past your desk to a tiny room with no computer and no work. Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation. Your new job, your boss says, is nothing. Just sit here until 6. And you're thinking, wait, I'm getting paid for this? At first, it's paradise. Then, your coworkers start staring when you walk past. The emails stop, and your old desk already has someone else's family photos on it. Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role. Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building. So if they want to pay you to do nothing, fine. You kick your feet up right next to him. Then, one Monday, you walk in and he's gone. His chair is pushed in, his desk is cleared, and nobody will tell you where he went. You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable. So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 4.36,
+        "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+        "words": [
+          {
+            "word": "It's",
+            "start": 0.0,
+            "end": 0.32
+          },
+          {
+            "word": "impossible",
+            "start": 0.32,
+            "end": 0.88
+          },
+          {
+            "word": "to",
+            "start": 0.88,
+            "end": 1.04
+          },
+          {
+            "word": "get",
+            "start": 1.04,
+            "end": 1.2
+          },
+          {
+            "word": "fired",
+            "start": 1.2,
+            "end": 1.6
+          },
+          {
+            "word": "in",
+            "start": 1.6,
+            "end": 1.76
+          },
+          {
+            "word": "Japan,",
+            "start": 1.76,
+            "end": 2.24
+          },
+          {
+            "word": "but",
+            "start": 2.24,
+            "end": 2.4
+          },
+          {
+            "word": "companies",
+            "start": 2.4,
+            "end": 2.88
+          },
+          {
+            "word": "found",
+            "start": 2.88,
+            "end": 3.2
+          },
+          {
+            "word": "something",
+            "start": 3.2,
+            "end": 3.4
+          },
+          {
+            "word": "way",
+            "start": 3.52,
+            "end": 3.72
+          },
+          {
+            "word": "worse.",
+            "start": 3.76,
+            "end": 4.36
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 4,
+          "timestamp": 2.133,
+          "filename": "keyframe_0004_00-02-133.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 4.4,
+        "end": 9.24,
+        "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+        "words": [
+          {
+            "word": "Imagine",
+            "start": 4.4,
+            "end": 4.8
+          },
+          {
+            "word": "your",
+            "start": 4.8,
+            "end": 4.96
+          },
+          {
+            "word": "boss",
+            "start": 4.96,
+            "end": 5.28
+          },
+          {
+            "word": "walks",
+            "start": 5.28,
+            "end": 5.6
+          },
+          {
+            "word": "you",
+            "start": 5.6,
+            "end": 5.76
+          },
+          {
+            "word": "past",
+            "start": 5.76,
+            "end": 6.0
+          },
+          {
+            "word": "your",
+            "start": 6.0,
+            "end": 6.16
+          },
+          {
+            "word": "desk",
+            "start": 6.16,
+            "end": 6.48
+          },
+          {
+            "word": "to",
+            "start": 6.48,
+            "end": 6.64
+          },
+          {
+            "word": "a",
+            "start": 6.64,
+            "end": 6.8
+          },
+          {
+            "word": "tiny",
+            "start": 6.8,
+            "end": 7.12
+          },
+          {
+            "word": "room",
+            "start": 7.12,
+            "end": 7.44
+          },
+          {
+            "word": "with",
+            "start": 7.44,
+            "end": 7.64
+          },
+          {
+            "word": "no",
+            "start": 7.68,
+            "end": 7.84
+          },
+          {
+            "word": "computer",
+            "start": 7.84,
+            "end": 8.4
+          },
+          {
+            "word": "and",
+            "start": 8.4,
+            "end": 8.6
+          },
+          {
+            "word": "no",
+            "start": 8.64,
+            "end": 8.8
+          },
+          {
+            "word": "work.",
+            "start": 8.8,
+            "end": 9.24
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 13,
+          "timestamp": 6.933,
+          "filename": "keyframe_0013_00-06-932.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 9.28,
+        "end": 13.56,
+        "text": "Just a ticking clock and a guy with his feet up scrolling on his phone like he's on vacation.",
+        "words": [
+          {
+            "word": "Just",
+            "start": 9.28,
+            "end": 9.44
+          },
+          {
+            "word": "a",
+            "start": 9.44,
+            "end": 9.6
+          },
+          {
+            "word": "ticking",
+            "start": 9.6,
+            "end": 10.0
+          },
+          {
+            "word": "clock",
+            "start": 10.0,
+            "end": 10.32
+          },
+          {
+            "word": "and",
+            "start": 10.32,
+            "end": 10.4
+          },
+          {
+            "word": "a",
+            "start": 10.4,
+            "end": 10.56
+          },
+          {
+            "word": "guy",
+            "start": 10.56,
+            "end": 10.72
+          },
+          {
+            "word": "with",
+            "start": 10.72,
+            "end": 10.88
+          },
+          {
+            "word": "his",
+            "start": 10.88,
+            "end": 11.04
+          },
+          {
+            "word": "feet",
+            "start": 11.04,
+            "end": 11.28
+          },
+          {
+            "word": "up",
+            "start": 11.28,
+            "end": 11.48
+          },
+          {
+            "word": "scrolling",
+            "start": 11.52,
+            "end": 12.0
+          },
+          {
+            "word": "on",
+            "start": 12.0,
+            "end": 12.08
+          },
+          {
+            "word": "his",
+            "start": 12.08,
+            "end": 12.24
+          },
+          {
+            "word": "phone",
+            "start": 12.24,
+            "end": 12.48
+          },
+          {
+            "word": "like",
+            "start": 12.48,
+            "end": 12.64
+          },
+          {
+            "word": "he's",
+            "start": 12.64,
+            "end": 12.8
+          },
+          {
+            "word": "on",
+            "start": 12.8,
+            "end": 12.96
+          },
+          {
+            "word": "vacation.",
+            "start": 12.96,
+            "end": 13.56
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 21,
+          "timestamp": 11.199,
+          "filename": "keyframe_0021_00-11-199.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 13.6,
+        "end": 16.0,
+        "text": "Your new job, your boss says, is nothing.",
+        "words": [
+          {
+            "word": "Your",
+            "start": 13.6,
+            "end": 13.76
+          },
+          {
+            "word": "new",
+            "start": 13.76,
+            "end": 13.92
+          },
+          {
+            "word": "job,",
+            "start": 13.92,
+            "end": 14.4
+          },
+          {
+            "word": "your",
+            "start": 14.4,
+            "end": 14.56
+          },
+          {
+            "word": "boss",
+            "start": 14.56,
+            "end": 14.88
+          },
+          {
+            "word": "says,",
+            "start": 14.88,
+            "end": 15.28
+          },
+          {
+            "word": "is",
+            "start": 15.28,
+            "end": 15.44
+          },
+          {
+            "word": "nothing.",
+            "start": 15.44,
+            "end": 16.0
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 28,
+          "timestamp": 14.933,
+          "filename": "keyframe_0028_00-14-932.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 16.0,
+        "end": 17.36,
+        "text": "Just sit here until 6.",
+        "words": [
+          {
+            "word": "Just",
+            "start": 16.0,
+            "end": 16.24
+          },
+          {
+            "word": "sit",
+            "start": 16.24,
+            "end": 16.48
+          },
+          {
+            "word": "here",
+            "start": 16.48,
+            "end": 16.64
+          },
+          {
+            "word": "until",
+            "start": 16.64,
+            "end": 16.88
+          },
+          {
+            "word": "6.",
+            "start": 16.88,
+            "end": 17.36
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 31,
+          "timestamp": 16.533,
+          "filename": "keyframe_0031_00-16-532.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 17.36,
+        "end": 19.88,
+        "text": "And you're thinking, wait, I'm getting paid for this?",
+        "words": [
+          {
+            "word": "And",
+            "start": 17.36,
+            "end": 17.52
+          },
+          {
+            "word": "you're",
+            "start": 17.52,
+            "end": 17.68
+          },
+          {
+            "word": "thinking,",
+            "start": 17.68,
+            "end": 18.12
+          },
+          {
+            "word": "wait,",
+            "start": 18.16,
+            "end": 18.56
+          },
+          {
+            "word": "I'm",
+            "start": 18.56,
+            "end": 18.8
+          },
+          {
+            "word": "getting",
+            "start": 18.8,
+            "end": 19.0
+          },
+          {
+            "word": "paid",
+            "start": 19.04,
+            "end": 19.28
+          },
+          {
+            "word": "for",
+            "start": 19.28,
+            "end": 19.48
+          },
+          {
+            "word": "this?",
+            "start": 19.52,
+            "end": 19.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 35,
+          "timestamp": 18.666,
+          "filename": "keyframe_0035_00-18-665.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 19.92,
+        "end": 21.64,
+        "text": "At first, it's paradise.",
+        "words": [
+          {
+            "word": "At",
+            "start": 19.92,
+            "end": 20.24
+          },
+          {
+            "word": "first,",
+            "start": 20.24,
+            "end": 20.56
+          },
+          {
+            "word": "it's",
+            "start": 20.56,
+            "end": 20.88
+          },
+          {
+            "word": "paradise.",
+            "start": 20.88,
+            "end": 21.64
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 39,
+          "timestamp": 20.799,
+          "filename": "keyframe_0039_00-20-798.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 21.76,
+        "end": 24.48,
+        "text": "Then, your coworkers start staring when you walk past.",
+        "words": [
+          {
+            "word": "Then,",
+            "start": 21.76,
+            "end": 22.0
+          },
+          {
+            "word": "your",
+            "start": 22.0,
+            "end": 22.16
+          },
+          {
+            "word": "coworkers",
+            "start": 22.16,
+            "end": 22.88
+          },
+          {
+            "word": "start",
+            "start": 22.88,
+            "end": 23.08
+          },
+          {
+            "word": "staring",
+            "start": 23.12,
+            "end": 23.52
+          },
+          {
+            "word": "when",
+            "start": 23.52,
+            "end": 23.68
+          },
+          {
+            "word": "you",
+            "start": 23.68,
+            "end": 23.76
+          },
+          {
+            "word": "walk",
+            "start": 23.76,
+            "end": 24.0
+          },
+          {
+            "word": "past.",
+            "start": 24.0,
+            "end": 24.48
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 43,
+          "timestamp": 22.932,
+          "filename": "keyframe_0043_00-22-932.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 24.48,
+        "end": 28.44,
+        "text": "The emails stop, and your old desk already has someone else's family photos on it.",
+        "words": [
+          {
+            "word": "The",
+            "start": 24.48,
+            "end": 24.64
+          },
+          {
+            "word": "emails",
+            "start": 24.64,
+            "end": 25.04
+          },
+          {
+            "word": "stop,",
+            "start": 25.04,
+            "end": 25.44
+          },
+          {
+            "word": "and",
+            "start": 25.44,
+            "end": 25.6
+          },
+          {
+            "word": "your",
+            "start": 25.6,
+            "end": 25.68
+          },
+          {
+            "word": "old",
+            "start": 25.68,
+            "end": 25.92
+          },
+          {
+            "word": "desk",
+            "start": 25.92,
+            "end": 26.24
+          },
+          {
+            "word": "already",
+            "start": 26.24,
+            "end": 26.56
+          },
+          {
+            "word": "has",
+            "start": 26.56,
+            "end": 26.72
+          },
+          {
+            "word": "someone",
+            "start": 26.72,
+            "end": 26.96
+          },
+          {
+            "word": "else's",
+            "start": 26.96,
+            "end": 27.36
+          },
+          {
+            "word": "family",
+            "start": 27.36,
+            "end": 27.68
+          },
+          {
+            "word": "photos",
+            "start": 27.68,
+            "end": 28.0
+          },
+          {
+            "word": "on",
+            "start": 28.0,
+            "end": 28.08
+          },
+          {
+            "word": "it.",
+            "start": 28.08,
+            "end": 28.44
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 50,
+          "timestamp": 26.699,
+          "filename": "keyframe_0050_00-26-698.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 28.51,
+        "end": 33.19,
+        "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+        "words": [
+          {
+            "word": "Every",
+            "start": 28.51,
+            "end": 28.75
+          },
+          {
+            "word": "Friday,",
+            "start": 28.75,
+            "end": 29.23
+          },
+          {
+            "word": "your",
+            "start": 29.23,
+            "end": 29.39
+          },
+          {
+            "word": "boss",
+            "start": 29.39,
+            "end": 29.71
+          },
+          {
+            "word": "pops",
+            "start": 29.71,
+            "end": 30.03
+          },
+          {
+            "word": "his",
+            "start": 30.03,
+            "end": 30.19
+          },
+          {
+            "word": "head",
+            "start": 30.19,
+            "end": 30.35
+          },
+          {
+            "word": "in",
+            "start": 30.35,
+            "end": 30.51
+          },
+          {
+            "word": "with",
+            "start": 30.51,
+            "end": 30.67
+          },
+          {
+            "word": "a",
+            "start": 30.67,
+            "end": 30.75
+          },
+          {
+            "word": "big",
+            "start": 30.75,
+            "end": 30.95
+          },
+          {
+            "word": "smile",
+            "start": 30.99,
+            "end": 31.35
+          },
+          {
+            "word": "to",
+            "start": 31.39,
+            "end": 31.47
+          },
+          {
+            "word": "ask",
+            "start": 31.47,
+            "end": 31.67
+          },
+          {
+            "word": "how",
+            "start": 31.71,
+            "end": 31.87
+          },
+          {
+            "word": "you're",
+            "start": 31.87,
+            "end": 32.03
+          },
+          {
+            "word": "enjoying",
+            "start": 32.03,
+            "end": 32.43
+          },
+          {
+            "word": "your",
+            "start": 32.43,
+            "end": 32.59
+          },
+          {
+            "word": "new",
+            "start": 32.59,
+            "end": 32.75
+          },
+          {
+            "word": "role.",
+            "start": 32.75,
+            "end": 33.19
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 58,
+          "timestamp": 31.098,
+          "filename": "keyframe_0058_00-31-098.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 33.23,
+        "end": 38.23,
+        "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+        "words": [
+          {
+            "word": "Still,",
+            "start": 33.23,
+            "end": 33.63
+          },
+          {
+            "word": "the",
+            "start": 33.63,
+            "end": 33.71
+          },
+          {
+            "word": "guy",
+            "start": 33.71,
+            "end": 33.95
+          },
+          {
+            "word": "in",
+            "start": 33.95,
+            "end": 34.03
+          },
+          {
+            "word": "the",
+            "start": 34.03,
+            "end": 34.11
+          },
+          {
+            "word": "corner",
+            "start": 34.11,
+            "end": 34.51
+          },
+          {
+            "word": "has",
+            "start": 34.51,
+            "end": 34.67
+          },
+          {
+            "word": "been",
+            "start": 34.67,
+            "end": 34.83
+          },
+          {
+            "word": "doing",
+            "start": 34.83,
+            "end": 34.99
+          },
+          {
+            "word": "this",
+            "start": 34.99,
+            "end": 35.15
+          },
+          {
+            "word": "for",
+            "start": 35.15,
+            "end": 35.35
+          },
+          {
+            "word": "three",
+            "start": 35.39,
+            "end": 35.59
+          },
+          {
+            "word": "years",
+            "start": 35.79,
+            "end": 35.99
+          },
+          {
+            "word": "and",
+            "start": 36.03,
+            "end": 36.23
+          },
+          {
+            "word": "looks",
+            "start": 36.27,
+            "end": 36.51
+          },
+          {
+            "word": "happier",
+            "start": 36.51,
+            "end": 36.99
+          },
+          {
+            "word": "than",
+            "start": 36.99,
+            "end": 37.15
+          },
+          {
+            "word": "anyone",
+            "start": 37.15,
+            "end": 37.47
+          },
+          {
+            "word": "in",
+            "start": 37.47,
+            "end": 37.63
+          },
+          {
+            "word": "the",
+            "start": 37.63,
+            "end": 37.71
+          },
+          {
+            "word": "building.",
+            "start": 37.71,
+            "end": 38.23
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 67,
+          "timestamp": 35.898,
+          "filename": "keyframe_0067_00-35-898.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 38.27,
+        "end": 40.59,
+        "text": "So if they want to pay you to do nothing, fine.",
+        "words": [
+          {
+            "word": "So",
+            "start": 38.27,
+            "end": 38.47
+          },
+          {
+            "word": "if",
+            "start": 38.51,
+            "end": 38.67
+          },
+          {
+            "word": "they",
+            "start": 38.67,
+            "end": 38.83
+          },
+          {
+            "word": "want",
+            "start": 38.83,
+            "end": 38.99
+          },
+          {
+            "word": "to",
+            "start": 38.99,
+            "end": 39.07
+          },
+          {
+            "word": "pay",
+            "start": 39.07,
+            "end": 39.23
+          },
+          {
+            "word": "you",
+            "start": 39.23,
+            "end": 39.39
+          },
+          {
+            "word": "to",
+            "start": 39.39,
+            "end": 39.47
+          },
+          {
+            "word": "do",
+            "start": 39.47,
+            "end": 39.63
+          },
+          {
+            "word": "nothing,",
+            "start": 39.63,
+            "end": 40.07
+          },
+          {
+            "word": "fine.",
+            "start": 40.11,
+            "end": 40.59
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 74,
+          "timestamp": 39.631,
+          "filename": "keyframe_0074_00-39-631.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 40.59,
+        "end": 42.39,
+        "text": "You kick your feet up right next to him.",
+        "words": [
+          {
+            "word": "You",
+            "start": 40.59,
+            "end": 40.75
+          },
+          {
+            "word": "kick",
+            "start": 40.75,
+            "end": 40.99
+          },
+          {
+            "word": "your",
+            "start": 40.99,
+            "end": 41.07
+          },
+          {
+            "word": "feet",
+            "start": 41.07,
+            "end": 41.31
+          },
+          {
+            "word": "up",
+            "start": 41.31,
+            "end": 41.51
+          },
+          {
+            "word": "right",
+            "start": 41.55,
+            "end": 41.71
+          },
+          {
+            "word": "next",
+            "start": 41.71,
+            "end": 41.87
+          },
+          {
+            "word": "to",
+            "start": 41.87,
+            "end": 42.03
+          },
+          {
+            "word": "him.",
+            "start": 42.03,
+            "end": 42.39
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 77,
+          "timestamp": 41.231,
+          "filename": "keyframe_0077_00-41-231.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 42.43,
+        "end": 45.11,
+        "text": "Then, one Monday, you walk in and he's gone.",
+        "words": [
+          {
+            "word": "Then,",
+            "start": 42.43,
+            "end": 42.75
+          },
+          {
+            "word": "one",
+            "start": 42.75,
+            "end": 42.95
+          },
+          {
+            "word": "Monday,",
+            "start": 42.99,
+            "end": 43.55
+          },
+          {
+            "word": "you",
+            "start": 43.55,
+            "end": 43.71
+          },
+          {
+            "word": "walk",
+            "start": 43.71,
+            "end": 44.03
+          },
+          {
+            "word": "in",
+            "start": 44.03,
+            "end": 44.23
+          },
+          {
+            "word": "and",
+            "start": 44.27,
+            "end": 44.43
+          },
+          {
+            "word": "he's",
+            "start": 44.43,
+            "end": 44.67
+          },
+          {
+            "word": "gone.",
+            "start": 44.67,
+            "end": 45.11
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 82,
+          "timestamp": 43.898,
+          "filename": "keyframe_0082_00-43-897.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 45.15,
+        "end": 49.19,
+        "text": "His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+        "words": [
+          {
+            "word": "His",
+            "start": 45.15,
+            "end": 45.31
+          },
+          {
+            "word": "chair",
+            "start": 45.31,
+            "end": 45.55
+          },
+          {
+            "word": "is",
+            "start": 45.55,
+            "end": 45.71
+          },
+          {
+            "word": "pushed",
+            "start": 45.71,
+            "end": 46.03
+          },
+          {
+            "word": "in,",
+            "start": 46.03,
+            "end": 46.35
+          },
+          {
+            "word": "his",
+            "start": 46.35,
+            "end": 46.51
+          },
+          {
+            "word": "desk",
+            "start": 46.51,
+            "end": 46.83
+          },
+          {
+            "word": "is",
+            "start": 46.83,
+            "end": 46.99
+          },
+          {
+            "word": "cleared,",
+            "start": 46.99,
+            "end": 47.47
+          },
+          {
+            "word": "and",
+            "start": 47.47,
+            "end": 47.67
+          },
+          {
+            "word": "nobody",
+            "start": 47.71,
+            "end": 48.03
+          },
+          {
+            "word": "will",
+            "start": 48.03,
+            "end": 48.23
+          },
+          {
+            "word": "tell",
+            "start": 48.27,
+            "end": 48.35
+          },
+          {
+            "word": "you",
+            "start": 48.35,
+            "end": 48.51
+          },
+          {
+            "word": "where",
+            "start": 48.51,
+            "end": 48.67
+          },
+          {
+            "word": "he",
+            "start": 48.67,
+            "end": 48.75
+          },
+          {
+            "word": "went.",
+            "start": 48.75,
+            "end": 49.19
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 88,
+          "timestamp": 47.098,
+          "filename": "keyframe_0088_00-47-097.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 49.23,
+        "end": 55.0,
+        "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+        "words": [
+          {
+            "word": "You",
+            "start": 49.23,
+            "end": 49.39
+          },
+          {
+            "word": "see,",
+            "start": 49.39,
+            "end": 49.63
+          },
+          {
+            "word": "Japanese",
+            "start": 49.63,
+            "end": 50.19
+          },
+          {
+            "word": "law",
+            "start": 50.19,
+            "end": 50.43
+          },
+          {
+            "word": "makes",
+            "start": 50.43,
+            "end": 50.67
+          },
+          {
+            "word": "it",
+            "start": 50.67,
+            "end": 50.83
+          },
+          {
+            "word": "almost",
+            "start": 50.83,
+            "end": 51.23
+          },
+          {
+            "word": "impossible",
+            "start": 51.23,
+            "end": 51.87
+          },
+          {
+            "word": "to",
+            "start": 51.87,
+            "end": 52.03
+          },
+          {
+            "word": "fire",
+            "start": 52.03,
+            "end": 52.35
+          },
+          {
+            "word": "someone,",
+            "start": 52.35,
+            "end": 52.83
+          },
+          {
+            "word": "but",
+            "start": 52.83,
+            "end": 52.91
+          },
+          {
+            "word": "there's",
+            "start": 52.91,
+            "end": 53.15
+          },
+          {
+            "word": "no",
+            "start": 53.15,
+            "end": 53.31
+          },
+          {
+            "word": "law",
+            "start": 53.31,
+            "end": 53.63
+          },
+          {
+            "word": "against",
+            "start": 53.63,
+            "end": 53.95
+          },
+          {
+            "word": "making",
+            "start": 53.95,
+            "end": 54.19
+          },
+          {
+            "word": "them",
+            "start": 54.19,
+            "end": 54.35
+          },
+          {
+            "word": "miserable.",
+            "start": 54.35,
+            "end": 55.0
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 97,
+          "timestamp": 51.897,
+          "filename": "keyframe_0097_00-51-897.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 55.0,
+        "end": 60.48,
+        "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+        "words": [
+          {
+            "word": "So,",
+            "start": 55.0,
+            "end": 55.48
+          },
+          {
+            "word": "they",
+            "start": 55.48,
+            "end": 55.64
+          },
+          {
+            "word": "take",
+            "start": 55.64,
+            "end": 55.84
+          },
+          {
+            "word": "away",
+            "start": 55.88,
+            "end": 56.12
+          },
+          {
+            "word": "your",
+            "start": 56.12,
+            "end": 56.28
+          },
+          {
+            "word": "work",
+            "start": 56.28,
+            "end": 56.48
+          },
+          {
+            "word": "and",
+            "start": 56.6,
+            "end": 56.8
+          },
+          {
+            "word": "your",
+            "start": 56.84,
+            "end": 57.0
+          },
+          {
+            "word": "friends",
+            "start": 57.0,
+            "end": 57.44
+          },
+          {
+            "word": "and",
+            "start": 57.56,
+            "end": 57.72
+          },
+          {
+            "word": "just",
+            "start": 57.72,
+            "end": 57.88
+          },
+          {
+            "word": "wait",
+            "start": 57.88,
+            "end": 58.32
+          },
+          {
+            "word": "because",
+            "start": 58.44,
+            "end": 58.64
+          },
+          {
+            "word": "nobody",
+            "start": 58.68,
+            "end": 59.08
+          },
+          {
+            "word": "can",
+            "start": 59.08,
+            "end": 59.28
+          },
+          {
+            "word": "do",
+            "start": 59.32,
+            "end": 59.48
+          },
+          {
+            "word": "nothing",
+            "start": 59.48,
+            "end": 59.84
+          },
+          {
+            "word": "forever.",
+            "start": 59.88,
+            "end": 60.48
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 108,
+          "timestamp": 57.764,
+          "filename": "keyframe_0108_00-57-763.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:15",
+    "transcription": "00:00:10",
+    "total": "00:00:26",
+    "keyframes_extraction_seconds": 15.59,
+    "transcription_seconds": 10.42,
+    "total_seconds": 26.0
+  }
+}
