@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_The_Window_That_Breaks_Japan_s_Gambling_Law.webm
+Output: /root/video-to-code-skill-storage/analysis/The_Window_That_Breaks_Japan_s_Gambling_Law
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 45.07s
+  Extracted 84 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 12 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/The_Window_That_Breaks_Japan_s_Gambling_Law/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/The_Window_That_Breaks_Japan_s_Gambling_Law/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/The_Window_That_Breaks_Japan_s_Gambling_Law/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 84
+  Transcript segments: 12
+  Duration: 44.5s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:14
+    Transcription:        00:00:08
+    Total:                00:00:22

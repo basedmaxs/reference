@@ -1,0 +1,2966 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_The_Window_That_Breaks_Japan_s_Gambling_Law.webm",
+  "analysis_time": "2026-12-12T12:14:27.696661",
+  "video_info": {
+    "duration": 44.499,
+    "keyframe_count": 84,
+    "segment_count": 12
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 6.69,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 5.8,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 5.92,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 5.79,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 10.7,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 10.18,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 14.59,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.267,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 9.1,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 12.42,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.333,
+      "timestamp_formatted": "00:05.333",
+      "filename": "keyframe_0010_00-05-333.png",
+      "filepath": "keyframes/keyframe_0010_00-05-333.png",
+      "change_percentage": 17.02,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.866,
+      "timestamp_formatted": "00:05.866",
+      "filename": "keyframe_0011_00-05-866.png",
+      "filepath": "keyframes/keyframe_0011_00-05-866.png",
+      "change_percentage": 19.81,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.4,
+      "timestamp_formatted": "00:06.399",
+      "filename": "keyframe_0012_00-06-399.png",
+      "filepath": "keyframes/keyframe_0012_00-06-399.png",
+      "change_percentage": 20.97,
+      "transcript_context": [
+        {
+          "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+          "start": 0.0,
+          "end": 4.44
+        },
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 6.933,
+      "timestamp_formatted": "00:06.933",
+      "filename": "keyframe_0013_00-06-933.png",
+      "filepath": "keyframes/keyframe_0013_00-06-933.png",
+      "change_percentage": 19.89,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.466,
+      "timestamp_formatted": "00:07.466",
+      "filename": "keyframe_0014_00-07-466.png",
+      "filepath": "keyframes/keyframe_0014_00-07-466.png",
+      "change_percentage": 14.28,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.0,
+      "timestamp_formatted": "00:07.999",
+      "filename": "keyframe_0015_00-07-999.png",
+      "filepath": "keyframes/keyframe_0015_00-07-999.png",
+      "change_percentage": 14.03,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.533,
+      "timestamp_formatted": "00:08.533",
+      "filename": "keyframe_0016_00-08-533.png",
+      "filepath": "keyframes/keyframe_0016_00-08-533.png",
+      "change_percentage": 15.15,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.066,
+      "timestamp_formatted": "00:09.066",
+      "filename": "keyframe_0017_00-09-066.png",
+      "filepath": "keyframes/keyframe_0017_00-09-066.png",
+      "change_percentage": 17.76,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.6,
+      "timestamp_formatted": "00:09.599",
+      "filename": "keyframe_0018_00-09-599.png",
+      "filepath": "keyframes/keyframe_0018_00-09-599.png",
+      "change_percentage": 12.42,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.133,
+      "timestamp_formatted": "00:10.132",
+      "filename": "keyframe_0019_00-10-132.png",
+      "filepath": "keyframes/keyframe_0019_00-10-132.png",
+      "change_percentage": 7.66,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.666,
+      "timestamp_formatted": "00:10.666",
+      "filename": "keyframe_0020_00-10-666.png",
+      "filepath": "keyframes/keyframe_0020_00-10-666.png",
+      "change_percentage": 6.82,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.2,
+      "timestamp_formatted": "00:11.199",
+      "filename": "keyframe_0021_00-11-199.png",
+      "filepath": "keyframes/keyframe_0021_00-11-199.png",
+      "change_percentage": 7.75,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.733,
+      "timestamp_formatted": "00:11.732",
+      "filename": "keyframe_0022_00-11-732.png",
+      "filepath": "keyframes/keyframe_0022_00-11-732.png",
+      "change_percentage": 9.45,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.266,
+      "timestamp_formatted": "00:12.266",
+      "filename": "keyframe_0023_00-12-266.png",
+      "filepath": "keyframes/keyframe_0023_00-12-266.png",
+      "change_percentage": 5.55,
+      "transcript_context": [
+        {
+          "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+          "start": 4.48,
+          "end": 10.32
+        },
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.8,
+      "timestamp_formatted": "00:12.799",
+      "filename": "keyframe_0024_00-12-799.png",
+      "filepath": "keyframes/keyframe_0024_00-12-799.png",
+      "change_percentage": 4.96,
+      "transcript_context": [
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.333,
+      "timestamp_formatted": "00:13.332",
+      "filename": "keyframe_0025_00-13-332.png",
+      "filepath": "keyframes/keyframe_0025_00-13-332.png",
+      "change_percentage": 4.04,
+      "transcript_context": [
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.866,
+      "timestamp_formatted": "00:13.866",
+      "filename": "keyframe_0026_00-13-866.png",
+      "filepath": "keyframes/keyframe_0026_00-13-866.png",
+      "change_percentage": 11.43,
+      "transcript_context": [
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.4,
+      "timestamp_formatted": "00:14.399",
+      "filename": "keyframe_0027_00-14-399.png",
+      "filepath": "keyframes/keyframe_0027_00-14-399.png",
+      "change_percentage": 6.27,
+      "transcript_context": [
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 14.933,
+      "timestamp_formatted": "00:14.932",
+      "filename": "keyframe_0028_00-14-932.png",
+      "filepath": "keyframes/keyframe_0028_00-14-932.png",
+      "change_percentage": 12.99,
+      "transcript_context": [
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.466,
+      "timestamp_formatted": "00:15.466",
+      "filename": "keyframe_0029_00-15-466.png",
+      "filepath": "keyframes/keyframe_0029_00-15-466.png",
+      "change_percentage": 16.53,
+      "transcript_context": [
+        {
+          "text": "Police stroll right past the door, but nobody ever gets arrested.",
+          "start": 10.32,
+          "end": 13.64
+        },
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 15.999,
+      "timestamp_formatted": "00:15.999",
+      "filename": "keyframe_0030_00-15-999.png",
+      "filepath": "keyframes/keyframe_0030_00-15-999.png",
+      "change_percentage": 17.92,
+      "transcript_context": [
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.533,
+      "timestamp_formatted": "00:16.532",
+      "filename": "keyframe_0031_00-16-532.png",
+      "filepath": "keyframes/keyframe_0031_00-16-532.png",
+      "change_percentage": 7.79,
+      "transcript_context": [
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.066,
+      "timestamp_formatted": "00:17.066",
+      "filename": "keyframe_0032_00-17-066.png",
+      "filepath": "keyframes/keyframe_0032_00-17-066.png",
+      "change_percentage": 14.95,
+      "transcript_context": [
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.599,
+      "timestamp_formatted": "00:17.599",
+      "filename": "keyframe_0033_00-17-599.png",
+      "filepath": "keyframes/keyframe_0033_00-17-599.png",
+      "change_percentage": 17.33,
+      "transcript_context": [
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.133,
+      "timestamp_formatted": "00:18.132",
+      "filename": "keyframe_0034_00-18-132.png",
+      "filepath": "keyframes/keyframe_0034_00-18-132.png",
+      "change_percentage": 17.42,
+      "transcript_context": [
+        {
+          "text": "So, you win a bucket yourself and try to cash it in.",
+          "start": 13.68,
+          "end": 16.32
+        },
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.666,
+      "timestamp_formatted": "00:18.666",
+      "filename": "keyframe_0035_00-18-666.png",
+      "filepath": "keyframes/keyframe_0035_00-18-666.png",
+      "change_percentage": 10.88,
+      "transcript_context": [
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.199,
+      "timestamp_formatted": "00:19.199",
+      "filename": "keyframe_0036_00-19-199.png",
+      "filepath": "keyframes/keyframe_0036_00-19-199.png",
+      "change_percentage": 3.73,
+      "transcript_context": [
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.733,
+      "timestamp_formatted": "00:19.732",
+      "filename": "keyframe_0037_00-19-732.png",
+      "filepath": "keyframes/keyframe_0037_00-19-732.png",
+      "change_percentage": 4.4,
+      "transcript_context": [
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.266,
+      "timestamp_formatted": "00:20.265",
+      "filename": "keyframe_0038_00-20-265.png",
+      "filepath": "keyframes/keyframe_0038_00-20-265.png",
+      "change_percentage": 6.17,
+      "transcript_context": [
+        {
+          "text": "But the counter won't give you a single yen.",
+          "start": 16.32,
+          "end": 18.72
+        },
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.799,
+      "timestamp_formatted": "00:20.799",
+      "filename": "keyframe_0039_00-20-799.png",
+      "filepath": "keyframes/keyframe_0039_00-20-799.png",
+      "change_percentage": 6.02,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.333,
+      "timestamp_formatted": "00:21.332",
+      "filename": "keyframe_0040_00-21-332.png",
+      "filepath": "keyframes/keyframe_0040_00-21-332.png",
+      "change_percentage": 7.58,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.866,
+      "timestamp_formatted": "00:21.865",
+      "filename": "keyframe_0041_00-21-865.png",
+      "filepath": "keyframes/keyframe_0041_00-21-865.png",
+      "change_percentage": 6.71,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.399,
+      "timestamp_formatted": "00:22.399",
+      "filename": "keyframe_0042_00-22-399.png",
+      "filepath": "keyframes/keyframe_0042_00-22-399.png",
+      "change_percentage": 7.09,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 22.933,
+      "timestamp_formatted": "00:22.932",
+      "filename": "keyframe_0043_00-22-932.png",
+      "filepath": "keyframes/keyframe_0043_00-22-932.png",
+      "change_percentage": 5.14,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.466,
+      "timestamp_formatted": "00:23.465",
+      "filename": "keyframe_0044_00-23-465.png",
+      "filepath": "keyframes/keyframe_0044_00-23-465.png",
+      "change_percentage": 3.93,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 23.999,
+      "timestamp_formatted": "00:23.999",
+      "filename": "keyframe_0045_00-23-999.png",
+      "filepath": "keyframes/keyframe_0045_00-23-999.png",
+      "change_percentage": 7.88,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.533,
+      "timestamp_formatted": "00:24.532",
+      "filename": "keyframe_0046_00-24-532.png",
+      "filepath": "keyframes/keyframe_0046_00-24-532.png",
+      "change_percentage": 8.76,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.066,
+      "timestamp_formatted": "00:25.065",
+      "filename": "keyframe_0047_00-25-065.png",
+      "filepath": "keyframes/keyframe_0047_00-25-065.png",
+      "change_percentage": 10.8,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.599,
+      "timestamp_formatted": "00:25.599",
+      "filename": "keyframe_0048_00-25-599.png",
+      "filepath": "keyframes/keyframe_0048_00-25-599.png",
+      "change_percentage": 13.17,
+      "transcript_context": [
+        {
+          "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+          "start": 18.72,
+          "end": 23.88
+        },
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.132,
+      "timestamp_formatted": "00:26.132",
+      "filename": "keyframe_0049_00-26-132.png",
+      "filepath": "keyframes/keyframe_0049_00-26-132.png",
+      "change_percentage": 10.27,
+      "transcript_context": [
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.666,
+      "timestamp_formatted": "00:26.665",
+      "filename": "keyframe_0050_00-26-665.png",
+      "filepath": "keyframes/keyframe_0050_00-26-665.png",
+      "change_percentage": 6.46,
+      "transcript_context": [
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.199,
+      "timestamp_formatted": "00:27.199",
+      "filename": "keyframe_0051_00-27-199.png",
+      "filepath": "keyframes/keyframe_0051_00-27-199.png",
+      "change_percentage": 12.27,
+      "transcript_context": [
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.732,
+      "timestamp_formatted": "00:27.732",
+      "filename": "keyframe_0052_00-27-732.png",
+      "filepath": "keyframes/keyframe_0052_00-27-732.png",
+      "change_percentage": 11.37,
+      "transcript_context": [
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.266,
+      "timestamp_formatted": "00:28.265",
+      "filename": "keyframe_0053_00-28-265.png",
+      "filepath": "keyframes/keyframe_0053_00-28-265.png",
+      "change_percentage": 7.48,
+      "transcript_context": [
+        {
+          "text": "The guy in front of you takes the tokens and heads straight outside.",
+          "start": 23.92,
+          "end": 26.65
+        },
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.799,
+      "timestamp_formatted": "00:28.799",
+      "filename": "keyframe_0054_00-28-799.png",
+      "filepath": "keyframes/keyframe_0054_00-28-799.png",
+      "change_percentage": 7.57,
+      "transcript_context": [
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.332,
+      "timestamp_formatted": "00:29.332",
+      "filename": "keyframe_0055_00-29-332.png",
+      "filepath": "keyframes/keyframe_0055_00-29-332.png",
+      "change_percentage": 6.01,
+      "transcript_context": [
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 29.866,
+      "timestamp_formatted": "00:29.865",
+      "filename": "keyframe_0056_00-29-865.png",
+      "filepath": "keyframes/keyframe_0056_00-29-865.png",
+      "change_percentage": 2.53,
+      "transcript_context": [
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.399,
+      "timestamp_formatted": "00:30.398",
+      "filename": "keyframe_0057_00-30-398.png",
+      "filepath": "keyframes/keyframe_0057_00-30-398.png",
+      "change_percentage": 1.88,
+      "transcript_context": [
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 30.932,
+      "timestamp_formatted": "00:30.932",
+      "filename": "keyframe_0058_00-30-932.png",
+      "filepath": "keyframes/keyframe_0058_00-30-932.png",
+      "change_percentage": 4.74,
+      "transcript_context": [
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.466,
+      "timestamp_formatted": "00:31.465",
+      "filename": "keyframe_0059_00-31-465.png",
+      "filepath": "keyframes/keyframe_0059_00-31-465.png",
+      "change_percentage": 4.84,
+      "transcript_context": [
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 31.999,
+      "timestamp_formatted": "00:31.998",
+      "filename": "keyframe_0060_00-31-998.png",
+      "filepath": "keyframes/keyframe_0060_00-31-998.png",
+      "change_percentage": 2.46,
+      "transcript_context": [
+        {
+          "text": "You follow him around the corner to a little window in a wall with no sign.",
+          "start": 26.65,
+          "end": 30.33
+        },
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.532,
+      "timestamp_formatted": "00:32.532",
+      "filename": "keyframe_0061_00-32-532.png",
+      "filepath": "keyframes/keyframe_0061_00-32-532.png",
+      "change_percentage": 1.59,
+      "transcript_context": [
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.066,
+      "timestamp_formatted": "00:33.065",
+      "filename": "keyframe_0062_00-33-065.png",
+      "filepath": "keyframes/keyframe_0062_00-33-065.png",
+      "change_percentage": 2.62,
+      "transcript_context": [
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.599,
+      "timestamp_formatted": "00:33.598",
+      "filename": "keyframe_0063_00-33-598.png",
+      "filepath": "keyframes/keyframe_0063_00-33-598.png",
+      "change_percentage": 2.17,
+      "transcript_context": [
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.132,
+      "timestamp_formatted": "00:34.132",
+      "filename": "keyframe_0064_00-34-132.png",
+      "filepath": "keyframes/keyframe_0064_00-34-132.png",
+      "change_percentage": 2.23,
+      "transcript_context": [
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.666,
+      "timestamp_formatted": "00:34.665",
+      "filename": "keyframe_0065_00-34-665.png",
+      "filepath": "keyframes/keyframe_0065_00-34-665.png",
+      "change_percentage": 1.33,
+      "transcript_context": [
+        {
+          "text": "You see, that window isn't part of the gambling hall.",
+          "start": 30.33,
+          "end": 32.97
+        },
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.199,
+      "timestamp_formatted": "00:35.198",
+      "filename": "keyframe_0066_00-35-198.png",
+      "filepath": "keyframes/keyframe_0066_00-35-198.png",
+      "change_percentage": 1.25,
+      "transcript_context": [
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.732,
+      "timestamp_formatted": "00:35.732",
+      "filename": "keyframe_0067_00-35-732.png",
+      "filepath": "keyframes/keyframe_0067_00-35-732.png",
+      "change_percentage": 1.07,
+      "transcript_context": [
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.265,
+      "timestamp_formatted": "00:36.265",
+      "filename": "keyframe_0068_00-36-265.png",
+      "filepath": "keyframes/keyframe_0068_00-36-265.png",
+      "change_percentage": 4.54,
+      "transcript_context": [
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 37.032,
+      "timestamp_formatted": "00:37.032",
+      "filename": "keyframe_0069_00-37-032.png",
+      "filepath": "keyframes/keyframe_0069_00-37-032.png",
+      "change_percentage": 2.01,
+      "transcript_context": [
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.565,
+      "timestamp_formatted": "00:37.565",
+      "filename": "keyframe_0070_00-37-565.png",
+      "filepath": "keyframes/keyframe_0070_00-37-565.png",
+      "change_percentage": 1.85,
+      "transcript_context": [
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 38.099,
+      "timestamp_formatted": "00:38.098",
+      "filename": "keyframe_0071_00-38-098.png",
+      "filepath": "keyframes/keyframe_0071_00-38-098.png",
+      "change_percentage": 2.37,
+      "transcript_context": [
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.632,
+      "timestamp_formatted": "00:38.632",
+      "filename": "keyframe_0072_00-38-632.png",
+      "filepath": "keyframes/keyframe_0072_00-38-632.png",
+      "change_percentage": 3.0,
+      "transcript_context": [
+        {
+          "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+          "start": 32.97,
+          "end": 36.93
+        },
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.165,
+      "timestamp_formatted": "00:39.165",
+      "filename": "keyframe_0073_00-39-165.png",
+      "filepath": "keyframes/keyframe_0073_00-39-165.png",
+      "change_percentage": 3.16,
+      "transcript_context": [
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.699,
+      "timestamp_formatted": "00:39.698",
+      "filename": "keyframe_0074_00-39-698.png",
+      "filepath": "keyframes/keyframe_0074_00-39-698.png",
+      "change_percentage": 2.19,
+      "transcript_context": [
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.232,
+      "timestamp_formatted": "00:40.231",
+      "filename": "keyframe_0075_00-40-231.png",
+      "filepath": "keyframes/keyframe_0075_00-40-231.png",
+      "change_percentage": 1.49,
+      "transcript_context": [
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.765,
+      "timestamp_formatted": "00:40.765",
+      "filename": "keyframe_0076_00-40-765.png",
+      "filepath": "keyframes/keyframe_0076_00-40-765.png",
+      "change_percentage": 6.83,
+      "transcript_context": [
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.299,
+      "timestamp_formatted": "00:41.298",
+      "filename": "keyframe_0077_00-41-298.png",
+      "filepath": "keyframes/keyframe_0077_00-41-298.png",
+      "change_percentage": 2.14,
+      "transcript_context": [
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.832,
+      "timestamp_formatted": "00:41.831",
+      "filename": "keyframe_0078_00-41-831.png",
+      "filepath": "keyframes/keyframe_0078_00-41-831.png",
+      "change_percentage": 2.63,
+      "transcript_context": [
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.365,
+      "timestamp_formatted": "00:42.365",
+      "filename": "keyframe_0079_00-42-365.png",
+      "filepath": "keyframes/keyframe_0079_00-42-365.png",
+      "change_percentage": 2.51,
+      "transcript_context": [
+        {
+          "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+          "start": 36.97,
+          "end": 40.69
+        },
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.899,
+      "timestamp_formatted": "00:42.898",
+      "filename": "keyframe_0080_00-42-898.png",
+      "filepath": "keyframes/keyframe_0080_00-42-898.png",
+      "change_percentage": 2.66,
+      "transcript_context": [
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.432,
+      "timestamp_formatted": "00:43.431",
+      "filename": "keyframe_0081_00-43-431.png",
+      "filepath": "keyframes/keyframe_0081_00-43-431.png",
+      "change_percentage": 2.19,
+      "transcript_context": [
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 43.965,
+      "timestamp_formatted": "00:43.965",
+      "filename": "keyframe_0082_00-43-965.png",
+      "filepath": "keyframes/keyframe_0082_00-43-965.png",
+      "change_percentage": 1.38,
+      "transcript_context": [
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.499,
+      "timestamp_formatted": "00:44.498",
+      "filename": "keyframe_0083_00-44-498.png",
+      "filepath": "keyframes/keyframe_0083_00-44-498.png",
+      "change_percentage": 1.51,
+      "transcript_context": [
+        {
+          "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+          "start": 40.73,
+          "end": 45.09
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street. Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls. Police stroll right past the door, but nobody ever gets arrested. So, you win a bucket yourself and try to cash it in. But the counter won't give you a single yen. Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens. The guy in front of you takes the tokens and heads straight outside. You follow him around the corner to a little window in a wall with no sign. You see, that window isn't part of the gambling hall. It's technically a separate shop that just happens to buy those exact tokens. So the hall only ever gives out prizes, and the shop is just buying one. He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 4.44,
+        "text": "Gambling is illegal in Japan, yet there's a gambling hall on almost every street.",
+        "words": [
+          {
+            "word": "Gambling",
+            "start": 0.0,
+            "end": 0.56
+          },
+          {
+            "word": "is",
+            "start": 0.56,
+            "end": 0.72
+          },
+          {
+            "word": "illegal",
+            "start": 0.72,
+            "end": 1.2
+          },
+          {
+            "word": "in",
+            "start": 1.2,
+            "end": 1.36
+          },
+          {
+            "word": "Japan,",
+            "start": 1.36,
+            "end": 1.84
+          },
+          {
+            "word": "yet",
+            "start": 1.84,
+            "end": 2.08
+          },
+          {
+            "word": "there's",
+            "start": 2.08,
+            "end": 2.32
+          },
+          {
+            "word": "a",
+            "start": 2.32,
+            "end": 2.4
+          },
+          {
+            "word": "gambling",
+            "start": 2.4,
+            "end": 2.88
+          },
+          {
+            "word": "hall",
+            "start": 2.88,
+            "end": 3.12
+          },
+          {
+            "word": "on",
+            "start": 3.12,
+            "end": 3.28
+          },
+          {
+            "word": "almost",
+            "start": 3.28,
+            "end": 3.6
+          },
+          {
+            "word": "every",
+            "start": 3.6,
+            "end": 3.8
+          },
+          {
+            "word": "street.",
+            "start": 3.84,
+            "end": 4.44
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 4,
+          "timestamp": 2.133,
+          "filename": "keyframe_0004_00-02-133.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 4.48,
+        "end": 10.32,
+        "text": "Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.",
+        "words": [
+          {
+            "word": "Inside,",
+            "start": 4.48,
+            "end": 5.16
+          },
+          {
+            "word": "thousands",
+            "start": 5.2,
+            "end": 5.6
+          },
+          {
+            "word": "of",
+            "start": 5.6,
+            "end": 5.76
+          },
+          {
+            "word": "machines",
+            "start": 5.76,
+            "end": 6.24
+          },
+          {
+            "word": "are",
+            "start": 6.24,
+            "end": 6.4
+          },
+          {
+            "word": "flashing",
+            "start": 6.4,
+            "end": 6.88
+          },
+          {
+            "word": "and",
+            "start": 6.88,
+            "end": 7.04
+          },
+          {
+            "word": "screaming",
+            "start": 7.04,
+            "end": 7.68
+          },
+          {
+            "word": "while",
+            "start": 7.68,
+            "end": 7.92
+          },
+          {
+            "word": "people",
+            "start": 7.92,
+            "end": 8.12
+          },
+          {
+            "word": "carry",
+            "start": 8.16,
+            "end": 8.48
+          },
+          {
+            "word": "out",
+            "start": 8.48,
+            "end": 8.64
+          },
+          {
+            "word": "buckets",
+            "start": 8.64,
+            "end": 9.12
+          },
+          {
+            "word": "full",
+            "start": 9.12,
+            "end": 9.28
+          },
+          {
+            "word": "of",
+            "start": 9.28,
+            "end": 9.44
+          },
+          {
+            "word": "steel",
+            "start": 9.44,
+            "end": 9.76
+          },
+          {
+            "word": "balls.",
+            "start": 9.76,
+            "end": 10.32
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 14,
+          "timestamp": 7.466,
+          "filename": "keyframe_0014_00-07-466.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 10.32,
+        "end": 13.64,
+        "text": "Police stroll right past the door, but nobody ever gets arrested.",
+        "words": [
+          {
+            "word": "Police",
+            "start": 10.32,
+            "end": 10.72
+          },
+          {
+            "word": "stroll",
+            "start": 10.72,
+            "end": 11.12
+          },
+          {
+            "word": "right",
+            "start": 11.12,
+            "end": 11.28
+          },
+          {
+            "word": "past",
+            "start": 11.28,
+            "end": 11.52
+          },
+          {
+            "word": "the",
+            "start": 11.52,
+            "end": 11.68
+          },
+          {
+            "word": "door,",
+            "start": 11.68,
+            "end": 12.08
+          },
+          {
+            "word": "but",
+            "start": 12.08,
+            "end": 12.24
+          },
+          {
+            "word": "nobody",
+            "start": 12.24,
+            "end": 12.64
+          },
+          {
+            "word": "ever",
+            "start": 12.64,
+            "end": 12.8
+          },
+          {
+            "word": "gets",
+            "start": 12.8,
+            "end": 13.04
+          },
+          {
+            "word": "arrested.",
+            "start": 13.04,
+            "end": 13.64
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 22,
+          "timestamp": 11.733,
+          "filename": "keyframe_0022_00-11-732.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 13.68,
+        "end": 16.32,
+        "text": "So, you win a bucket yourself and try to cash it in.",
+        "words": [
+          {
+            "word": "So,",
+            "start": 13.68,
+            "end": 14.0
+          },
+          {
+            "word": "you",
+            "start": 14.0,
+            "end": 14.16
+          },
+          {
+            "word": "win",
+            "start": 14.16,
+            "end": 14.4
+          },
+          {
+            "word": "a",
+            "start": 14.4,
+            "end": 14.48
+          },
+          {
+            "word": "bucket",
+            "start": 14.48,
+            "end": 14.88
+          },
+          {
+            "word": "yourself",
+            "start": 14.88,
+            "end": 15.2
+          },
+          {
+            "word": "and",
+            "start": 15.2,
+            "end": 15.36
+          },
+          {
+            "word": "try",
+            "start": 15.36,
+            "end": 15.52
+          },
+          {
+            "word": "to",
+            "start": 15.52,
+            "end": 15.6
+          },
+          {
+            "word": "cash",
+            "start": 15.6,
+            "end": 15.92
+          },
+          {
+            "word": "it",
+            "start": 15.92,
+            "end": 16.08
+          },
+          {
+            "word": "in.",
+            "start": 16.08,
+            "end": 16.32
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 28,
+          "timestamp": 14.933,
+          "filename": "keyframe_0028_00-14-932.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 16.32,
+        "end": 18.72,
+        "text": "But the counter won't give you a single yen.",
+        "words": [
+          {
+            "word": "But",
+            "start": 16.32,
+            "end": 16.48
+          },
+          {
+            "word": "the",
+            "start": 16.48,
+            "end": 16.56
+          },
+          {
+            "word": "counter",
+            "start": 16.56,
+            "end": 16.96
+          },
+          {
+            "word": "won't",
+            "start": 16.96,
+            "end": 17.2
+          },
+          {
+            "word": "give",
+            "start": 17.2,
+            "end": 17.36
+          },
+          {
+            "word": "you",
+            "start": 17.36,
+            "end": 17.52
+          },
+          {
+            "word": "a",
+            "start": 17.52,
+            "end": 17.68
+          },
+          {
+            "word": "single",
+            "start": 17.68,
+            "end": 18.04
+          },
+          {
+            "word": "yen.",
+            "start": 18.08,
+            "end": 18.72
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 33,
+          "timestamp": 17.599,
+          "filename": "keyframe_0033_00-17-599.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 18.72,
+        "end": 23.88,
+        "text": "Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.",
+        "words": [
+          {
+            "word": "Instead,",
+            "start": 18.72,
+            "end": 19.28
+          },
+          {
+            "word": "you",
+            "start": 19.28,
+            "end": 19.36
+          },
+          {
+            "word": "can",
+            "start": 19.36,
+            "end": 19.52
+          },
+          {
+            "word": "pick",
+            "start": 19.52,
+            "end": 19.76
+          },
+          {
+            "word": "cookies,",
+            "start": 19.76,
+            "end": 20.32
+          },
+          {
+            "word": "chocolate,",
+            "start": 20.32,
+            "end": 20.96
+          },
+          {
+            "word": "a",
+            "start": 20.96,
+            "end": 21.04
+          },
+          {
+            "word": "bottle",
+            "start": 21.04,
+            "end": 21.36
+          },
+          {
+            "word": "of",
+            "start": 21.36,
+            "end": 21.44
+          },
+          {
+            "word": "shampoo,",
+            "start": 21.44,
+            "end": 22.08
+          },
+          {
+            "word": "or",
+            "start": 22.08,
+            "end": 22.24
+          },
+          {
+            "word": "a",
+            "start": 22.24,
+            "end": 22.32
+          },
+          {
+            "word": "few",
+            "start": 22.32,
+            "end": 22.56
+          },
+          {
+            "word": "tiny",
+            "start": 22.56,
+            "end": 22.96
+          },
+          {
+            "word": "plastic",
+            "start": 22.96,
+            "end": 23.36
+          },
+          {
+            "word": "tokens.",
+            "start": 23.36,
+            "end": 23.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 40,
+          "timestamp": 21.333,
+          "filename": "keyframe_0040_00-21-332.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 23.92,
+        "end": 26.65,
+        "text": "The guy in front of you takes the tokens and heads straight outside.",
+        "words": [
+          {
+            "word": "The",
+            "start": 23.92,
+            "end": 24.0
+          },
+          {
+            "word": "guy",
+            "start": 24.0,
+            "end": 24.24
+          },
+          {
+            "word": "in",
+            "start": 24.24,
+            "end": 24.32
+          },
+          {
+            "word": "front",
+            "start": 24.32,
+            "end": 24.48
+          },
+          {
+            "word": "of",
+            "start": 24.48,
+            "end": 24.56
+          },
+          {
+            "word": "you",
+            "start": 24.56,
+            "end": 24.72
+          },
+          {
+            "word": "takes",
+            "start": 24.72,
+            "end": 24.96
+          },
+          {
+            "word": "the",
+            "start": 24.96,
+            "end": 25.04
+          },
+          {
+            "word": "tokens",
+            "start": 25.04,
+            "end": 25.44
+          },
+          {
+            "word": "and",
+            "start": 25.44,
+            "end": 25.6
+          },
+          {
+            "word": "heads",
+            "start": 25.6,
+            "end": 25.92
+          },
+          {
+            "word": "straight",
+            "start": 25.92,
+            "end": 26.16
+          },
+          {
+            "word": "outside.",
+            "start": 26.16,
+            "end": 26.65
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 47,
+          "timestamp": 25.066,
+          "filename": "keyframe_0047_00-25-065.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 26.65,
+        "end": 30.33,
+        "text": "You follow him around the corner to a little window in a wall with no sign.",
+        "words": [
+          {
+            "word": "You",
+            "start": 26.65,
+            "end": 26.85
+          },
+          {
+            "word": "follow",
+            "start": 26.97,
+            "end": 27.21
+          },
+          {
+            "word": "him",
+            "start": 27.21,
+            "end": 27.37
+          },
+          {
+            "word": "around",
+            "start": 27.37,
+            "end": 27.57
+          },
+          {
+            "word": "the",
+            "start": 27.61,
+            "end": 27.69
+          },
+          {
+            "word": "corner",
+            "start": 27.69,
+            "end": 28.01
+          },
+          {
+            "word": "to",
+            "start": 28.01,
+            "end": 28.17
+          },
+          {
+            "word": "a",
+            "start": 28.17,
+            "end": 28.25
+          },
+          {
+            "word": "little",
+            "start": 28.25,
+            "end": 28.45
+          },
+          {
+            "word": "window",
+            "start": 28.49,
+            "end": 28.81
+          },
+          {
+            "word": "in",
+            "start": 28.81,
+            "end": 28.97
+          },
+          {
+            "word": "a",
+            "start": 28.97,
+            "end": 29.13
+          },
+          {
+            "word": "wall",
+            "start": 29.13,
+            "end": 29.37
+          },
+          {
+            "word": "with",
+            "start": 29.37,
+            "end": 29.57
+          },
+          {
+            "word": "no",
+            "start": 29.61,
+            "end": 29.77
+          },
+          {
+            "word": "sign.",
+            "start": 29.77,
+            "end": 30.33
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 53,
+          "timestamp": 28.266,
+          "filename": "keyframe_0053_00-28-265.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 30.33,
+        "end": 32.97,
+        "text": "You see, that window isn't part of the gambling hall.",
+        "words": [
+          {
+            "word": "You",
+            "start": 30.33,
+            "end": 30.49
+          },
+          {
+            "word": "see,",
+            "start": 30.49,
+            "end": 30.81
+          },
+          {
+            "word": "that",
+            "start": 30.81,
+            "end": 30.97
+          },
+          {
+            "word": "window",
+            "start": 30.97,
+            "end": 31.37
+          },
+          {
+            "word": "isn't",
+            "start": 31.37,
+            "end": 31.69
+          },
+          {
+            "word": "part",
+            "start": 31.69,
+            "end": 31.85
+          },
+          {
+            "word": "of",
+            "start": 31.85,
+            "end": 32.01
+          },
+          {
+            "word": "the",
+            "start": 32.01,
+            "end": 32.09
+          },
+          {
+            "word": "gambling",
+            "start": 32.09,
+            "end": 32.57
+          },
+          {
+            "word": "hall.",
+            "start": 32.57,
+            "end": 32.97
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 59,
+          "timestamp": 31.466,
+          "filename": "keyframe_0059_00-31-465.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 32.97,
+        "end": 36.93,
+        "text": "It's technically a separate shop that just happens to buy those exact tokens.",
+        "words": [
+          {
+            "word": "It's",
+            "start": 32.97,
+            "end": 33.21
+          },
+          {
+            "word": "technically",
+            "start": 33.21,
+            "end": 33.61
+          },
+          {
+            "word": "a",
+            "start": 33.61,
+            "end": 33.77
+          },
+          {
+            "word": "separate",
+            "start": 33.77,
+            "end": 34.17
+          },
+          {
+            "word": "shop",
+            "start": 34.17,
+            "end": 34.53
+          },
+          {
+            "word": "that",
+            "start": 34.57,
+            "end": 34.73
+          },
+          {
+            "word": "just",
+            "start": 34.73,
+            "end": 34.93
+          },
+          {
+            "word": "happens",
+            "start": 34.97,
+            "end": 35.37
+          },
+          {
+            "word": "to",
+            "start": 35.37,
+            "end": 35.53
+          },
+          {
+            "word": "buy",
+            "start": 35.53,
+            "end": 35.77
+          },
+          {
+            "word": "those",
+            "start": 35.77,
+            "end": 35.93
+          },
+          {
+            "word": "exact",
+            "start": 35.93,
+            "end": 36.33
+          },
+          {
+            "word": "tokens.",
+            "start": 36.33,
+            "end": 36.93
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 66,
+          "timestamp": 35.199,
+          "filename": "keyframe_0066_00-35-198.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 36.97,
+        "end": 40.69,
+        "text": "So the hall only ever gives out prizes, and the shop is just buying one.",
+        "words": [
+          {
+            "word": "So",
+            "start": 36.97,
+            "end": 37.13
+          },
+          {
+            "word": "the",
+            "start": 37.13,
+            "end": 37.21
+          },
+          {
+            "word": "hall",
+            "start": 37.21,
+            "end": 37.57
+          },
+          {
+            "word": "only",
+            "start": 37.61,
+            "end": 37.77
+          },
+          {
+            "word": "ever",
+            "start": 37.77,
+            "end": 38.01
+          },
+          {
+            "word": "gives",
+            "start": 38.01,
+            "end": 38.33
+          },
+          {
+            "word": "out",
+            "start": 38.33,
+            "end": 38.49
+          },
+          {
+            "word": "prizes,",
+            "start": 38.49,
+            "end": 39.05
+          },
+          {
+            "word": "and",
+            "start": 39.05,
+            "end": 39.21
+          },
+          {
+            "word": "the",
+            "start": 39.21,
+            "end": 39.29
+          },
+          {
+            "word": "shop",
+            "start": 39.29,
+            "end": 39.65
+          },
+          {
+            "word": "is",
+            "start": 39.69,
+            "end": 39.85
+          },
+          {
+            "word": "just",
+            "start": 39.85,
+            "end": 40.01
+          },
+          {
+            "word": "buying",
+            "start": 40.01,
+            "end": 40.33
+          },
+          {
+            "word": "one.",
+            "start": 40.33,
+            "end": 40.69
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 72,
+          "timestamp": 38.632,
+          "filename": "keyframe_0072_00-38-632.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 40.73,
+        "end": 45.09,
+        "text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+        "words": [
+          {
+            "word": "He",
+            "start": 40.73,
+            "end": 40.89
+          },
+          {
+            "word": "slides",
+            "start": 40.89,
+            "end": 41.21
+          },
+          {
+            "word": "the",
+            "start": 41.21,
+            "end": 41.29
+          },
+          {
+            "word": "tokens",
+            "start": 41.29,
+            "end": 41.69
+          },
+          {
+            "word": "through,",
+            "start": 41.69,
+            "end": 42.05
+          },
+          {
+            "word": "a",
+            "start": 42.09,
+            "end": 42.17
+          },
+          {
+            "word": "hand",
+            "start": 42.17,
+            "end": 42.49
+          },
+          {
+            "word": "slides",
+            "start": 42.49,
+            "end": 42.81
+          },
+          {
+            "word": "over",
+            "start": 42.81,
+            "end": 42.97
+          },
+          {
+            "word": "cash,",
+            "start": 42.97,
+            "end": 43.45
+          },
+          {
+            "word": "and",
+            "start": 43.45,
+            "end": 43.61
+          },
+          {
+            "word": "on",
+            "start": 43.61,
+            "end": 43.77
+          },
+          {
+            "word": "paper,",
+            "start": 43.77,
+            "end": 44.25
+          },
+          {
+            "word": "nobody",
+            "start": 44.25,
+            "end": 44.57
+          },
+          {
+            "word": "gambles.",
+            "start": 44.57,
+            "end": 45.09
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 80,
+          "timestamp": 42.899,
+          "filename": "keyframe_0080_00-42-898.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:14",
+    "transcription": "00:00:08",
+    "total": "00:00:22",
+    "keyframes_extraction_seconds": 14.15,
+    "transcription_seconds": 8.73,
+    "total_seconds": 22.89
+  }
+}

@@ -1,0 +1,13 @@
+# Narration Transcript
+
+**[00:00 – 00:10]**
+Gambling is illegal in Japan, yet there's a gambling hall on almost every street. Inside, thousands of machines are flashing and screaming while people carry out buckets full of steel balls.
+
+**[00:10 – 00:23]**
+Police stroll right past the door, but nobody ever gets arrested. So, you win a bucket yourself and try to cash it in. But the counter won't give you a single yen. Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny plastic tokens.
+
+**[00:23 – 00:36]**
+The guy in front of you takes the tokens and heads straight outside. You follow him around the corner to a little window in a wall with no sign. You see, that window isn't part of the gambling hall. It's technically a separate shop that just happens to buy those exact tokens.
+
+**[00:36 – 00:45]**
+So the hall only ever gives out prizes, and the shop is just buying one. He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.
