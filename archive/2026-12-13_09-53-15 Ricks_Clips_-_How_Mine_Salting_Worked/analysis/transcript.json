@@ -1,0 +1,1434 @@
+{
+  "language": "en",
+  "full_text": "He loaded the shotgun with gold and fired it into the walls of the mine. His buddy just watches the gold vanish into the rock. So we're shooting gold into a gold mine? You see, it's called salting. He's dug this mine for 10 years and found nothing but rock. And tomorrow, a rich guy is coming to buy it. So he spent his last hundred bucks on gold dust instead. Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam. But he's brought an expert, and the expert isn't stupid. He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom. But under his magnifying glass, every flake is flat. Somebody shot this gold into the wall. But the rich guy just laughs. Why would anyone shoot gold into a wall? That's insane. And his buddy nods. Completely insane. So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit. He's never mined a day in his life. So he just lights it, tosses it down the tunnel like a firecracker, and runs. And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.72,
+      "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+      "words": [
+        {
+          "word": "He",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "loaded",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "word": "the",
+          "start": 0.48,
+          "end": 0.64
+        },
+        {
+          "word": "shotgun",
+          "start": 0.64,
+          "end": 1.12
+        },
+        {
+          "word": "with",
+          "start": 1.12,
+          "end": 1.28
+        },
+        {
+          "word": "gold",
+          "start": 1.28,
+          "end": 1.64
+        },
+        {
+          "word": "and",
+          "start": 1.68,
+          "end": 1.88
+        },
+        {
+          "word": "fired",
+          "start": 1.92,
+          "end": 2.32
+        },
+        {
+          "word": "it",
+          "start": 2.32,
+          "end": 2.4
+        },
+        {
+          "word": "into",
+          "start": 2.4,
+          "end": 2.6
+        },
+        {
+          "word": "the",
+          "start": 2.64,
+          "end": 2.72
+        },
+        {
+          "word": "walls",
+          "start": 2.72,
+          "end": 3.04
+        },
+        {
+          "word": "of",
+          "start": 3.04,
+          "end": 3.12
+        },
+        {
+          "word": "the",
+          "start": 3.12,
+          "end": 3.2
+        },
+        {
+          "word": "mine.",
+          "start": 3.2,
+          "end": 3.72
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 3,
+        "timestamp": 1.6,
+        "filename": "keyframe_0003_00-01-599.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.76,
+      "end": 6.6,
+      "text": "His buddy just watches the gold vanish into the rock.",
+      "words": [
+        {
+          "word": "His",
+          "start": 3.76,
+          "end": 3.92
+        },
+        {
+          "word": "buddy",
+          "start": 3.92,
+          "end": 4.24
+        },
+        {
+          "word": "just",
+          "start": 4.24,
+          "end": 4.4
+        },
+        {
+          "word": "watches",
+          "start": 4.4,
+          "end": 4.8
+        },
+        {
+          "word": "the",
+          "start": 4.8,
+          "end": 4.96
+        },
+        {
+          "word": "gold",
+          "start": 4.96,
+          "end": 5.28
+        },
+        {
+          "word": "vanish",
+          "start": 5.28,
+          "end": 5.68
+        },
+        {
+          "word": "into",
+          "start": 5.68,
+          "end": 5.88
+        },
+        {
+          "word": "the",
+          "start": 5.92,
+          "end": 6.08
+        },
+        {
+          "word": "rock.",
+          "start": 6.08,
+          "end": 6.6
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 10,
+        "timestamp": 5.333,
+        "filename": "keyframe_0010_00-05-332.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 6.64,
+      "end": 9.16,
+      "text": "So we're shooting gold into a gold mine?",
+      "words": [
+        {
+          "word": "So",
+          "start": 6.64,
+          "end": 6.84
+        },
+        {
+          "word": "we're",
+          "start": 6.88,
+          "end": 7.12
+        },
+        {
+          "word": "shooting",
+          "start": 7.12,
+          "end": 7.44
+        },
+        {
+          "word": "gold",
+          "start": 7.44,
+          "end": 7.88
+        },
+        {
+          "word": "into",
+          "start": 8.0,
+          "end": 8.2
+        },
+        {
+          "word": "a",
+          "start": 8.24,
+          "end": 8.4
+        },
+        {
+          "word": "gold",
+          "start": 8.4,
+          "end": 8.72
+        },
+        {
+          "word": "mine?",
+          "start": 8.72,
+          "end": 9.16
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 14,
+        "timestamp": 7.866,
+        "filename": "keyframe_0014_00-07-866.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 9.2,
+      "end": 10.72,
+      "text": "You see, it's called salting.",
+      "words": [
+        {
+          "word": "You",
+          "start": 9.2,
+          "end": 9.28
+        },
+        {
+          "word": "see,",
+          "start": 9.28,
+          "end": 9.52
+        },
+        {
+          "word": "it's",
+          "start": 9.52,
+          "end": 9.76
+        },
+        {
+          "word": "called",
+          "start": 9.76,
+          "end": 9.96
+        },
+        {
+          "word": "salting.",
+          "start": 10.0,
+          "end": 10.72
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 18,
+        "timestamp": 9.999,
+        "filename": "keyframe_0018_00-09-999.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 10.72,
+      "end": 13.88,
+      "text": "He's dug this mine for 10 years and found nothing but rock.",
+      "words": [
+        {
+          "word": "He's",
+          "start": 10.72,
+          "end": 10.88
+        },
+        {
+          "word": "dug",
+          "start": 10.88,
+          "end": 11.12
+        },
+        {
+          "word": "this",
+          "start": 11.12,
+          "end": 11.28
+        },
+        {
+          "word": "mine",
+          "start": 11.28,
+          "end": 11.6
+        },
+        {
+          "word": "for",
+          "start": 11.6,
+          "end": 11.76
+        },
+        {
+          "word": "10",
+          "start": 11.76,
+          "end": 12.12
+        },
+        {
+          "word": "years",
+          "start": 12.16,
+          "end": 12.36
+        },
+        {
+          "word": "and",
+          "start": 12.4,
+          "end": 12.6
+        },
+        {
+          "word": "found",
+          "start": 12.64,
+          "end": 12.88
+        },
+        {
+          "word": "nothing",
+          "start": 12.88,
+          "end": 13.2
+        },
+        {
+          "word": "but",
+          "start": 13.2,
+          "end": 13.36
+        },
+        {
+          "word": "rock.",
+          "start": 13.36,
+          "end": 13.88
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 22,
+        "timestamp": 12.132,
+        "filename": "keyframe_0022_00-12-132.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 13.92,
+      "end": 16.08,
+      "text": "And tomorrow, a rich guy is coming to buy it.",
+      "words": [
+        {
+          "word": "And",
+          "start": 13.92,
+          "end": 14.0
+        },
+        {
+          "word": "tomorrow,",
+          "start": 14.0,
+          "end": 14.56
+        },
+        {
+          "word": "a",
+          "start": 14.56,
+          "end": 14.72
+        },
+        {
+          "word": "rich",
+          "start": 14.72,
+          "end": 14.96
+        },
+        {
+          "word": "guy",
+          "start": 14.96,
+          "end": 15.12
+        },
+        {
+          "word": "is",
+          "start": 15.12,
+          "end": 15.28
+        },
+        {
+          "word": "coming",
+          "start": 15.28,
+          "end": 15.52
+        },
+        {
+          "word": "to",
+          "start": 15.52,
+          "end": 15.6
+        },
+        {
+          "word": "buy",
+          "start": 15.6,
+          "end": 15.76
+        },
+        {
+          "word": "it.",
+          "start": 15.76,
+          "end": 16.08
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 27,
+        "timestamp": 14.799,
+        "filename": "keyframe_0027_00-14-798.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 16.08,
+      "end": 18.84,
+      "text": "So he spent his last hundred bucks on gold dust instead.",
+      "words": [
+        {
+          "word": "So",
+          "start": 16.08,
+          "end": 16.24
+        },
+        {
+          "word": "he",
+          "start": 16.24,
+          "end": 16.32
+        },
+        {
+          "word": "spent",
+          "start": 16.32,
+          "end": 16.56
+        },
+        {
+          "word": "his",
+          "start": 16.56,
+          "end": 16.72
+        },
+        {
+          "word": "last",
+          "start": 16.72,
+          "end": 16.88
+        },
+        {
+          "word": "hundred",
+          "start": 16.88,
+          "end": 17.2
+        },
+        {
+          "word": "bucks",
+          "start": 17.2,
+          "end": 17.6
+        },
+        {
+          "word": "on",
+          "start": 17.6,
+          "end": 17.76
+        },
+        {
+          "word": "gold",
+          "start": 17.76,
+          "end": 18.0
+        },
+        {
+          "word": "dust",
+          "start": 18.0,
+          "end": 18.36
+        },
+        {
+          "word": "instead.",
+          "start": 18.4,
+          "end": 18.84
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 32,
+        "timestamp": 17.465,
+        "filename": "keyframe_0032_00-17-465.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 18.88,
+      "end": 23.25,
+      "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+      "words": [
+        {
+          "word": "Next",
+          "start": 18.88,
+          "end": 19.12
+        },
+        {
+          "word": "morning,",
+          "start": 19.12,
+          "end": 19.52
+        },
+        {
+          "word": "the",
+          "start": 19.52,
+          "end": 19.68
+        },
+        {
+          "word": "rich",
+          "start": 19.68,
+          "end": 19.92
+        },
+        {
+          "word": "guy",
+          "start": 19.92,
+          "end": 20.16
+        },
+        {
+          "word": "rolls",
+          "start": 20.16,
+          "end": 20.48
+        },
+        {
+          "word": "up",
+          "start": 20.48,
+          "end": 20.64
+        },
+        {
+          "word": "in",
+          "start": 20.64,
+          "end": 20.72
+        },
+        {
+          "word": "a",
+          "start": 20.72,
+          "end": 20.88
+        },
+        {
+          "word": "white",
+          "start": 20.88,
+          "end": 21.12
+        },
+        {
+          "word": "suit",
+          "start": 21.12,
+          "end": 21.44
+        },
+        {
+          "word": "and",
+          "start": 21.44,
+          "end": 21.6
+        },
+        {
+          "word": "bangs",
+          "start": 21.6,
+          "end": 22.0
+        },
+        {
+          "word": "his",
+          "start": 22.0,
+          "end": 22.16
+        },
+        {
+          "word": "head",
+          "start": 22.16,
+          "end": 22.32
+        },
+        {
+          "word": "on",
+          "start": 22.32,
+          "end": 22.48
+        },
+        {
+          "word": "the",
+          "start": 22.48,
+          "end": 22.56
+        },
+        {
+          "word": "first",
+          "start": 22.56,
+          "end": 22.76
+        },
+        {
+          "word": "beam.",
+          "start": 22.8,
+          "end": 23.25
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 39,
+        "timestamp": 21.198,
+        "filename": "keyframe_0039_00-21-198.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 23.25,
+      "end": 26.01,
+      "text": "But he's brought an expert, and the expert isn't stupid.",
+      "words": [
+        {
+          "word": "But",
+          "start": 23.25,
+          "end": 23.41
+        },
+        {
+          "word": "he's",
+          "start": 23.41,
+          "end": 23.57
+        },
+        {
+          "word": "brought",
+          "start": 23.57,
+          "end": 23.81
+        },
+        {
+          "word": "an",
+          "start": 23.81,
+          "end": 23.97
+        },
+        {
+          "word": "expert,",
+          "start": 23.97,
+          "end": 24.37
+        },
+        {
+          "word": "and",
+          "start": 24.37,
+          "end": 24.53
+        },
+        {
+          "word": "the",
+          "start": 24.53,
+          "end": 24.69
+        },
+        {
+          "word": "expert",
+          "start": 24.69,
+          "end": 25.09
+        },
+        {
+          "word": "isn't",
+          "start": 25.09,
+          "end": 25.49
+        },
+        {
+          "word": "stupid.",
+          "start": 25.49,
+          "end": 26.01
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 45,
+        "timestamp": 24.398,
+        "filename": "keyframe_0045_00-24-398.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 26.05,
+      "end": 30.61,
+      "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+      "words": [
+        {
+          "word": "He",
+          "start": 26.05,
+          "end": 26.21
+        },
+        {
+          "word": "smashes",
+          "start": 26.21,
+          "end": 26.61
+        },
+        {
+          "word": "a",
+          "start": 26.61,
+          "end": 26.77
+        },
+        {
+          "word": "chunk",
+          "start": 26.77,
+          "end": 27.01
+        },
+        {
+          "word": "of",
+          "start": 27.01,
+          "end": 27.09
+        },
+        {
+          "word": "wall,",
+          "start": 27.09,
+          "end": 27.57
+        },
+        {
+          "word": "swirls",
+          "start": 27.57,
+          "end": 27.97
+        },
+        {
+          "word": "it",
+          "start": 27.97,
+          "end": 28.13
+        },
+        {
+          "word": "in",
+          "start": 28.13,
+          "end": 28.21
+        },
+        {
+          "word": "a",
+          "start": 28.21,
+          "end": 28.29
+        },
+        {
+          "word": "pan,",
+          "start": 28.29,
+          "end": 28.69
+        },
+        {
+          "word": "and",
+          "start": 28.69,
+          "end": 28.85
+        },
+        {
+          "word": "gold",
+          "start": 28.85,
+          "end": 29.17
+        },
+        {
+          "word": "flakes",
+          "start": 29.17,
+          "end": 29.53
+        },
+        {
+          "word": "spin",
+          "start": 29.57,
+          "end": 29.93
+        },
+        {
+          "word": "to",
+          "start": 29.97,
+          "end": 30.05
+        },
+        {
+          "word": "the",
+          "start": 30.05,
+          "end": 30.13
+        },
+        {
+          "word": "bottom.",
+          "start": 30.13,
+          "end": 30.61
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 52,
+        "timestamp": 28.131,
+        "filename": "keyframe_0052_00-28-131.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 30.61,
+      "end": 33.53,
+      "text": "But under his magnifying glass, every flake is flat.",
+      "words": [
+        {
+          "word": "But",
+          "start": 30.61,
+          "end": 30.77
+        },
+        {
+          "word": "under",
+          "start": 30.77,
+          "end": 30.93
+        },
+        {
+          "word": "his",
+          "start": 30.93,
+          "end": 31.09
+        },
+        {
+          "word": "magnifying",
+          "start": 31.09,
+          "end": 31.65
+        },
+        {
+          "word": "glass,",
+          "start": 31.65,
+          "end": 32.13
+        },
+        {
+          "word": "every",
+          "start": 32.13,
+          "end": 32.33
+        },
+        {
+          "word": "flake",
+          "start": 32.37,
+          "end": 32.81
+        },
+        {
+          "word": "is",
+          "start": 32.85,
+          "end": 33.01
+        },
+        {
+          "word": "flat.",
+          "start": 33.01,
+          "end": 33.53
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 59,
+        "timestamp": 31.864,
+        "filename": "keyframe_0059_00-31-864.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 33.57,
+      "end": 35.65,
+      "text": "Somebody shot this gold into the wall.",
+      "words": [
+        {
+          "word": "Somebody",
+          "start": 33.57,
+          "end": 33.97
+        },
+        {
+          "word": "shot",
+          "start": 33.97,
+          "end": 34.29
+        },
+        {
+          "word": "this",
+          "start": 34.29,
+          "end": 34.49
+        },
+        {
+          "word": "gold",
+          "start": 34.53,
+          "end": 34.85
+        },
+        {
+          "word": "into",
+          "start": 34.85,
+          "end": 35.05
+        },
+        {
+          "word": "the",
+          "start": 35.09,
+          "end": 35.17
+        },
+        {
+          "word": "wall.",
+          "start": 35.17,
+          "end": 35.65
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 64,
+        "timestamp": 34.531,
+        "filename": "keyframe_0064_00-34-530.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 35.65,
+      "end": 37.25,
+      "text": "But the rich guy just laughs.",
+      "words": [
+        {
+          "word": "But",
+          "start": 35.65,
+          "end": 35.81
+        },
+        {
+          "word": "the",
+          "start": 35.81,
+          "end": 35.89
+        },
+        {
+          "word": "rich",
+          "start": 35.89,
+          "end": 36.13
+        },
+        {
+          "word": "guy",
+          "start": 36.13,
+          "end": 36.37
+        },
+        {
+          "word": "just",
+          "start": 36.37,
+          "end": 36.57
+        },
+        {
+          "word": "laughs.",
+          "start": 36.61,
+          "end": 37.25
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 68,
+        "timestamp": 36.664,
+        "filename": "keyframe_0068_00-36-663.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 37.25,
+      "end": 39.49,
+      "text": "Why would anyone shoot gold into a wall?",
+      "words": [
+        {
+          "word": "Why",
+          "start": 37.25,
+          "end": 37.49
+        },
+        {
+          "word": "would",
+          "start": 37.49,
+          "end": 37.65
+        },
+        {
+          "word": "anyone",
+          "start": 37.65,
+          "end": 38.05
+        },
+        {
+          "word": "shoot",
+          "start": 38.05,
+          "end": 38.37
+        },
+        {
+          "word": "gold",
+          "start": 38.37,
+          "end": 38.77
+        },
+        {
+          "word": "into",
+          "start": 38.77,
+          "end": 38.93
+        },
+        {
+          "word": "a",
+          "start": 38.93,
+          "end": 39.09
+        },
+        {
+          "word": "wall?",
+          "start": 39.09,
+          "end": 39.49
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 71,
+        "timestamp": 38.264,
+        "filename": "keyframe_0071_00-38-263.png"
+      }
+    },
+    {
+      "id": 14,
+      "start": 39.49,
+      "end": 40.41,
+      "text": "That's insane.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 39.49,
+          "end": 39.81
+        },
+        {
+          "word": "insane.",
+          "start": 39.81,
+          "end": 40.41
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 74,
+        "timestamp": 39.864,
+        "filename": "keyframe_0074_00-39-863.png"
+      }
+    },
+    {
+      "id": 15,
+      "start": 40.45,
+      "end": 41.61,
+      "text": "And his buddy nods.",
+      "words": [
+        {
+          "word": "And",
+          "start": 40.45,
+          "end": 40.61
+        },
+        {
+          "word": "his",
+          "start": 40.61,
+          "end": 40.69
+        },
+        {
+          "word": "buddy",
+          "start": 40.69,
+          "end": 41.09
+        },
+        {
+          "word": "nods.",
+          "start": 41.09,
+          "end": 41.61
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 76,
+        "timestamp": 40.93,
+        "filename": "keyframe_0076_00-40-930.png"
+      }
+    },
+    {
+      "id": 16,
+      "start": 41.65,
+      "end": 43.05,
+      "text": "Completely insane.",
+      "words": [
+        {
+          "word": "Completely",
+          "start": 41.65,
+          "end": 42.37
+        },
+        {
+          "word": "insane.",
+          "start": 42.37,
+          "end": 43.05
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 79,
+        "timestamp": 42.53,
+        "filename": "keyframe_0079_00-42-530.png"
+      }
+    },
+    {
+      "id": 17,
+      "start": 43.09,
+      "end": 49.25,
+      "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+      "words": [
+        {
+          "word": "So,",
+          "start": 43.09,
+          "end": 43.33
+        },
+        {
+          "word": "the",
+          "start": 43.33,
+          "end": 43.49
+        },
+        {
+          "word": "rich",
+          "start": 43.49,
+          "end": 43.73
+        },
+        {
+          "word": "guy",
+          "start": 43.73,
+          "end": 43.97
+        },
+        {
+          "word": "pays",
+          "start": 43.97,
+          "end": 44.29
+        },
+        {
+          "word": "up,",
+          "start": 44.29,
+          "end": 44.53
+        },
+        {
+          "word": "and",
+          "start": 44.53,
+          "end": 44.69
+        },
+        {
+          "word": "while",
+          "start": 44.69,
+          "end": 44.85
+        },
+        {
+          "word": "those",
+          "start": 44.85,
+          "end": 45.01
+        },
+        {
+          "word": "two",
+          "start": 45.01,
+          "end": 45.17
+        },
+        {
+          "word": "bullet",
+          "start": 45.17,
+          "end": 45.65
+        },
+        {
+          "word": "with",
+          "start": 45.65,
+          "end": 45.73
+        },
+        {
+          "word": "the",
+          "start": 45.73,
+          "end": 45.81
+        },
+        {
+          "word": "money,",
+          "start": 45.81,
+          "end": 46.21
+        },
+        {
+          "word": "he",
+          "start": 46.21,
+          "end": 46.37
+        },
+        {
+          "word": "stays",
+          "start": 46.37,
+          "end": 46.69
+        },
+        {
+          "word": "behind",
+          "start": 46.69,
+          "end": 47.01
+        },
+        {
+          "word": "and",
+          "start": 47.01,
+          "end": 47.17
+        },
+        {
+          "word": "pulls",
+          "start": 47.17,
+          "end": 47.41
+        },
+        {
+          "word": "a",
+          "start": 47.41,
+          "end": 47.57
+        },
+        {
+          "word": "stick",
+          "start": 47.57,
+          "end": 47.81
+        },
+        {
+          "word": "of",
+          "start": 47.81,
+          "end": 47.89
+        },
+        {
+          "word": "dynamite",
+          "start": 47.89,
+          "end": 48.53
+        },
+        {
+          "word": "out",
+          "start": 48.53,
+          "end": 48.61
+        },
+        {
+          "word": "of",
+          "start": 48.61,
+          "end": 48.69
+        },
+        {
+          "word": "his",
+          "start": 48.69,
+          "end": 48.85
+        },
+        {
+          "word": "suit.",
+          "start": 48.85,
+          "end": 49.25
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 86,
+        "timestamp": 46.363,
+        "filename": "keyframe_0086_00-46-363.png"
+      }
+    },
+    {
+      "id": 18,
+      "start": 49.25,
+      "end": 51.1,
+      "text": "He's never mined a day in his life.",
+      "words": [
+        {
+          "word": "He's",
+          "start": 49.25,
+          "end": 49.49
+        },
+        {
+          "word": "never",
+          "start": 49.49,
+          "end": 49.69
+        },
+        {
+          "word": "mined",
+          "start": 49.73,
+          "end": 50.17
+        },
+        {
+          "word": "a",
+          "start": 50.21,
+          "end": 50.37
+        },
+        {
+          "word": "day",
+          "start": 50.37,
+          "end": 50.53
+        },
+        {
+          "word": "in",
+          "start": 50.53,
+          "end": 50.61
+        },
+        {
+          "word": "his",
+          "start": 50.61,
+          "end": 50.77
+        },
+        {
+          "word": "life.",
+          "start": 50.77,
+          "end": 51.1
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 93,
+        "timestamp": 50.096,
+        "filename": "keyframe_0093_00-50-096.png"
+      }
+    },
+    {
+      "id": 19,
+      "start": 51.1,
+      "end": 55.02,
+      "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+      "words": [
+        {
+          "word": "So",
+          "start": 51.1,
+          "end": 51.3
+        },
+        {
+          "word": "he",
+          "start": 51.34,
+          "end": 51.42
+        },
+        {
+          "word": "just",
+          "start": 51.42,
+          "end": 51.58
+        },
+        {
+          "word": "lights",
+          "start": 51.58,
+          "end": 51.9
+        },
+        {
+          "word": "it,",
+          "start": 51.9,
+          "end": 52.14
+        },
+        {
+          "word": "tosses",
+          "start": 52.14,
+          "end": 52.54
+        },
+        {
+          "word": "it",
+          "start": 52.54,
+          "end": 52.62
+        },
+        {
+          "word": "down",
+          "start": 52.62,
+          "end": 52.78
+        },
+        {
+          "word": "the",
+          "start": 52.78,
+          "end": 52.86
+        },
+        {
+          "word": "tunnel",
+          "start": 52.86,
+          "end": 53.26
+        },
+        {
+          "word": "like",
+          "start": 53.26,
+          "end": 53.42
+        },
+        {
+          "word": "a",
+          "start": 53.42,
+          "end": 53.5
+        },
+        {
+          "word": "firecracker,",
+          "start": 53.5,
+          "end": 54.3
+        },
+        {
+          "word": "and",
+          "start": 54.3,
+          "end": 54.46
+        },
+        {
+          "word": "runs.",
+          "start": 54.46,
+          "end": 55.02
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 99,
+        "timestamp": 53.296,
+        "filename": "keyframe_0099_00-53-295.png"
+      }
+    },
+    {
+      "id": 20,
+      "start": 55.02,
+      "end": 61.06,
+      "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+      "words": [
+        {
+          "word": "And",
+          "start": 55.02,
+          "end": 55.18
+        },
+        {
+          "word": "when",
+          "start": 55.18,
+          "end": 55.34
+        },
+        {
+          "word": "the",
+          "start": 55.34,
+          "end": 55.42
+        },
+        {
+          "word": "dust",
+          "start": 55.42,
+          "end": 55.74
+        },
+        {
+          "word": "clears,",
+          "start": 55.74,
+          "end": 56.22
+        },
+        {
+          "word": "there's",
+          "start": 56.22,
+          "end": 56.38
+        },
+        {
+          "word": "a",
+          "start": 56.38,
+          "end": 56.54
+        },
+        {
+          "word": "vein",
+          "start": 56.54,
+          "end": 56.86
+        },
+        {
+          "word": "of",
+          "start": 56.86,
+          "end": 57.06
+        },
+        {
+          "word": "real",
+          "start": 57.1,
+          "end": 57.3
+        },
+        {
+          "word": "gold",
+          "start": 57.34,
+          "end": 57.78
+        },
+        {
+          "word": "as",
+          "start": 57.82,
+          "end": 57.98
+        },
+        {
+          "word": "thick",
+          "start": 57.98,
+          "end": 58.22
+        },
+        {
+          "word": "as",
+          "start": 58.22,
+          "end": 58.38
+        },
+        {
+          "word": "your",
+          "start": 58.38,
+          "end": 58.54
+        },
+        {
+          "word": "arm,",
+          "start": 58.54,
+          "end": 58.98
+        },
+        {
+          "word": "10",
+          "start": 59.02,
+          "end": 59.26
+        },
+        {
+          "word": "feet",
+          "start": 59.26,
+          "end": 59.58
+        },
+        {
+          "word": "past",
+          "start": 59.58,
+          "end": 59.82
+        },
+        {
+          "word": "where",
+          "start": 59.82,
+          "end": 59.98
+        },
+        {
+          "word": "the",
+          "start": 59.98,
+          "end": 60.14
+        },
+        {
+          "word": "last",
+          "start": 60.14,
+          "end": 60.3
+        },
+        {
+          "word": "guy",
+          "start": 60.3,
+          "end": 60.54
+        },
+        {
+          "word": "gave",
+          "start": 60.54,
+          "end": 60.7
+        },
+        {
+          "word": "up.",
+          "start": 60.7,
+          "end": 61.06
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 108,
+        "timestamp": 58.096,
+        "filename": "keyframe_0108_00-58-095.png"
+      }
+    }
+  ]
+}

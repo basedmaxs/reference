@@ -1,0 +1,4443 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_How_Mine_Salting_Worked.webm",
+  "analysis_time": "2026-12-13T09:49:53.015905",
+  "video_info": {
+    "duration": 60.295,
+    "keyframe_count": 113,
+    "segment_count": 21
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 16.36,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 5.2,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 24.51,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 7.49,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.666,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 34.21,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 24.26,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 18.72,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.266,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 23.62,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 1.95,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.333,
+      "timestamp_formatted": "00:05.332",
+      "filename": "keyframe_0010_00-05-332.png",
+      "filepath": "keyframes/keyframe_0010_00-05-332.png",
+      "change_percentage": 1.44,
+      "transcript_context": [
+        {
+          "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 6.0,
+      "timestamp_formatted": "00:05.999",
+      "filename": "keyframe_0011_00-05-999.png",
+      "filepath": "keyframes/keyframe_0011_00-05-999.png",
+      "change_percentage": 1.09,
+      "transcript_context": [
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.533,
+      "timestamp_formatted": "00:06.532",
+      "filename": "keyframe_0012_00-06-532.png",
+      "filepath": "keyframes/keyframe_0012_00-06-532.png",
+      "change_percentage": 11.33,
+      "transcript_context": [
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 7.166,
+      "timestamp_formatted": "00:07.166",
+      "filename": "keyframe_0013_00-07-166.png",
+      "filepath": "keyframes/keyframe_0013_00-07-166.png",
+      "change_percentage": 1.36,
+      "transcript_context": [
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.866,
+      "timestamp_formatted": "00:07.866",
+      "filename": "keyframe_0014_00-07-866.png",
+      "filepath": "keyframes/keyframe_0014_00-07-866.png",
+      "change_percentage": 21.2,
+      "transcript_context": [
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.399,
+      "timestamp_formatted": "00:08.399",
+      "filename": "keyframe_0015_00-08-399.png",
+      "filepath": "keyframes/keyframe_0015_00-08-399.png",
+      "change_percentage": 1.45,
+      "transcript_context": [
+        {
+          "text": "His buddy just watches the gold vanish into the rock.",
+          "start": 3.76,
+          "end": 6.6
+        },
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.933,
+      "timestamp_formatted": "00:08.932",
+      "filename": "keyframe_0016_00-08-932.png",
+      "filepath": "keyframes/keyframe_0016_00-08-932.png",
+      "change_percentage": 3.13,
+      "transcript_context": [
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.466,
+      "timestamp_formatted": "00:09.465",
+      "filename": "keyframe_0017_00-09-465.png",
+      "filepath": "keyframes/keyframe_0017_00-09-465.png",
+      "change_percentage": 9.55,
+      "transcript_context": [
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.999,
+      "timestamp_formatted": "00:09.999",
+      "filename": "keyframe_0018_00-09-999.png",
+      "filepath": "keyframes/keyframe_0018_00-09-999.png",
+      "change_percentage": 3.87,
+      "transcript_context": [
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.533,
+      "timestamp_formatted": "00:10.532",
+      "filename": "keyframe_0019_00-10-532.png",
+      "filepath": "keyframes/keyframe_0019_00-10-532.png",
+      "change_percentage": 1.3,
+      "transcript_context": [
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 11.066,
+      "timestamp_formatted": "00:11.065",
+      "filename": "keyframe_0020_00-11-065.png",
+      "filepath": "keyframes/keyframe_0020_00-11-065.png",
+      "change_percentage": 29.82,
+      "transcript_context": [
+        {
+          "text": "So we're shooting gold into a gold mine?",
+          "start": 6.64,
+          "end": 9.16
+        },
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.599,
+      "timestamp_formatted": "00:11.599",
+      "filename": "keyframe_0021_00-11-599.png",
+      "filepath": "keyframes/keyframe_0021_00-11-599.png",
+      "change_percentage": 29.02,
+      "transcript_context": [
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 12.132,
+      "timestamp_formatted": "00:12.132",
+      "filename": "keyframe_0022_00-12-132.png",
+      "filepath": "keyframes/keyframe_0022_00-12-132.png",
+      "change_percentage": 31.81,
+      "transcript_context": [
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.666,
+      "timestamp_formatted": "00:12.665",
+      "filename": "keyframe_0023_00-12-665.png",
+      "filepath": "keyframes/keyframe_0023_00-12-665.png",
+      "change_percentage": 36.13,
+      "transcript_context": [
+        {
+          "text": "You see, it's called salting.",
+          "start": 9.2,
+          "end": 10.72
+        },
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 13.199,
+      "timestamp_formatted": "00:13.198",
+      "filename": "keyframe_0024_00-13-198.png",
+      "filepath": "keyframes/keyframe_0024_00-13-198.png",
+      "change_percentage": 13.75,
+      "transcript_context": [
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.732,
+      "timestamp_formatted": "00:13.732",
+      "filename": "keyframe_0025_00-13-732.png",
+      "filepath": "keyframes/keyframe_0025_00-13-732.png",
+      "change_percentage": 26.62,
+      "transcript_context": [
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 14.266,
+      "timestamp_formatted": "00:14.265",
+      "filename": "keyframe_0026_00-14-265.png",
+      "filepath": "keyframes/keyframe_0026_00-14-265.png",
+      "change_percentage": 30.0,
+      "transcript_context": [
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.799,
+      "timestamp_formatted": "00:14.798",
+      "filename": "keyframe_0027_00-14-798.png",
+      "filepath": "keyframes/keyframe_0027_00-14-798.png",
+      "change_percentage": 19.12,
+      "transcript_context": [
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 15.332,
+      "timestamp_formatted": "00:15.332",
+      "filename": "keyframe_0028_00-15-332.png",
+      "filepath": "keyframes/keyframe_0028_00-15-332.png",
+      "change_percentage": 17.18,
+      "transcript_context": [
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.865,
+      "timestamp_formatted": "00:15.865",
+      "filename": "keyframe_0029_00-15-865.png",
+      "filepath": "keyframes/keyframe_0029_00-15-865.png",
+      "change_percentage": 11.01,
+      "transcript_context": [
+        {
+          "text": "He's dug this mine for 10 years and found nothing but rock.",
+          "start": 10.72,
+          "end": 13.88
+        },
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.399,
+      "timestamp_formatted": "00:16.398",
+      "filename": "keyframe_0030_00-16-398.png",
+      "filepath": "keyframes/keyframe_0030_00-16-398.png",
+      "change_percentage": 1.78,
+      "transcript_context": [
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.932,
+      "timestamp_formatted": "00:16.932",
+      "filename": "keyframe_0031_00-16-932.png",
+      "filepath": "keyframes/keyframe_0031_00-16-932.png",
+      "change_percentage": 6.44,
+      "transcript_context": [
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.465,
+      "timestamp_formatted": "00:17.465",
+      "filename": "keyframe_0032_00-17-465.png",
+      "filepath": "keyframes/keyframe_0032_00-17-465.png",
+      "change_percentage": 26.69,
+      "transcript_context": [
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.999,
+      "timestamp_formatted": "00:17.998",
+      "filename": "keyframe_0033_00-17-998.png",
+      "filepath": "keyframes/keyframe_0033_00-17-998.png",
+      "change_percentage": 8.9,
+      "transcript_context": [
+        {
+          "text": "And tomorrow, a rich guy is coming to buy it.",
+          "start": 13.92,
+          "end": 16.08
+        },
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.532,
+      "timestamp_formatted": "00:18.531",
+      "filename": "keyframe_0034_00-18-531.png",
+      "filepath": "keyframes/keyframe_0034_00-18-531.png",
+      "change_percentage": 4.79,
+      "transcript_context": [
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 19.065,
+      "timestamp_formatted": "00:19.065",
+      "filename": "keyframe_0035_00-19-065.png",
+      "filepath": "keyframes/keyframe_0035_00-19-065.png",
+      "change_percentage": 10.35,
+      "transcript_context": [
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.599,
+      "timestamp_formatted": "00:19.598",
+      "filename": "keyframe_0036_00-19-598.png",
+      "filepath": "keyframes/keyframe_0036_00-19-598.png",
+      "change_percentage": 16.11,
+      "transcript_context": [
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 20.132,
+      "timestamp_formatted": "00:20.131",
+      "filename": "keyframe_0037_00-20-131.png",
+      "filepath": "keyframes/keyframe_0037_00-20-131.png",
+      "change_percentage": 13.36,
+      "transcript_context": [
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.665,
+      "timestamp_formatted": "00:20.665",
+      "filename": "keyframe_0038_00-20-665.png",
+      "filepath": "keyframes/keyframe_0038_00-20-665.png",
+      "change_percentage": 36.04,
+      "transcript_context": [
+        {
+          "text": "So he spent his last hundred bucks on gold dust instead.",
+          "start": 16.08,
+          "end": 18.84
+        },
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 21.198,
+      "timestamp_formatted": "00:21.198",
+      "filename": "keyframe_0039_00-21-198.png",
+      "filepath": "keyframes/keyframe_0039_00-21-198.png",
+      "change_percentage": 20.94,
+      "transcript_context": [
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.732,
+      "timestamp_formatted": "00:21.731",
+      "filename": "keyframe_0040_00-21-731.png",
+      "filepath": "keyframes/keyframe_0040_00-21-731.png",
+      "change_percentage": 25.64,
+      "transcript_context": [
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 22.265,
+      "timestamp_formatted": "00:22.264",
+      "filename": "keyframe_0041_00-22-264.png",
+      "filepath": "keyframes/keyframe_0041_00-22-264.png",
+      "change_percentage": 24.0,
+      "transcript_context": [
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.798,
+      "timestamp_formatted": "00:22.798",
+      "filename": "keyframe_0042_00-22-798.png",
+      "filepath": "keyframes/keyframe_0042_00-22-798.png",
+      "change_percentage": 5.15,
+      "transcript_context": [
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 23.332,
+      "timestamp_formatted": "00:23.331",
+      "filename": "keyframe_0043_00-23-331.png",
+      "filepath": "keyframes/keyframe_0043_00-23-331.png",
+      "change_percentage": 19.81,
+      "transcript_context": [
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.865,
+      "timestamp_formatted": "00:23.864",
+      "filename": "keyframe_0044_00-23-864.png",
+      "filepath": "keyframes/keyframe_0044_00-23-864.png",
+      "change_percentage": 35.17,
+      "transcript_context": [
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.398,
+      "timestamp_formatted": "00:24.398",
+      "filename": "keyframe_0045_00-24-398.png",
+      "filepath": "keyframes/keyframe_0045_00-24-398.png",
+      "change_percentage": 16.15,
+      "transcript_context": [
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.931,
+      "timestamp_formatted": "00:24.931",
+      "filename": "keyframe_0046_00-24-931.png",
+      "filepath": "keyframes/keyframe_0046_00-24-931.png",
+      "change_percentage": 9.84,
+      "transcript_context": [
+        {
+          "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+          "start": 18.88,
+          "end": 23.25
+        },
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.465,
+      "timestamp_formatted": "00:25.464",
+      "filename": "keyframe_0047_00-25-464.png",
+      "filepath": "keyframes/keyframe_0047_00-25-464.png",
+      "change_percentage": 8.32,
+      "transcript_context": [
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.998,
+      "timestamp_formatted": "00:25.998",
+      "filename": "keyframe_0048_00-25-998.png",
+      "filepath": "keyframes/keyframe_0048_00-25-998.png",
+      "change_percentage": 16.19,
+      "transcript_context": [
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.531,
+      "timestamp_formatted": "00:26.531",
+      "filename": "keyframe_0049_00-26-531.png",
+      "filepath": "keyframes/keyframe_0049_00-26-531.png",
+      "change_percentage": 9.38,
+      "transcript_context": [
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 27.065,
+      "timestamp_formatted": "00:27.064",
+      "filename": "keyframe_0050_00-27-064.png",
+      "filepath": "keyframes/keyframe_0050_00-27-064.png",
+      "change_percentage": 20.76,
+      "transcript_context": [
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.598,
+      "timestamp_formatted": "00:27.597",
+      "filename": "keyframe_0051_00-27-597.png",
+      "filepath": "keyframes/keyframe_0051_00-27-597.png",
+      "change_percentage": 12.0,
+      "transcript_context": [
+        {
+          "text": "But he's brought an expert, and the expert isn't stupid.",
+          "start": 23.25,
+          "end": 26.01
+        },
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 28.131,
+      "timestamp_formatted": "00:28.131",
+      "filename": "keyframe_0052_00-28-131.png",
+      "filepath": "keyframes/keyframe_0052_00-28-131.png",
+      "change_percentage": 12.38,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.664,
+      "timestamp_formatted": "00:28.664",
+      "filename": "keyframe_0053_00-28-664.png",
+      "filepath": "keyframes/keyframe_0053_00-28-664.png",
+      "change_percentage": 3.45,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 29.198,
+      "timestamp_formatted": "00:29.197",
+      "filename": "keyframe_0054_00-29-197.png",
+      "filepath": "keyframes/keyframe_0054_00-29-197.png",
+      "change_percentage": 13.87,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.731,
+      "timestamp_formatted": "00:29.731",
+      "filename": "keyframe_0055_00-29-731.png",
+      "filepath": "keyframes/keyframe_0055_00-29-731.png",
+      "change_percentage": 11.87,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 30.264,
+      "timestamp_formatted": "00:30.264",
+      "filename": "keyframe_0056_00-30-264.png",
+      "filepath": "keyframes/keyframe_0056_00-30-264.png",
+      "change_percentage": 16.91,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.798,
+      "timestamp_formatted": "00:30.797",
+      "filename": "keyframe_0057_00-30-797.png",
+      "filepath": "keyframes/keyframe_0057_00-30-797.png",
+      "change_percentage": 10.54,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.331,
+      "timestamp_formatted": "00:31.330",
+      "filename": "keyframe_0058_00-31-330.png",
+      "filepath": "keyframes/keyframe_0058_00-31-330.png",
+      "change_percentage": 15.28,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.864,
+      "timestamp_formatted": "00:31.864",
+      "filename": "keyframe_0059_00-31-864.png",
+      "filepath": "keyframes/keyframe_0059_00-31-864.png",
+      "change_percentage": 10.71,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.398,
+      "timestamp_formatted": "00:32.397",
+      "filename": "keyframe_0060_00-32-397.png",
+      "filepath": "keyframes/keyframe_0060_00-32-397.png",
+      "change_percentage": 5.0,
+      "transcript_context": [
+        {
+          "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+          "start": 26.05,
+          "end": 30.61
+        },
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.931,
+      "timestamp_formatted": "00:32.930",
+      "filename": "keyframe_0061_00-32-930.png",
+      "filepath": "keyframes/keyframe_0061_00-32-930.png",
+      "change_percentage": 4.1,
+      "transcript_context": [
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.464,
+      "timestamp_formatted": "00:33.464",
+      "filename": "keyframe_0062_00-33-464.png",
+      "filepath": "keyframes/keyframe_0062_00-33-464.png",
+      "change_percentage": 1.18,
+      "transcript_context": [
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.997,
+      "timestamp_formatted": "00:33.997",
+      "filename": "keyframe_0063_00-33-997.png",
+      "filepath": "keyframes/keyframe_0063_00-33-997.png",
+      "change_percentage": 66.26,
+      "transcript_context": [
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.531,
+      "timestamp_formatted": "00:34.530",
+      "filename": "keyframe_0064_00-34-530.png",
+      "filepath": "keyframes/keyframe_0064_00-34-530.png",
+      "change_percentage": 8.57,
+      "transcript_context": [
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 35.064,
+      "timestamp_formatted": "00:35.063",
+      "filename": "keyframe_0065_00-35-063.png",
+      "filepath": "keyframes/keyframe_0065_00-35-063.png",
+      "change_percentage": 10.46,
+      "transcript_context": [
+        {
+          "text": "But under his magnifying glass, every flake is flat.",
+          "start": 30.61,
+          "end": 33.53
+        },
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.597,
+      "timestamp_formatted": "00:35.597",
+      "filename": "keyframe_0066_00-35-597.png",
+      "filepath": "keyframes/keyframe_0066_00-35-597.png",
+      "change_percentage": 6.38,
+      "transcript_context": [
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 36.131,
+      "timestamp_formatted": "00:36.130",
+      "filename": "keyframe_0067_00-36-130.png",
+      "filepath": "keyframes/keyframe_0067_00-36-130.png",
+      "change_percentage": 3.44,
+      "transcript_context": [
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.664,
+      "timestamp_formatted": "00:36.663",
+      "filename": "keyframe_0068_00-36-663.png",
+      "filepath": "keyframes/keyframe_0068_00-36-663.png",
+      "change_percentage": 11.58,
+      "transcript_context": [
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 37.197,
+      "timestamp_formatted": "00:37.197",
+      "filename": "keyframe_0069_00-37-197.png",
+      "filepath": "keyframes/keyframe_0069_00-37-197.png",
+      "change_percentage": 6.26,
+      "transcript_context": [
+        {
+          "text": "Somebody shot this gold into the wall.",
+          "start": 33.57,
+          "end": 35.65
+        },
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.73,
+      "timestamp_formatted": "00:37.730",
+      "filename": "keyframe_0070_00-37-730.png",
+      "filepath": "keyframes/keyframe_0070_00-37-730.png",
+      "change_percentage": 1.93,
+      "transcript_context": [
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 38.264,
+      "timestamp_formatted": "00:38.263",
+      "filename": "keyframe_0071_00-38-263.png",
+      "filepath": "keyframes/keyframe_0071_00-38-263.png",
+      "change_percentage": 1.2,
+      "transcript_context": [
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.797,
+      "timestamp_formatted": "00:38.797",
+      "filename": "keyframe_0072_00-38-797.png",
+      "filepath": "keyframes/keyframe_0072_00-38-797.png",
+      "change_percentage": 3.02,
+      "transcript_context": [
+        {
+          "text": "But the rich guy just laughs.",
+          "start": 35.65,
+          "end": 37.25
+        },
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.33,
+      "timestamp_formatted": "00:39.330",
+      "filename": "keyframe_0073_00-39-330.png",
+      "filepath": "keyframes/keyframe_0073_00-39-330.png",
+      "change_percentage": 1.83,
+      "transcript_context": [
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.864,
+      "timestamp_formatted": "00:39.863",
+      "filename": "keyframe_0074_00-39-863.png",
+      "filepath": "keyframes/keyframe_0074_00-39-863.png",
+      "change_percentage": 2.82,
+      "transcript_context": [
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.397,
+      "timestamp_formatted": "00:40.396",
+      "filename": "keyframe_0075_00-40-396.png",
+      "filepath": "keyframes/keyframe_0075_00-40-396.png",
+      "change_percentage": 27.53,
+      "transcript_context": [
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.93,
+      "timestamp_formatted": "00:40.930",
+      "filename": "keyframe_0076_00-40-930.png",
+      "filepath": "keyframes/keyframe_0076_00-40-930.png",
+      "change_percentage": 17.87,
+      "transcript_context": [
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.463,
+      "timestamp_formatted": "00:41.463",
+      "filename": "keyframe_0077_00-41-463.png",
+      "filepath": "keyframes/keyframe_0077_00-41-463.png",
+      "change_percentage": 4.04,
+      "transcript_context": [
+        {
+          "text": "Why would anyone shoot gold into a wall?",
+          "start": 37.25,
+          "end": 39.49
+        },
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.997,
+      "timestamp_formatted": "00:41.996",
+      "filename": "keyframe_0078_00-41-996.png",
+      "filepath": "keyframes/keyframe_0078_00-41-996.png",
+      "change_percentage": 3.88,
+      "transcript_context": [
+        {
+          "text": "That's insane.",
+          "start": 39.49,
+          "end": 40.41
+        },
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.53,
+      "timestamp_formatted": "00:42.530",
+      "filename": "keyframe_0079_00-42-530.png",
+      "filepath": "keyframes/keyframe_0079_00-42-530.png",
+      "change_percentage": 3.65,
+      "transcript_context": [
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 43.163,
+      "timestamp_formatted": "00:43.163",
+      "filename": "keyframe_0080_00-43-163.png",
+      "filepath": "keyframes/keyframe_0080_00-43-163.png",
+      "change_percentage": 48.91,
+      "transcript_context": [
+        {
+          "text": "And his buddy nods.",
+          "start": 40.45,
+          "end": 41.61
+        },
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.697,
+      "timestamp_formatted": "00:43.696",
+      "filename": "keyframe_0081_00-43-696.png",
+      "filepath": "keyframes/keyframe_0081_00-43-696.png",
+      "change_percentage": 5.21,
+      "transcript_context": [
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 44.23,
+      "timestamp_formatted": "00:44.229",
+      "filename": "keyframe_0082_00-44-229.png",
+      "filepath": "keyframes/keyframe_0082_00-44-229.png",
+      "change_percentage": 7.63,
+      "transcript_context": [
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.763,
+      "timestamp_formatted": "00:44.763",
+      "filename": "keyframe_0083_00-44-763.png",
+      "filepath": "keyframes/keyframe_0083_00-44-763.png",
+      "change_percentage": 7.31,
+      "transcript_context": [
+        {
+          "text": "Completely insane.",
+          "start": 41.65,
+          "end": 43.05
+        },
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 45.297,
+      "timestamp_formatted": "00:45.296",
+      "filename": "keyframe_0084_00-45-296.png",
+      "filepath": "keyframes/keyframe_0084_00-45-296.png",
+      "change_percentage": 3.62,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.83,
+      "timestamp_formatted": "00:45.829",
+      "filename": "keyframe_0085_00-45-829.png",
+      "filepath": "keyframes/keyframe_0085_00-45-829.png",
+      "change_percentage": 25.2,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 46.363,
+      "timestamp_formatted": "00:46.363",
+      "filename": "keyframe_0086_00-46-363.png",
+      "filepath": "keyframes/keyframe_0086_00-46-363.png",
+      "change_percentage": 3.98,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.896,
+      "timestamp_formatted": "00:46.896",
+      "filename": "keyframe_0087_00-46-896.png",
+      "filepath": "keyframes/keyframe_0087_00-46-896.png",
+      "change_percentage": 2.01,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.43,
+      "timestamp_formatted": "00:47.429",
+      "filename": "keyframe_0088_00-47-429.png",
+      "filepath": "keyframes/keyframe_0088_00-47-429.png",
+      "change_percentage": 14.92,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.963,
+      "timestamp_formatted": "00:47.962",
+      "filename": "keyframe_0089_00-47-962.png",
+      "filepath": "keyframes/keyframe_0089_00-47-962.png",
+      "change_percentage": 21.59,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.496,
+      "timestamp_formatted": "00:48.496",
+      "filename": "keyframe_0090_00-48-496.png",
+      "filepath": "keyframes/keyframe_0090_00-48-496.png",
+      "change_percentage": 5.68,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 49.03,
+      "timestamp_formatted": "00:49.029",
+      "filename": "keyframe_0091_00-49-029.png",
+      "filepath": "keyframes/keyframe_0091_00-49-029.png",
+      "change_percentage": 4.9,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.563,
+      "timestamp_formatted": "00:49.562",
+      "filename": "keyframe_0092_00-49-562.png",
+      "filepath": "keyframes/keyframe_0092_00-49-562.png",
+      "change_percentage": 10.29,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 50.096,
+      "timestamp_formatted": "00:50.096",
+      "filename": "keyframe_0093_00-50-096.png",
+      "filepath": "keyframes/keyframe_0093_00-50-096.png",
+      "change_percentage": 6.93,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.629,
+      "timestamp_formatted": "00:50.629",
+      "filename": "keyframe_0094_00-50-629.png",
+      "filepath": "keyframes/keyframe_0094_00-50-629.png",
+      "change_percentage": 1.94,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 51.163,
+      "timestamp_formatted": "00:51.162",
+      "filename": "keyframe_0095_00-51-162.png",
+      "filepath": "keyframes/keyframe_0095_00-51-162.png",
+      "change_percentage": 5.04,
+      "transcript_context": [
+        {
+          "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+          "start": 43.09,
+          "end": 49.25
+        },
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.696,
+      "timestamp_formatted": "00:51.696",
+      "filename": "keyframe_0096_00-51-696.png",
+      "filepath": "keyframes/keyframe_0096_00-51-696.png",
+      "change_percentage": 24.03,
+      "transcript_context": [
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 52.229,
+      "timestamp_formatted": "00:52.229",
+      "filename": "keyframe_0097_00-52-229.png",
+      "filepath": "keyframes/keyframe_0097_00-52-229.png",
+      "change_percentage": 17.07,
+      "transcript_context": [
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.763,
+      "timestamp_formatted": "00:52.762",
+      "filename": "keyframe_0098_00-52-762.png",
+      "filepath": "keyframes/keyframe_0098_00-52-762.png",
+      "change_percentage": 22.77,
+      "transcript_context": [
+        {
+          "text": "He's never mined a day in his life.",
+          "start": 49.25,
+          "end": 51.1
+        },
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 53.296,
+      "timestamp_formatted": "00:53.295",
+      "filename": "keyframe_0099_00-53-295.png",
+      "filepath": "keyframes/keyframe_0099_00-53-295.png",
+      "change_percentage": 43.45,
+      "transcript_context": [
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.829,
+      "timestamp_formatted": "00:53.829",
+      "filename": "keyframe_0100_00-53-829.png",
+      "filepath": "keyframes/keyframe_0100_00-53-829.png",
+      "change_percentage": 3.57,
+      "transcript_context": [
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 54.363,
+      "timestamp_formatted": "00:54.362",
+      "filename": "keyframe_0101_00-54-362.png",
+      "filepath": "keyframes/keyframe_0101_00-54-362.png",
+      "change_percentage": 8.1,
+      "transcript_context": [
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.896,
+      "timestamp_formatted": "00:54.895",
+      "filename": "keyframe_0102_00-54-895.png",
+      "filepath": "keyframes/keyframe_0102_00-54-895.png",
+      "change_percentage": 22.33,
+      "transcript_context": [
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 55.429,
+      "timestamp_formatted": "00:55.429",
+      "filename": "keyframe_0103_00-55-429.png",
+      "filepath": "keyframes/keyframe_0103_00-55-429.png",
+      "change_percentage": 20.64,
+      "transcript_context": [
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.962,
+      "timestamp_formatted": "00:55.962",
+      "filename": "keyframe_0104_00-55-962.png",
+      "filepath": "keyframes/keyframe_0104_00-55-962.png",
+      "change_percentage": 4.41,
+      "transcript_context": [
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.496,
+      "timestamp_formatted": "00:56.495",
+      "filename": "keyframe_0105_00-56-495.png",
+      "filepath": "keyframes/keyframe_0105_00-56-495.png",
+      "change_percentage": 19.31,
+      "transcript_context": [
+        {
+          "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+          "start": 51.1,
+          "end": 55.02
+        },
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 57.029,
+      "timestamp_formatted": "00:57.028",
+      "filename": "keyframe_0106_00-57-028.png",
+      "filepath": "keyframes/keyframe_0106_00-57-028.png",
+      "change_percentage": 16.12,
+      "transcript_context": [
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.562,
+      "timestamp_formatted": "00:57.562",
+      "filename": "keyframe_0107_00-57-562.png",
+      "filepath": "keyframes/keyframe_0107_00-57-562.png",
+      "change_percentage": 6.57,
+      "transcript_context": [
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 58.096,
+      "timestamp_formatted": "00:58.095",
+      "filename": "keyframe_0108_00-58-095.png",
+      "filepath": "keyframes/keyframe_0108_00-58-095.png",
+      "change_percentage": 29.57,
+      "transcript_context": [
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.696,
+      "timestamp_formatted": "00:58.695",
+      "filename": "keyframe_0109_00-58-695.png",
+      "filepath": "keyframes/keyframe_0109_00-58-695.png",
+      "change_percentage": 2.86,
+      "transcript_context": [
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 59.229,
+      "timestamp_formatted": "00:59.228",
+      "filename": "keyframe_0110_00-59-228.png",
+      "filepath": "keyframes/keyframe_0110_00-59-228.png",
+      "change_percentage": 23.83,
+      "transcript_context": [
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 59.762,
+      "timestamp_formatted": "00:59.762",
+      "filename": "keyframe_0111_00-59-762.png",
+      "filepath": "keyframes/keyframe_0111_00-59-762.png",
+      "change_percentage": 19.22,
+      "transcript_context": [
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 60.295,
+      "timestamp_formatted": "01:00.295",
+      "filename": "keyframe_0112_01-00-295.png",
+      "filepath": "keyframes/keyframe_0112_01-00-295.png",
+      "change_percentage": 13.84,
+      "transcript_context": [
+        {
+          "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+          "start": 55.02,
+          "end": 61.06
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "He loaded the shotgun with gold and fired it into the walls of the mine. His buddy just watches the gold vanish into the rock. So we're shooting gold into a gold mine? You see, it's called salting. He's dug this mine for 10 years and found nothing but rock. And tomorrow, a rich guy is coming to buy it. So he spent his last hundred bucks on gold dust instead. Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam. But he's brought an expert, and the expert isn't stupid. He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom. But under his magnifying glass, every flake is flat. Somebody shot this gold into the wall. But the rich guy just laughs. Why would anyone shoot gold into a wall? That's insane. And his buddy nods. Completely insane. So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit. He's never mined a day in his life. So he just lights it, tosses it down the tunnel like a firecracker, and runs. And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.72,
+        "text": "He loaded the shotgun with gold and fired it into the walls of the mine.",
+        "words": [
+          {
+            "word": "He",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "loaded",
+            "start": 0.24,
+            "end": 0.48
+          },
+          {
+            "word": "the",
+            "start": 0.48,
+            "end": 0.64
+          },
+          {
+            "word": "shotgun",
+            "start": 0.64,
+            "end": 1.12
+          },
+          {
+            "word": "with",
+            "start": 1.12,
+            "end": 1.28
+          },
+          {
+            "word": "gold",
+            "start": 1.28,
+            "end": 1.64
+          },
+          {
+            "word": "and",
+            "start": 1.68,
+            "end": 1.88
+          },
+          {
+            "word": "fired",
+            "start": 1.92,
+            "end": 2.32
+          },
+          {
+            "word": "it",
+            "start": 2.32,
+            "end": 2.4
+          },
+          {
+            "word": "into",
+            "start": 2.4,
+            "end": 2.6
+          },
+          {
+            "word": "the",
+            "start": 2.64,
+            "end": 2.72
+          },
+          {
+            "word": "walls",
+            "start": 2.72,
+            "end": 3.04
+          },
+          {
+            "word": "of",
+            "start": 3.04,
+            "end": 3.12
+          },
+          {
+            "word": "the",
+            "start": 3.12,
+            "end": 3.2
+          },
+          {
+            "word": "mine.",
+            "start": 3.2,
+            "end": 3.72
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 3,
+          "timestamp": 1.6,
+          "filename": "keyframe_0003_00-01-599.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.76,
+        "end": 6.6,
+        "text": "His buddy just watches the gold vanish into the rock.",
+        "words": [
+          {
+            "word": "His",
+            "start": 3.76,
+            "end": 3.92
+          },
+          {
+            "word": "buddy",
+            "start": 3.92,
+            "end": 4.24
+          },
+          {
+            "word": "just",
+            "start": 4.24,
+            "end": 4.4
+          },
+          {
+            "word": "watches",
+            "start": 4.4,
+            "end": 4.8
+          },
+          {
+            "word": "the",
+            "start": 4.8,
+            "end": 4.96
+          },
+          {
+            "word": "gold",
+            "start": 4.96,
+            "end": 5.28
+          },
+          {
+            "word": "vanish",
+            "start": 5.28,
+            "end": 5.68
+          },
+          {
+            "word": "into",
+            "start": 5.68,
+            "end": 5.88
+          },
+          {
+            "word": "the",
+            "start": 5.92,
+            "end": 6.08
+          },
+          {
+            "word": "rock.",
+            "start": 6.08,
+            "end": 6.6
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 10,
+          "timestamp": 5.333,
+          "filename": "keyframe_0010_00-05-332.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 6.64,
+        "end": 9.16,
+        "text": "So we're shooting gold into a gold mine?",
+        "words": [
+          {
+            "word": "So",
+            "start": 6.64,
+            "end": 6.84
+          },
+          {
+            "word": "we're",
+            "start": 6.88,
+            "end": 7.12
+          },
+          {
+            "word": "shooting",
+            "start": 7.12,
+            "end": 7.44
+          },
+          {
+            "word": "gold",
+            "start": 7.44,
+            "end": 7.88
+          },
+          {
+            "word": "into",
+            "start": 8.0,
+            "end": 8.2
+          },
+          {
+            "word": "a",
+            "start": 8.24,
+            "end": 8.4
+          },
+          {
+            "word": "gold",
+            "start": 8.4,
+            "end": 8.72
+          },
+          {
+            "word": "mine?",
+            "start": 8.72,
+            "end": 9.16
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 14,
+          "timestamp": 7.866,
+          "filename": "keyframe_0014_00-07-866.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 9.2,
+        "end": 10.72,
+        "text": "You see, it's called salting.",
+        "words": [
+          {
+            "word": "You",
+            "start": 9.2,
+            "end": 9.28
+          },
+          {
+            "word": "see,",
+            "start": 9.28,
+            "end": 9.52
+          },
+          {
+            "word": "it's",
+            "start": 9.52,
+            "end": 9.76
+          },
+          {
+            "word": "called",
+            "start": 9.76,
+            "end": 9.96
+          },
+          {
+            "word": "salting.",
+            "start": 10.0,
+            "end": 10.72
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 18,
+          "timestamp": 9.999,
+          "filename": "keyframe_0018_00-09-999.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 10.72,
+        "end": 13.88,
+        "text": "He's dug this mine for 10 years and found nothing but rock.",
+        "words": [
+          {
+            "word": "He's",
+            "start": 10.72,
+            "end": 10.88
+          },
+          {
+            "word": "dug",
+            "start": 10.88,
+            "end": 11.12
+          },
+          {
+            "word": "this",
+            "start": 11.12,
+            "end": 11.28
+          },
+          {
+            "word": "mine",
+            "start": 11.28,
+            "end": 11.6
+          },
+          {
+            "word": "for",
+            "start": 11.6,
+            "end": 11.76
+          },
+          {
+            "word": "10",
+            "start": 11.76,
+            "end": 12.12
+          },
+          {
+            "word": "years",
+            "start": 12.16,
+            "end": 12.36
+          },
+          {
+            "word": "and",
+            "start": 12.4,
+            "end": 12.6
+          },
+          {
+            "word": "found",
+            "start": 12.64,
+            "end": 12.88
+          },
+          {
+            "word": "nothing",
+            "start": 12.88,
+            "end": 13.2
+          },
+          {
+            "word": "but",
+            "start": 13.2,
+            "end": 13.36
+          },
+          {
+            "word": "rock.",
+            "start": 13.36,
+            "end": 13.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 22,
+          "timestamp": 12.132,
+          "filename": "keyframe_0022_00-12-132.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 13.92,
+        "end": 16.08,
+        "text": "And tomorrow, a rich guy is coming to buy it.",
+        "words": [
+          {
+            "word": "And",
+            "start": 13.92,
+            "end": 14.0
+          },
+          {
+            "word": "tomorrow,",
+            "start": 14.0,
+            "end": 14.56
+          },
+          {
+            "word": "a",
+            "start": 14.56,
+            "end": 14.72
+          },
+          {
+            "word": "rich",
+            "start": 14.72,
+            "end": 14.96
+          },
+          {
+            "word": "guy",
+            "start": 14.96,
+            "end": 15.12
+          },
+          {
+            "word": "is",
+            "start": 15.12,
+            "end": 15.28
+          },
+          {
+            "word": "coming",
+            "start": 15.28,
+            "end": 15.52
+          },
+          {
+            "word": "to",
+            "start": 15.52,
+            "end": 15.6
+          },
+          {
+            "word": "buy",
+            "start": 15.6,
+            "end": 15.76
+          },
+          {
+            "word": "it.",
+            "start": 15.76,
+            "end": 16.08
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 27,
+          "timestamp": 14.799,
+          "filename": "keyframe_0027_00-14-798.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 16.08,
+        "end": 18.84,
+        "text": "So he spent his last hundred bucks on gold dust instead.",
+        "words": [
+          {
+            "word": "So",
+            "start": 16.08,
+            "end": 16.24
+          },
+          {
+            "word": "he",
+            "start": 16.24,
+            "end": 16.32
+          },
+          {
+            "word": "spent",
+            "start": 16.32,
+            "end": 16.56
+          },
+          {
+            "word": "his",
+            "start": 16.56,
+            "end": 16.72
+          },
+          {
+            "word": "last",
+            "start": 16.72,
+            "end": 16.88
+          },
+          {
+            "word": "hundred",
+            "start": 16.88,
+            "end": 17.2
+          },
+          {
+            "word": "bucks",
+            "start": 17.2,
+            "end": 17.6
+          },
+          {
+            "word": "on",
+            "start": 17.6,
+            "end": 17.76
+          },
+          {
+            "word": "gold",
+            "start": 17.76,
+            "end": 18.0
+          },
+          {
+            "word": "dust",
+            "start": 18.0,
+            "end": 18.36
+          },
+          {
+            "word": "instead.",
+            "start": 18.4,
+            "end": 18.84
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 32,
+          "timestamp": 17.465,
+          "filename": "keyframe_0032_00-17-465.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 18.88,
+        "end": 23.25,
+        "text": "Next morning, the rich guy rolls up in a white suit and bangs his head on the first beam.",
+        "words": [
+          {
+            "word": "Next",
+            "start": 18.88,
+            "end": 19.12
+          },
+          {
+            "word": "morning,",
+            "start": 19.12,
+            "end": 19.52
+          },
+          {
+            "word": "the",
+            "start": 19.52,
+            "end": 19.68
+          },
+          {
+            "word": "rich",
+            "start": 19.68,
+            "end": 19.92
+          },
+          {
+            "word": "guy",
+            "start": 19.92,
+            "end": 20.16
+          },
+          {
+            "word": "rolls",
+            "start": 20.16,
+            "end": 20.48
+          },
+          {
+            "word": "up",
+            "start": 20.48,
+            "end": 20.64
+          },
+          {
+            "word": "in",
+            "start": 20.64,
+            "end": 20.72
+          },
+          {
+            "word": "a",
+            "start": 20.72,
+            "end": 20.88
+          },
+          {
+            "word": "white",
+            "start": 20.88,
+            "end": 21.12
+          },
+          {
+            "word": "suit",
+            "start": 21.12,
+            "end": 21.44
+          },
+          {
+            "word": "and",
+            "start": 21.44,
+            "end": 21.6
+          },
+          {
+            "word": "bangs",
+            "start": 21.6,
+            "end": 22.0
+          },
+          {
+            "word": "his",
+            "start": 22.0,
+            "end": 22.16
+          },
+          {
+            "word": "head",
+            "start": 22.16,
+            "end": 22.32
+          },
+          {
+            "word": "on",
+            "start": 22.32,
+            "end": 22.48
+          },
+          {
+            "word": "the",
+            "start": 22.48,
+            "end": 22.56
+          },
+          {
+            "word": "first",
+            "start": 22.56,
+            "end": 22.76
+          },
+          {
+            "word": "beam.",
+            "start": 22.8,
+            "end": 23.25
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 39,
+          "timestamp": 21.198,
+          "filename": "keyframe_0039_00-21-198.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 23.25,
+        "end": 26.01,
+        "text": "But he's brought an expert, and the expert isn't stupid.",
+        "words": [
+          {
+            "word": "But",
+            "start": 23.25,
+            "end": 23.41
+          },
+          {
+            "word": "he's",
+            "start": 23.41,
+            "end": 23.57
+          },
+          {
+            "word": "brought",
+            "start": 23.57,
+            "end": 23.81
+          },
+          {
+            "word": "an",
+            "start": 23.81,
+            "end": 23.97
+          },
+          {
+            "word": "expert,",
+            "start": 23.97,
+            "end": 24.37
+          },
+          {
+            "word": "and",
+            "start": 24.37,
+            "end": 24.53
+          },
+          {
+            "word": "the",
+            "start": 24.53,
+            "end": 24.69
+          },
+          {
+            "word": "expert",
+            "start": 24.69,
+            "end": 25.09
+          },
+          {
+            "word": "isn't",
+            "start": 25.09,
+            "end": 25.49
+          },
+          {
+            "word": "stupid.",
+            "start": 25.49,
+            "end": 26.01
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 45,
+          "timestamp": 24.398,
+          "filename": "keyframe_0045_00-24-398.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 26.05,
+        "end": 30.61,
+        "text": "He smashes a chunk of wall, swirls it in a pan, and gold flakes spin to the bottom.",
+        "words": [
+          {
+            "word": "He",
+            "start": 26.05,
+            "end": 26.21
+          },
+          {
+            "word": "smashes",
+            "start": 26.21,
+            "end": 26.61
+          },
+          {
+            "word": "a",
+            "start": 26.61,
+            "end": 26.77
+          },
+          {
+            "word": "chunk",
+            "start": 26.77,
+            "end": 27.01
+          },
+          {
+            "word": "of",
+            "start": 27.01,
+            "end": 27.09
+          },
+          {
+            "word": "wall,",
+            "start": 27.09,
+            "end": 27.57
+          },
+          {
+            "word": "swirls",
+            "start": 27.57,
+            "end": 27.97
+          },
+          {
+            "word": "it",
+            "start": 27.97,
+            "end": 28.13
+          },
+          {
+            "word": "in",
+            "start": 28.13,
+            "end": 28.21
+          },
+          {
+            "word": "a",
+            "start": 28.21,
+            "end": 28.29
+          },
+          {
+            "word": "pan,",
+            "start": 28.29,
+            "end": 28.69
+          },
+          {
+            "word": "and",
+            "start": 28.69,
+            "end": 28.85
+          },
+          {
+            "word": "gold",
+            "start": 28.85,
+            "end": 29.17
+          },
+          {
+            "word": "flakes",
+            "start": 29.17,
+            "end": 29.53
+          },
+          {
+            "word": "spin",
+            "start": 29.57,
+            "end": 29.93
+          },
+          {
+            "word": "to",
+            "start": 29.97,
+            "end": 30.05
+          },
+          {
+            "word": "the",
+            "start": 30.05,
+            "end": 30.13
+          },
+          {
+            "word": "bottom.",
+            "start": 30.13,
+            "end": 30.61
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 52,
+          "timestamp": 28.131,
+          "filename": "keyframe_0052_00-28-131.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 30.61,
+        "end": 33.53,
+        "text": "But under his magnifying glass, every flake is flat.",
+        "words": [
+          {
+            "word": "But",
+            "start": 30.61,
+            "end": 30.77
+          },
+          {
+            "word": "under",
+            "start": 30.77,
+            "end": 30.93
+          },
+          {
+            "word": "his",
+            "start": 30.93,
+            "end": 31.09
+          },
+          {
+            "word": "magnifying",
+            "start": 31.09,
+            "end": 31.65
+          },
+          {
+            "word": "glass,",
+            "start": 31.65,
+            "end": 32.13
+          },
+          {
+            "word": "every",
+            "start": 32.13,
+            "end": 32.33
+          },
+          {
+            "word": "flake",
+            "start": 32.37,
+            "end": 32.81
+          },
+          {
+            "word": "is",
+            "start": 32.85,
+            "end": 33.01
+          },
+          {
+            "word": "flat.",
+            "start": 33.01,
+            "end": 33.53
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 59,
+          "timestamp": 31.864,
+          "filename": "keyframe_0059_00-31-864.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 33.57,
+        "end": 35.65,
+        "text": "Somebody shot this gold into the wall.",
+        "words": [
+          {
+            "word": "Somebody",
+            "start": 33.57,
+            "end": 33.97
+          },
+          {
+            "word": "shot",
+            "start": 33.97,
+            "end": 34.29
+          },
+          {
+            "word": "this",
+            "start": 34.29,
+            "end": 34.49
+          },
+          {
+            "word": "gold",
+            "start": 34.53,
+            "end": 34.85
+          },
+          {
+            "word": "into",
+            "start": 34.85,
+            "end": 35.05
+          },
+          {
+            "word": "the",
+            "start": 35.09,
+            "end": 35.17
+          },
+          {
+            "word": "wall.",
+            "start": 35.17,
+            "end": 35.65
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 64,
+          "timestamp": 34.531,
+          "filename": "keyframe_0064_00-34-530.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 35.65,
+        "end": 37.25,
+        "text": "But the rich guy just laughs.",
+        "words": [
+          {
+            "word": "But",
+            "start": 35.65,
+            "end": 35.81
+          },
+          {
+            "word": "the",
+            "start": 35.81,
+            "end": 35.89
+          },
+          {
+            "word": "rich",
+            "start": 35.89,
+            "end": 36.13
+          },
+          {
+            "word": "guy",
+            "start": 36.13,
+            "end": 36.37
+          },
+          {
+            "word": "just",
+            "start": 36.37,
+            "end": 36.57
+          },
+          {
+            "word": "laughs.",
+            "start": 36.61,
+            "end": 37.25
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 68,
+          "timestamp": 36.664,
+          "filename": "keyframe_0068_00-36-663.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 37.25,
+        "end": 39.49,
+        "text": "Why would anyone shoot gold into a wall?",
+        "words": [
+          {
+            "word": "Why",
+            "start": 37.25,
+            "end": 37.49
+          },
+          {
+            "word": "would",
+            "start": 37.49,
+            "end": 37.65
+          },
+          {
+            "word": "anyone",
+            "start": 37.65,
+            "end": 38.05
+          },
+          {
+            "word": "shoot",
+            "start": 38.05,
+            "end": 38.37
+          },
+          {
+            "word": "gold",
+            "start": 38.37,
+            "end": 38.77
+          },
+          {
+            "word": "into",
+            "start": 38.77,
+            "end": 38.93
+          },
+          {
+            "word": "a",
+            "start": 38.93,
+            "end": 39.09
+          },
+          {
+            "word": "wall?",
+            "start": 39.09,
+            "end": 39.49
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 71,
+          "timestamp": 38.264,
+          "filename": "keyframe_0071_00-38-263.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 39.49,
+        "end": 40.41,
+        "text": "That's insane.",
+        "words": [
+          {
+            "word": "That's",
+            "start": 39.49,
+            "end": 39.81
+          },
+          {
+            "word": "insane.",
+            "start": 39.81,
+            "end": 40.41
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 74,
+          "timestamp": 39.864,
+          "filename": "keyframe_0074_00-39-863.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 40.45,
+        "end": 41.61,
+        "text": "And his buddy nods.",
+        "words": [
+          {
+            "word": "And",
+            "start": 40.45,
+            "end": 40.61
+          },
+          {
+            "word": "his",
+            "start": 40.61,
+            "end": 40.69
+          },
+          {
+            "word": "buddy",
+            "start": 40.69,
+            "end": 41.09
+          },
+          {
+            "word": "nods.",
+            "start": 41.09,
+            "end": 41.61
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 76,
+          "timestamp": 40.93,
+          "filename": "keyframe_0076_00-40-930.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 41.65,
+        "end": 43.05,
+        "text": "Completely insane.",
+        "words": [
+          {
+            "word": "Completely",
+            "start": 41.65,
+            "end": 42.37
+          },
+          {
+            "word": "insane.",
+            "start": 42.37,
+            "end": 43.05
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 79,
+          "timestamp": 42.53,
+          "filename": "keyframe_0079_00-42-530.png"
+        }
+      },
+      {
+        "id": 17,
+        "start": 43.09,
+        "end": 49.25,
+        "text": "So, the rich guy pays up, and while those two bullet with the money, he stays behind and pulls a stick of dynamite out of his suit.",
+        "words": [
+          {
+            "word": "So,",
+            "start": 43.09,
+            "end": 43.33
+          },
+          {
+            "word": "the",
+            "start": 43.33,
+            "end": 43.49
+          },
+          {
+            "word": "rich",
+            "start": 43.49,
+            "end": 43.73
+          },
+          {
+            "word": "guy",
+            "start": 43.73,
+            "end": 43.97
+          },
+          {
+            "word": "pays",
+            "start": 43.97,
+            "end": 44.29
+          },
+          {
+            "word": "up,",
+            "start": 44.29,
+            "end": 44.53
+          },
+          {
+            "word": "and",
+            "start": 44.53,
+            "end": 44.69
+          },
+          {
+            "word": "while",
+            "start": 44.69,
+            "end": 44.85
+          },
+          {
+            "word": "those",
+            "start": 44.85,
+            "end": 45.01
+          },
+          {
+            "word": "two",
+            "start": 45.01,
+            "end": 45.17
+          },
+          {
+            "word": "bullet",
+            "start": 45.17,
+            "end": 45.65
+          },
+          {
+            "word": "with",
+            "start": 45.65,
+            "end": 45.73
+          },
+          {
+            "word": "the",
+            "start": 45.73,
+            "end": 45.81
+          },
+          {
+            "word": "money,",
+            "start": 45.81,
+            "end": 46.21
+          },
+          {
+            "word": "he",
+            "start": 46.21,
+            "end": 46.37
+          },
+          {
+            "word": "stays",
+            "start": 46.37,
+            "end": 46.69
+          },
+          {
+            "word": "behind",
+            "start": 46.69,
+            "end": 47.01
+          },
+          {
+            "word": "and",
+            "start": 47.01,
+            "end": 47.17
+          },
+          {
+            "word": "pulls",
+            "start": 47.17,
+            "end": 47.41
+          },
+          {
+            "word": "a",
+            "start": 47.41,
+            "end": 47.57
+          },
+          {
+            "word": "stick",
+            "start": 47.57,
+            "end": 47.81
+          },
+          {
+            "word": "of",
+            "start": 47.81,
+            "end": 47.89
+          },
+          {
+            "word": "dynamite",
+            "start": 47.89,
+            "end": 48.53
+          },
+          {
+            "word": "out",
+            "start": 48.53,
+            "end": 48.61
+          },
+          {
+            "word": "of",
+            "start": 48.61,
+            "end": 48.69
+          },
+          {
+            "word": "his",
+            "start": 48.69,
+            "end": 48.85
+          },
+          {
+            "word": "suit.",
+            "start": 48.85,
+            "end": 49.25
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 86,
+          "timestamp": 46.363,
+          "filename": "keyframe_0086_00-46-363.png"
+        }
+      },
+      {
+        "id": 18,
+        "start": 49.25,
+        "end": 51.1,
+        "text": "He's never mined a day in his life.",
+        "words": [
+          {
+            "word": "He's",
+            "start": 49.25,
+            "end": 49.49
+          },
+          {
+            "word": "never",
+            "start": 49.49,
+            "end": 49.69
+          },
+          {
+            "word": "mined",
+            "start": 49.73,
+            "end": 50.17
+          },
+          {
+            "word": "a",
+            "start": 50.21,
+            "end": 50.37
+          },
+          {
+            "word": "day",
+            "start": 50.37,
+            "end": 50.53
+          },
+          {
+            "word": "in",
+            "start": 50.53,
+            "end": 50.61
+          },
+          {
+            "word": "his",
+            "start": 50.61,
+            "end": 50.77
+          },
+          {
+            "word": "life.",
+            "start": 50.77,
+            "end": 51.1
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 93,
+          "timestamp": 50.096,
+          "filename": "keyframe_0093_00-50-096.png"
+        }
+      },
+      {
+        "id": 19,
+        "start": 51.1,
+        "end": 55.02,
+        "text": "So he just lights it, tosses it down the tunnel like a firecracker, and runs.",
+        "words": [
+          {
+            "word": "So",
+            "start": 51.1,
+            "end": 51.3
+          },
+          {
+            "word": "he",
+            "start": 51.34,
+            "end": 51.42
+          },
+          {
+            "word": "just",
+            "start": 51.42,
+            "end": 51.58
+          },
+          {
+            "word": "lights",
+            "start": 51.58,
+            "end": 51.9
+          },
+          {
+            "word": "it,",
+            "start": 51.9,
+            "end": 52.14
+          },
+          {
+            "word": "tosses",
+            "start": 52.14,
+            "end": 52.54
+          },
+          {
+            "word": "it",
+            "start": 52.54,
+            "end": 52.62
+          },
+          {
+            "word": "down",
+            "start": 52.62,
+            "end": 52.78
+          },
+          {
+            "word": "the",
+            "start": 52.78,
+            "end": 52.86
+          },
+          {
+            "word": "tunnel",
+            "start": 52.86,
+            "end": 53.26
+          },
+          {
+            "word": "like",
+            "start": 53.26,
+            "end": 53.42
+          },
+          {
+            "word": "a",
+            "start": 53.42,
+            "end": 53.5
+          },
+          {
+            "word": "firecracker,",
+            "start": 53.5,
+            "end": 54.3
+          },
+          {
+            "word": "and",
+            "start": 54.3,
+            "end": 54.46
+          },
+          {
+            "word": "runs.",
+            "start": 54.46,
+            "end": 55.02
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 99,
+          "timestamp": 53.296,
+          "filename": "keyframe_0099_00-53-295.png"
+        }
+      },
+      {
+        "id": 20,
+        "start": 55.02,
+        "end": 61.06,
+        "text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+        "words": [
+          {
+            "word": "And",
+            "start": 55.02,
+            "end": 55.18
+          },
+          {
+            "word": "when",
+            "start": 55.18,
+            "end": 55.34
+          },
+          {
+            "word": "the",
+            "start": 55.34,
+            "end": 55.42
+          },
+          {
+            "word": "dust",
+            "start": 55.42,
+            "end": 55.74
+          },
+          {
+            "word": "clears,",
+            "start": 55.74,
+            "end": 56.22
+          },
+          {
+            "word": "there's",
+            "start": 56.22,
+            "end": 56.38
+          },
+          {
+            "word": "a",
+            "start": 56.38,
+            "end": 56.54
+          },
+          {
+            "word": "vein",
+            "start": 56.54,
+            "end": 56.86
+          },
+          {
+            "word": "of",
+            "start": 56.86,
+            "end": 57.06
+          },
+          {
+            "word": "real",
+            "start": 57.1,
+            "end": 57.3
+          },
+          {
+            "word": "gold",
+            "start": 57.34,
+            "end": 57.78
+          },
+          {
+            "word": "as",
+            "start": 57.82,
+            "end": 57.98
+          },
+          {
+            "word": "thick",
+            "start": 57.98,
+            "end": 58.22
+          },
+          {
+            "word": "as",
+            "start": 58.22,
+            "end": 58.38
+          },
+          {
+            "word": "your",
+            "start": 58.38,
+            "end": 58.54
+          },
+          {
+            "word": "arm,",
+            "start": 58.54,
+            "end": 58.98
+          },
+          {
+            "word": "10",
+            "start": 59.02,
+            "end": 59.26
+          },
+          {
+            "word": "feet",
+            "start": 59.26,
+            "end": 59.58
+          },
+          {
+            "word": "past",
+            "start": 59.58,
+            "end": 59.82
+          },
+          {
+            "word": "where",
+            "start": 59.82,
+            "end": 59.98
+          },
+          {
+            "word": "the",
+            "start": 59.98,
+            "end": 60.14
+          },
+          {
+            "word": "last",
+            "start": 60.14,
+            "end": 60.3
+          },
+          {
+            "word": "guy",
+            "start": 60.3,
+            "end": 60.54
+          },
+          {
+            "word": "gave",
+            "start": 60.54,
+            "end": 60.7
+          },
+          {
+            "word": "up.",
+            "start": 60.7,
+            "end": 61.06
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 108,
+          "timestamp": 58.096,
+          "filename": "keyframe_0108_00-58-095.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:20",
+    "transcription": "00:00:10",
+    "total": "00:00:30",
+    "keyframes_extraction_seconds": 20.18,
+    "transcription_seconds": 10.54,
+    "total_seconds": 30.72
+  }
+}
