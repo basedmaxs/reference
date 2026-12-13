@@ -1,0 +1,3104 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_Why_Humans_Can_t_Pick_Random_Numbers.webm",
+  "analysis_time": "2026-12-12T12:10:57.192136",
+  "video_info": {
+    "duration": 47.032,
+    "keyframe_count": 88,
+    "segment_count": 13
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 31.28,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 9.82,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 16.97,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 3.7,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 9.5,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 3.74,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 4.82,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.267,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 5.87,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 10.09,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.333,
+      "timestamp_formatted": "00:05.333",
+      "filename": "keyframe_0010_00-05-333.png",
+      "filepath": "keyframes/keyframe_0010_00-05-333.png",
+      "change_percentage": 21.67,
+      "transcript_context": [
+        {
+          "text": "If you ever fake a number, there's a way to tell a human made it up.",
+          "start": 0.0,
+          "end": 3.52
+        },
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.866,
+      "timestamp_formatted": "00:05.866",
+      "filename": "keyframe_0011_00-05-866.png",
+      "filepath": "keyframes/keyframe_0011_00-05-866.png",
+      "change_percentage": 39.41,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.4,
+      "timestamp_formatted": "00:06.399",
+      "filename": "keyframe_0012_00-06-399.png",
+      "filepath": "keyframes/keyframe_0012_00-06-399.png",
+      "change_percentage": 25.83,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 6.933,
+      "timestamp_formatted": "00:06.933",
+      "filename": "keyframe_0013_00-06-933.png",
+      "filepath": "keyframes/keyframe_0013_00-06-933.png",
+      "change_percentage": 15.73,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.466,
+      "timestamp_formatted": "00:07.466",
+      "filename": "keyframe_0014_00-07-466.png",
+      "filepath": "keyframes/keyframe_0014_00-07-466.png",
+      "change_percentage": 10.07,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.0,
+      "timestamp_formatted": "00:07.999",
+      "filename": "keyframe_0015_00-07-999.png",
+      "filepath": "keyframes/keyframe_0015_00-07-999.png",
+      "change_percentage": 11.15,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.533,
+      "timestamp_formatted": "00:08.533",
+      "filename": "keyframe_0016_00-08-533.png",
+      "filepath": "keyframes/keyframe_0016_00-08-533.png",
+      "change_percentage": 19.1,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.066,
+      "timestamp_formatted": "00:09.066",
+      "filename": "keyframe_0017_00-09-066.png",
+      "filepath": "keyframes/keyframe_0017_00-09-066.png",
+      "change_percentage": 15.84,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.6,
+      "timestamp_formatted": "00:09.599",
+      "filename": "keyframe_0018_00-09-599.png",
+      "filepath": "keyframes/keyframe_0018_00-09-599.png",
+      "change_percentage": 11.23,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.133,
+      "timestamp_formatted": "00:10.132",
+      "filename": "keyframe_0019_00-10-132.png",
+      "filepath": "keyframes/keyframe_0019_00-10-132.png",
+      "change_percentage": 4.65,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.666,
+      "timestamp_formatted": "00:10.666",
+      "filename": "keyframe_0020_00-10-666.png",
+      "filepath": "keyframes/keyframe_0020_00-10-666.png",
+      "change_percentage": 11.81,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.2,
+      "timestamp_formatted": "00:11.199",
+      "filename": "keyframe_0021_00-11-199.png",
+      "filepath": "keyframes/keyframe_0021_00-11-199.png",
+      "change_percentage": 5.85,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.733,
+      "timestamp_formatted": "00:11.732",
+      "filename": "keyframe_0022_00-11-732.png",
+      "filepath": "keyframes/keyframe_0022_00-11-732.png",
+      "change_percentage": 8.1,
+      "transcript_context": [
+        {
+          "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+          "start": 3.52,
+          "end": 9.96
+        },
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.266,
+      "timestamp_formatted": "00:12.266",
+      "filename": "keyframe_0023_00-12-266.png",
+      "filepath": "keyframes/keyframe_0023_00-12-266.png",
+      "change_percentage": 20.24,
+      "transcript_context": [
+        {
+          "text": "But how?",
+          "start": 10.0,
+          "end": 10.6
+        },
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.8,
+      "timestamp_formatted": "00:12.799",
+      "filename": "keyframe_0024_00-12-799.png",
+      "filepath": "keyframes/keyframe_0024_00-12-799.png",
+      "change_percentage": 25.12,
+      "transcript_context": [
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.333,
+      "timestamp_formatted": "00:13.332",
+      "filename": "keyframe_0025_00-13-332.png",
+      "filepath": "keyframes/keyframe_0025_00-13-332.png",
+      "change_percentage": 25.63,
+      "transcript_context": [
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.866,
+      "timestamp_formatted": "00:13.866",
+      "filename": "keyframe_0026_00-13-866.png",
+      "filepath": "keyframes/keyframe_0026_00-13-866.png",
+      "change_percentage": 21.49,
+      "transcript_context": [
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.4,
+      "timestamp_formatted": "00:14.399",
+      "filename": "keyframe_0027_00-14-399.png",
+      "filepath": "keyframes/keyframe_0027_00-14-399.png",
+      "change_percentage": 4.08,
+      "transcript_context": [
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 14.933,
+      "timestamp_formatted": "00:14.932",
+      "filename": "keyframe_0028_00-14-932.png",
+      "filepath": "keyframes/keyframe_0028_00-14-932.png",
+      "change_percentage": 10.96,
+      "transcript_context": [
+        {
+          "text": "Well, picture a building with 19 floors.",
+          "start": 10.64,
+          "end": 13.16
+        },
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.466,
+      "timestamp_formatted": "00:15.466",
+      "filename": "keyframe_0029_00-15-466.png",
+      "filepath": "keyframes/keyframe_0029_00-15-466.png",
+      "change_percentage": 15.34,
+      "transcript_context": [
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 15.999,
+      "timestamp_formatted": "00:15.999",
+      "filename": "keyframe_0030_00-15-999.png",
+      "filepath": "keyframes/keyframe_0030_00-15-999.png",
+      "change_percentage": 9.17,
+      "transcript_context": [
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.533,
+      "timestamp_formatted": "00:16.532",
+      "filename": "keyframe_0031_00-16-532.png",
+      "filepath": "keyframes/keyframe_0031_00-16-532.png",
+      "change_percentage": 3.0,
+      "transcript_context": [
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.066,
+      "timestamp_formatted": "00:17.066",
+      "filename": "keyframe_0032_00-17-066.png",
+      "filepath": "keyframes/keyframe_0032_00-17-066.png",
+      "change_percentage": 4.05,
+      "transcript_context": [
+        {
+          "text": "Step into the elevator and look at the buttons.",
+          "start": 13.2,
+          "end": 15.32
+        },
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.599,
+      "timestamp_formatted": "00:17.599",
+      "filename": "keyframe_0033_00-17-599.png",
+      "filepath": "keyframes/keyframe_0033_00-17-599.png",
+      "change_percentage": 7.95,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.133,
+      "timestamp_formatted": "00:18.132",
+      "filename": "keyframe_0034_00-18-132.png",
+      "filepath": "keyframes/keyframe_0034_00-18-132.png",
+      "change_percentage": 9.02,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.666,
+      "timestamp_formatted": "00:18.666",
+      "filename": "keyframe_0035_00-18-666.png",
+      "filepath": "keyframes/keyframe_0035_00-18-666.png",
+      "change_percentage": 4.7,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.199,
+      "timestamp_formatted": "00:19.199",
+      "filename": "keyframe_0036_00-19-199.png",
+      "filepath": "keyframes/keyframe_0036_00-19-199.png",
+      "change_percentage": 4.13,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.733,
+      "timestamp_formatted": "00:19.732",
+      "filename": "keyframe_0037_00-19-732.png",
+      "filepath": "keyframes/keyframe_0037_00-19-732.png",
+      "change_percentage": 6.24,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.266,
+      "timestamp_formatted": "00:20.265",
+      "filename": "keyframe_0038_00-20-265.png",
+      "filepath": "keyframes/keyframe_0038_00-20-265.png",
+      "change_percentage": 7.08,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.799,
+      "timestamp_formatted": "00:20.799",
+      "filename": "keyframe_0039_00-20-799.png",
+      "filepath": "keyframes/keyframe_0039_00-20-799.png",
+      "change_percentage": 1.94,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.333,
+      "timestamp_formatted": "00:21.332",
+      "filename": "keyframe_0040_00-21-332.png",
+      "filepath": "keyframes/keyframe_0040_00-21-332.png",
+      "change_percentage": 2.52,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.866,
+      "timestamp_formatted": "00:21.865",
+      "filename": "keyframe_0041_00-21-865.png",
+      "filepath": "keyframes/keyframe_0041_00-21-865.png",
+      "change_percentage": 3.15,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.399,
+      "timestamp_formatted": "00:22.399",
+      "filename": "keyframe_0042_00-22-399.png",
+      "filepath": "keyframes/keyframe_0042_00-22-399.png",
+      "change_percentage": 7.62,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 22.933,
+      "timestamp_formatted": "00:22.932",
+      "filename": "keyframe_0043_00-22-932.png",
+      "filepath": "keyframes/keyframe_0043_00-22-932.png",
+      "change_percentage": 8.63,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.466,
+      "timestamp_formatted": "00:23.465",
+      "filename": "keyframe_0044_00-23-465.png",
+      "filepath": "keyframes/keyframe_0044_00-23-465.png",
+      "change_percentage": 10.19,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 23.999,
+      "timestamp_formatted": "00:23.999",
+      "filename": "keyframe_0045_00-23-999.png",
+      "filepath": "keyframes/keyframe_0045_00-23-999.png",
+      "change_percentage": 15.35,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.533,
+      "timestamp_formatted": "00:24.532",
+      "filename": "keyframe_0046_00-24-532.png",
+      "filepath": "keyframes/keyframe_0046_00-24-532.png",
+      "change_percentage": 13.29,
+      "transcript_context": [
+        {
+          "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+          "start": 15.36,
+          "end": 22.68
+        },
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.066,
+      "timestamp_formatted": "00:25.065",
+      "filename": "keyframe_0047_00-25-065.png",
+      "filepath": "keyframes/keyframe_0047_00-25-065.png",
+      "change_percentage": 23.71,
+      "transcript_context": [
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.599,
+      "timestamp_formatted": "00:25.599",
+      "filename": "keyframe_0048_00-25-599.png",
+      "filepath": "keyframes/keyframe_0048_00-25-599.png",
+      "change_percentage": 38.94,
+      "transcript_context": [
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.132,
+      "timestamp_formatted": "00:26.132",
+      "filename": "keyframe_0049_00-26-132.png",
+      "filepath": "keyframes/keyframe_0049_00-26-132.png",
+      "change_percentage": 28.67,
+      "transcript_context": [
+        {
+          "text": "That's more than half the buttons!",
+          "start": 22.72,
+          "end": 24.36
+        },
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.666,
+      "timestamp_formatted": "00:26.665",
+      "filename": "keyframe_0050_00-26-665.png",
+      "filepath": "keyframes/keyframe_0050_00-26-665.png",
+      "change_percentage": 19.9,
+      "transcript_context": [
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.199,
+      "timestamp_formatted": "00:27.199",
+      "filename": "keyframe_0051_00-27-199.png",
+      "filepath": "keyframes/keyframe_0051_00-27-199.png",
+      "change_percentage": 17.89,
+      "transcript_context": [
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.732,
+      "timestamp_formatted": "00:27.732",
+      "filename": "keyframe_0052_00-27-732.png",
+      "filepath": "keyframes/keyframe_0052_00-27-732.png",
+      "change_percentage": 13.15,
+      "transcript_context": [
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.266,
+      "timestamp_formatted": "00:28.265",
+      "filename": "keyframe_0053_00-28-265.png",
+      "filepath": "keyframes/keyframe_0053_00-28-265.png",
+      "change_percentage": 5.12,
+      "transcript_context": [
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.799,
+      "timestamp_formatted": "00:28.799",
+      "filename": "keyframe_0054_00-28-799.png",
+      "filepath": "keyframes/keyframe_0054_00-28-799.png",
+      "change_percentage": 1.54,
+      "transcript_context": [
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.332,
+      "timestamp_formatted": "00:29.332",
+      "filename": "keyframe_0055_00-29-332.png",
+      "filepath": "keyframes/keyframe_0055_00-29-332.png",
+      "change_percentage": 5.88,
+      "transcript_context": [
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 29.866,
+      "timestamp_formatted": "00:29.865",
+      "filename": "keyframe_0056_00-29-865.png",
+      "filepath": "keyframes/keyframe_0056_00-29-865.png",
+      "change_percentage": 7.95,
+      "transcript_context": [
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.399,
+      "timestamp_formatted": "00:30.398",
+      "filename": "keyframe_0057_00-30-398.png",
+      "filepath": "keyframes/keyframe_0057_00-30-398.png",
+      "change_percentage": 6.88,
+      "transcript_context": [
+        {
+          "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+          "start": 24.48,
+          "end": 28.84
+        },
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 30.932,
+      "timestamp_formatted": "00:30.932",
+      "filename": "keyframe_0058_00-30-932.png",
+      "filepath": "keyframes/keyframe_0058_00-30-932.png",
+      "change_percentage": 6.88,
+      "transcript_context": [
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.466,
+      "timestamp_formatted": "00:31.465",
+      "filename": "keyframe_0059_00-31-465.png",
+      "filepath": "keyframes/keyframe_0059_00-31-465.png",
+      "change_percentage": 5.59,
+      "transcript_context": [
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 31.999,
+      "timestamp_formatted": "00:31.998",
+      "filename": "keyframe_0060_00-31-998.png",
+      "filepath": "keyframes/keyframe_0060_00-31-998.png",
+      "change_percentage": 8.9,
+      "transcript_context": [
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.532,
+      "timestamp_formatted": "00:32.532",
+      "filename": "keyframe_0061_00-32-532.png",
+      "filepath": "keyframes/keyframe_0061_00-32-532.png",
+      "change_percentage": 16.81,
+      "transcript_context": [
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.066,
+      "timestamp_formatted": "00:33.065",
+      "filename": "keyframe_0062_00-33-065.png",
+      "filepath": "keyframes/keyframe_0062_00-33-065.png",
+      "change_percentage": 20.87,
+      "transcript_context": [
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.599,
+      "timestamp_formatted": "00:33.598",
+      "filename": "keyframe_0063_00-33-598.png",
+      "filepath": "keyframes/keyframe_0063_00-33-598.png",
+      "change_percentage": 12.18,
+      "transcript_context": [
+        {
+          "text": "On top of that, real randomness is streaky.",
+          "start": 28.85,
+          "end": 31.65
+        },
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.132,
+      "timestamp_formatted": "00:34.132",
+      "filename": "keyframe_0064_00-34-132.png",
+      "filepath": "keyframes/keyframe_0064_00-34-132.png",
+      "change_percentage": 25.02,
+      "transcript_context": [
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.666,
+      "timestamp_formatted": "00:34.665",
+      "filename": "keyframe_0065_00-34-665.png",
+      "filepath": "keyframes/keyframe_0065_00-34-665.png",
+      "change_percentage": 22.73,
+      "transcript_context": [
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.199,
+      "timestamp_formatted": "00:35.198",
+      "filename": "keyframe_0066_00-35-198.png",
+      "filepath": "keyframes/keyframe_0066_00-35-198.png",
+      "change_percentage": 5.2,
+      "transcript_context": [
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.732,
+      "timestamp_formatted": "00:35.732",
+      "filename": "keyframe_0067_00-35-732.png",
+      "filepath": "keyframes/keyframe_0067_00-35-732.png",
+      "change_percentage": 2.18,
+      "transcript_context": [
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.365,
+      "timestamp_formatted": "00:36.365",
+      "filename": "keyframe_0068_00-36-365.png",
+      "filepath": "keyframes/keyframe_0068_00-36-365.png",
+      "change_percentage": 1.85,
+      "transcript_context": [
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 36.899,
+      "timestamp_formatted": "00:36.898",
+      "filename": "keyframe_0069_00-36-898.png",
+      "filepath": "keyframes/keyframe_0069_00-36-898.png",
+      "change_percentage": 4.72,
+      "transcript_context": [
+        {
+          "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+          "start": 31.65,
+          "end": 35.33
+        },
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.432,
+      "timestamp_formatted": "00:37.432",
+      "filename": "keyframe_0070_00-37-432.png",
+      "filepath": "keyframes/keyframe_0070_00-37-432.png",
+      "change_percentage": 5.53,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 37.965,
+      "timestamp_formatted": "00:37.965",
+      "filename": "keyframe_0071_00-37-965.png",
+      "filepath": "keyframes/keyframe_0071_00-37-965.png",
+      "change_percentage": 13.93,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.499,
+      "timestamp_formatted": "00:38.498",
+      "filename": "keyframe_0072_00-38-498.png",
+      "filepath": "keyframes/keyframe_0072_00-38-498.png",
+      "change_percentage": 22.64,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.032,
+      "timestamp_formatted": "00:39.032",
+      "filename": "keyframe_0073_00-39-032.png",
+      "filepath": "keyframes/keyframe_0073_00-39-032.png",
+      "change_percentage": 7.86,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.565,
+      "timestamp_formatted": "00:39.565",
+      "filename": "keyframe_0074_00-39-565.png",
+      "filepath": "keyframes/keyframe_0074_00-39-565.png",
+      "change_percentage": 5.09,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.099,
+      "timestamp_formatted": "00:40.098",
+      "filename": "keyframe_0075_00-40-098.png",
+      "filepath": "keyframes/keyframe_0075_00-40-098.png",
+      "change_percentage": 10.17,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.632,
+      "timestamp_formatted": "00:40.631",
+      "filename": "keyframe_0076_00-40-631.png",
+      "filepath": "keyframes/keyframe_0076_00-40-631.png",
+      "change_percentage": 20.25,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.165,
+      "timestamp_formatted": "00:41.165",
+      "filename": "keyframe_0077_00-41-165.png",
+      "filepath": "keyframes/keyframe_0077_00-41-165.png",
+      "change_percentage": 11.87,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.699,
+      "timestamp_formatted": "00:41.698",
+      "filename": "keyframe_0078_00-41-698.png",
+      "filepath": "keyframes/keyframe_0078_00-41-698.png",
+      "change_percentage": 3.2,
+      "transcript_context": [
+        {
+          "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+          "start": 35.33,
+          "end": 40.45
+        },
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.765,
+      "timestamp_formatted": "00:42.765",
+      "filename": "keyframe_0079_00-42-765.png",
+      "filepath": "keyframes/keyframe_0079_00-42-765.png",
+      "change_percentage": 1.44,
+      "transcript_context": [
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 43.299,
+      "timestamp_formatted": "00:43.298",
+      "filename": "keyframe_0080_00-43-298.png",
+      "filepath": "keyframes/keyframe_0080_00-43-298.png",
+      "change_percentage": 8.45,
+      "transcript_context": [
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.832,
+      "timestamp_formatted": "00:43.831",
+      "filename": "keyframe_0081_00-43-831.png",
+      "filepath": "keyframes/keyframe_0081_00-43-831.png",
+      "change_percentage": 6.5,
+      "transcript_context": [
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 44.365,
+      "timestamp_formatted": "00:44.365",
+      "filename": "keyframe_0082_00-44-365.png",
+      "filepath": "keyframes/keyframe_0082_00-44-365.png",
+      "change_percentage": 11.27,
+      "transcript_context": [
+        {
+          "text": "But truly random numbers are the opposite.",
+          "start": 40.45,
+          "end": 42.81
+        },
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.899,
+      "timestamp_formatted": "00:44.898",
+      "filename": "keyframe_0083_00-44-898.png",
+      "filepath": "keyframes/keyframe_0083_00-44-898.png",
+      "change_percentage": 17.09,
+      "transcript_context": [
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 45.432,
+      "timestamp_formatted": "00:45.431",
+      "filename": "keyframe_0084_00-45-431.png",
+      "filepath": "keyframes/keyframe_0084_00-45-431.png",
+      "change_percentage": 16.41,
+      "transcript_context": [
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.965,
+      "timestamp_formatted": "00:45.965",
+      "filename": "keyframe_0085_00-45-965.png",
+      "filepath": "keyframes/keyframe_0085_00-45-965.png",
+      "change_percentage": 19.87,
+      "transcript_context": [
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 46.498,
+      "timestamp_formatted": "00:46.498",
+      "filename": "keyframe_0086_00-46-498.png",
+      "filepath": "keyframes/keyframe_0086_00-46-498.png",
+      "change_percentage": 4.72,
+      "transcript_context": [
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 47.032,
+      "timestamp_formatted": "00:47.031",
+      "filename": "keyframe_0087_00-47-031.png",
+      "filepath": "keyframes/keyframe_0087_00-47-031.png",
+      "change_percentage": 1.3,
+      "transcript_context": [
+        {
+          "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+          "start": 42.85,
+          "end": 47.21
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "If you ever fake a number, there's a way to tell a human made it up. A man stole $2 million with fake checks, made every amount look totally random, and still got caught. But how? Well, picture a building with 19 floors. Step into the elevator and look at the buttons. Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1. That's more than half the buttons! Real numbers work like that elevator, so 1s show up way more than anything else. On top of that, real randomness is streaky. Flip a coin a hundred times, and you'll usually get six heads in a row. His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random. But truly random numbers are the opposite. So no matter how random you try to make yours, there's almost always a way to tell.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.52,
+        "text": "If you ever fake a number, there's a way to tell a human made it up.",
+        "words": [
+          {
+            "word": "If",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "you",
+            "start": 0.24,
+            "end": 0.4
+          },
+          {
+            "word": "ever",
+            "start": 0.4,
+            "end": 0.64
+          },
+          {
+            "word": "fake",
+            "start": 0.64,
+            "end": 0.96
+          },
+          {
+            "word": "a",
+            "start": 0.96,
+            "end": 1.12
+          },
+          {
+            "word": "number,",
+            "start": 1.12,
+            "end": 1.48
+          },
+          {
+            "word": "there's",
+            "start": 1.52,
+            "end": 1.68
+          },
+          {
+            "word": "a",
+            "start": 1.68,
+            "end": 1.84
+          },
+          {
+            "word": "way",
+            "start": 1.84,
+            "end": 2.0
+          },
+          {
+            "word": "to",
+            "start": 2.0,
+            "end": 2.16
+          },
+          {
+            "word": "tell",
+            "start": 2.16,
+            "end": 2.32
+          },
+          {
+            "word": "a",
+            "start": 2.32,
+            "end": 2.48
+          },
+          {
+            "word": "human",
+            "start": 2.48,
+            "end": 2.88
+          },
+          {
+            "word": "made",
+            "start": 2.88,
+            "end": 3.04
+          },
+          {
+            "word": "it",
+            "start": 3.04,
+            "end": 3.2
+          },
+          {
+            "word": "up.",
+            "start": 3.2,
+            "end": 3.52
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 3,
+          "timestamp": 1.6,
+          "filename": "keyframe_0003_00-01-599.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.52,
+        "end": 9.96,
+        "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+        "words": [
+          {
+            "word": "A",
+            "start": 3.52,
+            "end": 3.68
+          },
+          {
+            "word": "man",
+            "start": 3.68,
+            "end": 3.88
+          },
+          {
+            "word": "stole",
+            "start": 3.92,
+            "end": 4.32
+          },
+          {
+            "word": "$2",
+            "start": 4.32,
+            "end": 4.64
+          },
+          {
+            "word": "million",
+            "start": 4.64,
+            "end": 5.16
+          },
+          {
+            "word": "with",
+            "start": 5.44,
+            "end": 5.6
+          },
+          {
+            "word": "fake",
+            "start": 5.6,
+            "end": 6.0
+          },
+          {
+            "word": "checks,",
+            "start": 6.0,
+            "end": 6.52
+          },
+          {
+            "word": "made",
+            "start": 6.56,
+            "end": 6.76
+          },
+          {
+            "word": "every",
+            "start": 6.8,
+            "end": 7.0
+          },
+          {
+            "word": "amount",
+            "start": 7.04,
+            "end": 7.4
+          },
+          {
+            "word": "look",
+            "start": 7.44,
+            "end": 7.64
+          },
+          {
+            "word": "totally",
+            "start": 7.68,
+            "end": 8.08
+          },
+          {
+            "word": "random,",
+            "start": 8.08,
+            "end": 8.64
+          },
+          {
+            "word": "and",
+            "start": 8.64,
+            "end": 8.84
+          },
+          {
+            "word": "still",
+            "start": 8.88,
+            "end": 9.08
+          },
+          {
+            "word": "got",
+            "start": 9.12,
+            "end": 9.32
+          },
+          {
+            "word": "caught.",
+            "start": 9.36,
+            "end": 9.96
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 13,
+          "timestamp": 6.933,
+          "filename": "keyframe_0013_00-06-933.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 10.0,
+        "end": 10.6,
+        "text": "But how?",
+        "words": [
+          {
+            "word": "But",
+            "start": 10.0,
+            "end": 10.16
+          },
+          {
+            "word": "how?",
+            "start": 10.16,
+            "end": 10.6
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 19,
+          "timestamp": 10.133,
+          "filename": "keyframe_0019_00-10-132.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 10.64,
+        "end": 13.16,
+        "text": "Well, picture a building with 19 floors.",
+        "words": [
+          {
+            "word": "Well,",
+            "start": 10.64,
+            "end": 11.04
+          },
+          {
+            "word": "picture",
+            "start": 11.04,
+            "end": 11.36
+          },
+          {
+            "word": "a",
+            "start": 11.36,
+            "end": 11.52
+          },
+          {
+            "word": "building",
+            "start": 11.52,
+            "end": 11.84
+          },
+          {
+            "word": "with",
+            "start": 11.84,
+            "end": 12.0
+          },
+          {
+            "word": "19",
+            "start": 12.0,
+            "end": 12.48
+          },
+          {
+            "word": "floors.",
+            "start": 12.48,
+            "end": 13.16
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 22,
+          "timestamp": 11.733,
+          "filename": "keyframe_0022_00-11-732.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 13.2,
+        "end": 15.32,
+        "text": "Step into the elevator and look at the buttons.",
+        "words": [
+          {
+            "word": "Step",
+            "start": 13.2,
+            "end": 13.44
+          },
+          {
+            "word": "into",
+            "start": 13.44,
+            "end": 13.6
+          },
+          {
+            "word": "the",
+            "start": 13.6,
+            "end": 13.76
+          },
+          {
+            "word": "elevator",
+            "start": 13.76,
+            "end": 14.24
+          },
+          {
+            "word": "and",
+            "start": 14.24,
+            "end": 14.4
+          },
+          {
+            "word": "look",
+            "start": 14.4,
+            "end": 14.56
+          },
+          {
+            "word": "at",
+            "start": 14.56,
+            "end": 14.64
+          },
+          {
+            "word": "the",
+            "start": 14.64,
+            "end": 14.8
+          },
+          {
+            "word": "buttons.",
+            "start": 14.8,
+            "end": 15.32
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 27,
+          "timestamp": 14.4,
+          "filename": "keyframe_0027_00-14-399.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 15.36,
+        "end": 22.68,
+        "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+        "words": [
+          {
+            "word": "Floors",
+            "start": 15.36,
+            "end": 15.76
+          },
+          {
+            "word": "2",
+            "start": 15.76,
+            "end": 16.08
+          },
+          {
+            "word": "through",
+            "start": 16.08,
+            "end": 16.28
+          },
+          {
+            "word": "9",
+            "start": 16.32,
+            "end": 16.68
+          },
+          {
+            "word": "each",
+            "start": 16.72,
+            "end": 16.96
+          },
+          {
+            "word": "start",
+            "start": 16.96,
+            "end": 17.16
+          },
+          {
+            "word": "with",
+            "start": 17.2,
+            "end": 17.36
+          },
+          {
+            "word": "a",
+            "start": 17.36,
+            "end": 17.52
+          },
+          {
+            "word": "different",
+            "start": 17.52,
+            "end": 17.72
+          },
+          {
+            "word": "number,",
+            "start": 17.76,
+            "end": 18.2
+          },
+          {
+            "word": "but",
+            "start": 18.24,
+            "end": 18.4
+          },
+          {
+            "word": "floor",
+            "start": 18.4,
+            "end": 18.8
+          },
+          {
+            "word": "1",
+            "start": 18.8,
+            "end": 19.16
+          },
+          {
+            "word": "and",
+            "start": 19.2,
+            "end": 19.36
+          },
+          {
+            "word": "10",
+            "start": 19.36,
+            "end": 19.8
+          },
+          {
+            "word": "all",
+            "start": 19.92,
+            "end": 20.08
+          },
+          {
+            "word": "the",
+            "start": 20.08,
+            "end": 20.16
+          },
+          {
+            "word": "way",
+            "start": 20.16,
+            "end": 20.32
+          },
+          {
+            "word": "up",
+            "start": 20.32,
+            "end": 20.4
+          },
+          {
+            "word": "to",
+            "start": 20.4,
+            "end": 20.56
+          },
+          {
+            "word": "19",
+            "start": 20.56,
+            "end": 21.08
+          },
+          {
+            "word": "all",
+            "start": 21.28,
+            "end": 21.48
+          },
+          {
+            "word": "start",
+            "start": 21.52,
+            "end": 21.72
+          },
+          {
+            "word": "with",
+            "start": 21.84,
+            "end": 22.0
+          },
+          {
+            "word": "a",
+            "start": 22.0,
+            "end": 22.16
+          },
+          {
+            "word": "1.",
+            "start": 22.16,
+            "end": 22.68
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 36,
+          "timestamp": 19.199,
+          "filename": "keyframe_0036_00-19-199.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 22.72,
+        "end": 24.36,
+        "text": "That's more than half the buttons!",
+        "words": [
+          {
+            "word": "That's",
+            "start": 22.72,
+            "end": 22.96
+          },
+          {
+            "word": "more",
+            "start": 22.96,
+            "end": 23.12
+          },
+          {
+            "word": "than",
+            "start": 23.12,
+            "end": 23.28
+          },
+          {
+            "word": "half",
+            "start": 23.28,
+            "end": 23.6
+          },
+          {
+            "word": "the",
+            "start": 23.6,
+            "end": 23.76
+          },
+          {
+            "word": "buttons!",
+            "start": 23.76,
+            "end": 24.36
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 44,
+          "timestamp": 23.466,
+          "filename": "keyframe_0044_00-23-465.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 24.48,
+        "end": 28.84,
+        "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+        "words": [
+          {
+            "word": "Real",
+            "start": 24.48,
+            "end": 24.72
+          },
+          {
+            "word": "numbers",
+            "start": 24.72,
+            "end": 25.12
+          },
+          {
+            "word": "work",
+            "start": 25.12,
+            "end": 25.32
+          },
+          {
+            "word": "like",
+            "start": 25.36,
+            "end": 25.52
+          },
+          {
+            "word": "that",
+            "start": 25.52,
+            "end": 25.72
+          },
+          {
+            "word": "elevator,",
+            "start": 25.76,
+            "end": 26.32
+          },
+          {
+            "word": "so",
+            "start": 26.32,
+            "end": 26.52
+          },
+          {
+            "word": "1s",
+            "start": 26.56,
+            "end": 26.96
+          },
+          {
+            "word": "show",
+            "start": 26.96,
+            "end": 27.16
+          },
+          {
+            "word": "up",
+            "start": 27.2,
+            "end": 27.4
+          },
+          {
+            "word": "way",
+            "start": 27.44,
+            "end": 27.64
+          },
+          {
+            "word": "more",
+            "start": 27.68,
+            "end": 27.88
+          },
+          {
+            "word": "than",
+            "start": 27.92,
+            "end": 28.08
+          },
+          {
+            "word": "anything",
+            "start": 28.08,
+            "end": 28.4
+          },
+          {
+            "word": "else.",
+            "start": 28.4,
+            "end": 28.84
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 50,
+          "timestamp": 26.666,
+          "filename": "keyframe_0050_00-26-665.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 28.85,
+        "end": 31.65,
+        "text": "On top of that, real randomness is streaky.",
+        "words": [
+          {
+            "word": "On",
+            "start": 28.85,
+            "end": 29.17
+          },
+          {
+            "word": "top",
+            "start": 29.17,
+            "end": 29.33
+          },
+          {
+            "word": "of",
+            "start": 29.33,
+            "end": 29.49
+          },
+          {
+            "word": "that,",
+            "start": 29.49,
+            "end": 29.81
+          },
+          {
+            "word": "real",
+            "start": 29.81,
+            "end": 30.01
+          },
+          {
+            "word": "randomness",
+            "start": 30.13,
+            "end": 30.77
+          },
+          {
+            "word": "is",
+            "start": 30.77,
+            "end": 30.93
+          },
+          {
+            "word": "streaky.",
+            "start": 30.93,
+            "end": 31.65
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 57,
+          "timestamp": 30.399,
+          "filename": "keyframe_0057_00-30-398.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 31.65,
+        "end": 35.33,
+        "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+        "words": [
+          {
+            "word": "Flip",
+            "start": 31.65,
+            "end": 31.97
+          },
+          {
+            "word": "a",
+            "start": 31.97,
+            "end": 32.05
+          },
+          {
+            "word": "coin",
+            "start": 32.05,
+            "end": 32.37
+          },
+          {
+            "word": "a",
+            "start": 32.37,
+            "end": 32.53
+          },
+          {
+            "word": "hundred",
+            "start": 32.53,
+            "end": 32.85
+          },
+          {
+            "word": "times,",
+            "start": 32.85,
+            "end": 33.25
+          },
+          {
+            "word": "and",
+            "start": 33.25,
+            "end": 33.41
+          },
+          {
+            "word": "you'll",
+            "start": 33.41,
+            "end": 33.73
+          },
+          {
+            "word": "usually",
+            "start": 33.73,
+            "end": 33.97
+          },
+          {
+            "word": "get",
+            "start": 33.97,
+            "end": 34.17
+          },
+          {
+            "word": "six",
+            "start": 34.21,
+            "end": 34.45
+          },
+          {
+            "word": "heads",
+            "start": 34.45,
+            "end": 34.77
+          },
+          {
+            "word": "in",
+            "start": 34.77,
+            "end": 34.85
+          },
+          {
+            "word": "a",
+            "start": 34.85,
+            "end": 34.93
+          },
+          {
+            "word": "row.",
+            "start": 34.93,
+            "end": 35.33
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 63,
+          "timestamp": 33.599,
+          "filename": "keyframe_0063_00-33-598.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 35.33,
+        "end": 40.45,
+        "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+        "words": [
+          {
+            "word": "His",
+            "start": 35.33,
+            "end": 35.49
+          },
+          {
+            "word": "checks",
+            "start": 35.49,
+            "end": 35.89
+          },
+          {
+            "word": "mostly",
+            "start": 35.89,
+            "end": 36.21
+          },
+          {
+            "word": "began",
+            "start": 36.21,
+            "end": 36.53
+          },
+          {
+            "word": "with",
+            "start": 36.53,
+            "end": 36.69
+          },
+          {
+            "word": "a",
+            "start": 36.69,
+            "end": 36.85
+          },
+          {
+            "word": "seven,",
+            "start": 36.85,
+            "end": 37.33
+          },
+          {
+            "word": "eight,",
+            "start": 37.33,
+            "end": 37.65
+          },
+          {
+            "word": "or",
+            "start": 37.65,
+            "end": 37.81
+          },
+          {
+            "word": "nine,",
+            "start": 37.81,
+            "end": 38.21
+          },
+          {
+            "word": "and",
+            "start": 38.21,
+            "end": 38.37
+          },
+          {
+            "word": "he",
+            "start": 38.37,
+            "end": 38.45
+          },
+          {
+            "word": "avoided",
+            "start": 38.45,
+            "end": 38.93
+          },
+          {
+            "word": "doubles",
+            "start": 38.93,
+            "end": 39.33
+          },
+          {
+            "word": "to",
+            "start": 39.33,
+            "end": 39.49
+          },
+          {
+            "word": "make",
+            "start": 39.49,
+            "end": 39.65
+          },
+          {
+            "word": "them",
+            "start": 39.65,
+            "end": 39.81
+          },
+          {
+            "word": "look",
+            "start": 39.81,
+            "end": 39.97
+          },
+          {
+            "word": "random.",
+            "start": 39.97,
+            "end": 40.45
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 71,
+          "timestamp": 37.965,
+          "filename": "keyframe_0071_00-37-965.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 40.45,
+        "end": 42.81,
+        "text": "But truly random numbers are the opposite.",
+        "words": [
+          {
+            "word": "But",
+            "start": 40.45,
+            "end": 40.61
+          },
+          {
+            "word": "truly",
+            "start": 40.61,
+            "end": 41.01
+          },
+          {
+            "word": "random",
+            "start": 41.01,
+            "end": 41.41
+          },
+          {
+            "word": "numbers",
+            "start": 41.41,
+            "end": 41.81
+          },
+          {
+            "word": "are",
+            "start": 41.81,
+            "end": 41.97
+          },
+          {
+            "word": "the",
+            "start": 41.97,
+            "end": 42.13
+          },
+          {
+            "word": "opposite.",
+            "start": 42.13,
+            "end": 42.81
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 78,
+          "timestamp": 41.699,
+          "filename": "keyframe_0078_00-41-698.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 42.85,
+        "end": 47.21,
+        "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+        "words": [
+          {
+            "word": "So",
+            "start": 42.85,
+            "end": 43.05
+          },
+          {
+            "word": "no",
+            "start": 43.17,
+            "end": 43.33
+          },
+          {
+            "word": "matter",
+            "start": 43.33,
+            "end": 43.57
+          },
+          {
+            "word": "how",
+            "start": 43.57,
+            "end": 43.73
+          },
+          {
+            "word": "random",
+            "start": 43.73,
+            "end": 44.13
+          },
+          {
+            "word": "you",
+            "start": 44.13,
+            "end": 44.29
+          },
+          {
+            "word": "try",
+            "start": 44.29,
+            "end": 44.45
+          },
+          {
+            "word": "to",
+            "start": 44.45,
+            "end": 44.61
+          },
+          {
+            "word": "make",
+            "start": 44.61,
+            "end": 44.77
+          },
+          {
+            "word": "yours,",
+            "start": 44.77,
+            "end": 45.29
+          },
+          {
+            "word": "there's",
+            "start": 45.33,
+            "end": 45.57
+          },
+          {
+            "word": "almost",
+            "start": 45.57,
+            "end": 46.05
+          },
+          {
+            "word": "always",
+            "start": 46.05,
+            "end": 46.25
+          },
+          {
+            "word": "a",
+            "start": 46.37,
+            "end": 46.53
+          },
+          {
+            "word": "way",
+            "start": 46.53,
+            "end": 46.69
+          },
+          {
+            "word": "to",
+            "start": 46.69,
+            "end": 46.85
+          },
+          {
+            "word": "tell.",
+            "start": 46.85,
+            "end": 47.21
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 83,
+          "timestamp": 44.899,
+          "filename": "keyframe_0083_00-44-898.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:14",
+    "transcription": "00:00:09",
+    "total": "00:00:23",
+    "keyframes_extraction_seconds": 14.62,
+    "transcription_seconds": 9.07,
+    "total_seconds": 23.69
+  }
+}

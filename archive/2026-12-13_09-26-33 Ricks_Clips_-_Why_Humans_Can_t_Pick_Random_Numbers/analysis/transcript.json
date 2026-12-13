@@ -1,0 +1,1000 @@
+{
+  "language": "en",
+  "full_text": "If you ever fake a number, there's a way to tell a human made it up. A man stole $2 million with fake checks, made every amount look totally random, and still got caught. But how? Well, picture a building with 19 floors. Step into the elevator and look at the buttons. Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1. That's more than half the buttons! Real numbers work like that elevator, so 1s show up way more than anything else. On top of that, real randomness is streaky. Flip a coin a hundred times, and you'll usually get six heads in a row. His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random. But truly random numbers are the opposite. So no matter how random you try to make yours, there's almost always a way to tell.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.52,
+      "text": "If you ever fake a number, there's a way to tell a human made it up.",
+      "words": [
+        {
+          "word": "If",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "you",
+          "start": 0.24,
+          "end": 0.4
+        },
+        {
+          "word": "ever",
+          "start": 0.4,
+          "end": 0.64
+        },
+        {
+          "word": "fake",
+          "start": 0.64,
+          "end": 0.96
+        },
+        {
+          "word": "a",
+          "start": 0.96,
+          "end": 1.12
+        },
+        {
+          "word": "number,",
+          "start": 1.12,
+          "end": 1.48
+        },
+        {
+          "word": "there's",
+          "start": 1.52,
+          "end": 1.68
+        },
+        {
+          "word": "a",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "word": "way",
+          "start": 1.84,
+          "end": 2.0
+        },
+        {
+          "word": "to",
+          "start": 2.0,
+          "end": 2.16
+        },
+        {
+          "word": "tell",
+          "start": 2.16,
+          "end": 2.32
+        },
+        {
+          "word": "a",
+          "start": 2.32,
+          "end": 2.48
+        },
+        {
+          "word": "human",
+          "start": 2.48,
+          "end": 2.88
+        },
+        {
+          "word": "made",
+          "start": 2.88,
+          "end": 3.04
+        },
+        {
+          "word": "it",
+          "start": 3.04,
+          "end": 3.2
+        },
+        {
+          "word": "up.",
+          "start": 3.2,
+          "end": 3.52
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 3,
+        "timestamp": 1.6,
+        "filename": "keyframe_0003_00-01-599.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.52,
+      "end": 9.96,
+      "text": "A man stole $2 million with fake checks, made every amount look totally random, and still got caught.",
+      "words": [
+        {
+          "word": "A",
+          "start": 3.52,
+          "end": 3.68
+        },
+        {
+          "word": "man",
+          "start": 3.68,
+          "end": 3.88
+        },
+        {
+          "word": "stole",
+          "start": 3.92,
+          "end": 4.32
+        },
+        {
+          "word": "$2",
+          "start": 4.32,
+          "end": 4.64
+        },
+        {
+          "word": "million",
+          "start": 4.64,
+          "end": 5.16
+        },
+        {
+          "word": "with",
+          "start": 5.44,
+          "end": 5.6
+        },
+        {
+          "word": "fake",
+          "start": 5.6,
+          "end": 6.0
+        },
+        {
+          "word": "checks,",
+          "start": 6.0,
+          "end": 6.52
+        },
+        {
+          "word": "made",
+          "start": 6.56,
+          "end": 6.76
+        },
+        {
+          "word": "every",
+          "start": 6.8,
+          "end": 7.0
+        },
+        {
+          "word": "amount",
+          "start": 7.04,
+          "end": 7.4
+        },
+        {
+          "word": "look",
+          "start": 7.44,
+          "end": 7.64
+        },
+        {
+          "word": "totally",
+          "start": 7.68,
+          "end": 8.08
+        },
+        {
+          "word": "random,",
+          "start": 8.08,
+          "end": 8.64
+        },
+        {
+          "word": "and",
+          "start": 8.64,
+          "end": 8.84
+        },
+        {
+          "word": "still",
+          "start": 8.88,
+          "end": 9.08
+        },
+        {
+          "word": "got",
+          "start": 9.12,
+          "end": 9.32
+        },
+        {
+          "word": "caught.",
+          "start": 9.36,
+          "end": 9.96
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 13,
+        "timestamp": 6.933,
+        "filename": "keyframe_0013_00-06-933.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.0,
+      "end": 10.6,
+      "text": "But how?",
+      "words": [
+        {
+          "word": "But",
+          "start": 10.0,
+          "end": 10.16
+        },
+        {
+          "word": "how?",
+          "start": 10.16,
+          "end": 10.6
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 19,
+        "timestamp": 10.133,
+        "filename": "keyframe_0019_00-10-132.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 10.64,
+      "end": 13.16,
+      "text": "Well, picture a building with 19 floors.",
+      "words": [
+        {
+          "word": "Well,",
+          "start": 10.64,
+          "end": 11.04
+        },
+        {
+          "word": "picture",
+          "start": 11.04,
+          "end": 11.36
+        },
+        {
+          "word": "a",
+          "start": 11.36,
+          "end": 11.52
+        },
+        {
+          "word": "building",
+          "start": 11.52,
+          "end": 11.84
+        },
+        {
+          "word": "with",
+          "start": 11.84,
+          "end": 12.0
+        },
+        {
+          "word": "19",
+          "start": 12.0,
+          "end": 12.48
+        },
+        {
+          "word": "floors.",
+          "start": 12.48,
+          "end": 13.16
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 22,
+        "timestamp": 11.733,
+        "filename": "keyframe_0022_00-11-732.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.2,
+      "end": 15.32,
+      "text": "Step into the elevator and look at the buttons.",
+      "words": [
+        {
+          "word": "Step",
+          "start": 13.2,
+          "end": 13.44
+        },
+        {
+          "word": "into",
+          "start": 13.44,
+          "end": 13.6
+        },
+        {
+          "word": "the",
+          "start": 13.6,
+          "end": 13.76
+        },
+        {
+          "word": "elevator",
+          "start": 13.76,
+          "end": 14.24
+        },
+        {
+          "word": "and",
+          "start": 14.24,
+          "end": 14.4
+        },
+        {
+          "word": "look",
+          "start": 14.4,
+          "end": 14.56
+        },
+        {
+          "word": "at",
+          "start": 14.56,
+          "end": 14.64
+        },
+        {
+          "word": "the",
+          "start": 14.64,
+          "end": 14.8
+        },
+        {
+          "word": "buttons.",
+          "start": 14.8,
+          "end": 15.32
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 27,
+        "timestamp": 14.4,
+        "filename": "keyframe_0027_00-14-399.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 15.36,
+      "end": 22.68,
+      "text": "Floors 2 through 9 each start with a different number, but floor 1 and 10 all the way up to 19 all start with a 1.",
+      "words": [
+        {
+          "word": "Floors",
+          "start": 15.36,
+          "end": 15.76
+        },
+        {
+          "word": "2",
+          "start": 15.76,
+          "end": 16.08
+        },
+        {
+          "word": "through",
+          "start": 16.08,
+          "end": 16.28
+        },
+        {
+          "word": "9",
+          "start": 16.32,
+          "end": 16.68
+        },
+        {
+          "word": "each",
+          "start": 16.72,
+          "end": 16.96
+        },
+        {
+          "word": "start",
+          "start": 16.96,
+          "end": 17.16
+        },
+        {
+          "word": "with",
+          "start": 17.2,
+          "end": 17.36
+        },
+        {
+          "word": "a",
+          "start": 17.36,
+          "end": 17.52
+        },
+        {
+          "word": "different",
+          "start": 17.52,
+          "end": 17.72
+        },
+        {
+          "word": "number,",
+          "start": 17.76,
+          "end": 18.2
+        },
+        {
+          "word": "but",
+          "start": 18.24,
+          "end": 18.4
+        },
+        {
+          "word": "floor",
+          "start": 18.4,
+          "end": 18.8
+        },
+        {
+          "word": "1",
+          "start": 18.8,
+          "end": 19.16
+        },
+        {
+          "word": "and",
+          "start": 19.2,
+          "end": 19.36
+        },
+        {
+          "word": "10",
+          "start": 19.36,
+          "end": 19.8
+        },
+        {
+          "word": "all",
+          "start": 19.92,
+          "end": 20.08
+        },
+        {
+          "word": "the",
+          "start": 20.08,
+          "end": 20.16
+        },
+        {
+          "word": "way",
+          "start": 20.16,
+          "end": 20.32
+        },
+        {
+          "word": "up",
+          "start": 20.32,
+          "end": 20.4
+        },
+        {
+          "word": "to",
+          "start": 20.4,
+          "end": 20.56
+        },
+        {
+          "word": "19",
+          "start": 20.56,
+          "end": 21.08
+        },
+        {
+          "word": "all",
+          "start": 21.28,
+          "end": 21.48
+        },
+        {
+          "word": "start",
+          "start": 21.52,
+          "end": 21.72
+        },
+        {
+          "word": "with",
+          "start": 21.84,
+          "end": 22.0
+        },
+        {
+          "word": "a",
+          "start": 22.0,
+          "end": 22.16
+        },
+        {
+          "word": "1.",
+          "start": 22.16,
+          "end": 22.68
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 36,
+        "timestamp": 19.199,
+        "filename": "keyframe_0036_00-19-199.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.72,
+      "end": 24.36,
+      "text": "That's more than half the buttons!",
+      "words": [
+        {
+          "word": "That's",
+          "start": 22.72,
+          "end": 22.96
+        },
+        {
+          "word": "more",
+          "start": 22.96,
+          "end": 23.12
+        },
+        {
+          "word": "than",
+          "start": 23.12,
+          "end": 23.28
+        },
+        {
+          "word": "half",
+          "start": 23.28,
+          "end": 23.6
+        },
+        {
+          "word": "the",
+          "start": 23.6,
+          "end": 23.76
+        },
+        {
+          "word": "buttons!",
+          "start": 23.76,
+          "end": 24.36
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 44,
+        "timestamp": 23.466,
+        "filename": "keyframe_0044_00-23-465.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 24.48,
+      "end": 28.84,
+      "text": "Real numbers work like that elevator, so 1s show up way more than anything else.",
+      "words": [
+        {
+          "word": "Real",
+          "start": 24.48,
+          "end": 24.72
+        },
+        {
+          "word": "numbers",
+          "start": 24.72,
+          "end": 25.12
+        },
+        {
+          "word": "work",
+          "start": 25.12,
+          "end": 25.32
+        },
+        {
+          "word": "like",
+          "start": 25.36,
+          "end": 25.52
+        },
+        {
+          "word": "that",
+          "start": 25.52,
+          "end": 25.72
+        },
+        {
+          "word": "elevator,",
+          "start": 25.76,
+          "end": 26.32
+        },
+        {
+          "word": "so",
+          "start": 26.32,
+          "end": 26.52
+        },
+        {
+          "word": "1s",
+          "start": 26.56,
+          "end": 26.96
+        },
+        {
+          "word": "show",
+          "start": 26.96,
+          "end": 27.16
+        },
+        {
+          "word": "up",
+          "start": 27.2,
+          "end": 27.4
+        },
+        {
+          "word": "way",
+          "start": 27.44,
+          "end": 27.64
+        },
+        {
+          "word": "more",
+          "start": 27.68,
+          "end": 27.88
+        },
+        {
+          "word": "than",
+          "start": 27.92,
+          "end": 28.08
+        },
+        {
+          "word": "anything",
+          "start": 28.08,
+          "end": 28.4
+        },
+        {
+          "word": "else.",
+          "start": 28.4,
+          "end": 28.84
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 50,
+        "timestamp": 26.666,
+        "filename": "keyframe_0050_00-26-665.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 28.85,
+      "end": 31.65,
+      "text": "On top of that, real randomness is streaky.",
+      "words": [
+        {
+          "word": "On",
+          "start": 28.85,
+          "end": 29.17
+        },
+        {
+          "word": "top",
+          "start": 29.17,
+          "end": 29.33
+        },
+        {
+          "word": "of",
+          "start": 29.33,
+          "end": 29.49
+        },
+        {
+          "word": "that,",
+          "start": 29.49,
+          "end": 29.81
+        },
+        {
+          "word": "real",
+          "start": 29.81,
+          "end": 30.01
+        },
+        {
+          "word": "randomness",
+          "start": 30.13,
+          "end": 30.77
+        },
+        {
+          "word": "is",
+          "start": 30.77,
+          "end": 30.93
+        },
+        {
+          "word": "streaky.",
+          "start": 30.93,
+          "end": 31.65
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 57,
+        "timestamp": 30.399,
+        "filename": "keyframe_0057_00-30-398.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 31.65,
+      "end": 35.33,
+      "text": "Flip a coin a hundred times, and you'll usually get six heads in a row.",
+      "words": [
+        {
+          "word": "Flip",
+          "start": 31.65,
+          "end": 31.97
+        },
+        {
+          "word": "a",
+          "start": 31.97,
+          "end": 32.05
+        },
+        {
+          "word": "coin",
+          "start": 32.05,
+          "end": 32.37
+        },
+        {
+          "word": "a",
+          "start": 32.37,
+          "end": 32.53
+        },
+        {
+          "word": "hundred",
+          "start": 32.53,
+          "end": 32.85
+        },
+        {
+          "word": "times,",
+          "start": 32.85,
+          "end": 33.25
+        },
+        {
+          "word": "and",
+          "start": 33.25,
+          "end": 33.41
+        },
+        {
+          "word": "you'll",
+          "start": 33.41,
+          "end": 33.73
+        },
+        {
+          "word": "usually",
+          "start": 33.73,
+          "end": 33.97
+        },
+        {
+          "word": "get",
+          "start": 33.97,
+          "end": 34.17
+        },
+        {
+          "word": "six",
+          "start": 34.21,
+          "end": 34.45
+        },
+        {
+          "word": "heads",
+          "start": 34.45,
+          "end": 34.77
+        },
+        {
+          "word": "in",
+          "start": 34.77,
+          "end": 34.85
+        },
+        {
+          "word": "a",
+          "start": 34.85,
+          "end": 34.93
+        },
+        {
+          "word": "row.",
+          "start": 34.93,
+          "end": 35.33
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 63,
+        "timestamp": 33.599,
+        "filename": "keyframe_0063_00-33-598.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 35.33,
+      "end": 40.45,
+      "text": "His checks mostly began with a seven, eight, or nine, and he avoided doubles to make them look random.",
+      "words": [
+        {
+          "word": "His",
+          "start": 35.33,
+          "end": 35.49
+        },
+        {
+          "word": "checks",
+          "start": 35.49,
+          "end": 35.89
+        },
+        {
+          "word": "mostly",
+          "start": 35.89,
+          "end": 36.21
+        },
+        {
+          "word": "began",
+          "start": 36.21,
+          "end": 36.53
+        },
+        {
+          "word": "with",
+          "start": 36.53,
+          "end": 36.69
+        },
+        {
+          "word": "a",
+          "start": 36.69,
+          "end": 36.85
+        },
+        {
+          "word": "seven,",
+          "start": 36.85,
+          "end": 37.33
+        },
+        {
+          "word": "eight,",
+          "start": 37.33,
+          "end": 37.65
+        },
+        {
+          "word": "or",
+          "start": 37.65,
+          "end": 37.81
+        },
+        {
+          "word": "nine,",
+          "start": 37.81,
+          "end": 38.21
+        },
+        {
+          "word": "and",
+          "start": 38.21,
+          "end": 38.37
+        },
+        {
+          "word": "he",
+          "start": 38.37,
+          "end": 38.45
+        },
+        {
+          "word": "avoided",
+          "start": 38.45,
+          "end": 38.93
+        },
+        {
+          "word": "doubles",
+          "start": 38.93,
+          "end": 39.33
+        },
+        {
+          "word": "to",
+          "start": 39.33,
+          "end": 39.49
+        },
+        {
+          "word": "make",
+          "start": 39.49,
+          "end": 39.65
+        },
+        {
+          "word": "them",
+          "start": 39.65,
+          "end": 39.81
+        },
+        {
+          "word": "look",
+          "start": 39.81,
+          "end": 39.97
+        },
+        {
+          "word": "random.",
+          "start": 39.97,
+          "end": 40.45
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 71,
+        "timestamp": 37.965,
+        "filename": "keyframe_0071_00-37-965.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 40.45,
+      "end": 42.81,
+      "text": "But truly random numbers are the opposite.",
+      "words": [
+        {
+          "word": "But",
+          "start": 40.45,
+          "end": 40.61
+        },
+        {
+          "word": "truly",
+          "start": 40.61,
+          "end": 41.01
+        },
+        {
+          "word": "random",
+          "start": 41.01,
+          "end": 41.41
+        },
+        {
+          "word": "numbers",
+          "start": 41.41,
+          "end": 41.81
+        },
+        {
+          "word": "are",
+          "start": 41.81,
+          "end": 41.97
+        },
+        {
+          "word": "the",
+          "start": 41.97,
+          "end": 42.13
+        },
+        {
+          "word": "opposite.",
+          "start": 42.13,
+          "end": 42.81
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 78,
+        "timestamp": 41.699,
+        "filename": "keyframe_0078_00-41-698.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 42.85,
+      "end": 47.21,
+      "text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+      "words": [
+        {
+          "word": "So",
+          "start": 42.85,
+          "end": 43.05
+        },
+        {
+          "word": "no",
+          "start": 43.17,
+          "end": 43.33
+        },
+        {
+          "word": "matter",
+          "start": 43.33,
+          "end": 43.57
+        },
+        {
+          "word": "how",
+          "start": 43.57,
+          "end": 43.73
+        },
+        {
+          "word": "random",
+          "start": 43.73,
+          "end": 44.13
+        },
+        {
+          "word": "you",
+          "start": 44.13,
+          "end": 44.29
+        },
+        {
+          "word": "try",
+          "start": 44.29,
+          "end": 44.45
+        },
+        {
+          "word": "to",
+          "start": 44.45,
+          "end": 44.61
+        },
+        {
+          "word": "make",
+          "start": 44.61,
+          "end": 44.77
+        },
+        {
+          "word": "yours,",
+          "start": 44.77,
+          "end": 45.29
+        },
+        {
+          "word": "there's",
+          "start": 45.33,
+          "end": 45.57
+        },
+        {
+          "word": "almost",
+          "start": 45.57,
+          "end": 46.05
+        },
+        {
+          "word": "always",
+          "start": 46.05,
+          "end": 46.25
+        },
+        {
+          "word": "a",
+          "start": 46.37,
+          "end": 46.53
+        },
+        {
+          "word": "way",
+          "start": 46.53,
+          "end": 46.69
+        },
+        {
+          "word": "to",
+          "start": 46.69,
+          "end": 46.85
+        },
+        {
+          "word": "tell.",
+          "start": 46.85,
+          "end": 47.21
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 83,
+        "timestamp": 44.899,
+        "filename": "keyframe_0083_00-44-898.png"
+      }
+    }
+  ]
+}
