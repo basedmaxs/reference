@@ -1,0 +1,1522 @@
+{
+  "language": "en",
+  "full_text": "He poured cooking oil into the sea, with a pirate ship so close behind them he could hear the pirates laughing. His captain grabs him by the collar and goes, we're about to get boarded. And you're making soup? But he doesn't even look up. He just points at the black clouds. Steer into the storm. The captain yells that they'll never survive it. And all he gets back is, trust the oil. But then a grappling hook clangs off the railing. So the captain turns the wheel and the pirates couldn't be happier. Why waste a cannonball when the storm will do it for free? Deeper in, the waves get taller than the mast, and the crew is tying themselves to anything bolted down. But he's still pouring. A little at a time, always on the side the wind is coming from. Then the pirates swing into board, and up ahead, a wave big enough to swallow both ships rises out of the dark. You see, sailors really carried oil just for this. They called it storm oil. Ever blown on a bowl of soup? The broth ripples, but the oily spots stay perfectly smooth because your breath can't grab them. And a wave can't crash if the wind can't grab it. So when the wave reaches their oily patch of sea, it just lifts the ship and sets it down. And 50 yards behind, it curls over and drops straight onto the pirate's deck.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.56,
+      "text": "He poured cooking oil into the sea, with a pirate ship so close behind them he could hear the pirates laughing.",
+      "words": [
+        {
+          "word": "He",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "poured",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "word": "cooking",
+          "start": 0.48,
+          "end": 0.88
+        },
+        {
+          "word": "oil",
+          "start": 0.88,
+          "end": 1.2
+        },
+        {
+          "word": "into",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "word": "the",
+          "start": 1.36,
+          "end": 1.44
+        },
+        {
+          "word": "sea,",
+          "start": 1.44,
+          "end": 1.84
+        },
+        {
+          "word": "with",
+          "start": 1.84,
+          "end": 2.0
+        },
+        {
+          "word": "a",
+          "start": 2.0,
+          "end": 2.08
+        },
+        {
+          "word": "pirate",
+          "start": 2.08,
+          "end": 2.48
+        },
+        {
+          "word": "ship",
+          "start": 2.48,
+          "end": 2.84
+        },
+        {
+          "word": "so",
+          "start": 2.88,
+          "end": 3.04
+        },
+        {
+          "word": "close",
+          "start": 3.04,
+          "end": 3.36
+        },
+        {
+          "word": "behind",
+          "start": 3.36,
+          "end": 3.68
+        },
+        {
+          "word": "them",
+          "start": 3.68,
+          "end": 3.88
+        },
+        {
+          "word": "he",
+          "start": 3.92,
+          "end": 4.08
+        },
+        {
+          "word": "could",
+          "start": 4.08,
+          "end": 4.16
+        },
+        {
+          "word": "hear",
+          "start": 4.16,
+          "end": 4.32
+        },
+        {
+          "word": "the",
+          "start": 4.32,
+          "end": 4.48
+        },
+        {
+          "word": "pirates",
+          "start": 4.48,
+          "end": 4.92
+        },
+        {
+          "word": "laughing.",
+          "start": 4.96,
+          "end": 5.56
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 5,
+        "timestamp": 2.666,
+        "filename": "keyframe_0005_00-02-666.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 5.6,
+      "end": 8.8,
+      "text": "His captain grabs him by the collar and goes, we're about to get boarded.",
+      "words": [
+        {
+          "word": "His",
+          "start": 5.6,
+          "end": 5.76
+        },
+        {
+          "word": "captain",
+          "start": 5.76,
+          "end": 6.08
+        },
+        {
+          "word": "grabs",
+          "start": 6.08,
+          "end": 6.4
+        },
+        {
+          "word": "him",
+          "start": 6.4,
+          "end": 6.56
+        },
+        {
+          "word": "by",
+          "start": 6.56,
+          "end": 6.72
+        },
+        {
+          "word": "the",
+          "start": 6.72,
+          "end": 6.8
+        },
+        {
+          "word": "collar",
+          "start": 6.8,
+          "end": 7.12
+        },
+        {
+          "word": "and",
+          "start": 7.12,
+          "end": 7.2
+        },
+        {
+          "word": "goes,",
+          "start": 7.2,
+          "end": 7.6
+        },
+        {
+          "word": "we're",
+          "start": 7.6,
+          "end": 7.84
+        },
+        {
+          "word": "about",
+          "start": 7.84,
+          "end": 8.0
+        },
+        {
+          "word": "to",
+          "start": 8.0,
+          "end": 8.08
+        },
+        {
+          "word": "get",
+          "start": 8.08,
+          "end": 8.24
+        },
+        {
+          "word": "boarded.",
+          "start": 8.24,
+          "end": 8.8
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 14,
+        "timestamp": 7.466,
+        "filename": "keyframe_0014_00-07-466.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 8.8,
+      "end": 9.92,
+      "text": "And you're making soup?",
+      "words": [
+        {
+          "word": "And",
+          "start": 8.8,
+          "end": 8.88
+        },
+        {
+          "word": "you're",
+          "start": 8.88,
+          "end": 9.12
+        },
+        {
+          "word": "making",
+          "start": 9.12,
+          "end": 9.36
+        },
+        {
+          "word": "soup?",
+          "start": 9.36,
+          "end": 9.92
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 18,
+        "timestamp": 9.599,
+        "filename": "keyframe_0018_00-09-599.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 9.92,
+      "end": 11.12,
+      "text": "But he doesn't even look up.",
+      "words": [
+        {
+          "word": "But",
+          "start": 9.92,
+          "end": 10.08
+        },
+        {
+          "word": "he",
+          "start": 10.08,
+          "end": 10.16
+        },
+        {
+          "word": "doesn't",
+          "start": 10.16,
+          "end": 10.4
+        },
+        {
+          "word": "even",
+          "start": 10.4,
+          "end": 10.6
+        },
+        {
+          "word": "look",
+          "start": 10.64,
+          "end": 10.8
+        },
+        {
+          "word": "up.",
+          "start": 10.8,
+          "end": 11.12
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 20,
+        "timestamp": 10.666,
+        "filename": "keyframe_0020_00-10-665.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 11.12,
+      "end": 12.92,
+      "text": "He just points at the black clouds.",
+      "words": [
+        {
+          "word": "He",
+          "start": 11.12,
+          "end": 11.28
+        },
+        {
+          "word": "just",
+          "start": 11.28,
+          "end": 11.44
+        },
+        {
+          "word": "points",
+          "start": 11.44,
+          "end": 11.76
+        },
+        {
+          "word": "at",
+          "start": 11.76,
+          "end": 11.92
+        },
+        {
+          "word": "the",
+          "start": 11.92,
+          "end": 12.0
+        },
+        {
+          "word": "black",
+          "start": 12.0,
+          "end": 12.32
+        },
+        {
+          "word": "clouds.",
+          "start": 12.32,
+          "end": 12.92
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 23,
+        "timestamp": 12.266,
+        "filename": "keyframe_0023_00-12-265.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 12.96,
+      "end": 14.12,
+      "text": "Steer into the storm.",
+      "words": [
+        {
+          "word": "Steer",
+          "start": 12.96,
+          "end": 13.36
+        },
+        {
+          "word": "into",
+          "start": 13.36,
+          "end": 13.52
+        },
+        {
+          "word": "the",
+          "start": 13.52,
+          "end": 13.6
+        },
+        {
+          "word": "storm.",
+          "start": 13.6,
+          "end": 14.12
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 25,
+        "timestamp": 13.332,
+        "filename": "keyframe_0025_00-13-332.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 14.16,
+      "end": 16.4,
+      "text": "The captain yells that they'll never survive it.",
+      "words": [
+        {
+          "word": "The",
+          "start": 14.16,
+          "end": 14.32
+        },
+        {
+          "word": "captain",
+          "start": 14.32,
+          "end": 14.64
+        },
+        {
+          "word": "yells",
+          "start": 14.64,
+          "end": 14.96
+        },
+        {
+          "word": "that",
+          "start": 14.96,
+          "end": 15.12
+        },
+        {
+          "word": "they'll",
+          "start": 15.12,
+          "end": 15.44
+        },
+        {
+          "word": "never",
+          "start": 15.44,
+          "end": 15.64
+        },
+        {
+          "word": "survive",
+          "start": 15.68,
+          "end": 16.08
+        },
+        {
+          "word": "it.",
+          "start": 16.08,
+          "end": 16.4
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 29,
+        "timestamp": 15.466,
+        "filename": "keyframe_0029_00-15-465.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 16.4,
+      "end": 18.68,
+      "text": "And all he gets back is, trust the oil.",
+      "words": [
+        {
+          "word": "And",
+          "start": 16.4,
+          "end": 16.48
+        },
+        {
+          "word": "all",
+          "start": 16.48,
+          "end": 16.64
+        },
+        {
+          "word": "he",
+          "start": 16.64,
+          "end": 16.8
+        },
+        {
+          "word": "gets",
+          "start": 16.8,
+          "end": 17.04
+        },
+        {
+          "word": "back",
+          "start": 17.04,
+          "end": 17.2
+        },
+        {
+          "word": "is,",
+          "start": 17.2,
+          "end": 17.6
+        },
+        {
+          "word": "trust",
+          "start": 17.6,
+          "end": 17.96
+        },
+        {
+          "word": "the",
+          "start": 18.0,
+          "end": 18.16
+        },
+        {
+          "word": "oil.",
+          "start": 18.16,
+          "end": 18.68
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 33,
+        "timestamp": 17.599,
+        "filename": "keyframe_0033_00-17-598.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 18.72,
+      "end": 21.05,
+      "text": "But then a grappling hook clangs off the railing.",
+      "words": [
+        {
+          "word": "But",
+          "start": 18.72,
+          "end": 18.8
+        },
+        {
+          "word": "then",
+          "start": 18.8,
+          "end": 19.0
+        },
+        {
+          "word": "a",
+          "start": 19.04,
+          "end": 19.2
+        },
+        {
+          "word": "grappling",
+          "start": 19.2,
+          "end": 19.68
+        },
+        {
+          "word": "hook",
+          "start": 19.68,
+          "end": 20.0
+        },
+        {
+          "word": "clangs",
+          "start": 20.0,
+          "end": 20.32
+        },
+        {
+          "word": "off",
+          "start": 20.32,
+          "end": 20.48
+        },
+        {
+          "word": "the",
+          "start": 20.48,
+          "end": 20.56
+        },
+        {
+          "word": "railing.",
+          "start": 20.56,
+          "end": 21.05
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 37,
+        "timestamp": 19.732,
+        "filename": "keyframe_0037_00-19-731.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 21.05,
+      "end": 24.17,
+      "text": "So the captain turns the wheel and the pirates couldn't be happier.",
+      "words": [
+        {
+          "word": "So",
+          "start": 21.05,
+          "end": 21.25
+        },
+        {
+          "word": "the",
+          "start": 21.29,
+          "end": 21.37
+        },
+        {
+          "word": "captain",
+          "start": 21.37,
+          "end": 21.69
+        },
+        {
+          "word": "turns",
+          "start": 21.69,
+          "end": 21.93
+        },
+        {
+          "word": "the",
+          "start": 21.93,
+          "end": 22.01
+        },
+        {
+          "word": "wheel",
+          "start": 22.01,
+          "end": 22.37
+        },
+        {
+          "word": "and",
+          "start": 22.41,
+          "end": 22.57
+        },
+        {
+          "word": "the",
+          "start": 22.57,
+          "end": 22.65
+        },
+        {
+          "word": "pirates",
+          "start": 22.65,
+          "end": 23.09
+        },
+        {
+          "word": "couldn't",
+          "start": 23.13,
+          "end": 23.45
+        },
+        {
+          "word": "be",
+          "start": 23.45,
+          "end": 23.61
+        },
+        {
+          "word": "happier.",
+          "start": 23.61,
+          "end": 24.17
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 42,
+        "timestamp": 22.398,
+        "filename": "keyframe_0042_00-22-398.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 24.17,
+      "end": 26.77,
+      "text": "Why waste a cannonball when the storm will do it for free?",
+      "words": [
+        {
+          "word": "Why",
+          "start": 24.17,
+          "end": 24.33
+        },
+        {
+          "word": "waste",
+          "start": 24.33,
+          "end": 24.57
+        },
+        {
+          "word": "a",
+          "start": 24.57,
+          "end": 24.65
+        },
+        {
+          "word": "cannonball",
+          "start": 24.65,
+          "end": 25.29
+        },
+        {
+          "word": "when",
+          "start": 25.29,
+          "end": 25.45
+        },
+        {
+          "word": "the",
+          "start": 25.45,
+          "end": 25.53
+        },
+        {
+          "word": "storm",
+          "start": 25.53,
+          "end": 25.85
+        },
+        {
+          "word": "will",
+          "start": 25.85,
+          "end": 26.01
+        },
+        {
+          "word": "do",
+          "start": 26.01,
+          "end": 26.09
+        },
+        {
+          "word": "it",
+          "start": 26.09,
+          "end": 26.25
+        },
+        {
+          "word": "for",
+          "start": 26.25,
+          "end": 26.33
+        },
+        {
+          "word": "free?",
+          "start": 26.33,
+          "end": 26.77
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 48,
+        "timestamp": 25.598,
+        "filename": "keyframe_0048_00-25-598.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 26.81,
+      "end": 32.13,
+      "text": "Deeper in, the waves get taller than the mast, and the crew is tying themselves to anything bolted down.",
+      "words": [
+        {
+          "word": "Deeper",
+          "start": 26.81,
+          "end": 27.21
+        },
+        {
+          "word": "in,",
+          "start": 27.21,
+          "end": 27.53
+        },
+        {
+          "word": "the",
+          "start": 27.53,
+          "end": 27.61
+        },
+        {
+          "word": "waves",
+          "start": 27.61,
+          "end": 28.01
+        },
+        {
+          "word": "get",
+          "start": 28.01,
+          "end": 28.21
+        },
+        {
+          "word": "taller",
+          "start": 28.25,
+          "end": 28.57
+        },
+        {
+          "word": "than",
+          "start": 28.57,
+          "end": 28.73
+        },
+        {
+          "word": "the",
+          "start": 28.73,
+          "end": 28.89
+        },
+        {
+          "word": "mast,",
+          "start": 28.89,
+          "end": 29.37
+        },
+        {
+          "word": "and",
+          "start": 29.37,
+          "end": 29.45
+        },
+        {
+          "word": "the",
+          "start": 29.45,
+          "end": 29.53
+        },
+        {
+          "word": "crew",
+          "start": 29.53,
+          "end": 29.85
+        },
+        {
+          "word": "is",
+          "start": 29.85,
+          "end": 30.01
+        },
+        {
+          "word": "tying",
+          "start": 30.01,
+          "end": 30.33
+        },
+        {
+          "word": "themselves",
+          "start": 30.33,
+          "end": 30.73
+        },
+        {
+          "word": "to",
+          "start": 30.73,
+          "end": 30.89
+        },
+        {
+          "word": "anything",
+          "start": 30.89,
+          "end": 31.29
+        },
+        {
+          "word": "bolted",
+          "start": 31.29,
+          "end": 31.77
+        },
+        {
+          "word": "down.",
+          "start": 31.77,
+          "end": 32.13
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 55,
+        "timestamp": 29.331,
+        "filename": "keyframe_0055_00-29-331.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 32.17,
+      "end": 33.53,
+      "text": "But he's still pouring.",
+      "words": [
+        {
+          "word": "But",
+          "start": 32.17,
+          "end": 32.33
+        },
+        {
+          "word": "he's",
+          "start": 32.33,
+          "end": 32.65
+        },
+        {
+          "word": "still",
+          "start": 32.65,
+          "end": 32.85
+        },
+        {
+          "word": "pouring.",
+          "start": 32.89,
+          "end": 33.53
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 62,
+        "timestamp": 33.064,
+        "filename": "keyframe_0062_00-33-064.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 33.53,
+      "end": 36.61,
+      "text": "A little at a time, always on the side the wind is coming from.",
+      "words": [
+        {
+          "word": "A",
+          "start": 33.53,
+          "end": 33.69
+        },
+        {
+          "word": "little",
+          "start": 33.69,
+          "end": 33.85
+        },
+        {
+          "word": "at",
+          "start": 33.85,
+          "end": 34.01
+        },
+        {
+          "word": "a",
+          "start": 34.01,
+          "end": 34.17
+        },
+        {
+          "word": "time,",
+          "start": 34.17,
+          "end": 34.53
+        },
+        {
+          "word": "always",
+          "start": 34.57,
+          "end": 34.77
+        },
+        {
+          "word": "on",
+          "start": 34.89,
+          "end": 35.05
+        },
+        {
+          "word": "the",
+          "start": 35.05,
+          "end": 35.13
+        },
+        {
+          "word": "side",
+          "start": 35.13,
+          "end": 35.45
+        },
+        {
+          "word": "the",
+          "start": 35.45,
+          "end": 35.53
+        },
+        {
+          "word": "wind",
+          "start": 35.53,
+          "end": 35.85
+        },
+        {
+          "word": "is",
+          "start": 35.85,
+          "end": 36.01
+        },
+        {
+          "word": "coming",
+          "start": 36.01,
+          "end": 36.25
+        },
+        {
+          "word": "from.",
+          "start": 36.25,
+          "end": 36.61
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 66,
+        "timestamp": 35.197,
+        "filename": "keyframe_0066_00-35-197.png"
+      }
+    },
+    {
+      "id": 14,
+      "start": 36.65,
+      "end": 42.77,
+      "text": "Then the pirates swing into board, and up ahead, a wave big enough to swallow both ships rises out of the dark.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 36.65,
+          "end": 36.89
+        },
+        {
+          "word": "the",
+          "start": 36.89,
+          "end": 37.05
+        },
+        {
+          "word": "pirates",
+          "start": 37.05,
+          "end": 37.49
+        },
+        {
+          "word": "swing",
+          "start": 37.53,
+          "end": 37.85
+        },
+        {
+          "word": "into",
+          "start": 37.85,
+          "end": 38.05
+        },
+        {
+          "word": "board,",
+          "start": 38.09,
+          "end": 38.49
+        },
+        {
+          "word": "and",
+          "start": 38.49,
+          "end": 38.65
+        },
+        {
+          "word": "up",
+          "start": 38.65,
+          "end": 38.81
+        },
+        {
+          "word": "ahead,",
+          "start": 38.81,
+          "end": 39.21
+        },
+        {
+          "word": "a",
+          "start": 39.21,
+          "end": 39.37
+        },
+        {
+          "word": "wave",
+          "start": 39.37,
+          "end": 39.73
+        },
+        {
+          "word": "big",
+          "start": 39.77,
+          "end": 39.93
+        },
+        {
+          "word": "enough",
+          "start": 39.93,
+          "end": 40.25
+        },
+        {
+          "word": "to",
+          "start": 40.25,
+          "end": 40.33
+        },
+        {
+          "word": "swallow",
+          "start": 40.33,
+          "end": 40.81
+        },
+        {
+          "word": "both",
+          "start": 40.81,
+          "end": 41.13
+        },
+        {
+          "word": "ships",
+          "start": 41.13,
+          "end": 41.61
+        },
+        {
+          "word": "rises",
+          "start": 41.61,
+          "end": 42.01
+        },
+        {
+          "word": "out",
+          "start": 42.01,
+          "end": 42.17
+        },
+        {
+          "word": "of",
+          "start": 42.17,
+          "end": 42.25
+        },
+        {
+          "word": "the",
+          "start": 42.25,
+          "end": 42.33
+        },
+        {
+          "word": "dark.",
+          "start": 42.33,
+          "end": 42.77
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 74,
+        "timestamp": 39.63,
+        "filename": "keyframe_0074_00-39-630.png"
+      }
+    },
+    {
+      "id": 15,
+      "start": 42.8,
+      "end": 45.72,
+      "text": "You see, sailors really carried oil just for this.",
+      "words": [
+        {
+          "word": "You",
+          "start": 42.8,
+          "end": 43.0
+        },
+        {
+          "word": "see,",
+          "start": 43.04,
+          "end": 43.28
+        },
+        {
+          "word": "sailors",
+          "start": 43.28,
+          "end": 43.84
+        },
+        {
+          "word": "really",
+          "start": 43.84,
+          "end": 44.04
+        },
+        {
+          "word": "carried",
+          "start": 44.08,
+          "end": 44.56
+        },
+        {
+          "word": "oil",
+          "start": 44.56,
+          "end": 44.92
+        },
+        {
+          "word": "just",
+          "start": 44.96,
+          "end": 45.12
+        },
+        {
+          "word": "for",
+          "start": 45.12,
+          "end": 45.32
+        },
+        {
+          "word": "this.",
+          "start": 45.36,
+          "end": 45.72
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 82,
+        "timestamp": 44.263,
+        "filename": "keyframe_0082_00-44-263.png"
+      }
+    },
+    {
+      "id": 16,
+      "start": 45.76,
+      "end": 47.24,
+      "text": "They called it storm oil.",
+      "words": [
+        {
+          "word": "They",
+          "start": 45.76,
+          "end": 45.92
+        },
+        {
+          "word": "called",
+          "start": 45.92,
+          "end": 46.08
+        },
+        {
+          "word": "it",
+          "start": 46.08,
+          "end": 46.28
+        },
+        {
+          "word": "storm",
+          "start": 46.32,
+          "end": 46.68
+        },
+        {
+          "word": "oil.",
+          "start": 46.8,
+          "end": 47.24
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 86,
+        "timestamp": 46.397,
+        "filename": "keyframe_0086_00-46-396.png"
+      }
+    },
+    {
+      "id": 17,
+      "start": 47.28,
+      "end": 48.72,
+      "text": "Ever blown on a bowl of soup?",
+      "words": [
+        {
+          "word": "Ever",
+          "start": 47.28,
+          "end": 47.52
+        },
+        {
+          "word": "blown",
+          "start": 47.52,
+          "end": 47.76
+        },
+        {
+          "word": "on",
+          "start": 47.76,
+          "end": 47.84
+        },
+        {
+          "word": "a",
+          "start": 47.84,
+          "end": 47.92
+        },
+        {
+          "word": "bowl",
+          "start": 47.92,
+          "end": 48.16
+        },
+        {
+          "word": "of",
+          "start": 48.16,
+          "end": 48.24
+        },
+        {
+          "word": "soup?",
+          "start": 48.24,
+          "end": 48.72
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 89,
+        "timestamp": 47.997,
+        "filename": "keyframe_0089_00-47-996.png"
+      }
+    },
+    {
+      "id": 18,
+      "start": 48.72,
+      "end": 53.6,
+      "text": "The broth ripples, but the oily spots stay perfectly smooth because your breath can't grab them.",
+      "words": [
+        {
+          "word": "The",
+          "start": 48.72,
+          "end": 48.8
+        },
+        {
+          "word": "broth",
+          "start": 48.8,
+          "end": 49.2
+        },
+        {
+          "word": "ripples,",
+          "start": 49.2,
+          "end": 49.76
+        },
+        {
+          "word": "but",
+          "start": 49.76,
+          "end": 49.84
+        },
+        {
+          "word": "the",
+          "start": 49.84,
+          "end": 50.0
+        },
+        {
+          "word": "oily",
+          "start": 50.0,
+          "end": 50.36
+        },
+        {
+          "word": "spots",
+          "start": 50.4,
+          "end": 50.8
+        },
+        {
+          "word": "stay",
+          "start": 50.8,
+          "end": 51.12
+        },
+        {
+          "word": "perfectly",
+          "start": 51.12,
+          "end": 51.6
+        },
+        {
+          "word": "smooth",
+          "start": 51.6,
+          "end": 52.12
+        },
+        {
+          "word": "because",
+          "start": 52.16,
+          "end": 52.32
+        },
+        {
+          "word": "your",
+          "start": 52.32,
+          "end": 52.48
+        },
+        {
+          "word": "breath",
+          "start": 52.48,
+          "end": 52.8
+        },
+        {
+          "word": "can't",
+          "start": 52.8,
+          "end": 53.04
+        },
+        {
+          "word": "grab",
+          "start": 53.04,
+          "end": 53.28
+        },
+        {
+          "word": "them.",
+          "start": 53.28,
+          "end": 53.6
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 95,
+        "timestamp": 51.196,
+        "filename": "keyframe_0095_00-51-196.png"
+      }
+    },
+    {
+      "id": 19,
+      "start": 53.6,
+      "end": 56.0,
+      "text": "And a wave can't crash if the wind can't grab it.",
+      "words": [
+        {
+          "word": "And",
+          "start": 53.6,
+          "end": 53.68
+        },
+        {
+          "word": "a",
+          "start": 53.68,
+          "end": 53.76
+        },
+        {
+          "word": "wave",
+          "start": 53.76,
+          "end": 54.08
+        },
+        {
+          "word": "can't",
+          "start": 54.08,
+          "end": 54.4
+        },
+        {
+          "word": "crash",
+          "start": 54.4,
+          "end": 54.72
+        },
+        {
+          "word": "if",
+          "start": 54.72,
+          "end": 54.88
+        },
+        {
+          "word": "the",
+          "start": 54.88,
+          "end": 54.96
+        },
+        {
+          "word": "wind",
+          "start": 54.96,
+          "end": 55.28
+        },
+        {
+          "word": "can't",
+          "start": 55.28,
+          "end": 55.52
+        },
+        {
+          "word": "grab",
+          "start": 55.52,
+          "end": 55.68
+        },
+        {
+          "word": "it.",
+          "start": 55.68,
+          "end": 56.0
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 102,
+        "timestamp": 54.929,
+        "filename": "keyframe_0102_00-54-929.png"
+      }
+    },
+    {
+      "id": 20,
+      "start": 56.0,
+      "end": 60.36,
+      "text": "So when the wave reaches their oily patch of sea, it just lifts the ship and sets it down.",
+      "words": [
+        {
+          "word": "So",
+          "start": 56.0,
+          "end": 56.16
+        },
+        {
+          "word": "when",
+          "start": 56.16,
+          "end": 56.24
+        },
+        {
+          "word": "the",
+          "start": 56.24,
+          "end": 56.32
+        },
+        {
+          "word": "wave",
+          "start": 56.32,
+          "end": 56.64
+        },
+        {
+          "word": "reaches",
+          "start": 56.64,
+          "end": 56.96
+        },
+        {
+          "word": "their",
+          "start": 56.96,
+          "end": 57.12
+        },
+        {
+          "word": "oily",
+          "start": 57.12,
+          "end": 57.48
+        },
+        {
+          "word": "patch",
+          "start": 57.6,
+          "end": 57.76
+        },
+        {
+          "word": "of",
+          "start": 57.76,
+          "end": 57.92
+        },
+        {
+          "word": "sea,",
+          "start": 57.92,
+          "end": 58.32
+        },
+        {
+          "word": "it",
+          "start": 58.32,
+          "end": 58.48
+        },
+        {
+          "word": "just",
+          "start": 58.48,
+          "end": 58.64
+        },
+        {
+          "word": "lifts",
+          "start": 58.64,
+          "end": 58.96
+        },
+        {
+          "word": "the",
+          "start": 58.96,
+          "end": 59.12
+        },
+        {
+          "word": "ship",
+          "start": 59.12,
+          "end": 59.44
+        },
+        {
+          "word": "and",
+          "start": 59.44,
+          "end": 59.6
+        },
+        {
+          "word": "sets",
+          "start": 59.6,
+          "end": 59.92
+        },
+        {
+          "word": "it",
+          "start": 59.92,
+          "end": 60.0
+        },
+        {
+          "word": "down.",
+          "start": 60.0,
+          "end": 60.36
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 108,
+        "timestamp": 58.129,
+        "filename": "keyframe_0108_00-58-129.png"
+      }
+    },
+    {
+      "id": 21,
+      "start": 60.4,
+      "end": 64.6,
+      "text": "And 50 yards behind, it curls over and drops straight onto the pirate's deck.",
+      "words": [
+        {
+          "word": "And",
+          "start": 60.4,
+          "end": 60.56
+        },
+        {
+          "word": "50",
+          "start": 60.56,
+          "end": 60.88
+        },
+        {
+          "word": "yards",
+          "start": 60.88,
+          "end": 61.12
+        },
+        {
+          "word": "behind,",
+          "start": 61.12,
+          "end": 61.6
+        },
+        {
+          "word": "it",
+          "start": 61.6,
+          "end": 61.76
+        },
+        {
+          "word": "curls",
+          "start": 61.76,
+          "end": 62.16
+        },
+        {
+          "word": "over",
+          "start": 62.16,
+          "end": 62.36
+        },
+        {
+          "word": "and",
+          "start": 62.4,
+          "end": 62.56
+        },
+        {
+          "word": "drops",
+          "start": 62.56,
+          "end": 63.04
+        },
+        {
+          "word": "straight",
+          "start": 63.04,
+          "end": 63.36
+        },
+        {
+          "word": "onto",
+          "start": 63.36,
+          "end": 63.6
+        },
+        {
+          "word": "the",
+          "start": 63.6,
+          "end": 63.76
+        },
+        {
+          "word": "pirate's",
+          "start": 63.76,
+          "end": 64.24
+        },
+        {
+          "word": "deck.",
+          "start": 64.24,
+          "end": 64.6
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 116,
+        "timestamp": 62.395,
+        "filename": "keyframe_0116_01-02-395.png"
+      }
+    }
+  ]
+}

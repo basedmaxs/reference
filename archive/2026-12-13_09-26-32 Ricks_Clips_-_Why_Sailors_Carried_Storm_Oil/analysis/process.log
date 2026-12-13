@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_Why_Sailors_Carried_Storm_Oil.webm
+Output: /root/video-to-code-skill-storage/analysis/Why_Sailors_Carried_Storm_Oil
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 64.60s
+  Extracted 121 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 22 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/Why_Sailors_Carried_Storm_Oil/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/Why_Sailors_Carried_Storm_Oil/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/Why_Sailors_Carried_Storm_Oil/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 121
+  Transcript segments: 22
+  Duration: 64.5s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:20
+    Transcription:        00:00:11
+    Total:                00:00:32
