@@ -1,0 +1,1282 @@
+{
+  "language": "en",
+  "full_text": "He rolled the bomb into the enemy camp, but made sure it wouldn't go off. You see, 10,000 samurai are camped outside his city, and they attack at sunrise. So he shows his captain the bomb he built, but the captain tosses it right back: a bomb that doesn't even explode? Get out of my tent! So the second his captain falls asleep, he sneaks out the gate and rolls it into the samurai camp. It stops by a fire. And every guard nearby dives for cover. Then, nothing happens. Oy creeps over, picks it up, and shakes it. It's a dud, but it's sealed shut. So there's gotta be something good inside. So he whacks it with his sword, but the sword just snaps. Soon, the whole camp is crowded in, betting on who can crack it open, while one guy after another takes a swing. So what's in there? Well, it's called Flying Thunder, and inside that ball is a little wooden tube with the fuse wrapped around it like Thread on a spool. So instead of burning through in seconds, it's been creeping around that tube this whole time. And right as the biggest guy in camp lifts a hammer over his head, it finally reaches the powder.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.8,
+      "text": "He rolled the bomb into the enemy camp, but made sure it wouldn't go off.",
+      "words": [
+        {
+          "word": "He",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "rolled",
+          "start": 0.24,
+          "end": 0.56
+        },
+        {
+          "word": "the",
+          "start": 0.56,
+          "end": 0.64
+        },
+        {
+          "word": "bomb",
+          "start": 0.64,
+          "end": 0.96
+        },
+        {
+          "word": "into",
+          "start": 0.96,
+          "end": 1.12
+        },
+        {
+          "word": "the",
+          "start": 1.12,
+          "end": 1.2
+        },
+        {
+          "word": "enemy",
+          "start": 1.2,
+          "end": 1.68
+        },
+        {
+          "word": "camp,",
+          "start": 1.68,
+          "end": 2.08
+        },
+        {
+          "word": "but",
+          "start": 2.08,
+          "end": 2.28
+        },
+        {
+          "word": "made",
+          "start": 2.32,
+          "end": 2.48
+        },
+        {
+          "word": "sure",
+          "start": 2.48,
+          "end": 2.68
+        },
+        {
+          "word": "it",
+          "start": 2.72,
+          "end": 2.88
+        },
+        {
+          "word": "wouldn't",
+          "start": 2.88,
+          "end": 3.28
+        },
+        {
+          "word": "go",
+          "start": 3.28,
+          "end": 3.44
+        },
+        {
+          "word": "off.",
+          "start": 3.44,
+          "end": 3.8
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 4,
+        "timestamp": 2.133,
+        "filename": "keyframe_0004_00-02-133.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.92,
+      "end": 8.68,
+      "text": "You see, 10,000 samurai are camped outside his city, and they attack at sunrise.",
+      "words": [
+        {
+          "word": "You",
+          "start": 3.92,
+          "end": 4.08
+        },
+        {
+          "word": "see,",
+          "start": 4.08,
+          "end": 4.32
+        },
+        {
+          "word": "10,000",
+          "start": 4.32,
+          "end": 5.12
+        },
+        {
+          "word": "samurai",
+          "start": 5.12,
+          "end": 5.84
+        },
+        {
+          "word": "are",
+          "start": 5.84,
+          "end": 5.92
+        },
+        {
+          "word": "camped",
+          "start": 5.92,
+          "end": 6.24
+        },
+        {
+          "word": "outside",
+          "start": 6.24,
+          "end": 6.64
+        },
+        {
+          "word": "his",
+          "start": 6.64,
+          "end": 6.72
+        },
+        {
+          "word": "city,",
+          "start": 6.72,
+          "end": 7.12
+        },
+        {
+          "word": "and",
+          "start": 7.12,
+          "end": 7.28
+        },
+        {
+          "word": "they",
+          "start": 7.28,
+          "end": 7.44
+        },
+        {
+          "word": "attack",
+          "start": 7.44,
+          "end": 7.76
+        },
+        {
+          "word": "at",
+          "start": 7.76,
+          "end": 7.92
+        },
+        {
+          "word": "sunrise.",
+          "start": 7.92,
+          "end": 8.68
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 12,
+        "timestamp": 6.4,
+        "filename": "keyframe_0012_00-06-399.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 8.72,
+      "end": 14.76,
+      "text": "So he shows his captain the bomb he built, but the captain tosses it right back: a bomb that doesn't even explode?",
+      "words": [
+        {
+          "word": "So",
+          "start": 8.72,
+          "end": 8.92
+        },
+        {
+          "word": "he",
+          "start": 8.96,
+          "end": 9.12
+        },
+        {
+          "word": "shows",
+          "start": 9.12,
+          "end": 9.44
+        },
+        {
+          "word": "his",
+          "start": 9.44,
+          "end": 9.6
+        },
+        {
+          "word": "captain",
+          "start": 9.6,
+          "end": 10.0
+        },
+        {
+          "word": "the",
+          "start": 10.0,
+          "end": 10.08
+        },
+        {
+          "word": "bomb",
+          "start": 10.08,
+          "end": 10.4
+        },
+        {
+          "word": "he",
+          "start": 10.4,
+          "end": 10.48
+        },
+        {
+          "word": "built,",
+          "start": 10.48,
+          "end": 10.88
+        },
+        {
+          "word": "but",
+          "start": 10.88,
+          "end": 11.04
+        },
+        {
+          "word": "the",
+          "start": 11.04,
+          "end": 11.12
+        },
+        {
+          "word": "captain",
+          "start": 11.12,
+          "end": 11.52
+        },
+        {
+          "word": "tosses",
+          "start": 11.52,
+          "end": 12.0
+        },
+        {
+          "word": "it",
+          "start": 12.0,
+          "end": 12.16
+        },
+        {
+          "word": "right",
+          "start": 12.16,
+          "end": 12.36
+        },
+        {
+          "word": "back:",
+          "start": 12.4,
+          "end": 12.76
+        },
+        {
+          "word": "a",
+          "start": 12.8,
+          "end": 13.0
+        },
+        {
+          "word": "bomb",
+          "start": 13.04,
+          "end": 13.36
+        },
+        {
+          "word": "that",
+          "start": 13.36,
+          "end": 13.52
+        },
+        {
+          "word": "doesn't",
+          "start": 13.52,
+          "end": 13.84
+        },
+        {
+          "word": "even",
+          "start": 13.84,
+          "end": 14.0
+        },
+        {
+          "word": "explode?",
+          "start": 14.0,
+          "end": 14.76
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 21,
+        "timestamp": 11.933,
+        "filename": "keyframe_0021_00-11-932.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.8,
+      "end": 15.8,
+      "text": "Get out of my tent!",
+      "words": [
+        {
+          "word": "Get",
+          "start": 14.8,
+          "end": 14.96
+        },
+        {
+          "word": "out",
+          "start": 14.96,
+          "end": 15.12
+        },
+        {
+          "word": "of",
+          "start": 15.12,
+          "end": 15.2
+        },
+        {
+          "word": "my",
+          "start": 15.2,
+          "end": 15.28
+        },
+        {
+          "word": "tent!",
+          "start": 15.28,
+          "end": 15.8
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 27,
+        "timestamp": 15.133,
+        "filename": "keyframe_0027_00-15-132.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 15.84,
+      "end": 20.88,
+      "text": "So the second his captain falls asleep, he sneaks out the gate and rolls it into the samurai camp.",
+      "words": [
+        {
+          "word": "So",
+          "start": 15.84,
+          "end": 16.0
+        },
+        {
+          "word": "the",
+          "start": 16.0,
+          "end": 16.08
+        },
+        {
+          "word": "second",
+          "start": 16.08,
+          "end": 16.4
+        },
+        {
+          "word": "his",
+          "start": 16.4,
+          "end": 16.6
+        },
+        {
+          "word": "captain",
+          "start": 16.64,
+          "end": 17.04
+        },
+        {
+          "word": "falls",
+          "start": 17.04,
+          "end": 17.28
+        },
+        {
+          "word": "asleep,",
+          "start": 17.28,
+          "end": 17.8
+        },
+        {
+          "word": "he",
+          "start": 17.84,
+          "end": 18.0
+        },
+        {
+          "word": "sneaks",
+          "start": 18.0,
+          "end": 18.4
+        },
+        {
+          "word": "out",
+          "start": 18.4,
+          "end": 18.56
+        },
+        {
+          "word": "the",
+          "start": 18.56,
+          "end": 18.64
+        },
+        {
+          "word": "gate",
+          "start": 18.64,
+          "end": 18.96
+        },
+        {
+          "word": "and",
+          "start": 18.96,
+          "end": 19.12
+        },
+        {
+          "word": "rolls",
+          "start": 19.12,
+          "end": 19.44
+        },
+        {
+          "word": "it",
+          "start": 19.44,
+          "end": 19.6
+        },
+        {
+          "word": "into",
+          "start": 19.6,
+          "end": 19.76
+        },
+        {
+          "word": "the",
+          "start": 19.76,
+          "end": 19.84
+        },
+        {
+          "word": "samurai",
+          "start": 19.84,
+          "end": 20.48
+        },
+        {
+          "word": "camp.",
+          "start": 20.48,
+          "end": 20.88
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 33,
+        "timestamp": 18.333,
+        "filename": "keyframe_0033_00-18-332.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 20.88,
+      "end": 21.96,
+      "text": "It stops by a fire.",
+      "words": [
+        {
+          "word": "It",
+          "start": 20.88,
+          "end": 20.96
+        },
+        {
+          "word": "stops",
+          "start": 20.96,
+          "end": 21.28
+        },
+        {
+          "word": "by",
+          "start": 21.28,
+          "end": 21.44
+        },
+        {
+          "word": "a",
+          "start": 21.44,
+          "end": 21.52
+        },
+        {
+          "word": "fire.",
+          "start": 21.52,
+          "end": 21.96
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 39,
+        "timestamp": 21.532,
+        "filename": "keyframe_0039_00-21-532.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.05,
+      "end": 24.49,
+      "text": "And every guard nearby dives for cover.",
+      "words": [
+        {
+          "word": "And",
+          "start": 22.05,
+          "end": 22.25
+        },
+        {
+          "word": "every",
+          "start": 22.37,
+          "end": 22.57
+        },
+        {
+          "word": "guard",
+          "start": 22.61,
+          "end": 22.93
+        },
+        {
+          "word": "nearby",
+          "start": 22.93,
+          "end": 23.45
+        },
+        {
+          "word": "dives",
+          "start": 23.49,
+          "end": 23.89
+        },
+        {
+          "word": "for",
+          "start": 23.89,
+          "end": 23.97
+        },
+        {
+          "word": "cover.",
+          "start": 23.97,
+          "end": 24.49
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 42,
+        "timestamp": 23.132,
+        "filename": "keyframe_0042_00-23-132.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 24.53,
+      "end": 25.77,
+      "text": "Then, nothing happens.",
+      "words": [
+        {
+          "word": "Then,",
+          "start": 24.53,
+          "end": 24.93
+        },
+        {
+          "word": "nothing",
+          "start": 24.93,
+          "end": 25.25
+        },
+        {
+          "word": "happens.",
+          "start": 25.25,
+          "end": 25.77
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 45,
+        "timestamp": 24.732,
+        "filename": "keyframe_0045_00-24-732.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 25.89,
+      "end": 28.29,
+      "text": "Oy creeps over, picks it up, and shakes it.",
+      "words": [
+        {
+          "word": "Oy",
+          "start": 25.89,
+          "end": 26.29
+        },
+        {
+          "word": "creeps",
+          "start": 26.29,
+          "end": 26.69
+        },
+        {
+          "word": "over,",
+          "start": 26.69,
+          "end": 27.01
+        },
+        {
+          "word": "picks",
+          "start": 27.01,
+          "end": 27.25
+        },
+        {
+          "word": "it",
+          "start": 27.25,
+          "end": 27.41
+        },
+        {
+          "word": "up,",
+          "start": 27.41,
+          "end": 27.65
+        },
+        {
+          "word": "and",
+          "start": 27.65,
+          "end": 27.73
+        },
+        {
+          "word": "shakes",
+          "start": 27.73,
+          "end": 28.05
+        },
+        {
+          "word": "it.",
+          "start": 28.05,
+          "end": 28.29
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 49,
+        "timestamp": 27.332,
+        "filename": "keyframe_0049_00-27-332.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 28.29,
+      "end": 30.29,
+      "text": "It's a dud, but it's sealed shut.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 28.29,
+          "end": 28.45
+        },
+        {
+          "word": "a",
+          "start": 28.45,
+          "end": 28.61
+        },
+        {
+          "word": "dud,",
+          "start": 28.61,
+          "end": 29.17
+        },
+        {
+          "word": "but",
+          "start": 29.17,
+          "end": 29.25
+        },
+        {
+          "word": "it's",
+          "start": 29.25,
+          "end": 29.49
+        },
+        {
+          "word": "sealed",
+          "start": 29.49,
+          "end": 29.89
+        },
+        {
+          "word": "shut.",
+          "start": 29.89,
+          "end": 30.29
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 52,
+        "timestamp": 29.465,
+        "filename": "keyframe_0052_00-29-465.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 30.29,
+      "end": 32.25,
+      "text": "So there's gotta be something good inside.",
+      "words": [
+        {
+          "word": "So",
+          "start": 30.29,
+          "end": 30.45
+        },
+        {
+          "word": "there's",
+          "start": 30.45,
+          "end": 30.77
+        },
+        {
+          "word": "gotta",
+          "start": 30.77,
+          "end": 31.09
+        },
+        {
+          "word": "be",
+          "start": 31.09,
+          "end": 31.25
+        },
+        {
+          "word": "something",
+          "start": 31.25,
+          "end": 31.45
+        },
+        {
+          "word": "good",
+          "start": 31.49,
+          "end": 31.69
+        },
+        {
+          "word": "inside.",
+          "start": 31.73,
+          "end": 32.25
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 55,
+        "timestamp": 31.065,
+        "filename": "keyframe_0055_00-31-065.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 32.29,
+      "end": 35.37,
+      "text": "So he whacks it with his sword, but the sword just snaps.",
+      "words": [
+        {
+          "word": "So",
+          "start": 32.29,
+          "end": 32.49
+        },
+        {
+          "word": "he",
+          "start": 32.53,
+          "end": 32.61
+        },
+        {
+          "word": "whacks",
+          "start": 32.61,
+          "end": 33.01
+        },
+        {
+          "word": "it",
+          "start": 33.01,
+          "end": 33.17
+        },
+        {
+          "word": "with",
+          "start": 33.17,
+          "end": 33.33
+        },
+        {
+          "word": "his",
+          "start": 33.33,
+          "end": 33.41
+        },
+        {
+          "word": "sword,",
+          "start": 33.41,
+          "end": 33.89
+        },
+        {
+          "word": "but",
+          "start": 33.89,
+          "end": 34.05
+        },
+        {
+          "word": "the",
+          "start": 34.05,
+          "end": 34.13
+        },
+        {
+          "word": "sword",
+          "start": 34.13,
+          "end": 34.53
+        },
+        {
+          "word": "just",
+          "start": 34.53,
+          "end": 34.69
+        },
+        {
+          "word": "snaps.",
+          "start": 34.69,
+          "end": 35.37
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 60,
+        "timestamp": 33.732,
+        "filename": "keyframe_0060_00-33-731.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 35.41,
+      "end": 41.29,
+      "text": "Soon, the whole camp is crowded in, betting on who can crack it open, while one guy after another takes a swing.",
+      "words": [
+        {
+          "word": "Soon,",
+          "start": 35.41,
+          "end": 35.81
+        },
+        {
+          "word": "the",
+          "start": 35.81,
+          "end": 35.97
+        },
+        {
+          "word": "whole",
+          "start": 35.97,
+          "end": 36.21
+        },
+        {
+          "word": "camp",
+          "start": 36.21,
+          "end": 36.61
+        },
+        {
+          "word": "is",
+          "start": 36.61,
+          "end": 36.77
+        },
+        {
+          "word": "crowded",
+          "start": 36.77,
+          "end": 37.17
+        },
+        {
+          "word": "in,",
+          "start": 37.17,
+          "end": 37.49
+        },
+        {
+          "word": "betting",
+          "start": 37.49,
+          "end": 37.73
+        },
+        {
+          "word": "on",
+          "start": 37.73,
+          "end": 37.89
+        },
+        {
+          "word": "who",
+          "start": 37.89,
+          "end": 38.05
+        },
+        {
+          "word": "can",
+          "start": 38.05,
+          "end": 38.21
+        },
+        {
+          "word": "crack",
+          "start": 38.21,
+          "end": 38.45
+        },
+        {
+          "word": "it",
+          "start": 38.45,
+          "end": 38.61
+        },
+        {
+          "word": "open,",
+          "start": 38.61,
+          "end": 38.93
+        },
+        {
+          "word": "while",
+          "start": 38.93,
+          "end": 39.25
+        },
+        {
+          "word": "one",
+          "start": 39.25,
+          "end": 39.41
+        },
+        {
+          "word": "guy",
+          "start": 39.41,
+          "end": 39.73
+        },
+        {
+          "word": "after",
+          "start": 39.73,
+          "end": 39.93
+        },
+        {
+          "word": "another",
+          "start": 39.97,
+          "end": 40.17
+        },
+        {
+          "word": "takes",
+          "start": 40.29,
+          "end": 40.61
+        },
+        {
+          "word": "a",
+          "start": 40.61,
+          "end": 40.77
+        },
+        {
+          "word": "swing.",
+          "start": 40.77,
+          "end": 41.29
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 69,
+        "timestamp": 38.532,
+        "filename": "keyframe_0069_00-38-531.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 41.41,
+      "end": 42.49,
+      "text": "So what's in there?",
+      "words": [
+        {
+          "word": "So",
+          "start": 41.41,
+          "end": 41.61
+        },
+        {
+          "word": "what's",
+          "start": 41.65,
+          "end": 41.89
+        },
+        {
+          "word": "in",
+          "start": 41.89,
+          "end": 42.05
+        },
+        {
+          "word": "there?",
+          "start": 42.05,
+          "end": 42.49
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 75,
+        "timestamp": 41.731,
+        "filename": "keyframe_0075_00-41-731.png"
+      }
+    },
+    {
+      "id": 14,
+      "start": 42.53,
+      "end": 49.5,
+      "text": "Well, it's called Flying Thunder, and inside that ball is a little wooden tube with the fuse wrapped around it like Thread on a spool.",
+      "words": [
+        {
+          "word": "Well,",
+          "start": 42.53,
+          "end": 42.77
+        },
+        {
+          "word": "it's",
+          "start": 42.77,
+          "end": 43.09
+        },
+        {
+          "word": "called",
+          "start": 43.09,
+          "end": 43.29
+        },
+        {
+          "word": "Flying",
+          "start": 43.33,
+          "end": 43.89
+        },
+        {
+          "word": "Thunder,",
+          "start": 43.89,
+          "end": 44.45
+        },
+        {
+          "word": "and",
+          "start": 44.45,
+          "end": 44.61
+        },
+        {
+          "word": "inside",
+          "start": 44.61,
+          "end": 44.93
+        },
+        {
+          "word": "that",
+          "start": 44.93,
+          "end": 45.09
+        },
+        {
+          "word": "ball",
+          "start": 45.09,
+          "end": 45.45
+        },
+        {
+          "word": "is",
+          "start": 45.49,
+          "end": 45.65
+        },
+        {
+          "word": "a",
+          "start": 45.65,
+          "end": 45.81
+        },
+        {
+          "word": "little",
+          "start": 45.81,
+          "end": 46.01
+        },
+        {
+          "word": "wooden",
+          "start": 46.05,
+          "end": 46.37
+        },
+        {
+          "word": "tube",
+          "start": 46.37,
+          "end": 46.77
+        },
+        {
+          "word": "with",
+          "start": 46.77,
+          "end": 46.93
+        },
+        {
+          "word": "the",
+          "start": 46.93,
+          "end": 47.09
+        },
+        {
+          "word": "fuse",
+          "start": 47.09,
+          "end": 47.41
+        },
+        {
+          "word": "wrapped",
+          "start": 47.41,
+          "end": 47.65
+        },
+        {
+          "word": "around",
+          "start": 47.65,
+          "end": 47.81
+        },
+        {
+          "word": "it",
+          "start": 47.81,
+          "end": 47.97
+        },
+        {
+          "word": "like",
+          "start": 47.97,
+          "end": 48.17
+        },
+        {
+          "word": "Thread",
+          "start": 48.46,
+          "end": 48.78
+        },
+        {
+          "word": "on",
+          "start": 48.78,
+          "end": 48.86
+        },
+        {
+          "word": "a",
+          "start": 48.86,
+          "end": 48.94
+        },
+        {
+          "word": "spool.",
+          "start": 48.94,
+          "end": 49.5
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 83,
+        "timestamp": 45.998,
+        "filename": "keyframe_0083_00-45-997.png"
+      }
+    },
+    {
+      "id": 15,
+      "start": 49.5,
+      "end": 54.18,
+      "text": "So instead of burning through in seconds, it's been creeping around that tube this whole time.",
+      "words": [
+        {
+          "word": "So",
+          "start": 49.5,
+          "end": 49.7
+        },
+        {
+          "word": "instead",
+          "start": 49.74,
+          "end": 49.98
+        },
+        {
+          "word": "of",
+          "start": 49.98,
+          "end": 50.14
+        },
+        {
+          "word": "burning",
+          "start": 50.14,
+          "end": 50.54
+        },
+        {
+          "word": "through",
+          "start": 50.54,
+          "end": 50.74
+        },
+        {
+          "word": "in",
+          "start": 50.78,
+          "end": 50.94
+        },
+        {
+          "word": "seconds,",
+          "start": 50.94,
+          "end": 51.5
+        },
+        {
+          "word": "it's",
+          "start": 51.5,
+          "end": 51.74
+        },
+        {
+          "word": "been",
+          "start": 51.74,
+          "end": 51.9
+        },
+        {
+          "word": "creeping",
+          "start": 51.9,
+          "end": 52.38
+        },
+        {
+          "word": "around",
+          "start": 52.38,
+          "end": 52.58
+        },
+        {
+          "word": "that",
+          "start": 52.62,
+          "end": 52.78
+        },
+        {
+          "word": "tube",
+          "start": 52.78,
+          "end": 53.26
+        },
+        {
+          "word": "this",
+          "start": 53.26,
+          "end": 53.42
+        },
+        {
+          "word": "whole",
+          "start": 53.42,
+          "end": 53.74
+        },
+        {
+          "word": "time.",
+          "start": 53.74,
+          "end": 54.18
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 94,
+        "timestamp": 51.864,
+        "filename": "keyframe_0094_00-51-864.png"
+      }
+    },
+    {
+      "id": 16,
+      "start": 54.22,
+      "end": 59.06,
+      "text": "And right as the biggest guy in camp lifts a hammer over his head, it finally reaches the powder.",
+      "words": [
+        {
+          "word": "And",
+          "start": 54.22,
+          "end": 54.42
+        },
+        {
+          "word": "right",
+          "start": 54.46,
+          "end": 54.62
+        },
+        {
+          "word": "as",
+          "start": 54.62,
+          "end": 54.78
+        },
+        {
+          "word": "the",
+          "start": 54.78,
+          "end": 54.94
+        },
+        {
+          "word": "biggest",
+          "start": 54.94,
+          "end": 55.26
+        },
+        {
+          "word": "guy",
+          "start": 55.26,
+          "end": 55.5
+        },
+        {
+          "word": "in",
+          "start": 55.5,
+          "end": 55.66
+        },
+        {
+          "word": "camp",
+          "start": 55.66,
+          "end": 55.98
+        },
+        {
+          "word": "lifts",
+          "start": 55.98,
+          "end": 56.3
+        },
+        {
+          "word": "a",
+          "start": 56.3,
+          "end": 56.38
+        },
+        {
+          "word": "hammer",
+          "start": 56.38,
+          "end": 56.7
+        },
+        {
+          "word": "over",
+          "start": 56.7,
+          "end": 56.9
+        },
+        {
+          "word": "his",
+          "start": 56.94,
+          "end": 57.1
+        },
+        {
+          "word": "head,",
+          "start": 57.1,
+          "end": 57.42
+        },
+        {
+          "word": "it",
+          "start": 57.42,
+          "end": 57.62
+        },
+        {
+          "word": "finally",
+          "start": 57.66,
+          "end": 58.02
+        },
+        {
+          "word": "reaches",
+          "start": 58.06,
+          "end": 58.38
+        },
+        {
+          "word": "the",
+          "start": 58.38,
+          "end": 58.46
+        },
+        {
+          "word": "powder.",
+          "start": 58.46,
+          "end": 59.06
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 103,
+        "timestamp": 56.664,
+        "filename": "keyframe_0103_00-56-664.png"
+      }
+    }
+  ]
+}

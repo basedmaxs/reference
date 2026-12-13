@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_Why_Samurai_Feared_The_Flying_Thunder.webm
+Output: /root/video-to-code-skill-storage/analysis/Why_Samurai_Feared_The_Flying_Thunder
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 59.10s
+  Extracted 108 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 17 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/Why_Samurai_Feared_The_Flying_Thunder/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/Why_Samurai_Feared_The_Flying_Thunder/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/Why_Samurai_Feared_The_Flying_Thunder/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 108
+  Transcript segments: 17
+  Duration: 58.8s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:16
+    Transcription:        00:00:10
+    Total:                00:00:27
