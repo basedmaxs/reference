@@ -1,0 +1,1465 @@
+{
+  "language": "en",
+  "full_text": "There's a button in the middle of town and nobody's allowed to press it. The whole town is built around it in perfect circles, every house facing the center, where the button sits under a glass case with two guards who never take their eyes off it. Around all of it is a wall so tall nobody's ever seen over it. At night, a glow comes from the other side. And every year it gets a little dimmer. But Gary's always noticed two weird things. Under the glass, there are 47 tiny scratches nobody can explain. And the statue of the town's founders has a woman who looks exactly like his mom. So when his friends bet him five bucks he won't press it, he can't say no. At three in the morning, the guards swap shifts, and he's got about 30 seconds. He lifts the glass, holds his breath, and presses it, but nothing happens. Just a tiny scratching sound under the glass. But as he walks home, the glow over the wall is brighter than it's ever been. The next morning, Gary wakes up in the grass. The houses are gone, the guards are gone, and the whole town is standing in an empty field around the button, staring at it like they've never seen it before. Around the button, there are 48 scratches. Then his mom steps out of the crowd and says, nobody touches this. We'll build our town right here.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.44,
+      "text": "There's a button in the middle of town and nobody's allowed to press it.",
+      "words": [
+        {
+          "word": "There's",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "a",
+          "start": 0.32,
+          "end": 0.48
+        },
+        {
+          "word": "button",
+          "start": 0.48,
+          "end": 0.8
+        },
+        {
+          "word": "in",
+          "start": 0.8,
+          "end": 0.88
+        },
+        {
+          "word": "the",
+          "start": 0.88,
+          "end": 0.96
+        },
+        {
+          "word": "middle",
+          "start": 0.96,
+          "end": 1.2
+        },
+        {
+          "word": "of",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "word": "town",
+          "start": 1.36,
+          "end": 1.72
+        },
+        {
+          "word": "and",
+          "start": 1.76,
+          "end": 1.96
+        },
+        {
+          "word": "nobody's",
+          "start": 2.0,
+          "end": 2.48
+        },
+        {
+          "word": "allowed",
+          "start": 2.48,
+          "end": 2.8
+        },
+        {
+          "word": "to",
+          "start": 2.8,
+          "end": 2.88
+        },
+        {
+          "word": "press",
+          "start": 2.88,
+          "end": 3.12
+        },
+        {
+          "word": "it.",
+          "start": 3.12,
+          "end": 3.44
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 3,
+        "timestamp": 1.6,
+        "filename": "keyframe_0003_00-01-599.png"
+      }
+    },
+    {
+      "id": 1,
+      "start": 3.44,
+      "end": 12.12,
+      "text": "The whole town is built around it in perfect circles, every house facing the center, where the button sits under a glass case with two guards who never take their eyes off it.",
+      "words": [
+        {
+          "word": "The",
+          "start": 3.44,
+          "end": 3.6
+        },
+        {
+          "word": "whole",
+          "start": 3.6,
+          "end": 3.84
+        },
+        {
+          "word": "town",
+          "start": 3.84,
+          "end": 4.16
+        },
+        {
+          "word": "is",
+          "start": 4.16,
+          "end": 4.32
+        },
+        {
+          "word": "built",
+          "start": 4.32,
+          "end": 4.64
+        },
+        {
+          "word": "around",
+          "start": 4.64,
+          "end": 4.84
+        },
+        {
+          "word": "it",
+          "start": 4.88,
+          "end": 5.04
+        },
+        {
+          "word": "in",
+          "start": 5.04,
+          "end": 5.2
+        },
+        {
+          "word": "perfect",
+          "start": 5.2,
+          "end": 5.6
+        },
+        {
+          "word": "circles,",
+          "start": 5.6,
+          "end": 6.28
+        },
+        {
+          "word": "every",
+          "start": 6.32,
+          "end": 6.52
+        },
+        {
+          "word": "house",
+          "start": 6.56,
+          "end": 6.88
+        },
+        {
+          "word": "facing",
+          "start": 6.88,
+          "end": 7.2
+        },
+        {
+          "word": "the",
+          "start": 7.2,
+          "end": 7.28
+        },
+        {
+          "word": "center,",
+          "start": 7.28,
+          "end": 7.68
+        },
+        {
+          "word": "where",
+          "start": 7.68,
+          "end": 7.84
+        },
+        {
+          "word": "the",
+          "start": 7.84,
+          "end": 7.92
+        },
+        {
+          "word": "button",
+          "start": 7.92,
+          "end": 8.24
+        },
+        {
+          "word": "sits",
+          "start": 8.24,
+          "end": 8.56
+        },
+        {
+          "word": "under",
+          "start": 8.56,
+          "end": 8.76
+        },
+        {
+          "word": "a",
+          "start": 8.8,
+          "end": 8.88
+        },
+        {
+          "word": "glass",
+          "start": 8.88,
+          "end": 9.2
+        },
+        {
+          "word": "case",
+          "start": 9.2,
+          "end": 9.56
+        },
+        {
+          "word": "with",
+          "start": 9.68,
+          "end": 9.84
+        },
+        {
+          "word": "two",
+          "start": 9.84,
+          "end": 10.04
+        },
+        {
+          "word": "guards",
+          "start": 10.08,
+          "end": 10.48
+        },
+        {
+          "word": "who",
+          "start": 10.48,
+          "end": 10.68
+        },
+        {
+          "word": "never",
+          "start": 10.72,
+          "end": 10.92
+        },
+        {
+          "word": "take",
+          "start": 10.96,
+          "end": 11.16
+        },
+        {
+          "word": "their",
+          "start": 11.2,
+          "end": 11.36
+        },
+        {
+          "word": "eyes",
+          "start": 11.36,
+          "end": 11.6
+        },
+        {
+          "word": "off",
+          "start": 11.6,
+          "end": 11.76
+        },
+        {
+          "word": "it.",
+          "start": 11.76,
+          "end": 12.12
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 15,
+        "timestamp": 8.0,
+        "filename": "keyframe_0015_00-07-999.png"
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.16,
+      "end": 15.8,
+      "text": "Around all of it is a wall so tall nobody's ever seen over it.",
+      "words": [
+        {
+          "word": "Around",
+          "start": 12.16,
+          "end": 12.48
+        },
+        {
+          "word": "all",
+          "start": 12.48,
+          "end": 12.64
+        },
+        {
+          "word": "of",
+          "start": 12.64,
+          "end": 12.8
+        },
+        {
+          "word": "it",
+          "start": 12.8,
+          "end": 12.96
+        },
+        {
+          "word": "is",
+          "start": 12.96,
+          "end": 13.12
+        },
+        {
+          "word": "a",
+          "start": 13.12,
+          "end": 13.2
+        },
+        {
+          "word": "wall",
+          "start": 13.2,
+          "end": 13.56
+        },
+        {
+          "word": "so",
+          "start": 13.6,
+          "end": 13.76
+        },
+        {
+          "word": "tall",
+          "start": 13.76,
+          "end": 14.12
+        },
+        {
+          "word": "nobody's",
+          "start": 14.24,
+          "end": 14.72
+        },
+        {
+          "word": "ever",
+          "start": 14.72,
+          "end": 14.96
+        },
+        {
+          "word": "seen",
+          "start": 14.96,
+          "end": 15.28
+        },
+        {
+          "word": "over",
+          "start": 15.28,
+          "end": 15.48
+        },
+        {
+          "word": "it.",
+          "start": 15.52,
+          "end": 15.8
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 26,
+        "timestamp": 13.866,
+        "filename": "keyframe_0026_00-13-866.png"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.84,
+      "end": 18.2,
+      "text": "At night, a glow comes from the other side.",
+      "words": [
+        {
+          "word": "At",
+          "start": 15.84,
+          "end": 16.0
+        },
+        {
+          "word": "night,",
+          "start": 16.0,
+          "end": 16.4
+        },
+        {
+          "word": "a",
+          "start": 16.4,
+          "end": 16.56
+        },
+        {
+          "word": "glow",
+          "start": 16.56,
+          "end": 17.0
+        },
+        {
+          "word": "comes",
+          "start": 17.04,
+          "end": 17.28
+        },
+        {
+          "word": "from",
+          "start": 17.28,
+          "end": 17.44
+        },
+        {
+          "word": "the",
+          "start": 17.44,
+          "end": 17.6
+        },
+        {
+          "word": "other",
+          "start": 17.6,
+          "end": 17.76
+        },
+        {
+          "word": "side.",
+          "start": 17.76,
+          "end": 18.2
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 32,
+        "timestamp": 17.099,
+        "filename": "keyframe_0032_00-17-099.png"
+      }
+    },
+    {
+      "id": 4,
+      "start": 18.32,
+      "end": 20.45,
+      "text": "And every year it gets a little dimmer.",
+      "words": [
+        {
+          "word": "And",
+          "start": 18.32,
+          "end": 18.48
+        },
+        {
+          "word": "every",
+          "start": 18.48,
+          "end": 18.68
+        },
+        {
+          "word": "year",
+          "start": 18.8,
+          "end": 19.0
+        },
+        {
+          "word": "it",
+          "start": 19.2,
+          "end": 19.36
+        },
+        {
+          "word": "gets",
+          "start": 19.36,
+          "end": 19.6
+        },
+        {
+          "word": "a",
+          "start": 19.6,
+          "end": 19.76
+        },
+        {
+          "word": "little",
+          "start": 19.76,
+          "end": 19.92
+        },
+        {
+          "word": "dimmer.",
+          "start": 19.92,
+          "end": 20.45
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 36,
+        "timestamp": 19.399,
+        "filename": "keyframe_0036_00-19-399.png"
+      }
+    },
+    {
+      "id": 5,
+      "start": 20.45,
+      "end": 23.05,
+      "text": "But Gary's always noticed two weird things.",
+      "words": [
+        {
+          "word": "But",
+          "start": 20.45,
+          "end": 20.65
+        },
+        {
+          "word": "Gary's",
+          "start": 20.69,
+          "end": 21.25
+        },
+        {
+          "word": "always",
+          "start": 21.25,
+          "end": 21.45
+        },
+        {
+          "word": "noticed",
+          "start": 21.49,
+          "end": 21.97
+        },
+        {
+          "word": "two",
+          "start": 21.97,
+          "end": 22.17
+        },
+        {
+          "word": "weird",
+          "start": 22.21,
+          "end": 22.61
+        },
+        {
+          "word": "things.",
+          "start": 22.61,
+          "end": 23.05
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 40,
+        "timestamp": 21.533,
+        "filename": "keyframe_0040_00-21-532.png"
+      }
+    },
+    {
+      "id": 6,
+      "start": 23.09,
+      "end": 27.05,
+      "text": "Under the glass, there are 47 tiny scratches nobody can explain.",
+      "words": [
+        {
+          "word": "Under",
+          "start": 23.09,
+          "end": 23.33
+        },
+        {
+          "word": "the",
+          "start": 23.33,
+          "end": 23.41
+        },
+        {
+          "word": "glass,",
+          "start": 23.41,
+          "end": 23.89
+        },
+        {
+          "word": "there",
+          "start": 23.89,
+          "end": 24.05
+        },
+        {
+          "word": "are",
+          "start": 24.05,
+          "end": 24.21
+        },
+        {
+          "word": "47",
+          "start": 24.21,
+          "end": 24.81
+        },
+        {
+          "word": "tiny",
+          "start": 24.93,
+          "end": 25.33
+        },
+        {
+          "word": "scratches",
+          "start": 25.33,
+          "end": 25.93
+        },
+        {
+          "word": "nobody",
+          "start": 25.97,
+          "end": 26.29
+        },
+        {
+          "word": "can",
+          "start": 26.29,
+          "end": 26.49
+        },
+        {
+          "word": "explain.",
+          "start": 26.53,
+          "end": 27.05
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 47,
+        "timestamp": 25.266,
+        "filename": "keyframe_0047_00-25-265.png"
+      }
+    },
+    {
+      "id": 7,
+      "start": 27.09,
+      "end": 31.01,
+      "text": "And the statue of the town's founders has a woman who looks exactly like his mom.",
+      "words": [
+        {
+          "word": "And",
+          "start": 27.09,
+          "end": 27.17
+        },
+        {
+          "word": "the",
+          "start": 27.17,
+          "end": 27.33
+        },
+        {
+          "word": "statue",
+          "start": 27.33,
+          "end": 27.65
+        },
+        {
+          "word": "of",
+          "start": 27.65,
+          "end": 27.81
+        },
+        {
+          "word": "the",
+          "start": 27.81,
+          "end": 27.89
+        },
+        {
+          "word": "town's",
+          "start": 27.89,
+          "end": 28.21
+        },
+        {
+          "word": "founders",
+          "start": 28.21,
+          "end": 28.69
+        },
+        {
+          "word": "has",
+          "start": 28.69,
+          "end": 28.85
+        },
+        {
+          "word": "a",
+          "start": 28.85,
+          "end": 28.93
+        },
+        {
+          "word": "woman",
+          "start": 28.93,
+          "end": 29.25
+        },
+        {
+          "word": "who",
+          "start": 29.25,
+          "end": 29.41
+        },
+        {
+          "word": "looks",
+          "start": 29.41,
+          "end": 29.65
+        },
+        {
+          "word": "exactly",
+          "start": 29.65,
+          "end": 30.13
+        },
+        {
+          "word": "like",
+          "start": 30.13,
+          "end": 30.33
+        },
+        {
+          "word": "his",
+          "start": 30.37,
+          "end": 30.53
+        },
+        {
+          "word": "mom.",
+          "start": 30.53,
+          "end": 31.01
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 54,
+        "timestamp": 28.999,
+        "filename": "keyframe_0054_00-28-999.png"
+      }
+    },
+    {
+      "id": 8,
+      "start": 31.01,
+      "end": 34.33,
+      "text": "So when his friends bet him five bucks he won't press it, he can't say no.",
+      "words": [
+        {
+          "word": "So",
+          "start": 31.01,
+          "end": 31.17
+        },
+        {
+          "word": "when",
+          "start": 31.17,
+          "end": 31.33
+        },
+        {
+          "word": "his",
+          "start": 31.33,
+          "end": 31.41
+        },
+        {
+          "word": "friends",
+          "start": 31.41,
+          "end": 31.65
+        },
+        {
+          "word": "bet",
+          "start": 31.65,
+          "end": 31.85
+        },
+        {
+          "word": "him",
+          "start": 31.89,
+          "end": 32.05
+        },
+        {
+          "word": "five",
+          "start": 32.05,
+          "end": 32.29
+        },
+        {
+          "word": "bucks",
+          "start": 32.29,
+          "end": 32.61
+        },
+        {
+          "word": "he",
+          "start": 32.61,
+          "end": 32.69
+        },
+        {
+          "word": "won't",
+          "start": 32.69,
+          "end": 32.93
+        },
+        {
+          "word": "press",
+          "start": 32.93,
+          "end": 33.17
+        },
+        {
+          "word": "it,",
+          "start": 33.17,
+          "end": 33.41
+        },
+        {
+          "word": "he",
+          "start": 33.41,
+          "end": 33.49
+        },
+        {
+          "word": "can't",
+          "start": 33.49,
+          "end": 33.73
+        },
+        {
+          "word": "say",
+          "start": 33.73,
+          "end": 33.89
+        },
+        {
+          "word": "no.",
+          "start": 33.89,
+          "end": 34.33
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 61,
+        "timestamp": 32.732,
+        "filename": "keyframe_0061_00-32-732.png"
+      }
+    },
+    {
+      "id": 9,
+      "start": 34.37,
+      "end": 38.21,
+      "text": "At three in the morning, the guards swap shifts, and he's got about 30 seconds.",
+      "words": [
+        {
+          "word": "At",
+          "start": 34.37,
+          "end": 34.53
+        },
+        {
+          "word": "three",
+          "start": 34.53,
+          "end": 34.73
+        },
+        {
+          "word": "in",
+          "start": 34.77,
+          "end": 34.85
+        },
+        {
+          "word": "the",
+          "start": 34.85,
+          "end": 34.93
+        },
+        {
+          "word": "morning,",
+          "start": 34.93,
+          "end": 35.33
+        },
+        {
+          "word": "the",
+          "start": 35.33,
+          "end": 35.41
+        },
+        {
+          "word": "guards",
+          "start": 35.41,
+          "end": 35.81
+        },
+        {
+          "word": "swap",
+          "start": 35.81,
+          "end": 36.17
+        },
+        {
+          "word": "shifts,",
+          "start": 36.21,
+          "end": 36.69
+        },
+        {
+          "word": "and",
+          "start": 36.69,
+          "end": 36.77
+        },
+        {
+          "word": "he's",
+          "start": 36.77,
+          "end": 36.93
+        },
+        {
+          "word": "got",
+          "start": 36.93,
+          "end": 37.09
+        },
+        {
+          "word": "about",
+          "start": 37.09,
+          "end": 37.29
+        },
+        {
+          "word": "30",
+          "start": 37.33,
+          "end": 37.73
+        },
+        {
+          "word": "seconds.",
+          "start": 37.73,
+          "end": 38.21
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 68,
+        "timestamp": 36.465,
+        "filename": "keyframe_0068_00-36-465.png"
+      }
+    },
+    {
+      "id": 10,
+      "start": 38.21,
+      "end": 41.93,
+      "text": "He lifts the glass, holds his breath, and presses it, but nothing happens.",
+      "words": [
+        {
+          "word": "He",
+          "start": 38.21,
+          "end": 38.37
+        },
+        {
+          "word": "lifts",
+          "start": 38.37,
+          "end": 38.69
+        },
+        {
+          "word": "the",
+          "start": 38.69,
+          "end": 38.77
+        },
+        {
+          "word": "glass,",
+          "start": 38.77,
+          "end": 39.29
+        },
+        {
+          "word": "holds",
+          "start": 39.33,
+          "end": 39.57
+        },
+        {
+          "word": "his",
+          "start": 39.57,
+          "end": 39.73
+        },
+        {
+          "word": "breath,",
+          "start": 39.73,
+          "end": 40.13
+        },
+        {
+          "word": "and",
+          "start": 40.13,
+          "end": 40.29
+        },
+        {
+          "word": "presses",
+          "start": 40.29,
+          "end": 40.61
+        },
+        {
+          "word": "it,",
+          "start": 40.61,
+          "end": 40.93
+        },
+        {
+          "word": "but",
+          "start": 40.93,
+          "end": 41.09
+        },
+        {
+          "word": "nothing",
+          "start": 41.09,
+          "end": 41.41
+        },
+        {
+          "word": "happens.",
+          "start": 41.41,
+          "end": 41.93
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 75,
+        "timestamp": 40.199,
+        "filename": "keyframe_0075_00-40-198.png"
+      }
+    },
+    {
+      "id": 11,
+      "start": 42.16,
+      "end": 44.52,
+      "text": "Just a tiny scratching sound under the glass.",
+      "words": [
+        {
+          "word": "Just",
+          "start": 42.16,
+          "end": 42.32
+        },
+        {
+          "word": "a",
+          "start": 42.32,
+          "end": 42.48
+        },
+        {
+          "word": "tiny",
+          "start": 42.48,
+          "end": 42.88
+        },
+        {
+          "word": "scratching",
+          "start": 42.88,
+          "end": 43.44
+        },
+        {
+          "word": "sound",
+          "start": 43.44,
+          "end": 43.76
+        },
+        {
+          "word": "under",
+          "start": 43.76,
+          "end": 43.92
+        },
+        {
+          "word": "the",
+          "start": 43.92,
+          "end": 44.08
+        },
+        {
+          "word": "glass.",
+          "start": 44.08,
+          "end": 44.52
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 80,
+        "timestamp": 43.299,
+        "filename": "keyframe_0080_00-43-298.png"
+      }
+    },
+    {
+      "id": 12,
+      "start": 44.56,
+      "end": 48.32,
+      "text": "But as he walks home, the glow over the wall is brighter than it's ever been.",
+      "words": [
+        {
+          "word": "But",
+          "start": 44.56,
+          "end": 44.64
+        },
+        {
+          "word": "as",
+          "start": 44.64,
+          "end": 44.8
+        },
+        {
+          "word": "he",
+          "start": 44.8,
+          "end": 44.88
+        },
+        {
+          "word": "walks",
+          "start": 44.88,
+          "end": 45.2
+        },
+        {
+          "word": "home,",
+          "start": 45.2,
+          "end": 45.52
+        },
+        {
+          "word": "the",
+          "start": 45.52,
+          "end": 45.68
+        },
+        {
+          "word": "glow",
+          "start": 45.68,
+          "end": 46.08
+        },
+        {
+          "word": "over",
+          "start": 46.08,
+          "end": 46.24
+        },
+        {
+          "word": "the",
+          "start": 46.24,
+          "end": 46.32
+        },
+        {
+          "word": "wall",
+          "start": 46.32,
+          "end": 46.64
+        },
+        {
+          "word": "is",
+          "start": 46.64,
+          "end": 46.84
+        },
+        {
+          "word": "brighter",
+          "start": 46.88,
+          "end": 47.28
+        },
+        {
+          "word": "than",
+          "start": 47.28,
+          "end": 47.44
+        },
+        {
+          "word": "it's",
+          "start": 47.44,
+          "end": 47.68
+        },
+        {
+          "word": "ever",
+          "start": 47.68,
+          "end": 48.0
+        },
+        {
+          "word": "been.",
+          "start": 48.0,
+          "end": 48.32
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 86,
+        "timestamp": 46.498,
+        "filename": "keyframe_0086_00-46-498.png"
+      }
+    },
+    {
+      "id": 13,
+      "start": 48.32,
+      "end": 50.56,
+      "text": "The next morning, Gary wakes up in the grass.",
+      "words": [
+        {
+          "word": "The",
+          "start": 48.32,
+          "end": 48.48
+        },
+        {
+          "word": "next",
+          "start": 48.48,
+          "end": 48.64
+        },
+        {
+          "word": "morning,",
+          "start": 48.64,
+          "end": 49.04
+        },
+        {
+          "word": "Gary",
+          "start": 49.04,
+          "end": 49.4
+        },
+        {
+          "word": "wakes",
+          "start": 49.44,
+          "end": 49.76
+        },
+        {
+          "word": "up",
+          "start": 49.76,
+          "end": 49.84
+        },
+        {
+          "word": "in",
+          "start": 49.84,
+          "end": 50.0
+        },
+        {
+          "word": "the",
+          "start": 50.0,
+          "end": 50.08
+        },
+        {
+          "word": "grass.",
+          "start": 50.08,
+          "end": 50.56
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 91,
+        "timestamp": 49.665,
+        "filename": "keyframe_0091_00-49-665.png"
+      }
+    },
+    {
+      "id": 14,
+      "start": 50.56,
+      "end": 57.8,
+      "text": "The houses are gone, the guards are gone, and the whole town is standing in an empty field around the button, staring at it like they've never seen it before.",
+      "words": [
+        {
+          "word": "The",
+          "start": 50.56,
+          "end": 50.64
+        },
+        {
+          "word": "houses",
+          "start": 50.64,
+          "end": 51.04
+        },
+        {
+          "word": "are",
+          "start": 51.04,
+          "end": 51.12
+        },
+        {
+          "word": "gone,",
+          "start": 51.12,
+          "end": 51.52
+        },
+        {
+          "word": "the",
+          "start": 51.52,
+          "end": 51.68
+        },
+        {
+          "word": "guards",
+          "start": 51.68,
+          "end": 52.0
+        },
+        {
+          "word": "are",
+          "start": 52.0,
+          "end": 52.08
+        },
+        {
+          "word": "gone,",
+          "start": 52.08,
+          "end": 52.56
+        },
+        {
+          "word": "and",
+          "start": 52.56,
+          "end": 52.72
+        },
+        {
+          "word": "the",
+          "start": 52.72,
+          "end": 52.8
+        },
+        {
+          "word": "whole",
+          "start": 52.8,
+          "end": 53.04
+        },
+        {
+          "word": "town",
+          "start": 53.04,
+          "end": 53.36
+        },
+        {
+          "word": "is",
+          "start": 53.36,
+          "end": 53.52
+        },
+        {
+          "word": "standing",
+          "start": 53.52,
+          "end": 53.84
+        },
+        {
+          "word": "in",
+          "start": 53.84,
+          "end": 54.0
+        },
+        {
+          "word": "an",
+          "start": 54.0,
+          "end": 54.16
+        },
+        {
+          "word": "empty",
+          "start": 54.16,
+          "end": 54.48
+        },
+        {
+          "word": "field",
+          "start": 54.48,
+          "end": 54.8
+        },
+        {
+          "word": "around",
+          "start": 54.8,
+          "end": 55.0
+        },
+        {
+          "word": "the",
+          "start": 55.04,
+          "end": 55.2
+        },
+        {
+          "word": "button,",
+          "start": 55.2,
+          "end": 55.68
+        },
+        {
+          "word": "staring",
+          "start": 55.68,
+          "end": 56.0
+        },
+        {
+          "word": "at",
+          "start": 56.0,
+          "end": 56.16
+        },
+        {
+          "word": "it",
+          "start": 56.16,
+          "end": 56.32
+        },
+        {
+          "word": "like",
+          "start": 56.32,
+          "end": 56.48
+        },
+        {
+          "word": "they've",
+          "start": 56.48,
+          "end": 56.8
+        },
+        {
+          "word": "never",
+          "start": 56.8,
+          "end": 56.96
+        },
+        {
+          "word": "seen",
+          "start": 56.96,
+          "end": 57.2
+        },
+        {
+          "word": "it",
+          "start": 57.2,
+          "end": 57.36
+        },
+        {
+          "word": "before.",
+          "start": 57.36,
+          "end": 57.8
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 99,
+        "timestamp": 53.932,
+        "filename": "keyframe_0099_00-53-931.png"
+      }
+    },
+    {
+      "id": 15,
+      "start": 57.84,
+      "end": 60.28,
+      "text": "Around the button, there are 48 scratches.",
+      "words": [
+        {
+          "word": "Around",
+          "start": 57.84,
+          "end": 58.08
+        },
+        {
+          "word": "the",
+          "start": 58.08,
+          "end": 58.16
+        },
+        {
+          "word": "button,",
+          "start": 58.16,
+          "end": 58.72
+        },
+        {
+          "word": "there",
+          "start": 58.72,
+          "end": 58.8
+        },
+        {
+          "word": "are",
+          "start": 58.8,
+          "end": 58.96
+        },
+        {
+          "word": "48",
+          "start": 58.96,
+          "end": 59.52
+        },
+        {
+          "word": "scratches.",
+          "start": 59.52,
+          "end": 60.28
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 109,
+        "timestamp": 59.265,
+        "filename": "keyframe_0109_00-59-264.png"
+      }
+    },
+    {
+      "id": 16,
+      "start": 60.32,
+      "end": 63.76,
+      "text": "Then his mom steps out of the crowd and says, nobody touches this.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 60.32,
+          "end": 60.56
+        },
+        {
+          "word": "his",
+          "start": 60.56,
+          "end": 60.76
+        },
+        {
+          "word": "mom",
+          "start": 60.8,
+          "end": 61.12
+        },
+        {
+          "word": "steps",
+          "start": 61.12,
+          "end": 61.36
+        },
+        {
+          "word": "out",
+          "start": 61.36,
+          "end": 61.52
+        },
+        {
+          "word": "of",
+          "start": 61.52,
+          "end": 61.6
+        },
+        {
+          "word": "the",
+          "start": 61.6,
+          "end": 61.68
+        },
+        {
+          "word": "crowd",
+          "start": 61.68,
+          "end": 62.0
+        },
+        {
+          "word": "and",
+          "start": 62.0,
+          "end": 62.16
+        },
+        {
+          "word": "says,",
+          "start": 62.16,
+          "end": 62.52
+        },
+        {
+          "word": "nobody",
+          "start": 62.56,
+          "end": 63.0
+        },
+        {
+          "word": "touches",
+          "start": 63.04,
+          "end": 63.44
+        },
+        {
+          "word": "this.",
+          "start": 63.44,
+          "end": 63.76
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 114,
+        "timestamp": 61.931,
+        "filename": "keyframe_0114_01-01-931.png"
+      }
+    },
+    {
+      "id": 17,
+      "start": 63.76,
+      "end": 65.4,
+      "text": "We'll build our town right here.",
+      "words": [
+        {
+          "word": "We'll",
+          "start": 63.76,
+          "end": 64.0
+        },
+        {
+          "word": "build",
+          "start": 64.0,
+          "end": 64.24
+        },
+        {
+          "word": "our",
+          "start": 64.24,
+          "end": 64.4
+        },
+        {
+          "word": "town",
+          "start": 64.4,
+          "end": 64.72
+        },
+        {
+          "word": "right",
+          "start": 64.72,
+          "end": 64.92
+        },
+        {
+          "word": "here.",
+          "start": 64.96,
+          "end": 65.4
+        }
+      ],
+      "nearest_keyframe": {
+        "index": 119,
+        "timestamp": 64.798,
+        "filename": "keyframe_0119_01-04-797.png"
+      }
+    }
+  ]
+}
