@@ -1,0 +1,3920 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_Why_the_Second_Draw_Always_Wins.webm",
+  "analysis_time": "2026-12-12T12:13:02.206122",
+  "video_info": {
+    "duration": 55.496,
+    "keyframe_count": 99,
+    "segment_count": 20
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.6,
+      "timestamp_formatted": "00:00.599",
+      "filename": "keyframe_0001_00-00-599.png",
+      "filepath": "keyframes/keyframe_0001_00-00-599.png",
+      "change_percentage": 1.25,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.133,
+      "timestamp_formatted": "00:01.133",
+      "filename": "keyframe_0002_00-01-133.png",
+      "filepath": "keyframes/keyframe_0002_00-01-133.png",
+      "change_percentage": 25.95,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.667,
+      "timestamp_formatted": "00:01.666",
+      "filename": "keyframe_0003_00-01-666.png",
+      "filepath": "keyframes/keyframe_0003_00-01-666.png",
+      "change_percentage": 14.23,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.2,
+      "timestamp_formatted": "00:02.199",
+      "filename": "keyframe_0004_00-02-199.png",
+      "filepath": "keyframes/keyframe_0004_00-02-199.png",
+      "change_percentage": 13.15,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.733,
+      "timestamp_formatted": "00:02.733",
+      "filename": "keyframe_0005_00-02-733.png",
+      "filepath": "keyframes/keyframe_0005_00-02-733.png",
+      "change_percentage": 29.47,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.266,
+      "timestamp_formatted": "00:03.266",
+      "filename": "keyframe_0006_00-03-266.png",
+      "filepath": "keyframes/keyframe_0006_00-03-266.png",
+      "change_percentage": 1.66,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.8,
+      "timestamp_formatted": "00:03.799",
+      "filename": "keyframe_0007_00-03-799.png",
+      "filepath": "keyframes/keyframe_0007_00-03-799.png",
+      "change_percentage": 5.42,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.333,
+      "timestamp_formatted": "00:04.333",
+      "filename": "keyframe_0008_00-04-333.png",
+      "filepath": "keyframes/keyframe_0008_00-04-333.png",
+      "change_percentage": 18.16,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.866,
+      "timestamp_formatted": "00:04.866",
+      "filename": "keyframe_0009_00-04-866.png",
+      "filepath": "keyframes/keyframe_0009_00-04-866.png",
+      "change_percentage": 10.92,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.4,
+      "timestamp_formatted": "00:05.399",
+      "filename": "keyframe_0010_00-05-399.png",
+      "filepath": "keyframes/keyframe_0010_00-05-399.png",
+      "change_percentage": 6.61,
+      "transcript_context": [
+        {
+          "text": "The fastest gun in the West had one rule, never draw first.",
+          "start": 0.0,
+          "end": 3.64
+        },
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 6.566,
+      "timestamp_formatted": "00:06.566",
+      "filename": "keyframe_0011_00-06-566.png",
+      "filepath": "keyframes/keyframe_0011_00-06-566.png",
+      "change_percentage": 1.31,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 7.1,
+      "timestamp_formatted": "00:07.099",
+      "filename": "keyframe_0012_00-07-099.png",
+      "filepath": "keyframes/keyframe_0012_00-07-099.png",
+      "change_percentage": 6.52,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 7.633,
+      "timestamp_formatted": "00:07.632",
+      "filename": "keyframe_0013_00-07-632.png",
+      "filepath": "keyframes/keyframe_0013_00-07-632.png",
+      "change_percentage": 3.78,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 8.266,
+      "timestamp_formatted": "00:08.266",
+      "filename": "keyframe_0014_00-08-266.png",
+      "filepath": "keyframes/keyframe_0014_00-08-266.png",
+      "change_percentage": 1.37,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.966,
+      "timestamp_formatted": "00:08.966",
+      "filename": "keyframe_0015_00-08-966.png",
+      "filepath": "keyframes/keyframe_0015_00-08-966.png",
+      "change_percentage": 1.77,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 9.499,
+      "timestamp_formatted": "00:09.499",
+      "filename": "keyframe_0016_00-09-499.png",
+      "filepath": "keyframes/keyframe_0016_00-09-499.png",
+      "change_percentage": 23.08,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 10.033,
+      "timestamp_formatted": "00:10.032",
+      "filename": "keyframe_0017_00-10-032.png",
+      "filepath": "keyframes/keyframe_0017_00-10-032.png",
+      "change_percentage": 11.39,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 11.099,
+      "timestamp_formatted": "00:11.099",
+      "filename": "keyframe_0018_00-11-099.png",
+      "filepath": "keyframes/keyframe_0018_00-11-099.png",
+      "change_percentage": 1.76,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 11.633,
+      "timestamp_formatted": "00:11.632",
+      "filename": "keyframe_0019_00-11-632.png",
+      "filepath": "keyframes/keyframe_0019_00-11-632.png",
+      "change_percentage": 1.87,
+      "transcript_context": [
+        {
+          "text": "His hands are at his sides.",
+          "start": 8.4,
+          "end": 9.68
+        },
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 12.166,
+      "timestamp_formatted": "00:12.165",
+      "filename": "keyframe_0020_00-12-165.png",
+      "filepath": "keyframes/keyframe_0020_00-12-165.png",
+      "change_percentage": 2.13,
+      "transcript_context": [
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 12.699,
+      "timestamp_formatted": "00:12.699",
+      "filename": "keyframe_0021_00-12-699.png",
+      "filepath": "keyframes/keyframe_0021_00-12-699.png",
+      "change_percentage": 6.45,
+      "transcript_context": [
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 13.232,
+      "timestamp_formatted": "00:13.232",
+      "filename": "keyframe_0022_00-13-232.png",
+      "filepath": "keyframes/keyframe_0022_00-13-232.png",
+      "change_percentage": 1.66,
+      "transcript_context": [
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 13.799,
+      "timestamp_formatted": "00:13.799",
+      "filename": "keyframe_0023_00-13-799.png",
+      "filepath": "keyframes/keyframe_0023_00-13-799.png",
+      "change_percentage": 1.54,
+      "transcript_context": [
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 14.332,
+      "timestamp_formatted": "00:14.332",
+      "filename": "keyframe_0024_00-14-332.png",
+      "filepath": "keyframes/keyframe_0024_00-14-332.png",
+      "change_percentage": 63.17,
+      "transcript_context": [
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 14.866,
+      "timestamp_formatted": "00:14.865",
+      "filename": "keyframe_0025_00-14-865.png",
+      "filepath": "keyframes/keyframe_0025_00-14-865.png",
+      "change_percentage": 1.37,
+      "transcript_context": [
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 15.399,
+      "timestamp_formatted": "00:15.398",
+      "filename": "keyframe_0026_00-15-398.png",
+      "filepath": "keyframes/keyframe_0026_00-15-398.png",
+      "change_percentage": 4.63,
+      "transcript_context": [
+        {
+          "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+          "start": 9.68,
+          "end": 13.56
+        },
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 15.932,
+      "timestamp_formatted": "00:15.932",
+      "filename": "keyframe_0027_00-15-932.png",
+      "filepath": "keyframes/keyframe_0027_00-15-932.png",
+      "change_percentage": 2.0,
+      "transcript_context": [
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 16.466,
+      "timestamp_formatted": "00:16.465",
+      "filename": "keyframe_0028_00-16-465.png",
+      "filepath": "keyframes/keyframe_0028_00-16-465.png",
+      "change_percentage": 4.03,
+      "transcript_context": [
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 16.999,
+      "timestamp_formatted": "00:16.998",
+      "filename": "keyframe_0029_00-16-998.png",
+      "filepath": "keyframes/keyframe_0029_00-16-998.png",
+      "change_percentage": 12.3,
+      "transcript_context": [
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 17.532,
+      "timestamp_formatted": "00:17.532",
+      "filename": "keyframe_0030_00-17-532.png",
+      "filepath": "keyframes/keyframe_0030_00-17-532.png",
+      "change_percentage": 14.23,
+      "transcript_context": [
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 18.065,
+      "timestamp_formatted": "00:18.065",
+      "filename": "keyframe_0031_00-18-065.png",
+      "filepath": "keyframes/keyframe_0031_00-18-065.png",
+      "change_percentage": 9.12,
+      "transcript_context": [
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 18.599,
+      "timestamp_formatted": "00:18.598",
+      "filename": "keyframe_0032_00-18-598.png",
+      "filepath": "keyframes/keyframe_0032_00-18-598.png",
+      "change_percentage": 2.4,
+      "transcript_context": [
+        {
+          "text": "So you grab for your gun faster than you've ever moved in your life.",
+          "start": 13.6,
+          "end": 16.76
+        },
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 19.132,
+      "timestamp_formatted": "00:19.132",
+      "filename": "keyframe_0033_00-19-132.png",
+      "filepath": "keyframes/keyframe_0033_00-19-132.png",
+      "change_percentage": 12.13,
+      "transcript_context": [
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 19.665,
+      "timestamp_formatted": "00:19.665",
+      "filename": "keyframe_0034_00-19-665.png",
+      "filepath": "keyframes/keyframe_0034_00-19-665.png",
+      "change_percentage": 12.82,
+      "transcript_context": [
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 20.199,
+      "timestamp_formatted": "00:20.198",
+      "filename": "keyframe_0035_00-20-198.png",
+      "filepath": "keyframes/keyframe_0035_00-20-198.png",
+      "change_percentage": 4.95,
+      "transcript_context": [
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 20.732,
+      "timestamp_formatted": "00:20.731",
+      "filename": "keyframe_0036_00-20-731.png",
+      "filepath": "keyframes/keyframe_0036_00-20-731.png",
+      "change_percentage": 4.87,
+      "transcript_context": [
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 21.265,
+      "timestamp_formatted": "00:21.265",
+      "filename": "keyframe_0037_00-21-265.png",
+      "filepath": "keyframes/keyframe_0037_00-21-265.png",
+      "change_percentage": 12.76,
+      "transcript_context": [
+        {
+          "text": "Yet you're face down in the dirt before it clears the holster.",
+          "start": 16.8,
+          "end": 19.72
+        },
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 21.799,
+      "timestamp_formatted": "00:21.798",
+      "filename": "keyframe_0038_00-21-798.png",
+      "filepath": "keyframes/keyframe_0038_00-21-798.png",
+      "change_percentage": 10.67,
+      "transcript_context": [
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 22.332,
+      "timestamp_formatted": "00:22.331",
+      "filename": "keyframe_0039_00-22-331.png",
+      "filepath": "keyframes/keyframe_0039_00-22-331.png",
+      "change_percentage": 13.31,
+      "transcript_context": [
+        {
+          "text": "How is that possible?",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 22.865,
+      "timestamp_formatted": "00:22.865",
+      "filename": "keyframe_0040_00-22-865.png",
+      "filepath": "keyframes/keyframe_0040_00-22-865.png",
+      "change_percentage": 15.12,
+      "transcript_context": [
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 23.398,
+      "timestamp_formatted": "00:23.398",
+      "filename": "keyframe_0041_00-23-398.png",
+      "filepath": "keyframes/keyframe_0041_00-23-398.png",
+      "change_percentage": 13.25,
+      "transcript_context": [
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 23.932,
+      "timestamp_formatted": "00:23.931",
+      "filename": "keyframe_0042_00-23-931.png",
+      "filepath": "keyframes/keyframe_0042_00-23-931.png",
+      "change_percentage": 20.5,
+      "transcript_context": [
+        {
+          "text": "Eddie isn't even fast.",
+          "start": 20.8,
+          "end": 22.16
+        },
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 24.465,
+      "timestamp_formatted": "00:24.465",
+      "filename": "keyframe_0043_00-24-465.png",
+      "filepath": "keyframes/keyframe_0043_00-24-465.png",
+      "change_percentage": 15.52,
+      "transcript_context": [
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 24.998,
+      "timestamp_formatted": "00:24.998",
+      "filename": "keyframe_0044_00-24-998.png",
+      "filepath": "keyframes/keyframe_0044_00-24-998.png",
+      "change_percentage": 4.52,
+      "transcript_context": [
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 25.698,
+      "timestamp_formatted": "00:25.698",
+      "filename": "keyframe_0045_00-25-698.png",
+      "filepath": "keyframes/keyframe_0045_00-25-698.png",
+      "change_percentage": 1.35,
+      "transcript_context": [
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 26.232,
+      "timestamp_formatted": "00:26.231",
+      "filename": "keyframe_0046_00-26-231.png",
+      "filepath": "keyframes/keyframe_0046_00-26-231.png",
+      "change_percentage": 7.04,
+      "transcript_context": [
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 26.765,
+      "timestamp_formatted": "00:26.764",
+      "filename": "keyframe_0047_00-26-764.png",
+      "filepath": "keyframes/keyframe_0047_00-26-764.png",
+      "change_percentage": 12.71,
+      "transcript_context": [
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 27.298,
+      "timestamp_formatted": "00:27.298",
+      "filename": "keyframe_0048_00-27-298.png",
+      "filepath": "keyframes/keyframe_0048_00-27-298.png",
+      "change_percentage": 7.38,
+      "transcript_context": [
+        {
+          "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+          "start": 22.16,
+          "end": 25.48
+        },
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 27.832,
+      "timestamp_formatted": "00:27.831",
+      "filename": "keyframe_0049_00-27-831.png",
+      "filepath": "keyframes/keyframe_0049_00-27-831.png",
+      "change_percentage": 9.64,
+      "transcript_context": [
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 28.365,
+      "timestamp_formatted": "00:28.364",
+      "filename": "keyframe_0050_00-28-364.png",
+      "filepath": "keyframes/keyframe_0050_00-28-364.png",
+      "change_percentage": 6.75,
+      "transcript_context": [
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 28.898,
+      "timestamp_formatted": "00:28.898",
+      "filename": "keyframe_0051_00-28-898.png",
+      "filepath": "keyframes/keyframe_0051_00-28-898.png",
+      "change_percentage": 6.07,
+      "transcript_context": [
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 29.431,
+      "timestamp_formatted": "00:29.431",
+      "filename": "keyframe_0052_00-29-431.png",
+      "filepath": "keyframes/keyframe_0052_00-29-431.png",
+      "change_percentage": 7.66,
+      "transcript_context": [
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 29.965,
+      "timestamp_formatted": "00:29.964",
+      "filename": "keyframe_0053_00-29-964.png",
+      "filepath": "keyframes/keyframe_0053_00-29-964.png",
+      "change_percentage": 9.97,
+      "transcript_context": [
+        {
+          "text": "But men ride in from three states away to duel him.",
+          "start": 25.52,
+          "end": 28.2
+        },
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 30.498,
+      "timestamp_formatted": "00:30.498",
+      "filename": "keyframe_0054_00-30-498.png",
+      "filepath": "keyframes/keyframe_0054_00-30-498.png",
+      "change_percentage": 7.84,
+      "transcript_context": [
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 31.098,
+      "timestamp_formatted": "00:31.097",
+      "filename": "keyframe_0055_00-31-097.png",
+      "filepath": "keyframes/keyframe_0055_00-31-097.png",
+      "change_percentage": 1.23,
+      "transcript_context": [
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 31.865,
+      "timestamp_formatted": "00:31.864",
+      "filename": "keyframe_0056_00-31-864.png",
+      "filepath": "keyframes/keyframe_0056_00-31-864.png",
+      "change_percentage": 1.74,
+      "transcript_context": [
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 32.398,
+      "timestamp_formatted": "00:32.397",
+      "filename": "keyframe_0057_00-32-397.png",
+      "filepath": "keyframes/keyframe_0057_00-32-397.png",
+      "change_percentage": 2.51,
+      "transcript_context": [
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 32.931,
+      "timestamp_formatted": "00:32.931",
+      "filename": "keyframe_0058_00-32-931.png",
+      "filepath": "keyframes/keyframe_0058_00-32-931.png",
+      "change_percentage": 1.15,
+      "transcript_context": [
+        {
+          "text": "Every one of them goes down the exact same way.",
+          "start": 28.51,
+          "end": 30.95
+        },
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 33.464,
+      "timestamp_formatted": "00:33.464",
+      "filename": "keyframe_0059_00-33-464.png",
+      "filepath": "keyframes/keyframe_0059_00-33-464.png",
+      "change_percentage": 1.59,
+      "transcript_context": [
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 33.998,
+      "timestamp_formatted": "00:33.997",
+      "filename": "keyframe_0060_00-33-997.png",
+      "filepath": "keyframes/keyframe_0060_00-33-997.png",
+      "change_percentage": 2.5,
+      "transcript_context": [
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 34.531,
+      "timestamp_formatted": "00:34.531",
+      "filename": "keyframe_0061_00-34-531.png",
+      "filepath": "keyframes/keyframe_0061_00-34-531.png",
+      "change_percentage": 4.68,
+      "transcript_context": [
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 35.064,
+      "timestamp_formatted": "00:35.064",
+      "filename": "keyframe_0062_00-35-064.png",
+      "filepath": "keyframes/keyframe_0062_00-35-064.png",
+      "change_percentage": 13.38,
+      "transcript_context": [
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 35.598,
+      "timestamp_formatted": "00:35.597",
+      "filename": "keyframe_0063_00-35-597.png",
+      "filepath": "keyframes/keyframe_0063_00-35-597.png",
+      "change_percentage": 19.19,
+      "transcript_context": [
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 36.131,
+      "timestamp_formatted": "00:36.130",
+      "filename": "keyframe_0064_00-36-130.png",
+      "filepath": "keyframes/keyframe_0064_00-36-130.png",
+      "change_percentage": 1.48,
+      "transcript_context": [
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 36.664,
+      "timestamp_formatted": "00:36.664",
+      "filename": "keyframe_0065_00-36-664.png",
+      "filepath": "keyframes/keyframe_0065_00-36-664.png",
+      "change_percentage": 2.07,
+      "transcript_context": [
+        {
+          "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+          "start": 30.99,
+          "end": 34.99
+        },
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 37.198,
+      "timestamp_formatted": "00:37.197",
+      "filename": "keyframe_0066_00-37-197.png",
+      "filepath": "keyframes/keyframe_0066_00-37-197.png",
+      "change_percentage": 13.34,
+      "transcript_context": [
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 37.731,
+      "timestamp_formatted": "00:37.730",
+      "filename": "keyframe_0067_00-37-730.png",
+      "filepath": "keyframes/keyframe_0067_00-37-730.png",
+      "change_percentage": 10.78,
+      "transcript_context": [
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 38.264,
+      "timestamp_formatted": "00:38.264",
+      "filename": "keyframe_0068_00-38-264.png",
+      "filepath": "keyframes/keyframe_0068_00-38-264.png",
+      "change_percentage": 2.61,
+      "transcript_context": [
+        {
+          "text": "He just stares at your hand.",
+          "start": 34.99,
+          "end": 36.39
+        },
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 38.797,
+      "timestamp_formatted": "00:38.797",
+      "filename": "keyframe_0069_00-38-797.png",
+      "filepath": "keyframes/keyframe_0069_00-38-797.png",
+      "change_percentage": 16.3,
+      "transcript_context": [
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 39.331,
+      "timestamp_formatted": "00:39.330",
+      "filename": "keyframe_0070_00-39-330.png",
+      "filepath": "keyframes/keyframe_0070_00-39-330.png",
+      "change_percentage": 8.01,
+      "transcript_context": [
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 39.864,
+      "timestamp_formatted": "00:39.864",
+      "filename": "keyframe_0071_00-39-864.png",
+      "filepath": "keyframes/keyframe_0071_00-39-864.png",
+      "change_percentage": 1.69,
+      "transcript_context": [
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 40.397,
+      "timestamp_formatted": "00:40.397",
+      "filename": "keyframe_0072_00-40-397.png",
+      "filepath": "keyframes/keyframe_0072_00-40-397.png",
+      "change_percentage": 13.78,
+      "transcript_context": [
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 40.931,
+      "timestamp_formatted": "00:40.930",
+      "filename": "keyframe_0073_00-40-930.png",
+      "filepath": "keyframes/keyframe_0073_00-40-930.png",
+      "change_percentage": 2.92,
+      "transcript_context": [
+        {
+          "text": "You see, think about the last time your phone slid off a table.",
+          "start": 36.43,
+          "end": 39.31
+        },
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 41.731,
+      "timestamp_formatted": "00:41.730",
+      "filename": "keyframe_0074_00-41-730.png",
+      "filepath": "keyframes/keyframe_0074_00-41-730.png",
+      "change_percentage": 1.26,
+      "transcript_context": [
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 42.264,
+      "timestamp_formatted": "00:42.263",
+      "filename": "keyframe_0075_00-42-263.png",
+      "filepath": "keyframes/keyframe_0075_00-42-263.png",
+      "change_percentage": 9.93,
+      "transcript_context": [
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 42.797,
+      "timestamp_formatted": "00:42.797",
+      "filename": "keyframe_0076_00-42-797.png",
+      "filepath": "keyframes/keyframe_0076_00-42-797.png",
+      "change_percentage": 11.01,
+      "transcript_context": [
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 43.331,
+      "timestamp_formatted": "00:43.330",
+      "filename": "keyframe_0077_00-43-330.png",
+      "filepath": "keyframes/keyframe_0077_00-43-330.png",
+      "change_percentage": 5.36,
+      "transcript_context": [
+        {
+          "text": "You caught it before you even realized it was falling.",
+          "start": 39.31,
+          "end": 41.79
+        },
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 43.864,
+      "timestamp_formatted": "00:43.863",
+      "filename": "keyframe_0078_00-43-863.png",
+      "filepath": "keyframes/keyframe_0078_00-43-863.png",
+      "change_percentage": 24.23,
+      "transcript_context": [
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 44.397,
+      "timestamp_formatted": "00:44.397",
+      "filename": "keyframe_0079_00-44-397.png",
+      "filepath": "keyframes/keyframe_0079_00-44-397.png",
+      "change_percentage": 14.72,
+      "transcript_context": [
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 44.93,
+      "timestamp_formatted": "00:44.930",
+      "filename": "keyframe_0080_00-44-930.png",
+      "filepath": "keyframes/keyframe_0080_00-44-930.png",
+      "change_percentage": 3.4,
+      "transcript_context": [
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 45.464,
+      "timestamp_formatted": "00:45.463",
+      "filename": "keyframe_0081_00-45-463.png",
+      "filepath": "keyframes/keyframe_0081_00-45-463.png",
+      "change_percentage": 26.89,
+      "transcript_context": [
+        {
+          "text": "Because you never decided to catch it.",
+          "start": 41.79,
+          "end": 43.47
+        },
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 45.997,
+      "timestamp_formatted": "00:45.996",
+      "filename": "keyframe_0082_00-45-996.png",
+      "filepath": "keyframes/keyframe_0082_00-45-996.png",
+      "change_percentage": 22.78,
+      "transcript_context": [
+        {
+          "text": "Your body just did.",
+          "start": 43.47,
+          "end": 44.55
+        },
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 46.664,
+      "timestamp_formatted": "00:46.663",
+      "filename": "keyframe_0083_00-46-663.png",
+      "filepath": "keyframes/keyframe_0083_00-46-663.png",
+      "change_percentage": 1.3,
+      "transcript_context": [
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 47.197,
+      "timestamp_formatted": "00:47.196",
+      "filename": "keyframe_0084_00-47-196.png",
+      "filepath": "keyframes/keyframe_0084_00-47-196.png",
+      "change_percentage": 29.75,
+      "transcript_context": [
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 47.73,
+      "timestamp_formatted": "00:47.730",
+      "filename": "keyframe_0085_00-47-730.png",
+      "filepath": "keyframes/keyframe_0085_00-47-730.png",
+      "change_percentage": 3.16,
+      "transcript_context": [
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 48.264,
+      "timestamp_formatted": "00:48.263",
+      "filename": "keyframe_0086_00-48-263.png",
+      "filepath": "keyframes/keyframe_0086_00-48-263.png",
+      "change_percentage": 14.47,
+      "transcript_context": [
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 48.797,
+      "timestamp_formatted": "00:48.796",
+      "filename": "keyframe_0087_00-48-796.png",
+      "filepath": "keyframes/keyframe_0087_00-48-796.png",
+      "change_percentage": 9.97,
+      "transcript_context": [
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 49.597,
+      "timestamp_formatted": "00:49.596",
+      "filename": "keyframe_0088_00-49-596.png",
+      "filepath": "keyframes/keyframe_0088_00-49-596.png",
+      "change_percentage": 6.99,
+      "transcript_context": [
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 50.13,
+      "timestamp_formatted": "00:50.130",
+      "filename": "keyframe_0089_00-50-130.png",
+      "filepath": "keyframes/keyframe_0089_00-50-130.png",
+      "change_percentage": 1.02,
+      "transcript_context": [
+        {
+          "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+          "start": 44.59,
+          "end": 48.43
+        },
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 51.063,
+      "timestamp_formatted": "00:51.063",
+      "filename": "keyframe_0090_00-51-063.png",
+      "filepath": "keyframes/keyframe_0090_00-51-063.png",
+      "change_percentage": 1.78,
+      "transcript_context": [
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 51.597,
+      "timestamp_formatted": "00:51.596",
+      "filename": "keyframe_0091_00-51-596.png",
+      "filepath": "keyframes/keyframe_0091_00-51-596.png",
+      "change_percentage": 12.11,
+      "transcript_context": [
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 52.13,
+      "timestamp_formatted": "00:52.129",
+      "filename": "keyframe_0092_00-52-129.png",
+      "filepath": "keyframes/keyframe_0092_00-52-129.png",
+      "change_percentage": 2.79,
+      "transcript_context": [
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 52.73,
+      "timestamp_formatted": "00:52.729",
+      "filename": "keyframe_0093_00-52-729.png",
+      "filepath": "keyframes/keyframe_0093_00-52-729.png",
+      "change_percentage": 1.85,
+      "transcript_context": [
+        {
+          "text": "And that tiny decision slowed your hand down.",
+          "start": 48.43,
+          "end": 50.83
+        },
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 53.263,
+      "timestamp_formatted": "00:53.263",
+      "filename": "keyframe_0094_00-53-263.png",
+      "filepath": "keyframes/keyframe_0094_00-53-263.png",
+      "change_percentage": 18.85,
+      "transcript_context": [
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 53.83,
+      "timestamp_formatted": "00:53.829",
+      "filename": "keyframe_0095_00-53-829.png",
+      "filepath": "keyframes/keyframe_0095_00-53-829.png",
+      "change_percentage": 1.81,
+      "transcript_context": [
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 54.363,
+      "timestamp_formatted": "00:54.363",
+      "filename": "keyframe_0096_00-54-363.png",
+      "filepath": "keyframes/keyframe_0096_00-54-363.png",
+      "change_percentage": 18.4,
+      "transcript_context": [
+        {
+          "text": "Eddie never decides anything.",
+          "start": 50.83,
+          "end": 52.59
+        },
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 54.963,
+      "timestamp_formatted": "00:54.963",
+      "filename": "keyframe_0097_00-54-963.png",
+      "filepath": "keyframes/keyframe_0097_00-54-963.png",
+      "change_percentage": 1.73,
+      "transcript_context": [
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 55.496,
+      "timestamp_formatted": "00:55.496",
+      "filename": "keyframe_0098_00-55-496.png",
+      "filepath": "keyframes/keyframe_0098_00-55-496.png",
+      "change_percentage": 1.33,
+      "transcript_context": [
+        {
+          "text": "He just waits for your hand to twitch and lets his body react on its own.",
+          "start": 52.59,
+          "end": 56.07
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "The fastest gun in the West had one rule, never draw first. His hands are at his sides. He hasn't even looked at his gun, and he just nods at you and says, after you. So you grab for your gun faster than you've ever moved in your life. Yet you're face down in the dirt before it clears the holster. How is that possible? Eddie isn't even fast. He'd lose a race to the saloon against a guy carrying two beers. But men ride in from three states away to duel him. Every one of them goes down the exact same way. The only weird thing anyone ever notices is that Eddie never looks at your face. He just stares at your hand. You see, think about the last time your phone slid off a table. You caught it before you even realized it was falling. Because you never decided to catch it. Your body just did. But when you went for your gun, you had to decide the exact moment to draw. And that tiny decision slowed your hand down. Eddie never decides anything. He just waits for your hand to twitch and lets his body react on its own.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.64,
+        "text": "The fastest gun in the West had one rule, never draw first.",
+        "words": [
+          {
+            "word": "The",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "fastest",
+            "start": 0.24,
+            "end": 0.64
+          },
+          {
+            "word": "gun",
+            "start": 0.64,
+            "end": 0.88
+          },
+          {
+            "word": "in",
+            "start": 0.88,
+            "end": 1.04
+          },
+          {
+            "word": "the",
+            "start": 1.04,
+            "end": 1.12
+          },
+          {
+            "word": "West",
+            "start": 1.12,
+            "end": 1.44
+          },
+          {
+            "word": "had",
+            "start": 1.44,
+            "end": 1.6
+          },
+          {
+            "word": "one",
+            "start": 1.6,
+            "end": 1.8
+          },
+          {
+            "word": "rule,",
+            "start": 1.84,
+            "end": 2.36
+          },
+          {
+            "word": "never",
+            "start": 2.4,
+            "end": 2.6
+          },
+          {
+            "word": "draw",
+            "start": 2.72,
+            "end": 3.12
+          },
+          {
+            "word": "first.",
+            "start": 3.12,
+            "end": 3.64
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 3,
+          "timestamp": 1.667,
+          "filename": "keyframe_0003_00-01-666.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 8.4,
+        "end": 9.68,
+        "text": "His hands are at his sides.",
+        "words": [
+          {
+            "word": "His",
+            "start": 8.4,
+            "end": 8.56
+          },
+          {
+            "word": "hands",
+            "start": 8.56,
+            "end": 8.8
+          },
+          {
+            "word": "are",
+            "start": 8.8,
+            "end": 8.88
+          },
+          {
+            "word": "at",
+            "start": 8.88,
+            "end": 9.04
+          },
+          {
+            "word": "his",
+            "start": 9.04,
+            "end": 9.2
+          },
+          {
+            "word": "sides.",
+            "start": 9.2,
+            "end": 9.68
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 15,
+          "timestamp": 8.966,
+          "filename": "keyframe_0015_00-08-966.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 9.68,
+        "end": 13.56,
+        "text": "He hasn't even looked at his gun, and he just nods at you and says, after you.",
+        "words": [
+          {
+            "word": "He",
+            "start": 9.68,
+            "end": 9.84
+          },
+          {
+            "word": "hasn't",
+            "start": 9.84,
+            "end": 10.08
+          },
+          {
+            "word": "even",
+            "start": 10.08,
+            "end": 10.24
+          },
+          {
+            "word": "looked",
+            "start": 10.24,
+            "end": 10.56
+          },
+          {
+            "word": "at",
+            "start": 10.56,
+            "end": 10.64
+          },
+          {
+            "word": "his",
+            "start": 10.64,
+            "end": 10.8
+          },
+          {
+            "word": "gun,",
+            "start": 10.8,
+            "end": 11.2
+          },
+          {
+            "word": "and",
+            "start": 11.2,
+            "end": 11.36
+          },
+          {
+            "word": "he",
+            "start": 11.36,
+            "end": 11.44
+          },
+          {
+            "word": "just",
+            "start": 11.44,
+            "end": 11.6
+          },
+          {
+            "word": "nods",
+            "start": 11.6,
+            "end": 11.92
+          },
+          {
+            "word": "at",
+            "start": 11.92,
+            "end": 12.08
+          },
+          {
+            "word": "you",
+            "start": 12.08,
+            "end": 12.24
+          },
+          {
+            "word": "and",
+            "start": 12.24,
+            "end": 12.4
+          },
+          {
+            "word": "says,",
+            "start": 12.4,
+            "end": 12.84
+          },
+          {
+            "word": "after",
+            "start": 12.88,
+            "end": 13.08
+          },
+          {
+            "word": "you.",
+            "start": 13.2,
+            "end": 13.56
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 19,
+          "timestamp": 11.633,
+          "filename": "keyframe_0019_00-11-632.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 13.6,
+        "end": 16.76,
+        "text": "So you grab for your gun faster than you've ever moved in your life.",
+        "words": [
+          {
+            "word": "So",
+            "start": 13.6,
+            "end": 13.76
+          },
+          {
+            "word": "you",
+            "start": 13.76,
+            "end": 13.84
+          },
+          {
+            "word": "grab",
+            "start": 13.84,
+            "end": 14.16
+          },
+          {
+            "word": "for",
+            "start": 14.16,
+            "end": 14.24
+          },
+          {
+            "word": "your",
+            "start": 14.24,
+            "end": 14.4
+          },
+          {
+            "word": "gun",
+            "start": 14.4,
+            "end": 14.72
+          },
+          {
+            "word": "faster",
+            "start": 14.72,
+            "end": 15.12
+          },
+          {
+            "word": "than",
+            "start": 15.12,
+            "end": 15.28
+          },
+          {
+            "word": "you've",
+            "start": 15.28,
+            "end": 15.52
+          },
+          {
+            "word": "ever",
+            "start": 15.52,
+            "end": 15.76
+          },
+          {
+            "word": "moved",
+            "start": 15.76,
+            "end": 16.08
+          },
+          {
+            "word": "in",
+            "start": 16.08,
+            "end": 16.24
+          },
+          {
+            "word": "your",
+            "start": 16.24,
+            "end": 16.4
+          },
+          {
+            "word": "life.",
+            "start": 16.4,
+            "end": 16.76
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 26,
+          "timestamp": 15.399,
+          "filename": "keyframe_0026_00-15-398.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 16.8,
+        "end": 19.72,
+        "text": "Yet you're face down in the dirt before it clears the holster.",
+        "words": [
+          {
+            "word": "Yet",
+            "start": 16.8,
+            "end": 17.08
+          },
+          {
+            "word": "you're",
+            "start": 17.12,
+            "end": 17.36
+          },
+          {
+            "word": "face",
+            "start": 17.36,
+            "end": 17.68
+          },
+          {
+            "word": "down",
+            "start": 17.68,
+            "end": 17.84
+          },
+          {
+            "word": "in",
+            "start": 17.84,
+            "end": 18.0
+          },
+          {
+            "word": "the",
+            "start": 18.0,
+            "end": 18.08
+          },
+          {
+            "word": "dirt",
+            "start": 18.08,
+            "end": 18.4
+          },
+          {
+            "word": "before",
+            "start": 18.4,
+            "end": 18.56
+          },
+          {
+            "word": "it",
+            "start": 18.56,
+            "end": 18.72
+          },
+          {
+            "word": "clears",
+            "start": 18.72,
+            "end": 19.04
+          },
+          {
+            "word": "the",
+            "start": 19.04,
+            "end": 19.12
+          },
+          {
+            "word": "holster.",
+            "start": 19.12,
+            "end": 19.72
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 31,
+          "timestamp": 18.065,
+          "filename": "keyframe_0031_00-18-065.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 19.76,
+        "end": 20.76,
+        "text": "How is that possible?",
+        "words": [
+          {
+            "word": "How",
+            "start": 19.76,
+            "end": 19.92
+          },
+          {
+            "word": "is",
+            "start": 19.92,
+            "end": 20.08
+          },
+          {
+            "word": "that",
+            "start": 20.08,
+            "end": 20.24
+          },
+          {
+            "word": "possible?",
+            "start": 20.24,
+            "end": 20.76
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 35,
+          "timestamp": 20.199,
+          "filename": "keyframe_0035_00-20-198.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 20.8,
+        "end": 22.16,
+        "text": "Eddie isn't even fast.",
+        "words": [
+          {
+            "word": "Eddie",
+            "start": 20.8,
+            "end": 21.2
+          },
+          {
+            "word": "isn't",
+            "start": 21.2,
+            "end": 21.44
+          },
+          {
+            "word": "even",
+            "start": 21.44,
+            "end": 21.6
+          },
+          {
+            "word": "fast.",
+            "start": 21.6,
+            "end": 22.16
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 37,
+          "timestamp": 21.265,
+          "filename": "keyframe_0037_00-21-265.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 22.16,
+        "end": 25.48,
+        "text": "He'd lose a race to the saloon against a guy carrying two beers.",
+        "words": [
+          {
+            "word": "He'd",
+            "start": 22.16,
+            "end": 22.4
+          },
+          {
+            "word": "lose",
+            "start": 22.4,
+            "end": 22.64
+          },
+          {
+            "word": "a",
+            "start": 22.64,
+            "end": 22.72
+          },
+          {
+            "word": "race",
+            "start": 22.72,
+            "end": 22.96
+          },
+          {
+            "word": "to",
+            "start": 22.96,
+            "end": 23.04
+          },
+          {
+            "word": "the",
+            "start": 23.04,
+            "end": 23.2
+          },
+          {
+            "word": "saloon",
+            "start": 23.2,
+            "end": 23.6
+          },
+          {
+            "word": "against",
+            "start": 23.6,
+            "end": 23.92
+          },
+          {
+            "word": "a",
+            "start": 23.92,
+            "end": 24.0
+          },
+          {
+            "word": "guy",
+            "start": 24.0,
+            "end": 24.24
+          },
+          {
+            "word": "carrying",
+            "start": 24.24,
+            "end": 24.64
+          },
+          {
+            "word": "two",
+            "start": 24.64,
+            "end": 24.8
+          },
+          {
+            "word": "beers.",
+            "start": 24.8,
+            "end": 25.48
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 42,
+          "timestamp": 23.932,
+          "filename": "keyframe_0042_00-23-931.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 25.52,
+        "end": 28.2,
+        "text": "But men ride in from three states away to duel him.",
+        "words": [
+          {
+            "word": "But",
+            "start": 25.52,
+            "end": 25.68
+          },
+          {
+            "word": "men",
+            "start": 25.68,
+            "end": 25.92
+          },
+          {
+            "word": "ride",
+            "start": 25.92,
+            "end": 26.16
+          },
+          {
+            "word": "in",
+            "start": 26.16,
+            "end": 26.32
+          },
+          {
+            "word": "from",
+            "start": 26.32,
+            "end": 26.52
+          },
+          {
+            "word": "three",
+            "start": 26.56,
+            "end": 26.76
+          },
+          {
+            "word": "states",
+            "start": 26.8,
+            "end": 27.2
+          },
+          {
+            "word": "away",
+            "start": 27.2,
+            "end": 27.44
+          },
+          {
+            "word": "to",
+            "start": 27.44,
+            "end": 27.6
+          },
+          {
+            "word": "duel",
+            "start": 27.6,
+            "end": 27.84
+          },
+          {
+            "word": "him.",
+            "start": 27.84,
+            "end": 28.2
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 47,
+          "timestamp": 26.765,
+          "filename": "keyframe_0047_00-26-764.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 28.51,
+        "end": 30.95,
+        "text": "Every one of them goes down the exact same way.",
+        "words": [
+          {
+            "word": "Every",
+            "start": 28.51,
+            "end": 28.75
+          },
+          {
+            "word": "one",
+            "start": 28.75,
+            "end": 28.91
+          },
+          {
+            "word": "of",
+            "start": 28.91,
+            "end": 29.07
+          },
+          {
+            "word": "them",
+            "start": 29.07,
+            "end": 29.23
+          },
+          {
+            "word": "goes",
+            "start": 29.23,
+            "end": 29.55
+          },
+          {
+            "word": "down",
+            "start": 29.55,
+            "end": 29.71
+          },
+          {
+            "word": "the",
+            "start": 29.71,
+            "end": 29.87
+          },
+          {
+            "word": "exact",
+            "start": 29.87,
+            "end": 30.27
+          },
+          {
+            "word": "same",
+            "start": 30.27,
+            "end": 30.47
+          },
+          {
+            "word": "way.",
+            "start": 30.51,
+            "end": 30.95
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 53,
+          "timestamp": 29.965,
+          "filename": "keyframe_0053_00-29-964.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 30.99,
+        "end": 34.99,
+        "text": "The only weird thing anyone ever notices is that Eddie never looks at your face.",
+        "words": [
+          {
+            "word": "The",
+            "start": 30.99,
+            "end": 31.15
+          },
+          {
+            "word": "only",
+            "start": 31.15,
+            "end": 31.31
+          },
+          {
+            "word": "weird",
+            "start": 31.31,
+            "end": 31.71
+          },
+          {
+            "word": "thing",
+            "start": 31.71,
+            "end": 31.87
+          },
+          {
+            "word": "anyone",
+            "start": 31.87,
+            "end": 32.27
+          },
+          {
+            "word": "ever",
+            "start": 32.27,
+            "end": 32.43
+          },
+          {
+            "word": "notices",
+            "start": 32.43,
+            "end": 32.99
+          },
+          {
+            "word": "is",
+            "start": 32.99,
+            "end": 33.15
+          },
+          {
+            "word": "that",
+            "start": 33.15,
+            "end": 33.31
+          },
+          {
+            "word": "Eddie",
+            "start": 33.31,
+            "end": 33.79
+          },
+          {
+            "word": "never",
+            "start": 33.79,
+            "end": 33.95
+          },
+          {
+            "word": "looks",
+            "start": 33.95,
+            "end": 34.19
+          },
+          {
+            "word": "at",
+            "start": 34.19,
+            "end": 34.35
+          },
+          {
+            "word": "your",
+            "start": 34.35,
+            "end": 34.51
+          },
+          {
+            "word": "face.",
+            "start": 34.51,
+            "end": 34.99
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 58,
+          "timestamp": 32.931,
+          "filename": "keyframe_0058_00-32-931.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 34.99,
+        "end": 36.39,
+        "text": "He just stares at your hand.",
+        "words": [
+          {
+            "word": "He",
+            "start": 34.99,
+            "end": 35.15
+          },
+          {
+            "word": "just",
+            "start": 35.15,
+            "end": 35.31
+          },
+          {
+            "word": "stares",
+            "start": 35.31,
+            "end": 35.63
+          },
+          {
+            "word": "at",
+            "start": 35.63,
+            "end": 35.79
+          },
+          {
+            "word": "your",
+            "start": 35.79,
+            "end": 35.95
+          },
+          {
+            "word": "hand.",
+            "start": 35.95,
+            "end": 36.39
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 63,
+          "timestamp": 35.598,
+          "filename": "keyframe_0063_00-35-597.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 36.43,
+        "end": 39.31,
+        "text": "You see, think about the last time your phone slid off a table.",
+        "words": [
+          {
+            "word": "You",
+            "start": 36.43,
+            "end": 36.59
+          },
+          {
+            "word": "see,",
+            "start": 36.59,
+            "end": 36.83
+          },
+          {
+            "word": "think",
+            "start": 36.83,
+            "end": 37.03
+          },
+          {
+            "word": "about",
+            "start": 37.07,
+            "end": 37.23
+          },
+          {
+            "word": "the",
+            "start": 37.23,
+            "end": 37.39
+          },
+          {
+            "word": "last",
+            "start": 37.39,
+            "end": 37.59
+          },
+          {
+            "word": "time",
+            "start": 37.63,
+            "end": 37.83
+          },
+          {
+            "word": "your",
+            "start": 37.87,
+            "end": 38.03
+          },
+          {
+            "word": "phone",
+            "start": 38.03,
+            "end": 38.35
+          },
+          {
+            "word": "slid",
+            "start": 38.35,
+            "end": 38.67
+          },
+          {
+            "word": "off",
+            "start": 38.67,
+            "end": 38.83
+          },
+          {
+            "word": "a",
+            "start": 38.83,
+            "end": 38.91
+          },
+          {
+            "word": "table.",
+            "start": 38.91,
+            "end": 39.31
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 67,
+          "timestamp": 37.731,
+          "filename": "keyframe_0067_00-37-730.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 39.31,
+        "end": 41.79,
+        "text": "You caught it before you even realized it was falling.",
+        "words": [
+          {
+            "word": "You",
+            "start": 39.31,
+            "end": 39.47
+          },
+          {
+            "word": "caught",
+            "start": 39.47,
+            "end": 39.79
+          },
+          {
+            "word": "it",
+            "start": 39.79,
+            "end": 39.95
+          },
+          {
+            "word": "before",
+            "start": 39.95,
+            "end": 40.15
+          },
+          {
+            "word": "you",
+            "start": 40.19,
+            "end": 40.35
+          },
+          {
+            "word": "even",
+            "start": 40.35,
+            "end": 40.55
+          },
+          {
+            "word": "realized",
+            "start": 40.59,
+            "end": 40.99
+          },
+          {
+            "word": "it",
+            "start": 40.99,
+            "end": 41.15
+          },
+          {
+            "word": "was",
+            "start": 41.15,
+            "end": 41.31
+          },
+          {
+            "word": "falling.",
+            "start": 41.31,
+            "end": 41.79
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 72,
+          "timestamp": 40.397,
+          "filename": "keyframe_0072_00-40-397.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 41.79,
+        "end": 43.47,
+        "text": "Because you never decided to catch it.",
+        "words": [
+          {
+            "word": "Because",
+            "start": 41.79,
+            "end": 41.95
+          },
+          {
+            "word": "you",
+            "start": 41.95,
+            "end": 42.11
+          },
+          {
+            "word": "never",
+            "start": 42.11,
+            "end": 42.31
+          },
+          {
+            "word": "decided",
+            "start": 42.35,
+            "end": 42.83
+          },
+          {
+            "word": "to",
+            "start": 42.83,
+            "end": 42.91
+          },
+          {
+            "word": "catch",
+            "start": 42.91,
+            "end": 43.23
+          },
+          {
+            "word": "it.",
+            "start": 43.23,
+            "end": 43.47
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 76,
+          "timestamp": 42.797,
+          "filename": "keyframe_0076_00-42-797.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 43.47,
+        "end": 44.55,
+        "text": "Your body just did.",
+        "words": [
+          {
+            "word": "Your",
+            "start": 43.47,
+            "end": 43.63
+          },
+          {
+            "word": "body",
+            "start": 43.63,
+            "end": 43.95
+          },
+          {
+            "word": "just",
+            "start": 43.95,
+            "end": 44.11
+          },
+          {
+            "word": "did.",
+            "start": 44.11,
+            "end": 44.55
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 78,
+          "timestamp": 43.864,
+          "filename": "keyframe_0078_00-43-863.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 44.59,
+        "end": 48.43,
+        "text": "But when you went for your gun, you had to decide the exact moment to draw.",
+        "words": [
+          {
+            "word": "But",
+            "start": 44.59,
+            "end": 44.75
+          },
+          {
+            "word": "when",
+            "start": 44.75,
+            "end": 44.91
+          },
+          {
+            "word": "you",
+            "start": 44.91,
+            "end": 44.99
+          },
+          {
+            "word": "went",
+            "start": 44.99,
+            "end": 45.15
+          },
+          {
+            "word": "for",
+            "start": 45.15,
+            "end": 45.31
+          },
+          {
+            "word": "your",
+            "start": 45.31,
+            "end": 45.47
+          },
+          {
+            "word": "gun,",
+            "start": 45.47,
+            "end": 45.95
+          },
+          {
+            "word": "you",
+            "start": 45.95,
+            "end": 46.11
+          },
+          {
+            "word": "had",
+            "start": 46.11,
+            "end": 46.27
+          },
+          {
+            "word": "to",
+            "start": 46.27,
+            "end": 46.43
+          },
+          {
+            "word": "decide",
+            "start": 46.43,
+            "end": 46.83
+          },
+          {
+            "word": "the",
+            "start": 46.83,
+            "end": 46.99
+          },
+          {
+            "word": "exact",
+            "start": 46.99,
+            "end": 47.39
+          },
+          {
+            "word": "moment",
+            "start": 47.39,
+            "end": 47.79
+          },
+          {
+            "word": "to",
+            "start": 47.79,
+            "end": 47.95
+          },
+          {
+            "word": "draw.",
+            "start": 47.95,
+            "end": 48.43
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 83,
+          "timestamp": 46.664,
+          "filename": "keyframe_0083_00-46-663.png"
+        }
+      },
+      {
+        "id": 17,
+        "start": 48.43,
+        "end": 50.83,
+        "text": "And that tiny decision slowed your hand down.",
+        "words": [
+          {
+            "word": "And",
+            "start": 48.43,
+            "end": 48.59
+          },
+          {
+            "word": "that",
+            "start": 48.59,
+            "end": 48.75
+          },
+          {
+            "word": "tiny",
+            "start": 48.75,
+            "end": 49.15
+          },
+          {
+            "word": "decision",
+            "start": 49.15,
+            "end": 49.63
+          },
+          {
+            "word": "slowed",
+            "start": 49.63,
+            "end": 50.03
+          },
+          {
+            "word": "your",
+            "start": 50.03,
+            "end": 50.19
+          },
+          {
+            "word": "hand",
+            "start": 50.19,
+            "end": 50.51
+          },
+          {
+            "word": "down.",
+            "start": 50.51,
+            "end": 50.83
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 88,
+          "timestamp": 49.597,
+          "filename": "keyframe_0088_00-49-596.png"
+        }
+      },
+      {
+        "id": 18,
+        "start": 50.83,
+        "end": 52.59,
+        "text": "Eddie never decides anything.",
+        "words": [
+          {
+            "word": "Eddie",
+            "start": 50.83,
+            "end": 51.31
+          },
+          {
+            "word": "never",
+            "start": 51.31,
+            "end": 51.51
+          },
+          {
+            "word": "decides",
+            "start": 51.55,
+            "end": 52.03
+          },
+          {
+            "word": "anything.",
+            "start": 52.03,
+            "end": 52.59
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 91,
+          "timestamp": 51.597,
+          "filename": "keyframe_0091_00-51-596.png"
+        }
+      },
+      {
+        "id": 19,
+        "start": 52.59,
+        "end": 56.07,
+        "text": "He just waits for your hand to twitch and lets his body react on its own.",
+        "words": [
+          {
+            "word": "He",
+            "start": 52.59,
+            "end": 52.75
+          },
+          {
+            "word": "just",
+            "start": 52.75,
+            "end": 52.91
+          },
+          {
+            "word": "waits",
+            "start": 52.91,
+            "end": 53.15
+          },
+          {
+            "word": "for",
+            "start": 53.15,
+            "end": 53.31
+          },
+          {
+            "word": "your",
+            "start": 53.31,
+            "end": 53.47
+          },
+          {
+            "word": "hand",
+            "start": 53.47,
+            "end": 53.71
+          },
+          {
+            "word": "to",
+            "start": 53.71,
+            "end": 53.79
+          },
+          {
+            "word": "twitch",
+            "start": 53.79,
+            "end": 54.19
+          },
+          {
+            "word": "and",
+            "start": 54.19,
+            "end": 54.35
+          },
+          {
+            "word": "lets",
+            "start": 54.35,
+            "end": 54.59
+          },
+          {
+            "word": "his",
+            "start": 54.59,
+            "end": 54.75
+          },
+          {
+            "word": "body",
+            "start": 54.75,
+            "end": 55.07
+          },
+          {
+            "word": "react",
+            "start": 55.07,
+            "end": 55.39
+          },
+          {
+            "word": "on",
+            "start": 55.39,
+            "end": 55.55
+          },
+          {
+            "word": "its",
+            "start": 55.55,
+            "end": 55.71
+          },
+          {
+            "word": "own.",
+            "start": 55.71,
+            "end": 56.07
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 96,
+          "timestamp": 54.363,
+          "filename": "keyframe_0096_00-54-363.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:16",
+    "transcription": "00:00:11",
+    "total": "00:00:27",
+    "keyframes_extraction_seconds": 16.84,
+    "transcription_seconds": 11.15,
+    "total_seconds": 27.99
+  }
+}
