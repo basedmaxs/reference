@@ -1,7 +1,7 @@
 # Narration Transcript
 
 **[00:00 – 00:13]**
-The fastest gun in the West had one rule, never draw first. His hands are at his sides. He hasn't even looked at his gun, and he just nods at you and says, after you.
+The fastest gun in the West had one rule, never draw first. [Bagian ±5 detik (00:03-00:08) tidak tertangkap ASR. Kata yang tampil di layar, berurutan: "Imagine ... standing ... the street ... at noon ... a guy ... everyone ... Slow".] His hands are at his sides. He hasn't even looked at his gun, and he just nods at you and says, after you.
 
 **[00:13 – 00:25]**
 So you grab for your gun faster than you've ever moved in your life. Yet you're face down in the dirt before it clears the holster. How is that possible? Eddie isn't even fast. He'd lose a race to the saloon against a guy carrying two beers.

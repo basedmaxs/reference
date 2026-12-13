@@ -14,7 +14,7 @@
 Video 59 detik ini menceritakan seorang pembuat bom yang menggulirkan bom "tidak meledak" ke kamp 10.000 samurai, dan bagaimana bom itu ternyata hanya tertunda. Ceritanya fiksi ringan yang dibangun di sekitar satu cara kerja: sumbu yang dililit pada tabung kayu.
 
 - **Pembuka (00:00-00:25):** 10.000 samurai berkemah di luar kotanya dan akan menyerang saat fajar. Ia memperlihatkan bom buatannya kepada kapten, yang mencemooh karena bom itu tidak meledak. Setelah kapten tidur, ia menyelinap keluar gerbang dan menggulirkannya ke kamp samurai. Penjaga berlindung, lalu tidak terjadi apa-apa.
-- **Pancingan (00:25-00:41):** seorang samurai (namanya terbaca "Oy" di transkrip, mungkin salah dengar) mengambilnya. Karena tersegel, mereka menganggapnya berisi harta, memukulnya dengan pedang yang patah, dan seluruh kamp berkerumun bertaruh siapa yang bisa membukanya.
+- **Pancingan (00:25-00:41):** seorang samurai (transkrip otomatis menulis "Oy", tetapi teks layar menunjukkan "One guy", jadi ia hanya "satu samurai", bukan nama) mengambilnya. Karena tersegel, mereka menganggapnya berisi harta, memukulnya dengan pedang yang patah, dan seluruh kamp berkerumun bertaruh siapa yang bisa membukanya.
 - **Penjelasan dan klimaks (00:41-00:59):** bom itu disebut Flying Thunder. Di dalamnya ada tabung kayu kecil dengan sumbu dililit seperti benang pada gulungan, sehingga api merayap lama sebelum mencapai bubuk. Tepat saat orang terkuat mengangkat palu, api tiba di bubuk.
 
 ### Key Moments

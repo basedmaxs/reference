@@ -38,6 +38,7 @@ Video 56 detik ini menceritakan duel koboi di mana penembak tercepat memiliki sa
 - "How is that possible?" (pertanyaan retoris di 00:19, dijawab di 00:36-00:56).
 - Pertanyaan tersirat dari video: apakah reaksi refleks benar-benar lebih cepat dari reaksi yang dipilih? Video menyatakannya sebagai penjelasan, tanpa menyebut sumber penelitian.
 - Nama "Eddie" muncul di transkrip otomatis dan konsisten di seluruh narasi.
+- Transkrip otomatis melewatkan ±5 detik (00:03-00:08). Teks layar di sana menampilkan "Imagine ... standing ... the street ... at noon ... a guy ... everyone ... Slow", tetapi kalimat lengkapnya tidak bisa dipulihkan, jadi ringkasan bagian itu mengikuti gambar.
 
 **Total analysis time: 00:00:27**
 

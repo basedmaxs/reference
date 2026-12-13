@@ -1,4 +1,4 @@
-# Referensi video-to-code: 16 klip (Ricks Clips)
+# Referensi video-to-code: 20 klip (Ricks Clips)
 
 Dibuat dengan skill `run-video-to-code-skill` v1.3 (`-vd 10`, `-sd 10`), pada ukuran dan fps asli.
 
@@ -7,16 +7,17 @@ Dibuat dengan skill `run-video-to-code-skill` v1.3 (`-vd 10`, `-sd 10`), pada uk
 - `archive/<waktu> <nama video>/`: satu folder per video.
   - `summary.md`: ringkasan lengkap (bahasa Indonesia): ringkasan, Key Moments, pertanyaan dan isu, waktu analisis, Detailed Walkthrough.
   - `narration.md`: transkrip narasi bahasa Inggris dengan rentang waktu.
-  - `analysis/`: `keyframes/` (PNG 1080x1920), `analysis.json`, `analysis.md`, `transcript.json`, `contact_sheet.jpg` (35 frame contoh), `process.log`.
+  - `analysis/`: `keyframes/` (PNG 1080x1920), `analysis.json`, `analysis.md`, `transcript.json`, `ocr_captions.json` (teks layar hasil OCR), `contact_sheet.jpg` (35 frame contoh), `process.log`.
+- `corrections.md`: koreksi transkrip beserta buktinya.
 - `tools/`: skrip yang dipakai (pengganti `whisper`, pemroses batch, pembuat ringkasan teknis).
 
 File video asli tidak disertakan di folder ini (Anda sudah memilikinya). Nama berkasnya tercantum di tiap `summary.md`.
 
 ## Ringkasan koleksi
 
-- **16 video**, total 905 detik (15.1 menit). Semuanya 1080x1920, 30 fps, VP9 (WebM).
-- **1678 keyframe**, 2.7 GB (PNG ukuran asli), rata-rata 1.9 keyframe per detik.
-- **3315 kata** narasi, rata-rata 3.7 kata per detik. Rentang durasi 34 sampai 67 detik.
+- **20 video**, total 1157 detik (19.3 menit). Semuanya 1080x1920, 30 fps, VP9 (WebM).
+- **2145 keyframe**, 3.5 GB (PNG ukuran asli), rata-rata 1.9 keyframe per detik.
+- **4242 kata** narasi, rata-rata 3.7 kata per detik. Rentang durasi 34 sampai 67 detik.
 
 | # | Video | Durasi | Keyframe | Kata | Kata/dtk | Tipe cerita |
 |---|---|---|---|---|---|---|
@@ -36,11 +37,15 @@ File video asli tidak disertakan di folder ini (Anda sudah memilikinya). Nama be
 | 14 | [The Job Nobody Wants in Japan](archive/2026-12-13_09-26-35%20Ricks_Clips_-_The_Job_Nobody_Wants_in_Japan/summary.md) | 60 s | 114 | 224 | 3.7 | sudut pandang orang kedua |
 | 15 | [The Ancient Jar That Warned an Empire](archive/2026-12-13_09-26-35%20Ricks_Clips_-_The_Ancient_Jar_That_Warned_an_Empire/summary.md) | 65 s | 120 | 235 | 3.6 | peringatan yang diabaikan |
 | 16 | [How Painkillers Actually Work](archive/2026-12-13_09-26-35%20Ricks_Clips_-_How_Painkillers_Actually_Work/summary.md) | 34 s | 65 | 137 | 4.0 | pertanyaan + perumpamaan |
+| 17 | [He Could Spot Winning Tickets Just by Looking](archive/2026-12-13_09-53-15%20Ricks_Clips_-_He_Could_Spot_Winning_Tickets_Just_by_Looking/summary.md) | 63 s | 118 | 231 | 3.6 | penemuan + belokan etis |
+| 18 | [How Mine Salting Worked](archive/2026-12-13_09-53-15%20Ricks_Clips_-_How_Mine_Salting_Worked/summary.md) | 61 s | 113 | 231 | 3.8 | penipu ditipu balik |
+| 19 | [Levels of Pirate Cannonballs](archive/2026-12-13_09-53-15%20Ricks_Clips_-_Levels_of_Pirate_Cannonballs/summary.md) | 64 s | 116 | 221 | 3.5 | eskalasi bertingkat tanpa tokoh |
+| 20 | [How a Mirror Rigged a Horse Race](archive/2026-12-13_09-53-15%20Ricks_Clips_-_How_a_Mirror_Rigged_a_Horse_Race/summary.md) | 64 s | 120 | 244 | 3.8 | penantian panjang lalu satu pukulan |
 
 ## Pola yang berulang di seluruh koleksi
 
-- **Pembuka:** semua video dibuka dengan klaim, paradoks, atau pertanyaan di kalimat pertama. Tidak ada salam, judul, atau perkenalan.
-- **Engsel cerita:** 13 dari 16 video memakai frasa "You see" untuk pindah dari cerita ke penjelasan.
+- **Pembuka:** semua video dibuka dengan klaim, tindakan aneh, atau pertanyaan di kalimat pertama. Tidak ada salam, judul, atau perkenalan.
+- **Engsel cerita:** 15 dari 20 video memakai frasa "You see" untuk pindah dari cerita ke penjelasan.
 - **Penutup:** tidak ada ajakan menonton, ringkasan, atau logo di akhir. Video berhenti di puncak aksi atau di kalimat penjelasan terakhir.
 - **Teks layar:** 1 sampai 3 kata mengikuti suara, putih tebal bergaris hitam, di tengah-bawah.
 - **Visual:** karakter datar berkepala bulat di dalam set 3D. Karakter dibedakan lewat warna dan topi. Gerak kamera hampir tidak pernah berhenti.
@@ -53,7 +58,8 @@ File video asli tidak disertakan di folder ini (Anda sudah memilikinya). Nama be
 ## Catatan proses dan batasan
 
 - **Skrip:** skrip resmi `video-to-code-skill-processor.py` (repositori PiotrLason/video-to-code-skill, commit e5b4541) dijalankan tanpa diubah. Folder skill di sini hanya berisi `SKILL.md`, jadi skrip diambil dari repositori.
-- **Transkripsi:** Whisper tidak bisa dipakai karena server modelnya diblokir di lingkungan ini. Sebagai gantinya modul `tools/whisper.py` meniru antarmuka Whisper dengan Parakeet TDT 0.6B v2 (hanya Inggris). Nama tokoh bisa salah dengar (contoh: "Oy" di video Samurai).
-- **Pembacaan visual:** deskripsi visual di `summary.md` berasal dari 35 keyframe contoh per video (`contact_sheet.jpg`) dan metadata, bukan dari tiap keyframe satu per satu. Audio (musik, efek) tidak dianalisis.
+- **Transkripsi:** Whisper tidak bisa dipakai karena server modelnya diblokir di lingkungan ini. Sebagai gantinya modul `tools/whisper.py` meniru antarmuka Whisper dengan Parakeet TDT 0.6B v2 (hanya Inggris). Hasilnya diverifikasi terhadap teks layar (lihat di bawah).
+- **Pembacaan visual:** deskripsi visual di `summary.md` berasal dari 35 keyframe contoh per video (`contact_sheet.jpg`) dan metadata, bukan dari tiap keyframe satu per satu. Hanya teks di layar yang dibaca dari semua frame (OCR). Audio (musik, efek) tidak dianalisis.
 - **Klaim:** ringkasan menandai klaim sejarah, hukum, atau ilmiah yang perlu dicek. Tafsiran visual diberi keterangan sebagai tafsiran.
-- **Video di luar daftar:** empat video tambahan (He Could Spot Winning Tickets, How Mine Salting Worked, Levels of Pirate Cannonballs, How a Mirror Rigged a Horse Race) muncul di folder unggahan setelah pesan Anda dan tidak diproses.
+- **Dua gelombang:** 16 video pertama diproses lebih dulu, lalu 4 video tambahan (He Could Spot Winning Tickets, How Mine Salting Worked, Levels of Pirate Cannonballs, How a Mirror Rigged a Horse Race) dengan alur yang sama. Klip 'Why Perfect Railroads Don't Work' dianalisis terpisah dengan alat lain dan tidak ada di folder ini.
+- **Verifikasi transkrip:** teks yang tampil di layar dari seluruh 2.145 keyframe dibaca dengan OCR (`analysis/ocr_captions.json`) dan dibandingkan dengan transkrip. Teks layar hanya menampilkan sebagian kata, jadi pembandingnya terbatas. Hasilnya 4 koreksi atau penandaan, dicatat di `corrections.md`: "Oy" menjadi "One guy" (Samurai), "loaners" menjadi "loners" (kartu gosok), satu kata tidak jelas (Mine Salting), dan ±5 detik yang terlewat ASR (Second Draw). Selain itu tidak ditemukan kesalahan lain yang bisa dibuktikan, tetapi itu bukan jaminan transkrip bebas salah.
