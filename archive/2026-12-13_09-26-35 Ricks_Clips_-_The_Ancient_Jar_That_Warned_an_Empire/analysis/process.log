@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_The_Ancient_Jar_That_Warned_an_Empire.webm
+Output: /root/video-to-code-skill-storage/analysis/The_Ancient_Jar_That_Warned_an_Empire
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 64.86s
+  Extracted 120 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 19 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/The_Ancient_Jar_That_Warned_an_Empire/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/The_Ancient_Jar_That_Warned_an_Empire/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/The_Ancient_Jar_That_Warned_an_Empire/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 120
+  Transcript segments: 19
+  Duration: 64.3s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:21
+    Transcription:        00:00:11
+    Total:                00:00:33

@@ -1,0 +1,4392 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_The_Ancient_Jar_That_Warned_an_Empire.webm",
+  "analysis_time": "2026-12-12T12:08:25.218078",
+  "video_info": {
+    "duration": 64.296,
+    "keyframe_count": 120,
+    "segment_count": 19
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 1.12,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.233,
+      "timestamp_formatted": "00:01.233",
+      "filename": "keyframe_0002_00-01-233.png",
+      "filepath": "keyframes/keyframe_0002_00-01-233.png",
+      "change_percentage": 1.42,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.767,
+      "timestamp_formatted": "00:01.766",
+      "filename": "keyframe_0003_00-01-766.png",
+      "filepath": "keyframes/keyframe_0003_00-01-766.png",
+      "change_percentage": 10.96,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.3,
+      "timestamp_formatted": "00:02.299",
+      "filename": "keyframe_0004_00-02-299.png",
+      "filepath": "keyframes/keyframe_0004_00-02-299.png",
+      "change_percentage": 31.38,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.933,
+      "timestamp_formatted": "00:02.933",
+      "filename": "keyframe_0005_00-02-933.png",
+      "filepath": "keyframes/keyframe_0005_00-02-933.png",
+      "change_percentage": 1.34,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.466,
+      "timestamp_formatted": "00:03.466",
+      "filename": "keyframe_0006_00-03-466.png",
+      "filepath": "keyframes/keyframe_0006_00-03-466.png",
+      "change_percentage": 1.92,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 4.0,
+      "timestamp_formatted": "00:03.999",
+      "filename": "keyframe_0007_00-03-999.png",
+      "filepath": "keyframes/keyframe_0007_00-03-999.png",
+      "change_percentage": 4.14,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.533,
+      "timestamp_formatted": "00:04.533",
+      "filename": "keyframe_0008_00-04-533.png",
+      "filepath": "keyframes/keyframe_0008_00-04-533.png",
+      "change_percentage": 4.02,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 5.066,
+      "timestamp_formatted": "00:05.066",
+      "filename": "keyframe_0009_00-05-066.png",
+      "filepath": "keyframes/keyframe_0009_00-05-066.png",
+      "change_percentage": 6.8,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.6,
+      "timestamp_formatted": "00:05.599",
+      "filename": "keyframe_0010_00-05-599.png",
+      "filepath": "keyframes/keyframe_0010_00-05-599.png",
+      "change_percentage": 39.3,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 6.133,
+      "timestamp_formatted": "00:06.132",
+      "filename": "keyframe_0011_00-06-132.png",
+      "filepath": "keyframes/keyframe_0011_00-06-132.png",
+      "change_percentage": 28.09,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.666,
+      "timestamp_formatted": "00:06.666",
+      "filename": "keyframe_0012_00-06-666.png",
+      "filepath": "keyframes/keyframe_0012_00-06-666.png",
+      "change_percentage": 29.25,
+      "transcript_context": [
+        {
+          "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+          "start": 0.0,
+          "end": 5.16
+        },
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 7.2,
+      "timestamp_formatted": "00:07.199",
+      "filename": "keyframe_0013_00-07-199.png",
+      "filepath": "keyframes/keyframe_0013_00-07-199.png",
+      "change_percentage": 3.22,
+      "transcript_context": [
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.733,
+      "timestamp_formatted": "00:07.732",
+      "filename": "keyframe_0014_00-07-732.png",
+      "filepath": "keyframes/keyframe_0014_00-07-732.png",
+      "change_percentage": 12.61,
+      "transcript_context": [
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.266,
+      "timestamp_formatted": "00:08.266",
+      "filename": "keyframe_0015_00-08-266.png",
+      "filepath": "keyframes/keyframe_0015_00-08-266.png",
+      "change_percentage": 16.72,
+      "transcript_context": [
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.799,
+      "timestamp_formatted": "00:08.799",
+      "filename": "keyframe_0016_00-08-799.png",
+      "filepath": "keyframes/keyframe_0016_00-08-799.png",
+      "change_percentage": 19.66,
+      "transcript_context": [
+        {
+          "text": "The whole court burst out laughing.",
+          "start": 5.36,
+          "end": 7.24
+        },
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.333,
+      "timestamp_formatted": "00:09.332",
+      "filename": "keyframe_0017_00-09-332.png",
+      "filepath": "keyframes/keyframe_0017_00-09-332.png",
+      "change_percentage": 20.67,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.866,
+      "timestamp_formatted": "00:09.866",
+      "filename": "keyframe_0018_00-09-866.png",
+      "filepath": "keyframes/keyframe_0018_00-09-866.png",
+      "change_percentage": 19.18,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.399,
+      "timestamp_formatted": "00:10.399",
+      "filename": "keyframe_0019_00-10-399.png",
+      "filepath": "keyframes/keyframe_0019_00-10-399.png",
+      "change_percentage": 12.77,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.933,
+      "timestamp_formatted": "00:10.932",
+      "filename": "keyframe_0020_00-10-932.png",
+      "filepath": "keyframes/keyframe_0020_00-10-932.png",
+      "change_percentage": 11.93,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.466,
+      "timestamp_formatted": "00:11.465",
+      "filename": "keyframe_0021_00-11-465.png",
+      "filepath": "keyframes/keyframe_0021_00-11-465.png",
+      "change_percentage": 20.31,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.999,
+      "timestamp_formatted": "00:11.999",
+      "filename": "keyframe_0022_00-11-999.png",
+      "filepath": "keyframes/keyframe_0022_00-11-999.png",
+      "change_percentage": 10.52,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.532,
+      "timestamp_formatted": "00:12.532",
+      "filename": "keyframe_0023_00-12-532.png",
+      "filepath": "keyframes/keyframe_0023_00-12-532.png",
+      "change_percentage": 19.92,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 13.066,
+      "timestamp_formatted": "00:13.065",
+      "filename": "keyframe_0024_00-13-065.png",
+      "filepath": "keyframes/keyframe_0024_00-13-065.png",
+      "change_percentage": 11.94,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.599,
+      "timestamp_formatted": "00:13.599",
+      "filename": "keyframe_0025_00-13-599.png",
+      "filepath": "keyframes/keyframe_0025_00-13-599.png",
+      "change_percentage": 16.19,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 14.132,
+      "timestamp_formatted": "00:14.132",
+      "filename": "keyframe_0026_00-14-132.png",
+      "filepath": "keyframes/keyframe_0026_00-14-132.png",
+      "change_percentage": 24.94,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.666,
+      "timestamp_formatted": "00:14.665",
+      "filename": "keyframe_0027_00-14-665.png",
+      "filepath": "keyframes/keyframe_0027_00-14-665.png",
+      "change_percentage": 32.94,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 15.199,
+      "timestamp_formatted": "00:15.198",
+      "filename": "keyframe_0028_00-15-198.png",
+      "filepath": "keyframes/keyframe_0028_00-15-198.png",
+      "change_percentage": 28.84,
+      "transcript_context": [
+        {
+          "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+          "start": 7.36,
+          "end": 13.4
+        },
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.732,
+      "timestamp_formatted": "00:15.732",
+      "filename": "keyframe_0029_00-15-732.png",
+      "filepath": "keyframes/keyframe_0029_00-15-732.png",
+      "change_percentage": 29.81,
+      "transcript_context": [
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 16.266,
+      "timestamp_formatted": "00:16.265",
+      "filename": "keyframe_0030_00-16-265.png",
+      "filepath": "keyframes/keyframe_0030_00-16-265.png",
+      "change_percentage": 32.65,
+      "transcript_context": [
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.799,
+      "timestamp_formatted": "00:16.798",
+      "filename": "keyframe_0031_00-16-798.png",
+      "filepath": "keyframes/keyframe_0031_00-16-798.png",
+      "change_percentage": 24.16,
+      "transcript_context": [
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.332,
+      "timestamp_formatted": "00:17.332",
+      "filename": "keyframe_0032_00-17-332.png",
+      "filepath": "keyframes/keyframe_0032_00-17-332.png",
+      "change_percentage": 10.86,
+      "transcript_context": [
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.865,
+      "timestamp_formatted": "00:17.865",
+      "filename": "keyframe_0033_00-17-865.png",
+      "filepath": "keyframes/keyframe_0033_00-17-865.png",
+      "change_percentage": 14.09,
+      "transcript_context": [
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.399,
+      "timestamp_formatted": "00:18.398",
+      "filename": "keyframe_0034_00-18-398.png",
+      "filepath": "keyframes/keyframe_0034_00-18-398.png",
+      "change_percentage": 7.81,
+      "transcript_context": [
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.932,
+      "timestamp_formatted": "00:18.932",
+      "filename": "keyframe_0035_00-18-932.png",
+      "filepath": "keyframes/keyframe_0035_00-18-932.png",
+      "change_percentage": 7.11,
+      "transcript_context": [
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.465,
+      "timestamp_formatted": "00:19.465",
+      "filename": "keyframe_0036_00-19-465.png",
+      "filepath": "keyframes/keyframe_0036_00-19-465.png",
+      "change_percentage": 1.62,
+      "transcript_context": [
+        {
+          "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+          "start": 13.44,
+          "end": 17.72
+        },
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.999,
+      "timestamp_formatted": "00:19.998",
+      "filename": "keyframe_0037_00-19-998.png",
+      "filepath": "keyframes/keyframe_0037_00-19-998.png",
+      "change_percentage": 42.96,
+      "transcript_context": [
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.532,
+      "timestamp_formatted": "00:20.531",
+      "filename": "keyframe_0038_00-20-531.png",
+      "filepath": "keyframes/keyframe_0038_00-20-531.png",
+      "change_percentage": 7.16,
+      "transcript_context": [
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 21.065,
+      "timestamp_formatted": "00:21.065",
+      "filename": "keyframe_0039_00-21-065.png",
+      "filepath": "keyframes/keyframe_0039_00-21-065.png",
+      "change_percentage": 25.35,
+      "transcript_context": [
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.599,
+      "timestamp_formatted": "00:21.598",
+      "filename": "keyframe_0040_00-21-598.png",
+      "filepath": "keyframes/keyframe_0040_00-21-598.png",
+      "change_percentage": 21.38,
+      "transcript_context": [
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 22.132,
+      "timestamp_formatted": "00:22.131",
+      "filename": "keyframe_0041_00-22-131.png",
+      "filepath": "keyframes/keyframe_0041_00-22-131.png",
+      "change_percentage": 9.92,
+      "transcript_context": [
+        {
+          "text": "Weeks later, a ball fell, but nothing happened.",
+          "start": 17.76,
+          "end": 20.36
+        },
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.665,
+      "timestamp_formatted": "00:22.665",
+      "filename": "keyframe_0042_00-22-665.png",
+      "filepath": "keyframes/keyframe_0042_00-22-665.png",
+      "change_percentage": 3.57,
+      "transcript_context": [
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 23.198,
+      "timestamp_formatted": "00:23.198",
+      "filename": "keyframe_0043_00-23-198.png",
+      "filepath": "keyframes/keyframe_0043_00-23-198.png",
+      "change_percentage": 13.7,
+      "transcript_context": [
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.732,
+      "timestamp_formatted": "00:23.731",
+      "filename": "keyframe_0044_00-23-731.png",
+      "filepath": "keyframes/keyframe_0044_00-23-731.png",
+      "change_percentage": 11.17,
+      "transcript_context": [
+        {
+          "text": "Not even a ripple in the emperor's wine.",
+          "start": 20.4,
+          "end": 22.25
+        },
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.265,
+      "timestamp_formatted": "00:24.265",
+      "filename": "keyframe_0045_00-24-265.png",
+      "filepath": "keyframes/keyframe_0045_00-24-265.png",
+      "change_percentage": 17.25,
+      "transcript_context": [
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.798,
+      "timestamp_formatted": "00:24.798",
+      "filename": "keyframe_0046_00-24-798.png",
+      "filepath": "keyframes/keyframe_0046_00-24-798.png",
+      "change_percentage": 15.76,
+      "transcript_context": [
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.332,
+      "timestamp_formatted": "00:25.331",
+      "filename": "keyframe_0047_00-25-331.png",
+      "filepath": "keyframes/keyframe_0047_00-25-331.png",
+      "change_percentage": 7.38,
+      "transcript_context": [
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.865,
+      "timestamp_formatted": "00:25.864",
+      "filename": "keyframe_0048_00-25-864.png",
+      "filepath": "keyframes/keyframe_0048_00-25-864.png",
+      "change_percentage": 1.01,
+      "transcript_context": [
+        {
+          "text": "Now they laughed even harder.",
+          "start": 22.25,
+          "end": 24.13
+        },
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.398,
+      "timestamp_formatted": "00:26.398",
+      "filename": "keyframe_0049_00-26-398.png",
+      "filepath": "keyframes/keyframe_0049_00-26-398.png",
+      "change_percentage": 2.03,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.932,
+      "timestamp_formatted": "00:26.931",
+      "filename": "keyframe_0050_00-26-931.png",
+      "filepath": "keyframes/keyframe_0050_00-26-931.png",
+      "change_percentage": 30.96,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.465,
+      "timestamp_formatted": "00:27.464",
+      "filename": "keyframe_0051_00-27-464.png",
+      "filepath": "keyframes/keyframe_0051_00-27-464.png",
+      "change_percentage": 21.33,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.998,
+      "timestamp_formatted": "00:27.998",
+      "filename": "keyframe_0052_00-27-998.png",
+      "filepath": "keyframes/keyframe_0052_00-27-998.png",
+      "change_percentage": 10.37,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.531,
+      "timestamp_formatted": "00:28.531",
+      "filename": "keyframe_0053_00-28-531.png",
+      "filepath": "keyframes/keyframe_0053_00-28-531.png",
+      "change_percentage": 15.15,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 29.065,
+      "timestamp_formatted": "00:29.064",
+      "filename": "keyframe_0054_00-29-064.png",
+      "filepath": "keyframes/keyframe_0054_00-29-064.png",
+      "change_percentage": 13.29,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.598,
+      "timestamp_formatted": "00:29.598",
+      "filename": "keyframe_0055_00-29-598.png",
+      "filepath": "keyframes/keyframe_0055_00-29-598.png",
+      "change_percentage": 8.64,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 30.131,
+      "timestamp_formatted": "00:30.131",
+      "filename": "keyframe_0056_00-30-131.png",
+      "filepath": "keyframes/keyframe_0056_00-30-131.png",
+      "change_percentage": 3.47,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.665,
+      "timestamp_formatted": "00:30.664",
+      "filename": "keyframe_0057_00-30-664.png",
+      "filepath": "keyframes/keyframe_0057_00-30-664.png",
+      "change_percentage": 3.93,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.198,
+      "timestamp_formatted": "00:31.197",
+      "filename": "keyframe_0058_00-31-197.png",
+      "filepath": "keyframes/keyframe_0058_00-31-197.png",
+      "change_percentage": 3.54,
+      "transcript_context": [
+        {
+          "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+          "start": 24.17,
+          "end": 29.53
+        },
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.731,
+      "timestamp_formatted": "00:31.731",
+      "filename": "keyframe_0059_00-31-731.png",
+      "filepath": "keyframes/keyframe_0059_00-31-731.png",
+      "change_percentage": 2.2,
+      "transcript_context": [
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.265,
+      "timestamp_formatted": "00:32.264",
+      "filename": "keyframe_0060_00-32-264.png",
+      "filepath": "keyframes/keyframe_0060_00-32-264.png",
+      "change_percentage": 8.68,
+      "transcript_context": [
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.798,
+      "timestamp_formatted": "00:32.797",
+      "filename": "keyframe_0061_00-32-797.png",
+      "filepath": "keyframes/keyframe_0061_00-32-797.png",
+      "change_percentage": 8.27,
+      "transcript_context": [
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.331,
+      "timestamp_formatted": "00:33.331",
+      "filename": "keyframe_0062_00-33-331.png",
+      "filepath": "keyframes/keyframe_0062_00-33-331.png",
+      "change_percentage": 3.77,
+      "transcript_context": [
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.864,
+      "timestamp_formatted": "00:33.864",
+      "filename": "keyframe_0063_00-33-864.png",
+      "filepath": "keyframes/keyframe_0063_00-33-864.png",
+      "change_percentage": 21.2,
+      "transcript_context": [
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.398,
+      "timestamp_formatted": "00:34.397",
+      "filename": "keyframe_0064_00-34-397.png",
+      "filepath": "keyframes/keyframe_0064_00-34-397.png",
+      "change_percentage": 12.91,
+      "transcript_context": [
+        {
+          "text": "So he dragged it up a hill outside the walls and lived there alone.",
+          "start": 29.53,
+          "end": 32.85
+        },
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.931,
+      "timestamp_formatted": "00:34.930",
+      "filename": "keyframe_0065_00-34-930.png",
+      "filepath": "keyframes/keyframe_0065_00-34-930.png",
+      "change_percentage": 12.35,
+      "transcript_context": [
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.464,
+      "timestamp_formatted": "00:35.464",
+      "filename": "keyframe_0066_00-35-464.png",
+      "filepath": "keyframes/keyframe_0066_00-35-464.png",
+      "change_percentage": 17.06,
+      "transcript_context": [
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.998,
+      "timestamp_formatted": "00:35.997",
+      "filename": "keyframe_0067_00-35-997.png",
+      "filepath": "keyframes/keyframe_0067_00-35-997.png",
+      "change_percentage": 11.09,
+      "transcript_context": [
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.531,
+      "timestamp_formatted": "00:36.530",
+      "filename": "keyframe_0068_00-36-530.png",
+      "filepath": "keyframes/keyframe_0068_00-36-530.png",
+      "change_percentage": 2.9,
+      "transcript_context": [
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 37.064,
+      "timestamp_formatted": "00:37.064",
+      "filename": "keyframe_0069_00-37-064.png",
+      "filepath": "keyframes/keyframe_0069_00-37-064.png",
+      "change_percentage": 2.31,
+      "transcript_context": [
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.597,
+      "timestamp_formatted": "00:37.597",
+      "filename": "keyframe_0070_00-37-597.png",
+      "filepath": "keyframes/keyframe_0070_00-37-597.png",
+      "change_percentage": 8.95,
+      "transcript_context": [
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 38.131,
+      "timestamp_formatted": "00:38.130",
+      "filename": "keyframe_0071_00-38-130.png",
+      "filepath": "keyframes/keyframe_0071_00-38-130.png",
+      "change_percentage": 12.39,
+      "transcript_context": [
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.664,
+      "timestamp_formatted": "00:38.664",
+      "filename": "keyframe_0072_00-38-664.png",
+      "filepath": "keyframes/keyframe_0072_00-38-664.png",
+      "change_percentage": 17.35,
+      "transcript_context": [
+        {
+          "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+          "start": 32.89,
+          "end": 37.01
+        },
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.197,
+      "timestamp_formatted": "00:39.197",
+      "filename": "keyframe_0073_00-39-197.png",
+      "filepath": "keyframes/keyframe_0073_00-39-197.png",
+      "change_percentage": 8.27,
+      "transcript_context": [
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.731,
+      "timestamp_formatted": "00:39.730",
+      "filename": "keyframe_0074_00-39-730.png",
+      "filepath": "keyframes/keyframe_0074_00-39-730.png",
+      "change_percentage": 8.78,
+      "transcript_context": [
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.264,
+      "timestamp_formatted": "00:40.263",
+      "filename": "keyframe_0075_00-40-263.png",
+      "filepath": "keyframes/keyframe_0075_00-40-263.png",
+      "change_percentage": 1.6,
+      "transcript_context": [
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.797,
+      "timestamp_formatted": "00:40.797",
+      "filename": "keyframe_0076_00-40-797.png",
+      "filepath": "keyframes/keyframe_0076_00-40-797.png",
+      "change_percentage": 1.62,
+      "transcript_context": [
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.331,
+      "timestamp_formatted": "00:41.330",
+      "filename": "keyframe_0077_00-41-330.png",
+      "filepath": "keyframes/keyframe_0077_00-41-330.png",
+      "change_percentage": 17.12,
+      "transcript_context": [
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.864,
+      "timestamp_formatted": "00:41.863",
+      "filename": "keyframe_0078_00-41-863.png",
+      "filepath": "keyframes/keyframe_0078_00-41-863.png",
+      "change_percentage": 16.01,
+      "transcript_context": [
+        {
+          "text": "He ran to the city gates, screaming for everyone to get out.",
+          "start": 37.05,
+          "end": 40.37
+        },
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.397,
+      "timestamp_formatted": "00:42.397",
+      "filename": "keyframe_0079_00-42-397.png",
+      "filepath": "keyframes/keyframe_0079_00-42-397.png",
+      "change_percentage": 3.74,
+      "transcript_context": [
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.93,
+      "timestamp_formatted": "00:42.930",
+      "filename": "keyframe_0080_00-42-930.png",
+      "filepath": "keyframes/keyframe_0080_00-42-930.png",
+      "change_percentage": 3.44,
+      "transcript_context": [
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.464,
+      "timestamp_formatted": "00:43.463",
+      "filename": "keyframe_0081_00-43-463.png",
+      "filepath": "keyframes/keyframe_0081_00-43-463.png",
+      "change_percentage": 2.21,
+      "transcript_context": [
+        {
+          "text": "Hey, it's the toy guy.",
+          "start": 40.49,
+          "end": 41.85
+        },
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 44.064,
+      "timestamp_formatted": "00:44.063",
+      "filename": "keyframe_0082_00-44-063.png",
+      "filepath": "keyframes/keyframe_0082_00-44-063.png",
+      "change_percentage": 1.18,
+      "transcript_context": [
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.597,
+      "timestamp_formatted": "00:44.597",
+      "filename": "keyframe_0083_00-44-597.png",
+      "filepath": "keyframes/keyframe_0083_00-44-597.png",
+      "change_percentage": 1.35,
+      "transcript_context": [
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 45.13,
+      "timestamp_formatted": "00:45.130",
+      "filename": "keyframe_0084_00-45-130.png",
+      "filepath": "keyframes/keyframe_0084_00-45-130.png",
+      "change_percentage": 1.45,
+      "transcript_context": [
+        {
+          "text": "Did your frogs get hungry again?",
+          "start": 41.85,
+          "end": 43.49
+        },
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.664,
+      "timestamp_formatted": "00:45.663",
+      "filename": "keyframe_0085_00-45-663.png",
+      "filepath": "keyframes/keyframe_0085_00-45-663.png",
+      "change_percentage": 3.23,
+      "transcript_context": [
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 46.197,
+      "timestamp_formatted": "00:46.196",
+      "filename": "keyframe_0086_00-46-196.png",
+      "filepath": "keyframes/keyframe_0086_00-46-196.png",
+      "change_percentage": 9.27,
+      "transcript_context": [
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.73,
+      "timestamp_formatted": "00:46.730",
+      "filename": "keyframe_0087_00-46-730.png",
+      "filepath": "keyframes/keyframe_0087_00-46-730.png",
+      "change_percentage": 6.33,
+      "transcript_context": [
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.264,
+      "timestamp_formatted": "00:47.263",
+      "filename": "keyframe_0088_00-47-263.png",
+      "filepath": "keyframes/keyframe_0088_00-47-263.png",
+      "change_percentage": 20.49,
+      "transcript_context": [
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.797,
+      "timestamp_formatted": "00:47.796",
+      "filename": "keyframe_0089_00-47-796.png",
+      "filepath": "keyframes/keyframe_0089_00-47-796.png",
+      "change_percentage": 12.27,
+      "transcript_context": [
+        {
+          "text": "The guards laughed him all the way back up the hill.",
+          "start": 43.53,
+          "end": 45.8
+        },
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.33,
+      "timestamp_formatted": "00:48.330",
+      "filename": "keyframe_0090_00-48-330.png",
+      "filepath": "keyframes/keyframe_0090_00-48-330.png",
+      "change_percentage": 11.61,
+      "transcript_context": [
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.863,
+      "timestamp_formatted": "00:48.863",
+      "filename": "keyframe_0091_00-48-863.png",
+      "filepath": "keyframes/keyframe_0091_00-48-863.png",
+      "change_percentage": 7.95,
+      "transcript_context": [
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.397,
+      "timestamp_formatted": "00:49.396",
+      "filename": "keyframe_0092_00-49-396.png",
+      "filepath": "keyframes/keyframe_0092_00-49-396.png",
+      "change_percentage": 14.79,
+      "transcript_context": [
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 49.93,
+      "timestamp_formatted": "00:49.929",
+      "filename": "keyframe_0093_00-49-929.png",
+      "filepath": "keyframes/keyframe_0093_00-49-929.png",
+      "change_percentage": 15.14,
+      "transcript_context": [
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.463,
+      "timestamp_formatted": "00:50.463",
+      "filename": "keyframe_0094_00-50-463.png",
+      "filepath": "keyframes/keyframe_0094_00-50-463.png",
+      "change_percentage": 28.26,
+      "transcript_context": [
+        {
+          "text": "The next morning, the palace was a pile of rubble.",
+          "start": 45.8,
+          "end": 48.56
+        },
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 50.997,
+      "timestamp_formatted": "00:50.996",
+      "filename": "keyframe_0095_00-50-996.png",
+      "filepath": "keyframes/keyframe_0095_00-50-996.png",
+      "change_percentage": 6.27,
+      "transcript_context": [
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.53,
+      "timestamp_formatted": "00:51.529",
+      "filename": "keyframe_0096_00-51-529.png",
+      "filepath": "keyframes/keyframe_0096_00-51-529.png",
+      "change_percentage": 12.53,
+      "transcript_context": [
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 52.063,
+      "timestamp_formatted": "00:52.063",
+      "filename": "keyframe_0097_00-52-063.png",
+      "filepath": "keyframes/keyframe_0097_00-52-063.png",
+      "change_percentage": 10.97,
+      "transcript_context": [
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.596,
+      "timestamp_formatted": "00:52.596",
+      "filename": "keyframe_0098_00-52-596.png",
+      "filepath": "keyframes/keyframe_0098_00-52-596.png",
+      "change_percentage": 23.75,
+      "transcript_context": [
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 53.13,
+      "timestamp_formatted": "00:53.129",
+      "filename": "keyframe_0099_00-53-129.png",
+      "filepath": "keyframes/keyframe_0099_00-53-129.png",
+      "change_percentage": 21.65,
+      "transcript_context": [
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.663,
+      "timestamp_formatted": "00:53.663",
+      "filename": "keyframe_0100_00-53-663.png",
+      "filepath": "keyframes/keyframe_0100_00-53-663.png",
+      "change_percentage": 8.46,
+      "transcript_context": [
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 54.196,
+      "timestamp_formatted": "00:54.196",
+      "filename": "keyframe_0101_00-54-196.png",
+      "filepath": "keyframes/keyframe_0101_00-54-196.png",
+      "change_percentage": 13.69,
+      "transcript_context": [
+        {
+          "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+          "start": 48.6,
+          "end": 52.44
+        },
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.73,
+      "timestamp_formatted": "00:54.729",
+      "filename": "keyframe_0102_00-54-729.png",
+      "filepath": "keyframes/keyframe_0102_00-54-729.png",
+      "change_percentage": 5.91,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 55.263,
+      "timestamp_formatted": "00:55.262",
+      "filename": "keyframe_0103_00-55-262.png",
+      "filepath": "keyframes/keyframe_0103_00-55-262.png",
+      "change_percentage": 18.37,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.796,
+      "timestamp_formatted": "00:55.796",
+      "filename": "keyframe_0104_00-55-796.png",
+      "filepath": "keyframes/keyframe_0104_00-55-796.png",
+      "change_percentage": 2.49,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.33,
+      "timestamp_formatted": "00:56.329",
+      "filename": "keyframe_0105_00-56-329.png",
+      "filepath": "keyframes/keyframe_0105_00-56-329.png",
+      "change_percentage": 5.27,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 56.863,
+      "timestamp_formatted": "00:56.862",
+      "filename": "keyframe_0106_00-56-862.png",
+      "filepath": "keyframes/keyframe_0106_00-56-862.png",
+      "change_percentage": 10.56,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.396,
+      "timestamp_formatted": "00:57.396",
+      "filename": "keyframe_0107_00-57-396.png",
+      "filepath": "keyframes/keyframe_0107_00-57-396.png",
+      "change_percentage": 11.33,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 57.929,
+      "timestamp_formatted": "00:57.929",
+      "filename": "keyframe_0108_00-57-929.png",
+      "filepath": "keyframes/keyframe_0108_00-57-929.png",
+      "change_percentage": 4.67,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.963,
+      "timestamp_formatted": "00:58.962",
+      "filename": "keyframe_0109_00-58-962.png",
+      "filepath": "keyframes/keyframe_0109_00-58-962.png",
+      "change_percentage": 1.12,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 59.496,
+      "timestamp_formatted": "00:59.496",
+      "filename": "keyframe_0110_00-59-496.png",
+      "filepath": "keyframes/keyframe_0110_00-59-496.png",
+      "change_percentage": 22.31,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 60.029,
+      "timestamp_formatted": "01:00.029",
+      "filename": "keyframe_0111_01-00-029.png",
+      "filepath": "keyframes/keyframe_0111_01-00-029.png",
+      "change_percentage": 31.0,
+      "transcript_context": [
+        {
+          "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+          "start": 52.44,
+          "end": 58.24
+        },
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 60.563,
+      "timestamp_formatted": "01:00.562",
+      "filename": "keyframe_0112_01-00-562.png",
+      "filepath": "keyframes/keyframe_0112_01-00-562.png",
+      "change_percentage": 22.1,
+      "transcript_context": [
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "timestamp": 61.096,
+      "timestamp_formatted": "01:01.095",
+      "filename": "keyframe_0113_01-01-095.png",
+      "filepath": "keyframes/keyframe_0113_01-01-095.png",
+      "change_percentage": 9.79,
+      "transcript_context": [
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "timestamp": 61.629,
+      "timestamp_formatted": "01:01.629",
+      "filename": "keyframe_0114_01-01-629.png",
+      "filepath": "keyframes/keyframe_0114_01-01-629.png",
+      "change_percentage": 12.55,
+      "transcript_context": [
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "timestamp": 62.163,
+      "timestamp_formatted": "01:02.162",
+      "filename": "keyframe_0115_01-02-162.png",
+      "filepath": "keyframes/keyframe_0115_01-02-162.png",
+      "change_percentage": 18.97,
+      "transcript_context": [
+        {
+          "text": "One ball meant a nudge from far away.",
+          "start": 58.28,
+          "end": 60.32
+        },
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "timestamp": 62.696,
+      "timestamp_formatted": "01:02.695",
+      "filename": "keyframe_0116_01-02-695.png",
+      "filepath": "keyframes/keyframe_0116_01-02-695.png",
+      "change_percentage": 17.61,
+      "transcript_context": [
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "timestamp": 63.229,
+      "timestamp_formatted": "01:03.229",
+      "filename": "keyframe_0117_01-03-229.png",
+      "filepath": "keyframes/keyframe_0117_01-03-229.png",
+      "change_percentage": 13.17,
+      "transcript_context": [
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "timestamp": 63.762,
+      "timestamp_formatted": "01:03.762",
+      "filename": "keyframe_0118_01-03-762.png",
+      "filepath": "keyframes/keyframe_0118_01-03-762.png",
+      "change_percentage": 10.14,
+      "transcript_context": [
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "timestamp": 64.296,
+      "timestamp_formatted": "01:04.295",
+      "filename": "keyframe_0119_01-04-295.png",
+      "filepath": "keyframes/keyframe_0119_01-04-295.png",
+      "change_percentage": 1.87,
+      "transcript_context": [
+        {
+          "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+          "start": 60.36,
+          "end": 64.88
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run. The whole court burst out laughing. You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth. But the emperor had the biggest army in the world, and he wasn't about to run from a jar. Weeks later, a ball fell, but nothing happened. Not even a ripple in the emperor's wine. Now they laughed even harder. The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all. So he dragged it up a hill outside the walls and lived there alone. Then, one night, a ball dropped, then another, then all eight at once. He ran to the city gates, screaming for everyone to get out. Hey, it's the toy guy. Did your frogs get hungry again? The guards laughed him all the way back up the hill. The next morning, the palace was a pile of rubble. Inside the jar hung a heavy pendulum, with a rod pointing at each dragon. The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped. One ball meant a nudge from far away. All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 5.16,
+        "text": "He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run.",
+        "words": [
+          {
+            "word": "He",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "put",
+            "start": 0.24,
+            "end": 0.4
+          },
+          {
+            "word": "a",
+            "start": 0.4,
+            "end": 0.48
+          },
+          {
+            "word": "bronze",
+            "start": 0.48,
+            "end": 0.88
+          },
+          {
+            "word": "ball",
+            "start": 0.88,
+            "end": 1.12
+          },
+          {
+            "word": "in",
+            "start": 1.12,
+            "end": 1.28
+          },
+          {
+            "word": "a",
+            "start": 1.28,
+            "end": 1.36
+          },
+          {
+            "word": "dragon's",
+            "start": 1.36,
+            "end": 1.92
+          },
+          {
+            "word": "mouth",
+            "start": 1.92,
+            "end": 2.24
+          },
+          {
+            "word": "and",
+            "start": 2.24,
+            "end": 2.44
+          },
+          {
+            "word": "told",
+            "start": 2.48,
+            "end": 2.64
+          },
+          {
+            "word": "the",
+            "start": 2.64,
+            "end": 2.8
+          },
+          {
+            "word": "emperor,",
+            "start": 2.8,
+            "end": 3.28
+          },
+          {
+            "word": "if",
+            "start": 3.28,
+            "end": 3.44
+          },
+          {
+            "word": "this",
+            "start": 3.44,
+            "end": 3.64
+          },
+          {
+            "word": "ever",
+            "start": 3.68,
+            "end": 3.92
+          },
+          {
+            "word": "falls",
+            "start": 3.92,
+            "end": 4.32
+          },
+          {
+            "word": "out,",
+            "start": 4.32,
+            "end": 4.68
+          },
+          {
+            "word": "run.",
+            "start": 4.72,
+            "end": 5.16
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 4,
+          "timestamp": 2.3,
+          "filename": "keyframe_0004_00-02-299.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 5.36,
+        "end": 7.24,
+        "text": "The whole court burst out laughing.",
+        "words": [
+          {
+            "word": "The",
+            "start": 5.36,
+            "end": 5.44
+          },
+          {
+            "word": "whole",
+            "start": 5.44,
+            "end": 5.68
+          },
+          {
+            "word": "court",
+            "start": 5.68,
+            "end": 6.08
+          },
+          {
+            "word": "burst",
+            "start": 6.08,
+            "end": 6.48
+          },
+          {
+            "word": "out",
+            "start": 6.48,
+            "end": 6.64
+          },
+          {
+            "word": "laughing.",
+            "start": 6.64,
+            "end": 7.24
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 11,
+          "timestamp": 6.133,
+          "filename": "keyframe_0011_00-06-132.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 7.36,
+        "end": 13.4,
+        "text": "You see, there were eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth.",
+        "words": [
+          {
+            "word": "You",
+            "start": 7.36,
+            "end": 7.44
+          },
+          {
+            "word": "see,",
+            "start": 7.44,
+            "end": 7.68
+          },
+          {
+            "word": "there",
+            "start": 7.68,
+            "end": 7.84
+          },
+          {
+            "word": "were",
+            "start": 7.84,
+            "end": 8.0
+          },
+          {
+            "word": "eight",
+            "start": 8.0,
+            "end": 8.32
+          },
+          {
+            "word": "dragons",
+            "start": 8.32,
+            "end": 8.88
+          },
+          {
+            "word": "coiled",
+            "start": 8.88,
+            "end": 9.36
+          },
+          {
+            "word": "around",
+            "start": 9.36,
+            "end": 9.52
+          },
+          {
+            "word": "a",
+            "start": 9.52,
+            "end": 9.68
+          },
+          {
+            "word": "giant",
+            "start": 9.68,
+            "end": 10.08
+          },
+          {
+            "word": "bronze",
+            "start": 10.08,
+            "end": 10.48
+          },
+          {
+            "word": "jar,",
+            "start": 10.48,
+            "end": 10.96
+          },
+          {
+            "word": "each",
+            "start": 10.96,
+            "end": 11.2
+          },
+          {
+            "word": "holding",
+            "start": 11.2,
+            "end": 11.44
+          },
+          {
+            "word": "a",
+            "start": 11.44,
+            "end": 11.6
+          },
+          {
+            "word": "ball",
+            "start": 11.6,
+            "end": 11.92
+          },
+          {
+            "word": "over",
+            "start": 11.92,
+            "end": 12.08
+          },
+          {
+            "word": "a",
+            "start": 12.08,
+            "end": 12.24
+          },
+          {
+            "word": "frog's",
+            "start": 12.24,
+            "end": 12.72
+          },
+          {
+            "word": "open",
+            "start": 12.72,
+            "end": 12.92
+          },
+          {
+            "word": "mouth.",
+            "start": 12.96,
+            "end": 13.4
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 19,
+          "timestamp": 10.399,
+          "filename": "keyframe_0019_00-10-399.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 13.44,
+        "end": 17.72,
+        "text": "But the emperor had the biggest army in the world, and he wasn't about to run from a jar.",
+        "words": [
+          {
+            "word": "But",
+            "start": 13.44,
+            "end": 13.52
+          },
+          {
+            "word": "the",
+            "start": 13.52,
+            "end": 13.68
+          },
+          {
+            "word": "emperor",
+            "start": 13.68,
+            "end": 14.08
+          },
+          {
+            "word": "had",
+            "start": 14.08,
+            "end": 14.24
+          },
+          {
+            "word": "the",
+            "start": 14.24,
+            "end": 14.4
+          },
+          {
+            "word": "biggest",
+            "start": 14.4,
+            "end": 14.72
+          },
+          {
+            "word": "army",
+            "start": 14.72,
+            "end": 15.12
+          },
+          {
+            "word": "in",
+            "start": 15.12,
+            "end": 15.2
+          },
+          {
+            "word": "the",
+            "start": 15.2,
+            "end": 15.36
+          },
+          {
+            "word": "world,",
+            "start": 15.36,
+            "end": 15.68
+          },
+          {
+            "word": "and",
+            "start": 15.68,
+            "end": 15.84
+          },
+          {
+            "word": "he",
+            "start": 15.84,
+            "end": 16.0
+          },
+          {
+            "word": "wasn't",
+            "start": 16.0,
+            "end": 16.32
+          },
+          {
+            "word": "about",
+            "start": 16.32,
+            "end": 16.52
+          },
+          {
+            "word": "to",
+            "start": 16.56,
+            "end": 16.72
+          },
+          {
+            "word": "run",
+            "start": 16.72,
+            "end": 16.92
+          },
+          {
+            "word": "from",
+            "start": 16.96,
+            "end": 17.12
+          },
+          {
+            "word": "a",
+            "start": 17.12,
+            "end": 17.2
+          },
+          {
+            "word": "jar.",
+            "start": 17.2,
+            "end": 17.72
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 29,
+          "timestamp": 15.732,
+          "filename": "keyframe_0029_00-15-732.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 17.76,
+        "end": 20.36,
+        "text": "Weeks later, a ball fell, but nothing happened.",
+        "words": [
+          {
+            "word": "Weeks",
+            "start": 17.76,
+            "end": 18.08
+          },
+          {
+            "word": "later,",
+            "start": 18.08,
+            "end": 18.48
+          },
+          {
+            "word": "a",
+            "start": 18.48,
+            "end": 18.64
+          },
+          {
+            "word": "ball",
+            "start": 18.64,
+            "end": 18.96
+          },
+          {
+            "word": "fell,",
+            "start": 18.96,
+            "end": 19.36
+          },
+          {
+            "word": "but",
+            "start": 19.36,
+            "end": 19.52
+          },
+          {
+            "word": "nothing",
+            "start": 19.52,
+            "end": 19.84
+          },
+          {
+            "word": "happened.",
+            "start": 19.84,
+            "end": 20.36
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 35,
+          "timestamp": 18.932,
+          "filename": "keyframe_0035_00-18-932.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 20.4,
+        "end": 22.25,
+        "text": "Not even a ripple in the emperor's wine.",
+        "words": [
+          {
+            "word": "Not",
+            "start": 20.4,
+            "end": 20.56
+          },
+          {
+            "word": "even",
+            "start": 20.56,
+            "end": 20.72
+          },
+          {
+            "word": "a",
+            "start": 20.72,
+            "end": 20.8
+          },
+          {
+            "word": "ripple",
+            "start": 20.8,
+            "end": 21.2
+          },
+          {
+            "word": "in",
+            "start": 21.2,
+            "end": 21.28
+          },
+          {
+            "word": "the",
+            "start": 21.28,
+            "end": 21.36
+          },
+          {
+            "word": "emperor's",
+            "start": 21.36,
+            "end": 21.84
+          },
+          {
+            "word": "wine.",
+            "start": 21.84,
+            "end": 22.25
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 39,
+          "timestamp": 21.065,
+          "filename": "keyframe_0039_00-21-065.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 22.25,
+        "end": 24.13,
+        "text": "Now they laughed even harder.",
+        "words": [
+          {
+            "word": "Now",
+            "start": 22.25,
+            "end": 22.45
+          },
+          {
+            "word": "they",
+            "start": 22.65,
+            "end": 22.81
+          },
+          {
+            "word": "laughed",
+            "start": 22.81,
+            "end": 23.29
+          },
+          {
+            "word": "even",
+            "start": 23.29,
+            "end": 23.49
+          },
+          {
+            "word": "harder.",
+            "start": 23.53,
+            "end": 24.13
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 43,
+          "timestamp": 23.198,
+          "filename": "keyframe_0043_00-23-198.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 24.17,
+        "end": 29.53,
+        "text": "The emperor called it the world's most expensive toy and threw the inventor out of the city, jar and all.",
+        "words": [
+          {
+            "word": "The",
+            "start": 24.17,
+            "end": 24.33
+          },
+          {
+            "word": "emperor",
+            "start": 24.33,
+            "end": 24.65
+          },
+          {
+            "word": "called",
+            "start": 24.65,
+            "end": 24.85
+          },
+          {
+            "word": "it",
+            "start": 24.89,
+            "end": 25.05
+          },
+          {
+            "word": "the",
+            "start": 25.05,
+            "end": 25.21
+          },
+          {
+            "word": "world's",
+            "start": 25.21,
+            "end": 25.53
+          },
+          {
+            "word": "most",
+            "start": 25.53,
+            "end": 25.69
+          },
+          {
+            "word": "expensive",
+            "start": 25.69,
+            "end": 26.33
+          },
+          {
+            "word": "toy",
+            "start": 26.33,
+            "end": 26.73
+          },
+          {
+            "word": "and",
+            "start": 26.73,
+            "end": 26.93
+          },
+          {
+            "word": "threw",
+            "start": 26.97,
+            "end": 27.21
+          },
+          {
+            "word": "the",
+            "start": 27.21,
+            "end": 27.37
+          },
+          {
+            "word": "inventor",
+            "start": 27.37,
+            "end": 27.85
+          },
+          {
+            "word": "out",
+            "start": 27.85,
+            "end": 28.01
+          },
+          {
+            "word": "of",
+            "start": 28.01,
+            "end": 28.09
+          },
+          {
+            "word": "the",
+            "start": 28.09,
+            "end": 28.17
+          },
+          {
+            "word": "city,",
+            "start": 28.17,
+            "end": 28.65
+          },
+          {
+            "word": "jar",
+            "start": 28.65,
+            "end": 28.97
+          },
+          {
+            "word": "and",
+            "start": 28.97,
+            "end": 29.13
+          },
+          {
+            "word": "all.",
+            "start": 29.13,
+            "end": 29.53
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 50,
+          "timestamp": 26.932,
+          "filename": "keyframe_0050_00-26-931.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 29.53,
+        "end": 32.85,
+        "text": "So he dragged it up a hill outside the walls and lived there alone.",
+        "words": [
+          {
+            "word": "So",
+            "start": 29.53,
+            "end": 29.73
+          },
+          {
+            "word": "he",
+            "start": 29.77,
+            "end": 29.85
+          },
+          {
+            "word": "dragged",
+            "start": 29.85,
+            "end": 30.25
+          },
+          {
+            "word": "it",
+            "start": 30.25,
+            "end": 30.33
+          },
+          {
+            "word": "up",
+            "start": 30.33,
+            "end": 30.49
+          },
+          {
+            "word": "a",
+            "start": 30.49,
+            "end": 30.57
+          },
+          {
+            "word": "hill",
+            "start": 30.57,
+            "end": 30.89
+          },
+          {
+            "word": "outside",
+            "start": 30.89,
+            "end": 31.21
+          },
+          {
+            "word": "the",
+            "start": 31.21,
+            "end": 31.29
+          },
+          {
+            "word": "walls",
+            "start": 31.29,
+            "end": 31.77
+          },
+          {
+            "word": "and",
+            "start": 31.77,
+            "end": 31.93
+          },
+          {
+            "word": "lived",
+            "start": 31.93,
+            "end": 32.17
+          },
+          {
+            "word": "there",
+            "start": 32.17,
+            "end": 32.33
+          },
+          {
+            "word": "alone.",
+            "start": 32.33,
+            "end": 32.85
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 58,
+          "timestamp": 31.198,
+          "filename": "keyframe_0058_00-31-197.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 32.89,
+        "end": 37.01,
+        "text": "Then, one night, a ball dropped, then another, then all eight at once.",
+        "words": [
+          {
+            "word": "Then,",
+            "start": 32.89,
+            "end": 33.29
+          },
+          {
+            "word": "one",
+            "start": 33.29,
+            "end": 33.45
+          },
+          {
+            "word": "night,",
+            "start": 33.45,
+            "end": 33.85
+          },
+          {
+            "word": "a",
+            "start": 33.85,
+            "end": 34.01
+          },
+          {
+            "word": "ball",
+            "start": 34.01,
+            "end": 34.33
+          },
+          {
+            "word": "dropped,",
+            "start": 34.33,
+            "end": 34.81
+          },
+          {
+            "word": "then",
+            "start": 34.81,
+            "end": 35.01
+          },
+          {
+            "word": "another,",
+            "start": 35.05,
+            "end": 35.49
+          },
+          {
+            "word": "then",
+            "start": 35.53,
+            "end": 35.73
+          },
+          {
+            "word": "all",
+            "start": 35.77,
+            "end": 35.97
+          },
+          {
+            "word": "eight",
+            "start": 36.09,
+            "end": 36.41
+          },
+          {
+            "word": "at",
+            "start": 36.41,
+            "end": 36.57
+          },
+          {
+            "word": "once.",
+            "start": 36.57,
+            "end": 37.01
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 65,
+          "timestamp": 34.931,
+          "filename": "keyframe_0065_00-34-930.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 37.05,
+        "end": 40.37,
+        "text": "He ran to the city gates, screaming for everyone to get out.",
+        "words": [
+          {
+            "word": "He",
+            "start": 37.05,
+            "end": 37.21
+          },
+          {
+            "word": "ran",
+            "start": 37.21,
+            "end": 37.45
+          },
+          {
+            "word": "to",
+            "start": 37.45,
+            "end": 37.61
+          },
+          {
+            "word": "the",
+            "start": 37.61,
+            "end": 37.69
+          },
+          {
+            "word": "city",
+            "start": 37.69,
+            "end": 37.93
+          },
+          {
+            "word": "gates,",
+            "start": 37.93,
+            "end": 38.41
+          },
+          {
+            "word": "screaming",
+            "start": 38.41,
+            "end": 38.97
+          },
+          {
+            "word": "for",
+            "start": 38.97,
+            "end": 39.17
+          },
+          {
+            "word": "everyone",
+            "start": 39.21,
+            "end": 39.61
+          },
+          {
+            "word": "to",
+            "start": 39.61,
+            "end": 39.77
+          },
+          {
+            "word": "get",
+            "start": 39.77,
+            "end": 39.93
+          },
+          {
+            "word": "out.",
+            "start": 39.93,
+            "end": 40.37
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 72,
+          "timestamp": 38.664,
+          "filename": "keyframe_0072_00-38-664.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 40.49,
+        "end": 41.85,
+        "text": "Hey, it's the toy guy.",
+        "words": [
+          {
+            "word": "Hey,",
+            "start": 40.49,
+            "end": 40.81
+          },
+          {
+            "word": "it's",
+            "start": 40.81,
+            "end": 40.97
+          },
+          {
+            "word": "the",
+            "start": 40.97,
+            "end": 41.13
+          },
+          {
+            "word": "toy",
+            "start": 41.13,
+            "end": 41.45
+          },
+          {
+            "word": "guy.",
+            "start": 41.45,
+            "end": 41.85
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 77,
+          "timestamp": 41.331,
+          "filename": "keyframe_0077_00-41-330.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 41.85,
+        "end": 43.49,
+        "text": "Did your frogs get hungry again?",
+        "words": [
+          {
+            "word": "Did",
+            "start": 41.85,
+            "end": 42.01
+          },
+          {
+            "word": "your",
+            "start": 42.01,
+            "end": 42.17
+          },
+          {
+            "word": "frogs",
+            "start": 42.17,
+            "end": 42.57
+          },
+          {
+            "word": "get",
+            "start": 42.57,
+            "end": 42.73
+          },
+          {
+            "word": "hungry",
+            "start": 42.73,
+            "end": 43.05
+          },
+          {
+            "word": "again?",
+            "start": 43.05,
+            "end": 43.49
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 80,
+          "timestamp": 42.93,
+          "filename": "keyframe_0080_00-42-930.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 43.53,
+        "end": 45.8,
+        "text": "The guards laughed him all the way back up the hill.",
+        "words": [
+          {
+            "word": "The",
+            "start": 43.53,
+            "end": 43.61
+          },
+          {
+            "word": "guards",
+            "start": 43.61,
+            "end": 43.93
+          },
+          {
+            "word": "laughed",
+            "start": 43.93,
+            "end": 44.33
+          },
+          {
+            "word": "him",
+            "start": 44.33,
+            "end": 44.49
+          },
+          {
+            "word": "all",
+            "start": 44.49,
+            "end": 44.65
+          },
+          {
+            "word": "the",
+            "start": 44.65,
+            "end": 44.81
+          },
+          {
+            "word": "way",
+            "start": 44.81,
+            "end": 44.97
+          },
+          {
+            "word": "back",
+            "start": 44.97,
+            "end": 45.13
+          },
+          {
+            "word": "up",
+            "start": 45.13,
+            "end": 45.29
+          },
+          {
+            "word": "the",
+            "start": 45.29,
+            "end": 45.37
+          },
+          {
+            "word": "hill.",
+            "start": 45.37,
+            "end": 45.8
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 83,
+          "timestamp": 44.597,
+          "filename": "keyframe_0083_00-44-597.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 45.8,
+        "end": 48.56,
+        "text": "The next morning, the palace was a pile of rubble.",
+        "words": [
+          {
+            "word": "The",
+            "start": 45.8,
+            "end": 46.0
+          },
+          {
+            "word": "next",
+            "start": 46.04,
+            "end": 46.2
+          },
+          {
+            "word": "morning,",
+            "start": 46.2,
+            "end": 46.6
+          },
+          {
+            "word": "the",
+            "start": 46.6,
+            "end": 46.76
+          },
+          {
+            "word": "palace",
+            "start": 46.76,
+            "end": 47.24
+          },
+          {
+            "word": "was",
+            "start": 47.24,
+            "end": 47.4
+          },
+          {
+            "word": "a",
+            "start": 47.4,
+            "end": 47.56
+          },
+          {
+            "word": "pile",
+            "start": 47.56,
+            "end": 47.88
+          },
+          {
+            "word": "of",
+            "start": 47.88,
+            "end": 48.04
+          },
+          {
+            "word": "rubble.",
+            "start": 48.04,
+            "end": 48.56
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 88,
+          "timestamp": 47.264,
+          "filename": "keyframe_0088_00-47-263.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 48.6,
+        "end": 52.44,
+        "text": "Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.",
+        "words": [
+          {
+            "word": "Inside",
+            "start": 48.6,
+            "end": 48.92
+          },
+          {
+            "word": "the",
+            "start": 48.92,
+            "end": 49.08
+          },
+          {
+            "word": "jar",
+            "start": 49.08,
+            "end": 49.4
+          },
+          {
+            "word": "hung",
+            "start": 49.4,
+            "end": 49.64
+          },
+          {
+            "word": "a",
+            "start": 49.64,
+            "end": 49.72
+          },
+          {
+            "word": "heavy",
+            "start": 49.72,
+            "end": 50.04
+          },
+          {
+            "word": "pendulum,",
+            "start": 50.04,
+            "end": 50.6
+          },
+          {
+            "word": "with",
+            "start": 50.6,
+            "end": 50.76
+          },
+          {
+            "word": "a",
+            "start": 50.76,
+            "end": 50.84
+          },
+          {
+            "word": "rod",
+            "start": 50.84,
+            "end": 51.2
+          },
+          {
+            "word": "pointing",
+            "start": 51.24,
+            "end": 51.48
+          },
+          {
+            "word": "at",
+            "start": 51.48,
+            "end": 51.64
+          },
+          {
+            "word": "each",
+            "start": 51.64,
+            "end": 51.88
+          },
+          {
+            "word": "dragon.",
+            "start": 51.88,
+            "end": 52.44
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 94,
+          "timestamp": 50.463,
+          "filename": "keyframe_0094_00-50-463.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 52.44,
+        "end": 58.24,
+        "text": "The slightest nudge, and the pendulum swung into a rod, the rod snapped the dragon's jaw open, and the ball dropped.",
+        "words": [
+          {
+            "word": "The",
+            "start": 52.44,
+            "end": 52.6
+          },
+          {
+            "word": "slightest",
+            "start": 52.6,
+            "end": 53.0
+          },
+          {
+            "word": "nudge,",
+            "start": 53.0,
+            "end": 53.48
+          },
+          {
+            "word": "and",
+            "start": 53.48,
+            "end": 53.56
+          },
+          {
+            "word": "the",
+            "start": 53.56,
+            "end": 53.72
+          },
+          {
+            "word": "pendulum",
+            "start": 53.72,
+            "end": 54.2
+          },
+          {
+            "word": "swung",
+            "start": 54.2,
+            "end": 54.52
+          },
+          {
+            "word": "into",
+            "start": 54.52,
+            "end": 54.68
+          },
+          {
+            "word": "a",
+            "start": 54.68,
+            "end": 54.76
+          },
+          {
+            "word": "rod,",
+            "start": 54.76,
+            "end": 55.24
+          },
+          {
+            "word": "the",
+            "start": 55.24,
+            "end": 55.32
+          },
+          {
+            "word": "rod",
+            "start": 55.32,
+            "end": 55.56
+          },
+          {
+            "word": "snapped",
+            "start": 55.56,
+            "end": 55.96
+          },
+          {
+            "word": "the",
+            "start": 55.96,
+            "end": 56.04
+          },
+          {
+            "word": "dragon's",
+            "start": 56.04,
+            "end": 56.52
+          },
+          {
+            "word": "jaw",
+            "start": 56.52,
+            "end": 56.76
+          },
+          {
+            "word": "open,",
+            "start": 56.76,
+            "end": 57.16
+          },
+          {
+            "word": "and",
+            "start": 57.16,
+            "end": 57.32
+          },
+          {
+            "word": "the",
+            "start": 57.32,
+            "end": 57.4
+          },
+          {
+            "word": "ball",
+            "start": 57.4,
+            "end": 57.72
+          },
+          {
+            "word": "dropped.",
+            "start": 57.72,
+            "end": 58.24
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 103,
+          "timestamp": 55.263,
+          "filename": "keyframe_0103_00-55-262.png"
+        }
+      },
+      {
+        "id": 17,
+        "start": 58.28,
+        "end": 60.32,
+        "text": "One ball meant a nudge from far away.",
+        "words": [
+          {
+            "word": "One",
+            "start": 58.28,
+            "end": 58.52
+          },
+          {
+            "word": "ball",
+            "start": 58.52,
+            "end": 58.84
+          },
+          {
+            "word": "meant",
+            "start": 58.84,
+            "end": 59.0
+          },
+          {
+            "word": "a",
+            "start": 59.0,
+            "end": 59.16
+          },
+          {
+            "word": "nudge",
+            "start": 59.16,
+            "end": 59.48
+          },
+          {
+            "word": "from",
+            "start": 59.48,
+            "end": 59.64
+          },
+          {
+            "word": "far",
+            "start": 59.64,
+            "end": 59.88
+          },
+          {
+            "word": "away.",
+            "start": 59.88,
+            "end": 60.32
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 110,
+          "timestamp": 59.496,
+          "filename": "keyframe_0110_00-59-496.png"
+        }
+      },
+      {
+        "id": 18,
+        "start": 60.36,
+        "end": 64.88,
+        "text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+        "words": [
+          {
+            "word": "All",
+            "start": 60.36,
+            "end": 60.56
+          },
+          {
+            "word": "eight",
+            "start": 60.6,
+            "end": 60.92
+          },
+          {
+            "word": "meant",
+            "start": 60.92,
+            "end": 61.16
+          },
+          {
+            "word": "the",
+            "start": 61.16,
+            "end": 61.32
+          },
+          {
+            "word": "biggest",
+            "start": 61.32,
+            "end": 61.72
+          },
+          {
+            "word": "earthquake",
+            "start": 61.72,
+            "end": 62.2
+          },
+          {
+            "word": "the",
+            "start": 62.2,
+            "end": 62.36
+          },
+          {
+            "word": "empire",
+            "start": 62.36,
+            "end": 62.76
+          },
+          {
+            "word": "had",
+            "start": 62.76,
+            "end": 62.96
+          },
+          {
+            "word": "ever",
+            "start": 63.0,
+            "end": 63.32
+          },
+          {
+            "word": "seen",
+            "start": 63.32,
+            "end": 63.64
+          },
+          {
+            "word": "was",
+            "start": 63.64,
+            "end": 63.84
+          },
+          {
+            "word": "right",
+            "start": 63.88,
+            "end": 64.08
+          },
+          {
+            "word": "underneath",
+            "start": 64.12,
+            "end": 64.6
+          },
+          {
+            "word": "them.",
+            "start": 64.6,
+            "end": 64.88
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 116,
+          "timestamp": 62.696,
+          "filename": "keyframe_0116_01-02-695.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:21",
+    "transcription": "00:00:11",
+    "total": "00:00:33",
+    "keyframes_extraction_seconds": 21.88,
+    "transcription_seconds": 11.28,
+    "total_seconds": 33.16
+  }
+}
