@@ -1,0 +1,39 @@
+============================================================
+VIDEO ANALYZER
+============================================================
+Input: /root/video-to-code-skill-storage/Ricks_Clips_-_How_a_Mirror_Rigged_a_Horse_Race.webm
+Output: /root/video-to-code-skill-storage/analysis/How_a_Mirror_Rigged_a_Horse_Race
+
+STEP 1: Extracting keyframes...
+----------------------------------------
+  Resolution: 1080x1920
+  FPS: 30.00, Duration: 64.10s
+  Extracted 120 keyframes
+
+STEP 2: Transcribing audio...
+----------------------------------------
+  Loading Whisper model: base
+  Transcribed 17 segments
+  Language: en
+
+STEP 3: Syncing keyframes with transcript...
+----------------------------------------
+
+STEP 4: Generating outputs...
+----------------------------------------
+  JSON: /root/video-to-code-skill-storage/analysis/How_a_Mirror_Rigged_a_Horse_Race/analysis.json
+  Transcript: /root/video-to-code-skill-storage/analysis/How_a_Mirror_Rigged_a_Horse_Race/transcript.json
+  Markdown: /root/video-to-code-skill-storage/analysis/How_a_Mirror_Rigged_a_Horse_Race/analysis.md
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+  Keyframes extracted: 120
+  Transcript segments: 17
+  Duration: 63.7s
+  Language: en
+
+  Processing time:
+    Keyframes extraction: 00:00:19
+    Transcription:        00:00:10
+    Total:                00:00:29

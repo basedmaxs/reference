@@ -1,0 +1,4286 @@
+{
+  "source_video": "/root/video-to-code-skill-storage/Ricks_Clips_-_How_a_Mirror_Rigged_a_Horse_Race.webm",
+  "analysis_time": "2026-12-13T09:50:51.805816",
+  "video_info": {
+    "duration": 63.73,
+    "keyframe_count": 120,
+    "segment_count": 17
+  },
+  "keyframes": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "timestamp_formatted": "00:00.000",
+      "filename": "keyframe_0000_00-00-000.png",
+      "filepath": "keyframes/keyframe_0000_00-00-000.png",
+      "change_percentage": 100.0,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "timestamp": 0.533,
+      "timestamp_formatted": "00:00.533",
+      "filename": "keyframe_0001_00-00-533.png",
+      "filepath": "keyframes/keyframe_0001_00-00-533.png",
+      "change_percentage": 2.89,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "timestamp": 1.067,
+      "timestamp_formatted": "00:01.066",
+      "filename": "keyframe_0002_00-01-066.png",
+      "filepath": "keyframes/keyframe_0002_00-01-066.png",
+      "change_percentage": 12.78,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "timestamp": 1.6,
+      "timestamp_formatted": "00:01.599",
+      "filename": "keyframe_0003_00-01-599.png",
+      "filepath": "keyframes/keyframe_0003_00-01-599.png",
+      "change_percentage": 27.04,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "timestamp": 2.133,
+      "timestamp_formatted": "00:02.133",
+      "filename": "keyframe_0004_00-02-133.png",
+      "filepath": "keyframes/keyframe_0004_00-02-133.png",
+      "change_percentage": 7.98,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "timestamp": 2.667,
+      "timestamp_formatted": "00:02.666",
+      "filename": "keyframe_0005_00-02-666.png",
+      "filepath": "keyframes/keyframe_0005_00-02-666.png",
+      "change_percentage": 18.38,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "timestamp": 3.2,
+      "timestamp_formatted": "00:03.199",
+      "filename": "keyframe_0006_00-03-199.png",
+      "filepath": "keyframes/keyframe_0006_00-03-199.png",
+      "change_percentage": 2.87,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "timestamp": 3.733,
+      "timestamp_formatted": "00:03.733",
+      "filename": "keyframe_0007_00-03-733.png",
+      "filepath": "keyframes/keyframe_0007_00-03-733.png",
+      "change_percentage": 4.27,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "timestamp": 4.266,
+      "timestamp_formatted": "00:04.266",
+      "filename": "keyframe_0008_00-04-266.png",
+      "filepath": "keyframes/keyframe_0008_00-04-266.png",
+      "change_percentage": 5.64,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "timestamp": 4.8,
+      "timestamp_formatted": "00:04.799",
+      "filename": "keyframe_0009_00-04-799.png",
+      "filepath": "keyframes/keyframe_0009_00-04-799.png",
+      "change_percentage": 3.64,
+      "transcript_context": [
+        {
+          "text": "He bet his life savings on the slowest horse in the race.",
+          "start": 0.0,
+          "end": 3.2
+        },
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "timestamp": 5.333,
+      "timestamp_formatted": "00:05.333",
+      "filename": "keyframe_0010_00-05-333.png",
+      "filepath": "keyframes/keyframe_0010_00-05-333.png",
+      "change_percentage": 41.54,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "timestamp": 5.866,
+      "timestamp_formatted": "00:05.866",
+      "filename": "keyframe_0011_00-05-866.png",
+      "filepath": "keyframes/keyframe_0011_00-05-866.png",
+      "change_percentage": 8.5,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "timestamp": 6.4,
+      "timestamp_formatted": "00:06.399",
+      "filename": "keyframe_0012_00-06-399.png",
+      "filepath": "keyframes/keyframe_0012_00-06-399.png",
+      "change_percentage": 9.54,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "timestamp": 6.933,
+      "timestamp_formatted": "00:06.932",
+      "filename": "keyframe_0013_00-06-932.png",
+      "filepath": "keyframes/keyframe_0013_00-06-932.png",
+      "change_percentage": 20.49,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "timestamp": 7.466,
+      "timestamp_formatted": "00:07.466",
+      "filename": "keyframe_0014_00-07-466.png",
+      "filepath": "keyframes/keyframe_0014_00-07-466.png",
+      "change_percentage": 10.54,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "timestamp": 8.0,
+      "timestamp_formatted": "00:07.999",
+      "filename": "keyframe_0015_00-07-999.png",
+      "filepath": "keyframes/keyframe_0015_00-07-999.png",
+      "change_percentage": 26.0,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "timestamp": 8.533,
+      "timestamp_formatted": "00:08.532",
+      "filename": "keyframe_0016_00-08-532.png",
+      "filepath": "keyframes/keyframe_0016_00-08-532.png",
+      "change_percentage": 11.03,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "timestamp": 9.066,
+      "timestamp_formatted": "00:09.066",
+      "filename": "keyframe_0017_00-09-066.png",
+      "filepath": "keyframes/keyframe_0017_00-09-066.png",
+      "change_percentage": 3.52,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "timestamp": 9.599,
+      "timestamp_formatted": "00:09.599",
+      "filename": "keyframe_0018_00-09-599.png",
+      "filepath": "keyframes/keyframe_0018_00-09-599.png",
+      "change_percentage": 2.79,
+      "transcript_context": [
+        {
+          "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+          "start": 3.2,
+          "end": 7.92
+        },
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "timestamp": 10.133,
+      "timestamp_formatted": "00:10.132",
+      "filename": "keyframe_0019_00-10-132.png",
+      "filepath": "keyframes/keyframe_0019_00-10-132.png",
+      "change_percentage": 1.73,
+      "transcript_context": [
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "timestamp": 10.666,
+      "timestamp_formatted": "00:10.666",
+      "filename": "keyframe_0020_00-10-666.png",
+      "filepath": "keyframes/keyframe_0020_00-10-666.png",
+      "change_percentage": 28.56,
+      "transcript_context": [
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "timestamp": 11.199,
+      "timestamp_formatted": "00:11.199",
+      "filename": "keyframe_0021_00-11-199.png",
+      "filepath": "keyframes/keyframe_0021_00-11-199.png",
+      "change_percentage": 1.58,
+      "transcript_context": [
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "timestamp": 11.733,
+      "timestamp_formatted": "00:11.732",
+      "filename": "keyframe_0022_00-11-732.png",
+      "filepath": "keyframes/keyframe_0022_00-11-732.png",
+      "change_percentage": 3.91,
+      "transcript_context": [
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "timestamp": 12.266,
+      "timestamp_formatted": "00:12.265",
+      "filename": "keyframe_0023_00-12-265.png",
+      "filepath": "keyframes/keyframe_0023_00-12-265.png",
+      "change_percentage": 18.93,
+      "transcript_context": [
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "timestamp": 12.799,
+      "timestamp_formatted": "00:12.799",
+      "filename": "keyframe_0024_00-12-799.png",
+      "filepath": "keyframes/keyframe_0024_00-12-799.png",
+      "change_percentage": 31.28,
+      "transcript_context": [
+        {
+          "text": "He just sits by the window, smiling because he has a mirror.",
+          "start": 7.92,
+          "end": 10.84
+        },
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "timestamp": 13.333,
+      "timestamp_formatted": "00:13.332",
+      "filename": "keyframe_0025_00-13-332.png",
+      "filepath": "keyframes/keyframe_0025_00-13-332.png",
+      "change_percentage": 8.94,
+      "transcript_context": [
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "timestamp": 13.866,
+      "timestamp_formatted": "00:13.865",
+      "filename": "keyframe_0026_00-13-865.png",
+      "filepath": "keyframes/keyframe_0026_00-13-865.png",
+      "change_percentage": 16.72,
+      "transcript_context": [
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "timestamp": 14.399,
+      "timestamp_formatted": "00:14.399",
+      "filename": "keyframe_0027_00-14-399.png",
+      "filepath": "keyframes/keyframe_0027_00-14-399.png",
+      "change_percentage": 18.56,
+      "transcript_context": [
+        {
+          "text": "Wait, what's a mirror going to do?",
+          "start": 10.88,
+          "end": 12.68
+        },
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "timestamp": 14.932,
+      "timestamp_formatted": "00:14.932",
+      "filename": "keyframe_0028_00-14-932.png",
+      "filepath": "keyframes/keyframe_0028_00-14-932.png",
+      "change_percentage": 14.34,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "timestamp": 15.466,
+      "timestamp_formatted": "00:15.465",
+      "filename": "keyframe_0029_00-15-465.png",
+      "filepath": "keyframes/keyframe_0029_00-15-465.png",
+      "change_percentage": 5.52,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "timestamp": 15.999,
+      "timestamp_formatted": "00:15.999",
+      "filename": "keyframe_0030_00-15-999.png",
+      "filepath": "keyframes/keyframe_0030_00-15-999.png",
+      "change_percentage": 7.08,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "timestamp": 16.532,
+      "timestamp_formatted": "00:16.532",
+      "filename": "keyframe_0031_00-16-532.png",
+      "filepath": "keyframes/keyframe_0031_00-16-532.png",
+      "change_percentage": 3.54,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "timestamp": 17.066,
+      "timestamp_formatted": "00:17.065",
+      "filename": "keyframe_0032_00-17-065.png",
+      "filepath": "keyframes/keyframe_0032_00-17-065.png",
+      "change_percentage": 18.24,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "timestamp": 17.599,
+      "timestamp_formatted": "00:17.598",
+      "filename": "keyframe_0033_00-17-598.png",
+      "filepath": "keyframes/keyframe_0033_00-17-598.png",
+      "change_percentage": 24.54,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "timestamp": 18.132,
+      "timestamp_formatted": "00:18.132",
+      "filename": "keyframe_0034_00-18-132.png",
+      "filepath": "keyframes/keyframe_0034_00-18-132.png",
+      "change_percentage": 18.85,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "timestamp": 18.666,
+      "timestamp_formatted": "00:18.665",
+      "filename": "keyframe_0035_00-18-665.png",
+      "filepath": "keyframes/keyframe_0035_00-18-665.png",
+      "change_percentage": 17.8,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "timestamp": 19.199,
+      "timestamp_formatted": "00:19.198",
+      "filename": "keyframe_0036_00-19-198.png",
+      "filepath": "keyframes/keyframe_0036_00-19-198.png",
+      "change_percentage": 5.32,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "timestamp": 19.732,
+      "timestamp_formatted": "00:19.732",
+      "filename": "keyframe_0037_00-19-732.png",
+      "filepath": "keyframes/keyframe_0037_00-19-732.png",
+      "change_percentage": 89.35,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "timestamp": 20.266,
+      "timestamp_formatted": "00:20.265",
+      "filename": "keyframe_0038_00-20-265.png",
+      "filepath": "keyframes/keyframe_0038_00-20-265.png",
+      "change_percentage": 51.89,
+      "transcript_context": [
+        {
+          "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+          "start": 12.72,
+          "end": 18.36
+        },
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "timestamp": 20.799,
+      "timestamp_formatted": "00:20.798",
+      "filename": "keyframe_0039_00-20-798.png",
+      "filepath": "keyframes/keyframe_0039_00-20-798.png",
+      "change_percentage": 14.92,
+      "transcript_context": [
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "timestamp": 21.332,
+      "timestamp_formatted": "00:21.332",
+      "filename": "keyframe_0040_00-21-332.png",
+      "filepath": "keyframes/keyframe_0040_00-21-332.png",
+      "change_percentage": 15.89,
+      "transcript_context": [
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "timestamp": 21.965,
+      "timestamp_formatted": "00:21.965",
+      "filename": "keyframe_0041_00-21-965.png",
+      "filepath": "keyframes/keyframe_0041_00-21-965.png",
+      "change_percentage": 1.24,
+      "transcript_context": [
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "timestamp": 22.499,
+      "timestamp_formatted": "00:22.498",
+      "filename": "keyframe_0042_00-22-498.png",
+      "filepath": "keyframes/keyframe_0042_00-22-498.png",
+      "change_percentage": 5.58,
+      "transcript_context": [
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "timestamp": 23.032,
+      "timestamp_formatted": "00:23.032",
+      "filename": "keyframe_0043_00-23-032.png",
+      "filepath": "keyframes/keyframe_0043_00-23-032.png",
+      "change_percentage": 6.85,
+      "transcript_context": [
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "timestamp": 23.565,
+      "timestamp_formatted": "00:23.565",
+      "filename": "keyframe_0044_00-23-565.png",
+      "filepath": "keyframes/keyframe_0044_00-23-565.png",
+      "change_percentage": 17.92,
+      "transcript_context": [
+        {
+          "text": "Race after race, the favorite wins and the hill stays dark.",
+          "start": 18.4,
+          "end": 21.72
+        },
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "timestamp": 24.099,
+      "timestamp_formatted": "00:24.098",
+      "filename": "keyframe_0045_00-24-098.png",
+      "filepath": "keyframes/keyframe_0045_00-24-098.png",
+      "change_percentage": 40.46,
+      "transcript_context": [
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "timestamp": 24.632,
+      "timestamp_formatted": "00:24.631",
+      "filename": "keyframe_0046_00-24-631.png",
+      "filepath": "keyframes/keyframe_0046_00-24-631.png",
+      "change_percentage": 13.45,
+      "transcript_context": [
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "timestamp": 25.165,
+      "timestamp_formatted": "00:25.165",
+      "filename": "keyframe_0047_00-25-165.png",
+      "filepath": "keyframes/keyframe_0047_00-25-165.png",
+      "change_percentage": 29.94,
+      "transcript_context": [
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "timestamp": 25.699,
+      "timestamp_formatted": "00:25.698",
+      "filename": "keyframe_0048_00-25-698.png",
+      "filepath": "keyframes/keyframe_0048_00-25-698.png",
+      "change_percentage": 5.6,
+      "transcript_context": [
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "timestamp": 26.232,
+      "timestamp_formatted": "00:26.231",
+      "filename": "keyframe_0049_00-26-231.png",
+      "filepath": "keyframes/keyframe_0049_00-26-231.png",
+      "change_percentage": 2.13,
+      "transcript_context": [
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "timestamp": 26.765,
+      "timestamp_formatted": "00:26.765",
+      "filename": "keyframe_0050_00-26-765.png",
+      "filepath": "keyframes/keyframe_0050_00-26-765.png",
+      "change_percentage": 1.86,
+      "transcript_context": [
+        {
+          "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+          "start": 21.75,
+          "end": 24.91
+        },
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "timestamp": 27.298,
+      "timestamp_formatted": "00:27.298",
+      "filename": "keyframe_0051_00-27-298.png",
+      "filepath": "keyframes/keyframe_0051_00-27-298.png",
+      "change_percentage": 2.06,
+      "transcript_context": [
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "timestamp": 27.832,
+      "timestamp_formatted": "00:27.831",
+      "filename": "keyframe_0052_00-27-831.png",
+      "filepath": "keyframes/keyframe_0052_00-27-831.png",
+      "change_percentage": 23.81,
+      "transcript_context": [
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "timestamp": 28.365,
+      "timestamp_formatted": "00:28.365",
+      "filename": "keyframe_0053_00-28-365.png",
+      "filepath": "keyframes/keyframe_0053_00-28-365.png",
+      "change_percentage": 17.35,
+      "transcript_context": [
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "timestamp": 28.898,
+      "timestamp_formatted": "00:28.898",
+      "filename": "keyframe_0054_00-28-898.png",
+      "filepath": "keyframes/keyframe_0054_00-28-898.png",
+      "change_percentage": 14.77,
+      "transcript_context": [
+        {
+          "text": "Hey, Mirror Man, maybe try wiping it.",
+          "start": 24.95,
+          "end": 27.07
+        },
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "timestamp": 29.432,
+      "timestamp_formatted": "00:29.431",
+      "filename": "keyframe_0055_00-29-431.png",
+      "filepath": "keyframes/keyframe_0055_00-29-431.png",
+      "change_percentage": 16.01,
+      "transcript_context": [
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "timestamp": 29.965,
+      "timestamp_formatted": "00:29.964",
+      "filename": "keyframe_0056_00-29-964.png",
+      "filepath": "keyframes/keyframe_0056_00-29-964.png",
+      "change_percentage": 22.43,
+      "transcript_context": [
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "timestamp": 30.498,
+      "timestamp_formatted": "00:30.498",
+      "filename": "keyframe_0057_00-30-498.png",
+      "filepath": "keyframes/keyframe_0057_00-30-498.png",
+      "change_percentage": 18.33,
+      "transcript_context": [
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "timestamp": 31.032,
+      "timestamp_formatted": "00:31.031",
+      "filename": "keyframe_0058_00-31-031.png",
+      "filepath": "keyframes/keyframe_0058_00-31-031.png",
+      "change_percentage": 24.73,
+      "transcript_context": [
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "timestamp": 31.565,
+      "timestamp_formatted": "00:31.564",
+      "filename": "keyframe_0059_00-31-564.png",
+      "filepath": "keyframes/keyframe_0059_00-31-564.png",
+      "change_percentage": 14.11,
+      "transcript_context": [
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "timestamp": 32.098,
+      "timestamp_formatted": "00:32.098",
+      "filename": "keyframe_0060_00-32-098.png",
+      "filepath": "keyframes/keyframe_0060_00-32-098.png",
+      "change_percentage": 9.51,
+      "transcript_context": [
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "timestamp": 32.631,
+      "timestamp_formatted": "00:32.631",
+      "filename": "keyframe_0061_00-32-631.png",
+      "filepath": "keyframes/keyframe_0061_00-32-631.png",
+      "change_percentage": 7.86,
+      "transcript_context": [
+        {
+          "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+          "start": 27.11,
+          "end": 31.11
+        },
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "timestamp": 33.165,
+      "timestamp_formatted": "00:33.164",
+      "filename": "keyframe_0062_00-33-164.png",
+      "filepath": "keyframes/keyframe_0062_00-33-164.png",
+      "change_percentage": 10.4,
+      "transcript_context": [
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "timestamp": 33.698,
+      "timestamp_formatted": "00:33.698",
+      "filename": "keyframe_0063_00-33-698.png",
+      "filepath": "keyframes/keyframe_0063_00-33-698.png",
+      "change_percentage": 10.22,
+      "transcript_context": [
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "timestamp": 34.231,
+      "timestamp_formatted": "00:34.231",
+      "filename": "keyframe_0064_00-34-231.png",
+      "filepath": "keyframes/keyframe_0064_00-34-231.png",
+      "change_percentage": 1.19,
+      "transcript_context": [
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "timestamp": 34.931,
+      "timestamp_formatted": "00:34.931",
+      "filename": "keyframe_0065_00-34-931.png",
+      "filepath": "keyframes/keyframe_0065_00-34-931.png",
+      "change_percentage": 2.91,
+      "transcript_context": [
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "timestamp": 35.465,
+      "timestamp_formatted": "00:35.464",
+      "filename": "keyframe_0066_00-35-464.png",
+      "filepath": "keyframes/keyframe_0066_00-35-464.png",
+      "change_percentage": 24.27,
+      "transcript_context": [
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "timestamp": 35.998,
+      "timestamp_formatted": "00:35.997",
+      "filename": "keyframe_0067_00-35-997.png",
+      "filepath": "keyframes/keyframe_0067_00-35-997.png",
+      "change_percentage": 29.97,
+      "transcript_context": [
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "timestamp": 36.531,
+      "timestamp_formatted": "00:36.531",
+      "filename": "keyframe_0068_00-36-531.png",
+      "filepath": "keyframes/keyframe_0068_00-36-531.png",
+      "change_percentage": 28.41,
+      "transcript_context": [
+        {
+          "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+          "start": 31.11,
+          "end": 34.67
+        },
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "timestamp": 37.065,
+      "timestamp_formatted": "00:37.064",
+      "filename": "keyframe_0069_00-37-064.png",
+      "filepath": "keyframes/keyframe_0069_00-37-064.png",
+      "change_percentage": 31.88,
+      "transcript_context": [
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "timestamp": 37.598,
+      "timestamp_formatted": "00:37.597",
+      "filename": "keyframe_0070_00-37-597.png",
+      "filepath": "keyframes/keyframe_0070_00-37-597.png",
+      "change_percentage": 10.93,
+      "transcript_context": [
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "timestamp": 38.131,
+      "timestamp_formatted": "00:38.131",
+      "filename": "keyframe_0071_00-38-131.png",
+      "filepath": "keyframes/keyframe_0071_00-38-131.png",
+      "change_percentage": 6.27,
+      "transcript_context": [
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "timestamp": 38.664,
+      "timestamp_formatted": "00:38.664",
+      "filename": "keyframe_0072_00-38-664.png",
+      "filepath": "keyframes/keyframe_0072_00-38-664.png",
+      "change_percentage": 15.54,
+      "transcript_context": [
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "timestamp": 39.198,
+      "timestamp_formatted": "00:39.197",
+      "filename": "keyframe_0073_00-39-197.png",
+      "filepath": "keyframes/keyframe_0073_00-39-197.png",
+      "change_percentage": 7.98,
+      "transcript_context": [
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "timestamp": 39.731,
+      "timestamp_formatted": "00:39.731",
+      "filename": "keyframe_0074_00-39-731.png",
+      "filepath": "keyframes/keyframe_0074_00-39-731.png",
+      "change_percentage": 4.46,
+      "transcript_context": [
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "timestamp": 40.264,
+      "timestamp_formatted": "00:40.264",
+      "filename": "keyframe_0075_00-40-264.png",
+      "filepath": "keyframes/keyframe_0075_00-40-264.png",
+      "change_percentage": 2.66,
+      "transcript_context": [
+        {
+          "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+          "start": 34.71,
+          "end": 38.71
+        },
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "timestamp": 40.798,
+      "timestamp_formatted": "00:40.797",
+      "filename": "keyframe_0076_00-40-797.png",
+      "filepath": "keyframes/keyframe_0076_00-40-797.png",
+      "change_percentage": 5.7,
+      "transcript_context": [
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "timestamp": 41.331,
+      "timestamp_formatted": "00:41.330",
+      "filename": "keyframe_0077_00-41-330.png",
+      "filepath": "keyframes/keyframe_0077_00-41-330.png",
+      "change_percentage": 5.64,
+      "transcript_context": [
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "timestamp": 41.864,
+      "timestamp_formatted": "00:41.864",
+      "filename": "keyframe_0078_00-41-864.png",
+      "filepath": "keyframes/keyframe_0078_00-41-864.png",
+      "change_percentage": 5.34,
+      "transcript_context": [
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "timestamp": 42.398,
+      "timestamp_formatted": "00:42.397",
+      "filename": "keyframe_0079_00-42-397.png",
+      "filepath": "keyframes/keyframe_0079_00-42-397.png",
+      "change_percentage": 7.8,
+      "transcript_context": [
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "timestamp": 42.931,
+      "timestamp_formatted": "00:42.930",
+      "filename": "keyframe_0080_00-42-930.png",
+      "filepath": "keyframes/keyframe_0080_00-42-930.png",
+      "change_percentage": 5.38,
+      "transcript_context": [
+        {
+          "text": "The guy behind the counter almost feels bad taking it.",
+          "start": 38.71,
+          "end": 41.31
+        },
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "timestamp": 43.464,
+      "timestamp_formatted": "00:43.464",
+      "filename": "keyframe_0081_00-43-464.png",
+      "filepath": "keyframes/keyframe_0081_00-43-464.png",
+      "change_percentage": 28.53,
+      "transcript_context": [
+        {
+          "text": "Pal.",
+          "start": 41.35,
+          "end": 41.79
+        },
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "timestamp": 43.997,
+      "timestamp_formatted": "00:43.997",
+      "filename": "keyframe_0082_00-43-997.png",
+      "filepath": "keyframes/keyframe_0082_00-43-997.png",
+      "change_percentage": 15.56,
+      "transcript_context": [
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "timestamp": 44.531,
+      "timestamp_formatted": "00:44.530",
+      "filename": "keyframe_0083_00-44-530.png",
+      "filepath": "keyframes/keyframe_0083_00-44-530.png",
+      "change_percentage": 14.03,
+      "transcript_context": [
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "timestamp": 45.064,
+      "timestamp_formatted": "00:45.064",
+      "filename": "keyframe_0084_00-45-064.png",
+      "filepath": "keyframes/keyframe_0084_00-45-064.png",
+      "change_percentage": 16.61,
+      "transcript_context": [
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "timestamp": 45.597,
+      "timestamp_formatted": "00:45.597",
+      "filename": "keyframe_0085_00-45-597.png",
+      "filepath": "keyframes/keyframe_0085_00-45-597.png",
+      "change_percentage": 24.34,
+      "transcript_context": [
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "timestamp": 46.131,
+      "timestamp_formatted": "00:46.130",
+      "filename": "keyframe_0086_00-46-130.png",
+      "filepath": "keyframes/keyframe_0086_00-46-130.png",
+      "change_percentage": 24.46,
+      "transcript_context": [
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "timestamp": 46.664,
+      "timestamp_formatted": "00:46.663",
+      "filename": "keyframe_0087_00-46-663.png",
+      "filepath": "keyframes/keyframe_0087_00-46-663.png",
+      "change_percentage": 1.8,
+      "transcript_context": [
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "timestamp": 47.197,
+      "timestamp_formatted": "00:47.197",
+      "filename": "keyframe_0088_00-47-197.png",
+      "filepath": "keyframes/keyframe_0088_00-47-197.png",
+      "change_percentage": 39.12,
+      "transcript_context": [
+        {
+          "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+          "start": 41.8,
+          "end": 45.4
+        },
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "timestamp": 47.731,
+      "timestamp_formatted": "00:47.730",
+      "filename": "keyframe_0089_00-47-730.png",
+      "filepath": "keyframes/keyframe_0089_00-47-730.png",
+      "change_percentage": 13.33,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "timestamp": 48.264,
+      "timestamp_formatted": "00:48.263",
+      "filename": "keyframe_0090_00-48-263.png",
+      "filepath": "keyframes/keyframe_0090_00-48-263.png",
+      "change_percentage": 14.16,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "timestamp": 48.797,
+      "timestamp_formatted": "00:48.797",
+      "filename": "keyframe_0091_00-48-797.png",
+      "filepath": "keyframes/keyframe_0091_00-48-797.png",
+      "change_percentage": 84.17,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "timestamp": 49.331,
+      "timestamp_formatted": "00:49.330",
+      "filename": "keyframe_0092_00-49-330.png",
+      "filepath": "keyframes/keyframe_0092_00-49-330.png",
+      "change_percentage": 38.22,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "timestamp": 49.864,
+      "timestamp_formatted": "00:49.863",
+      "filename": "keyframe_0093_00-49-863.png",
+      "filepath": "keyframes/keyframe_0093_00-49-863.png",
+      "change_percentage": 16.95,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "timestamp": 50.397,
+      "timestamp_formatted": "00:50.397",
+      "filename": "keyframe_0094_00-50-397.png",
+      "filepath": "keyframes/keyframe_0094_00-50-397.png",
+      "change_percentage": 4.94,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "timestamp": 50.93,
+      "timestamp_formatted": "00:50.930",
+      "filename": "keyframe_0095_00-50-930.png",
+      "filepath": "keyframes/keyframe_0095_00-50-930.png",
+      "change_percentage": 35.33,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "timestamp": 51.464,
+      "timestamp_formatted": "00:51.463",
+      "filename": "keyframe_0096_00-51-463.png",
+      "filepath": "keyframes/keyframe_0096_00-51-463.png",
+      "change_percentage": 31.15,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "timestamp": 51.997,
+      "timestamp_formatted": "00:51.997",
+      "filename": "keyframe_0097_00-51-997.png",
+      "filepath": "keyframes/keyframe_0097_00-51-997.png",
+      "change_percentage": 6.09,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "timestamp": 52.53,
+      "timestamp_formatted": "00:52.530",
+      "filename": "keyframe_0098_00-52-530.png",
+      "filepath": "keyframes/keyframe_0098_00-52-530.png",
+      "change_percentage": 9.35,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "timestamp": 53.064,
+      "timestamp_formatted": "00:53.063",
+      "filename": "keyframe_0099_00-53-063.png",
+      "filepath": "keyframes/keyframe_0099_00-53-063.png",
+      "change_percentage": 5.72,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "timestamp": 53.597,
+      "timestamp_formatted": "00:53.596",
+      "filename": "keyframe_0100_00-53-596.png",
+      "filepath": "keyframes/keyframe_0100_00-53-596.png",
+      "change_percentage": 14.55,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "timestamp": 54.13,
+      "timestamp_formatted": "00:54.130",
+      "filename": "keyframe_0101_00-54-130.png",
+      "filepath": "keyframes/keyframe_0101_00-54-130.png",
+      "change_percentage": 43.24,
+      "transcript_context": [
+        {
+          "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+          "start": 45.4,
+          "end": 52.52
+        },
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "timestamp": 54.664,
+      "timestamp_formatted": "00:54.663",
+      "filename": "keyframe_0102_00-54-663.png",
+      "filepath": "keyframes/keyframe_0102_00-54-663.png",
+      "change_percentage": 21.62,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "timestamp": 55.197,
+      "timestamp_formatted": "00:55.196",
+      "filename": "keyframe_0103_00-55-196.png",
+      "filepath": "keyframes/keyframe_0103_00-55-196.png",
+      "change_percentage": 16.17,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "timestamp": 55.73,
+      "timestamp_formatted": "00:55.730",
+      "filename": "keyframe_0104_00-55-730.png",
+      "filepath": "keyframes/keyframe_0104_00-55-730.png",
+      "change_percentage": 9.93,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "timestamp": 56.263,
+      "timestamp_formatted": "00:56.263",
+      "filename": "keyframe_0105_00-56-263.png",
+      "filepath": "keyframes/keyframe_0105_00-56-263.png",
+      "change_percentage": 42.06,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "timestamp": 56.797,
+      "timestamp_formatted": "00:56.796",
+      "filename": "keyframe_0106_00-56-796.png",
+      "filepath": "keyframes/keyframe_0106_00-56-796.png",
+      "change_percentage": 35.86,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "timestamp": 57.33,
+      "timestamp_formatted": "00:57.330",
+      "filename": "keyframe_0107_00-57-330.png",
+      "filepath": "keyframes/keyframe_0107_00-57-330.png",
+      "change_percentage": 31.2,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "timestamp": 57.863,
+      "timestamp_formatted": "00:57.863",
+      "filename": "keyframe_0108_00-57-863.png",
+      "filepath": "keyframes/keyframe_0108_00-57-863.png",
+      "change_percentage": 20.54,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "timestamp": 58.397,
+      "timestamp_formatted": "00:58.396",
+      "filename": "keyframe_0109_00-58-396.png",
+      "filepath": "keyframes/keyframe_0109_00-58-396.png",
+      "change_percentage": 13.25,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "timestamp": 58.93,
+      "timestamp_formatted": "00:58.929",
+      "filename": "keyframe_0110_00-58-929.png",
+      "filepath": "keyframes/keyframe_0110_00-58-929.png",
+      "change_percentage": 10.97,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "timestamp": 59.463,
+      "timestamp_formatted": "00:59.463",
+      "filename": "keyframe_0111_00-59-463.png",
+      "filepath": "keyframes/keyframe_0111_00-59-463.png",
+      "change_percentage": 7.86,
+      "transcript_context": [
+        {
+          "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+          "start": 52.52,
+          "end": 57.68
+        },
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "timestamp": 59.997,
+      "timestamp_formatted": "00:59.996",
+      "filename": "keyframe_0112_00-59-996.png",
+      "filepath": "keyframes/keyframe_0112_00-59-996.png",
+      "change_percentage": 12.67,
+      "transcript_context": [
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "timestamp": 60.53,
+      "timestamp_formatted": "01:00.529",
+      "filename": "keyframe_0113_01-00-529.png",
+      "filepath": "keyframes/keyframe_0113_01-00-529.png",
+      "change_percentage": 5.82,
+      "transcript_context": [
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "timestamp": 61.063,
+      "timestamp_formatted": "01:01.063",
+      "filename": "keyframe_0114_01-01-063.png",
+      "filepath": "keyframes/keyframe_0114_01-01-063.png",
+      "change_percentage": 6.86,
+      "transcript_context": [
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "timestamp": 61.596,
+      "timestamp_formatted": "01:01.596",
+      "filename": "keyframe_0115_01-01-596.png",
+      "filepath": "keyframes/keyframe_0115_01-01-596.png",
+      "change_percentage": 9.88,
+      "transcript_context": [
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "timestamp": 62.13,
+      "timestamp_formatted": "01:02.129",
+      "filename": "keyframe_0116_01-02-129.png",
+      "filepath": "keyframes/keyframe_0116_01-02-129.png",
+      "change_percentage": 30.37,
+      "transcript_context": [
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "timestamp": 62.663,
+      "timestamp_formatted": "01:02.663",
+      "filename": "keyframe_0117_01-02-663.png",
+      "filepath": "keyframes/keyframe_0117_01-02-663.png",
+      "change_percentage": 31.56,
+      "transcript_context": [
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "timestamp": 63.196,
+      "timestamp_formatted": "01:03.196",
+      "filename": "keyframe_0118_01-03-196.png",
+      "filepath": "keyframes/keyframe_0118_01-03-196.png",
+      "change_percentage": 7.63,
+      "transcript_context": [
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "timestamp": 63.73,
+      "timestamp_formatted": "01:03.729",
+      "filename": "keyframe_0119_01-03-729.png",
+      "filepath": "keyframes/keyframe_0119_01-03-729.png",
+      "change_percentage": 1.95,
+      "transcript_context": [
+        {
+          "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+          "start": 57.72,
+          "end": 64.0
+        }
+      ]
+    }
+  ],
+  "transcription": {
+    "language": "en",
+    "full_text": "He bet his life savings on the slowest horse in the race. The whole betting room is laughing at him because all day long he hasn't bet a single dollar. He just sits by the window, smiling because he has a mirror. Wait, what's a mirror going to do? Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find. Race after race, the favorite wins and the hill stays dark. And by the fifth, the regulars are betting on whether he'll ever bet. Hey, Mirror Man, maybe try wiping it. In the last race, the favorite's so far ahead its jockey is waving to his mom. And Horse Nine is so far behind, it's practically in the parking lot. Then the hill flashes, and he puts every dollar he has on Horse Nine. The guy behind the counter almost feels bad taking it. Pal. That horse lost a race to the milk cart, and it was pulling the milk cart. You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open. Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose. So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 3.2,
+        "text": "He bet his life savings on the slowest horse in the race.",
+        "words": [
+          {
+            "word": "He",
+            "start": 0.0,
+            "end": 0.2
+          },
+          {
+            "word": "bet",
+            "start": 0.24,
+            "end": 0.44
+          },
+          {
+            "word": "his",
+            "start": 0.48,
+            "end": 0.64
+          },
+          {
+            "word": "life",
+            "start": 0.64,
+            "end": 0.84
+          },
+          {
+            "word": "savings",
+            "start": 0.96,
+            "end": 1.44
+          },
+          {
+            "word": "on",
+            "start": 1.44,
+            "end": 1.6
+          },
+          {
+            "word": "the",
+            "start": 1.6,
+            "end": 1.76
+          },
+          {
+            "word": "slowest",
+            "start": 1.76,
+            "end": 2.24
+          },
+          {
+            "word": "horse",
+            "start": 2.24,
+            "end": 2.56
+          },
+          {
+            "word": "in",
+            "start": 2.56,
+            "end": 2.64
+          },
+          {
+            "word": "the",
+            "start": 2.64,
+            "end": 2.72
+          },
+          {
+            "word": "race.",
+            "start": 2.72,
+            "end": 3.2
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 3,
+          "timestamp": 1.6,
+          "filename": "keyframe_0003_00-01-599.png"
+        }
+      },
+      {
+        "id": 1,
+        "start": 3.2,
+        "end": 7.92,
+        "text": "The whole betting room is laughing at him because all day long he hasn't bet a single dollar.",
+        "words": [
+          {
+            "word": "The",
+            "start": 3.2,
+            "end": 3.36
+          },
+          {
+            "word": "whole",
+            "start": 3.36,
+            "end": 3.6
+          },
+          {
+            "word": "betting",
+            "start": 3.6,
+            "end": 3.92
+          },
+          {
+            "word": "room",
+            "start": 3.92,
+            "end": 4.16
+          },
+          {
+            "word": "is",
+            "start": 4.16,
+            "end": 4.32
+          },
+          {
+            "word": "laughing",
+            "start": 4.32,
+            "end": 4.72
+          },
+          {
+            "word": "at",
+            "start": 4.72,
+            "end": 4.88
+          },
+          {
+            "word": "him",
+            "start": 4.88,
+            "end": 5.08
+          },
+          {
+            "word": "because",
+            "start": 5.12,
+            "end": 5.32
+          },
+          {
+            "word": "all",
+            "start": 5.36,
+            "end": 5.56
+          },
+          {
+            "word": "day",
+            "start": 5.6,
+            "end": 5.76
+          },
+          {
+            "word": "long",
+            "start": 5.76,
+            "end": 5.96
+          },
+          {
+            "word": "he",
+            "start": 6.16,
+            "end": 6.32
+          },
+          {
+            "word": "hasn't",
+            "start": 6.32,
+            "end": 6.64
+          },
+          {
+            "word": "bet",
+            "start": 6.64,
+            "end": 6.84
+          },
+          {
+            "word": "a",
+            "start": 6.88,
+            "end": 7.04
+          },
+          {
+            "word": "single",
+            "start": 7.04,
+            "end": 7.36
+          },
+          {
+            "word": "dollar.",
+            "start": 7.36,
+            "end": 7.92
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 10,
+          "timestamp": 5.333,
+          "filename": "keyframe_0010_00-05-333.png"
+        }
+      },
+      {
+        "id": 2,
+        "start": 7.92,
+        "end": 10.84,
+        "text": "He just sits by the window, smiling because he has a mirror.",
+        "words": [
+          {
+            "word": "He",
+            "start": 7.92,
+            "end": 8.08
+          },
+          {
+            "word": "just",
+            "start": 8.08,
+            "end": 8.16
+          },
+          {
+            "word": "sits",
+            "start": 8.16,
+            "end": 8.48
+          },
+          {
+            "word": "by",
+            "start": 8.48,
+            "end": 8.64
+          },
+          {
+            "word": "the",
+            "start": 8.64,
+            "end": 8.72
+          },
+          {
+            "word": "window,",
+            "start": 8.72,
+            "end": 9.2
+          },
+          {
+            "word": "smiling",
+            "start": 9.2,
+            "end": 9.76
+          },
+          {
+            "word": "because",
+            "start": 9.76,
+            "end": 9.92
+          },
+          {
+            "word": "he",
+            "start": 9.92,
+            "end": 10.0
+          },
+          {
+            "word": "has",
+            "start": 10.0,
+            "end": 10.16
+          },
+          {
+            "word": "a",
+            "start": 10.16,
+            "end": 10.24
+          },
+          {
+            "word": "mirror.",
+            "start": 10.24,
+            "end": 10.84
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 18,
+          "timestamp": 9.599,
+          "filename": "keyframe_0018_00-09-599.png"
+        }
+      },
+      {
+        "id": 3,
+        "start": 10.88,
+        "end": 12.68,
+        "text": "Wait, what's a mirror going to do?",
+        "words": [
+          {
+            "word": "Wait,",
+            "start": 10.88,
+            "end": 11.2
+          },
+          {
+            "word": "what's",
+            "start": 11.2,
+            "end": 11.44
+          },
+          {
+            "word": "a",
+            "start": 11.44,
+            "end": 11.6
+          },
+          {
+            "word": "mirror",
+            "start": 11.6,
+            "end": 12.0
+          },
+          {
+            "word": "going",
+            "start": 12.0,
+            "end": 12.16
+          },
+          {
+            "word": "to",
+            "start": 12.16,
+            "end": 12.24
+          },
+          {
+            "word": "do?",
+            "start": 12.24,
+            "end": 12.68
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 22,
+          "timestamp": 11.733,
+          "filename": "keyframe_0022_00-11-732.png"
+        }
+      },
+      {
+        "id": 4,
+        "start": 12.72,
+        "end": 18.36,
+        "text": "Well, the racetrack is right over the hill from town and his buddy is up on that hill with the biggest mirror he could find.",
+        "words": [
+          {
+            "word": "Well,",
+            "start": 12.72,
+            "end": 13.04
+          },
+          {
+            "word": "the",
+            "start": 13.04,
+            "end": 13.12
+          },
+          {
+            "word": "racetrack",
+            "start": 13.12,
+            "end": 13.76
+          },
+          {
+            "word": "is",
+            "start": 13.76,
+            "end": 13.92
+          },
+          {
+            "word": "right",
+            "start": 13.92,
+            "end": 14.08
+          },
+          {
+            "word": "over",
+            "start": 14.08,
+            "end": 14.28
+          },
+          {
+            "word": "the",
+            "start": 14.32,
+            "end": 14.4
+          },
+          {
+            "word": "hill",
+            "start": 14.4,
+            "end": 14.64
+          },
+          {
+            "word": "from",
+            "start": 14.64,
+            "end": 14.8
+          },
+          {
+            "word": "town",
+            "start": 14.8,
+            "end": 15.16
+          },
+          {
+            "word": "and",
+            "start": 15.2,
+            "end": 15.36
+          },
+          {
+            "word": "his",
+            "start": 15.36,
+            "end": 15.44
+          },
+          {
+            "word": "buddy",
+            "start": 15.44,
+            "end": 15.76
+          },
+          {
+            "word": "is",
+            "start": 15.76,
+            "end": 15.92
+          },
+          {
+            "word": "up",
+            "start": 15.92,
+            "end": 16.08
+          },
+          {
+            "word": "on",
+            "start": 16.08,
+            "end": 16.16
+          },
+          {
+            "word": "that",
+            "start": 16.16,
+            "end": 16.32
+          },
+          {
+            "word": "hill",
+            "start": 16.32,
+            "end": 16.56
+          },
+          {
+            "word": "with",
+            "start": 16.56,
+            "end": 16.72
+          },
+          {
+            "word": "the",
+            "start": 16.72,
+            "end": 16.88
+          },
+          {
+            "word": "biggest",
+            "start": 16.88,
+            "end": 17.2
+          },
+          {
+            "word": "mirror",
+            "start": 17.2,
+            "end": 17.68
+          },
+          {
+            "word": "he",
+            "start": 17.68,
+            "end": 17.84
+          },
+          {
+            "word": "could",
+            "start": 17.84,
+            "end": 17.92
+          },
+          {
+            "word": "find.",
+            "start": 17.92,
+            "end": 18.36
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 29,
+          "timestamp": 15.466,
+          "filename": "keyframe_0029_00-15-465.png"
+        }
+      },
+      {
+        "id": 5,
+        "start": 18.4,
+        "end": 21.72,
+        "text": "Race after race, the favorite wins and the hill stays dark.",
+        "words": [
+          {
+            "word": "Race",
+            "start": 18.4,
+            "end": 18.72
+          },
+          {
+            "word": "after",
+            "start": 18.72,
+            "end": 18.92
+          },
+          {
+            "word": "race,",
+            "start": 18.96,
+            "end": 19.44
+          },
+          {
+            "word": "the",
+            "start": 19.44,
+            "end": 19.6
+          },
+          {
+            "word": "favorite",
+            "start": 19.6,
+            "end": 20.08
+          },
+          {
+            "word": "wins",
+            "start": 20.08,
+            "end": 20.4
+          },
+          {
+            "word": "and",
+            "start": 20.4,
+            "end": 20.56
+          },
+          {
+            "word": "the",
+            "start": 20.56,
+            "end": 20.72
+          },
+          {
+            "word": "hill",
+            "start": 20.72,
+            "end": 20.96
+          },
+          {
+            "word": "stays",
+            "start": 20.96,
+            "end": 21.28
+          },
+          {
+            "word": "dark.",
+            "start": 21.28,
+            "end": 21.72
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 38,
+          "timestamp": 20.266,
+          "filename": "keyframe_0038_00-20-265.png"
+        }
+      },
+      {
+        "id": 6,
+        "start": 21.75,
+        "end": 24.91,
+        "text": "And by the fifth, the regulars are betting on whether he'll ever bet.",
+        "words": [
+          {
+            "word": "And",
+            "start": 21.75,
+            "end": 21.95
+          },
+          {
+            "word": "by",
+            "start": 21.99,
+            "end": 22.15
+          },
+          {
+            "word": "the",
+            "start": 22.15,
+            "end": 22.23
+          },
+          {
+            "word": "fifth,",
+            "start": 22.23,
+            "end": 22.63
+          },
+          {
+            "word": "the",
+            "start": 22.63,
+            "end": 22.71
+          },
+          {
+            "word": "regulars",
+            "start": 22.71,
+            "end": 23.19
+          },
+          {
+            "word": "are",
+            "start": 23.19,
+            "end": 23.27
+          },
+          {
+            "word": "betting",
+            "start": 23.27,
+            "end": 23.51
+          },
+          {
+            "word": "on",
+            "start": 23.51,
+            "end": 23.67
+          },
+          {
+            "word": "whether",
+            "start": 23.67,
+            "end": 23.91
+          },
+          {
+            "word": "he'll",
+            "start": 23.91,
+            "end": 24.23
+          },
+          {
+            "word": "ever",
+            "start": 24.23,
+            "end": 24.47
+          },
+          {
+            "word": "bet.",
+            "start": 24.47,
+            "end": 24.91
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 44,
+          "timestamp": 23.565,
+          "filename": "keyframe_0044_00-23-565.png"
+        }
+      },
+      {
+        "id": 7,
+        "start": 24.95,
+        "end": 27.07,
+        "text": "Hey, Mirror Man, maybe try wiping it.",
+        "words": [
+          {
+            "word": "Hey,",
+            "start": 24.95,
+            "end": 25.19
+          },
+          {
+            "word": "Mirror",
+            "start": 25.19,
+            "end": 25.59
+          },
+          {
+            "word": "Man,",
+            "start": 25.59,
+            "end": 25.91
+          },
+          {
+            "word": "maybe",
+            "start": 25.91,
+            "end": 26.11
+          },
+          {
+            "word": "try",
+            "start": 26.15,
+            "end": 26.35
+          },
+          {
+            "word": "wiping",
+            "start": 26.39,
+            "end": 26.71
+          },
+          {
+            "word": "it.",
+            "start": 26.71,
+            "end": 27.07
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 49,
+          "timestamp": 26.232,
+          "filename": "keyframe_0049_00-26-231.png"
+        }
+      },
+      {
+        "id": 8,
+        "start": 27.11,
+        "end": 31.11,
+        "text": "In the last race, the favorite's so far ahead its jockey is waving to his mom.",
+        "words": [
+          {
+            "word": "In",
+            "start": 27.11,
+            "end": 27.19
+          },
+          {
+            "word": "the",
+            "start": 27.19,
+            "end": 27.27
+          },
+          {
+            "word": "last",
+            "start": 27.27,
+            "end": 27.47
+          },
+          {
+            "word": "race,",
+            "start": 27.51,
+            "end": 27.91
+          },
+          {
+            "word": "the",
+            "start": 27.91,
+            "end": 27.99
+          },
+          {
+            "word": "favorite's",
+            "start": 27.99,
+            "end": 28.63
+          },
+          {
+            "word": "so",
+            "start": 28.63,
+            "end": 28.79
+          },
+          {
+            "word": "far",
+            "start": 28.79,
+            "end": 29.03
+          },
+          {
+            "word": "ahead",
+            "start": 29.03,
+            "end": 29.35
+          },
+          {
+            "word": "its",
+            "start": 29.35,
+            "end": 29.55
+          },
+          {
+            "word": "jockey",
+            "start": 29.59,
+            "end": 30.07
+          },
+          {
+            "word": "is",
+            "start": 30.07,
+            "end": 30.15
+          },
+          {
+            "word": "waving",
+            "start": 30.15,
+            "end": 30.47
+          },
+          {
+            "word": "to",
+            "start": 30.47,
+            "end": 30.55
+          },
+          {
+            "word": "his",
+            "start": 30.55,
+            "end": 30.71
+          },
+          {
+            "word": "mom.",
+            "start": 30.71,
+            "end": 31.11
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 54,
+          "timestamp": 28.898,
+          "filename": "keyframe_0054_00-28-898.png"
+        }
+      },
+      {
+        "id": 9,
+        "start": 31.11,
+        "end": 34.67,
+        "text": "And Horse Nine is so far behind, it's practically in the parking lot.",
+        "words": [
+          {
+            "word": "And",
+            "start": 31.11,
+            "end": 31.27
+          },
+          {
+            "word": "Horse",
+            "start": 31.27,
+            "end": 31.59
+          },
+          {
+            "word": "Nine",
+            "start": 31.59,
+            "end": 31.95
+          },
+          {
+            "word": "is",
+            "start": 31.99,
+            "end": 32.15
+          },
+          {
+            "word": "so",
+            "start": 32.15,
+            "end": 32.31
+          },
+          {
+            "word": "far",
+            "start": 32.31,
+            "end": 32.55
+          },
+          {
+            "word": "behind,",
+            "start": 32.55,
+            "end": 33.03
+          },
+          {
+            "word": "it's",
+            "start": 33.03,
+            "end": 33.27
+          },
+          {
+            "word": "practically",
+            "start": 33.27,
+            "end": 33.67
+          },
+          {
+            "word": "in",
+            "start": 33.67,
+            "end": 33.83
+          },
+          {
+            "word": "the",
+            "start": 33.83,
+            "end": 33.91
+          },
+          {
+            "word": "parking",
+            "start": 33.91,
+            "end": 34.31
+          },
+          {
+            "word": "lot.",
+            "start": 34.31,
+            "end": 34.67
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 61,
+          "timestamp": 32.631,
+          "filename": "keyframe_0061_00-32-631.png"
+        }
+      },
+      {
+        "id": 10,
+        "start": 34.71,
+        "end": 38.71,
+        "text": "Then the hill flashes, and he puts every dollar he has on Horse Nine.",
+        "words": [
+          {
+            "word": "Then",
+            "start": 34.71,
+            "end": 35.03
+          },
+          {
+            "word": "the",
+            "start": 35.03,
+            "end": 35.19
+          },
+          {
+            "word": "hill",
+            "start": 35.19,
+            "end": 35.55
+          },
+          {
+            "word": "flashes,",
+            "start": 35.59,
+            "end": 36.23
+          },
+          {
+            "word": "and",
+            "start": 36.23,
+            "end": 36.39
+          },
+          {
+            "word": "he",
+            "start": 36.39,
+            "end": 36.47
+          },
+          {
+            "word": "puts",
+            "start": 36.47,
+            "end": 36.79
+          },
+          {
+            "word": "every",
+            "start": 36.79,
+            "end": 36.99
+          },
+          {
+            "word": "dollar",
+            "start": 37.03,
+            "end": 37.43
+          },
+          {
+            "word": "he",
+            "start": 37.43,
+            "end": 37.59
+          },
+          {
+            "word": "has",
+            "start": 37.59,
+            "end": 37.75
+          },
+          {
+            "word": "on",
+            "start": 37.75,
+            "end": 37.95
+          },
+          {
+            "word": "Horse",
+            "start": 37.99,
+            "end": 38.31
+          },
+          {
+            "word": "Nine.",
+            "start": 38.31,
+            "end": 38.71
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 68,
+          "timestamp": 36.531,
+          "filename": "keyframe_0068_00-36-531.png"
+        }
+      },
+      {
+        "id": 11,
+        "start": 38.71,
+        "end": 41.31,
+        "text": "The guy behind the counter almost feels bad taking it.",
+        "words": [
+          {
+            "word": "The",
+            "start": 38.71,
+            "end": 38.79
+          },
+          {
+            "word": "guy",
+            "start": 38.79,
+            "end": 38.95
+          },
+          {
+            "word": "behind",
+            "start": 38.95,
+            "end": 39.27
+          },
+          {
+            "word": "the",
+            "start": 39.27,
+            "end": 39.35
+          },
+          {
+            "word": "counter",
+            "start": 39.35,
+            "end": 39.71
+          },
+          {
+            "word": "almost",
+            "start": 39.75,
+            "end": 40.07
+          },
+          {
+            "word": "feels",
+            "start": 40.07,
+            "end": 40.31
+          },
+          {
+            "word": "bad",
+            "start": 40.31,
+            "end": 40.67
+          },
+          {
+            "word": "taking",
+            "start": 40.71,
+            "end": 40.95
+          },
+          {
+            "word": "it.",
+            "start": 40.95,
+            "end": 41.31
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 75,
+          "timestamp": 40.264,
+          "filename": "keyframe_0075_00-40-264.png"
+        }
+      },
+      {
+        "id": 12,
+        "start": 41.35,
+        "end": 41.79,
+        "text": "Pal.",
+        "words": [
+          {
+            "word": "Pal.",
+            "start": 41.35,
+            "end": 41.79
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 77,
+          "timestamp": 41.331,
+          "filename": "keyframe_0077_00-41-330.png"
+        }
+      },
+      {
+        "id": 13,
+        "start": 41.8,
+        "end": 45.4,
+        "text": "That horse lost a race to the milk cart, and it was pulling the milk cart.",
+        "words": [
+          {
+            "word": "That",
+            "start": 41.8,
+            "end": 42.0
+          },
+          {
+            "word": "horse",
+            "start": 42.04,
+            "end": 42.36
+          },
+          {
+            "word": "lost",
+            "start": 42.36,
+            "end": 42.52
+          },
+          {
+            "word": "a",
+            "start": 42.52,
+            "end": 42.68
+          },
+          {
+            "word": "race",
+            "start": 42.68,
+            "end": 42.92
+          },
+          {
+            "word": "to",
+            "start": 42.92,
+            "end": 43.0
+          },
+          {
+            "word": "the",
+            "start": 43.0,
+            "end": 43.08
+          },
+          {
+            "word": "milk",
+            "start": 43.08,
+            "end": 43.4
+          },
+          {
+            "word": "cart,",
+            "start": 43.4,
+            "end": 43.8
+          },
+          {
+            "word": "and",
+            "start": 43.8,
+            "end": 43.96
+          },
+          {
+            "word": "it",
+            "start": 43.96,
+            "end": 44.04
+          },
+          {
+            "word": "was",
+            "start": 44.04,
+            "end": 44.2
+          },
+          {
+            "word": "pulling",
+            "start": 44.2,
+            "end": 44.52
+          },
+          {
+            "word": "the",
+            "start": 44.52,
+            "end": 44.68
+          },
+          {
+            "word": "milk",
+            "start": 44.68,
+            "end": 44.92
+          },
+          {
+            "word": "cart.",
+            "start": 44.92,
+            "end": 45.4
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 81,
+          "timestamp": 43.464,
+          "filename": "keyframe_0081_00-43-464.png"
+        }
+      },
+      {
+        "id": 14,
+        "start": 45.4,
+        "end": 52.52,
+        "text": "You see, back then, betting rooms didn't find out who won until the winner came clicking in over a wire, and until it did, bets stayed open.",
+        "words": [
+          {
+            "word": "You",
+            "start": 45.4,
+            "end": 45.56
+          },
+          {
+            "word": "see,",
+            "start": 45.56,
+            "end": 45.8
+          },
+          {
+            "word": "back",
+            "start": 45.8,
+            "end": 46.0
+          },
+          {
+            "word": "then,",
+            "start": 46.04,
+            "end": 46.36
+          },
+          {
+            "word": "betting",
+            "start": 46.36,
+            "end": 46.76
+          },
+          {
+            "word": "rooms",
+            "start": 46.76,
+            "end": 47.08
+          },
+          {
+            "word": "didn't",
+            "start": 47.08,
+            "end": 47.32
+          },
+          {
+            "word": "find",
+            "start": 47.32,
+            "end": 47.52
+          },
+          {
+            "word": "out",
+            "start": 47.56,
+            "end": 47.72
+          },
+          {
+            "word": "who",
+            "start": 47.72,
+            "end": 47.92
+          },
+          {
+            "word": "won",
+            "start": 47.96,
+            "end": 48.28
+          },
+          {
+            "word": "until",
+            "start": 48.28,
+            "end": 48.52
+          },
+          {
+            "word": "the",
+            "start": 48.52,
+            "end": 48.6
+          },
+          {
+            "word": "winner",
+            "start": 48.6,
+            "end": 49.0
+          },
+          {
+            "word": "came",
+            "start": 49.0,
+            "end": 49.16
+          },
+          {
+            "word": "clicking",
+            "start": 49.16,
+            "end": 49.56
+          },
+          {
+            "word": "in",
+            "start": 49.56,
+            "end": 49.72
+          },
+          {
+            "word": "over",
+            "start": 49.72,
+            "end": 49.92
+          },
+          {
+            "word": "a",
+            "start": 49.96,
+            "end": 50.04
+          },
+          {
+            "word": "wire,",
+            "start": 50.04,
+            "end": 50.44
+          },
+          {
+            "word": "and",
+            "start": 50.44,
+            "end": 50.6
+          },
+          {
+            "word": "until",
+            "start": 50.6,
+            "end": 50.92
+          },
+          {
+            "word": "it",
+            "start": 50.92,
+            "end": 51.0
+          },
+          {
+            "word": "did,",
+            "start": 51.0,
+            "end": 51.36
+          },
+          {
+            "word": "bets",
+            "start": 51.4,
+            "end": 51.8
+          },
+          {
+            "word": "stayed",
+            "start": 51.8,
+            "end": 52.12
+          },
+          {
+            "word": "open.",
+            "start": 52.12,
+            "end": 52.52
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 91,
+          "timestamp": 48.797,
+          "filename": "keyframe_0091_00-48-797.png"
+        }
+      },
+      {
+        "id": 15,
+        "start": 52.52,
+        "end": 57.68,
+        "text": "Up on that hill, his buddy just watched Horse 9 come out of nowhere and steal it by a nose.",
+        "words": [
+          {
+            "word": "Up",
+            "start": 52.52,
+            "end": 52.68
+          },
+          {
+            "word": "on",
+            "start": 52.68,
+            "end": 52.76
+          },
+          {
+            "word": "that",
+            "start": 52.76,
+            "end": 52.92
+          },
+          {
+            "word": "hill,",
+            "start": 52.92,
+            "end": 53.32
+          },
+          {
+            "word": "his",
+            "start": 53.32,
+            "end": 53.48
+          },
+          {
+            "word": "buddy",
+            "start": 53.48,
+            "end": 53.8
+          },
+          {
+            "word": "just",
+            "start": 53.8,
+            "end": 53.96
+          },
+          {
+            "word": "watched",
+            "start": 53.96,
+            "end": 54.28
+          },
+          {
+            "word": "Horse",
+            "start": 54.28,
+            "end": 54.68
+          },
+          {
+            "word": "9",
+            "start": 54.68,
+            "end": 55.04
+          },
+          {
+            "word": "come",
+            "start": 55.08,
+            "end": 55.24
+          },
+          {
+            "word": "out",
+            "start": 55.24,
+            "end": 55.4
+          },
+          {
+            "word": "of",
+            "start": 55.4,
+            "end": 55.56
+          },
+          {
+            "word": "nowhere",
+            "start": 55.56,
+            "end": 56.04
+          },
+          {
+            "word": "and",
+            "start": 56.04,
+            "end": 56.24
+          },
+          {
+            "word": "steal",
+            "start": 56.28,
+            "end": 56.68
+          },
+          {
+            "word": "it",
+            "start": 56.68,
+            "end": 56.84
+          },
+          {
+            "word": "by",
+            "start": 56.84,
+            "end": 57.0
+          },
+          {
+            "word": "a",
+            "start": 57.0,
+            "end": 57.16
+          },
+          {
+            "word": "nose.",
+            "start": 57.16,
+            "end": 57.68
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 103,
+          "timestamp": 55.197,
+          "filename": "keyframe_0103_00-55-196.png"
+        }
+      },
+      {
+        "id": 16,
+        "start": 57.72,
+        "end": 64.0,
+        "text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+        "words": [
+          {
+            "word": "So,",
+            "start": 57.72,
+            "end": 57.96
+          },
+          {
+            "word": "while",
+            "start": 57.96,
+            "end": 58.12
+          },
+          {
+            "word": "the",
+            "start": 58.12,
+            "end": 58.2
+          },
+          {
+            "word": "room",
+            "start": 58.2,
+            "end": 58.52
+          },
+          {
+            "word": "is",
+            "start": 58.52,
+            "end": 58.68
+          },
+          {
+            "word": "still",
+            "start": 58.68,
+            "end": 58.84
+          },
+          {
+            "word": "laughing,",
+            "start": 58.84,
+            "end": 59.4
+          },
+          {
+            "word": "the",
+            "start": 59.4,
+            "end": 59.56
+          },
+          {
+            "word": "wire",
+            "start": 59.56,
+            "end": 59.92
+          },
+          {
+            "word": "starts",
+            "start": 59.96,
+            "end": 60.2
+          },
+          {
+            "word": "clicking,",
+            "start": 60.2,
+            "end": 60.76
+          },
+          {
+            "word": "and",
+            "start": 60.76,
+            "end": 60.84
+          },
+          {
+            "word": "by",
+            "start": 60.84,
+            "end": 61.0
+          },
+          {
+            "word": "the",
+            "start": 61.0,
+            "end": 61.08
+          },
+          {
+            "word": "time",
+            "start": 61.08,
+            "end": 61.24
+          },
+          {
+            "word": "it",
+            "start": 61.24,
+            "end": 61.4
+          },
+          {
+            "word": "spells",
+            "start": 61.4,
+            "end": 61.72
+          },
+          {
+            "word": "out",
+            "start": 61.72,
+            "end": 61.92
+          },
+          {
+            "word": "9,",
+            "start": 61.96,
+            "end": 62.56
+          },
+          {
+            "word": "nobody's",
+            "start": 62.6,
+            "end": 63.08
+          },
+          {
+            "word": "laughing",
+            "start": 63.08,
+            "end": 63.48
+          },
+          {
+            "word": "anymore.",
+            "start": 63.48,
+            "end": 64.0
+          }
+        ],
+        "nearest_keyframe": {
+          "index": 114,
+          "timestamp": 61.063,
+          "filename": "keyframe_0114_01-01-063.png"
+        }
+      }
+    ]
+  },
+  "processing_time": {
+    "keyframes_extraction": "00:00:19",
+    "transcription": "00:00:10",
+    "total": "00:00:29",
+    "keyframes_extraction_seconds": 19.54,
+    "transcription_seconds": 10.08,
+    "total_seconds": 29.62
+  }
+}
