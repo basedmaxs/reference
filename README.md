@@ -9,7 +9,8 @@ Dibuat dengan skill `run-video-to-code-skill` v1.3 (`-vd 10`, `-sd 10`), pada uk
   - `narration.md`: transkrip narasi bahasa Inggris dengan rentang waktu.
   - `analysis/`: `keyframes/` (PNG 1080x1920), `analysis.json`, `analysis.md`, `transcript.json`, `ocr_captions.json` (teks layar hasil OCR), `contact_sheet.jpg` (35 frame contoh), `process.log`.
 - `corrections.md`: koreksi transkrip beserta buktinya.
-- `tools/`: skrip yang dipakai (pengganti `whisper`, pemroses batch, pembuat ringkasan teknis).
+- `skill/cerita-teknik-terbalik/`: skill dan library gaya (22 berkas `.md`, 17 alat `.py`, data) yang diturunkan dari koleksi ini. Mulai dari `SKILL.md` dan `library/README.md`.
+- `tools/`: skrip yang dipakai (pengganti `whisper`, pemroses batch, pembuat ringkasan teknis, OCR dan verifikasi transkrip).
 
 File video asli tidak disertakan di folder ini (Anda sudah memilikinya). Nama berkasnya tercantum di tiap `summary.md`.
 
@@ -45,7 +46,7 @@ File video asli tidak disertakan di folder ini (Anda sudah memilikinya). Nama be
 ## Pola yang berulang di seluruh koleksi
 
 - **Pembuka:** semua video dibuka dengan klaim, tindakan aneh, atau pertanyaan di kalimat pertama. Tidak ada salam, judul, atau perkenalan.
-- **Engsel cerita:** 15 dari 20 video memakai frasa "You see" untuk pindah dari cerita ke penjelasan.
+- **Engsel cerita:** frasa "You see" muncul di 15 dari 20 video. Di 10 video ia menjadi engsel ke penjelasan (sekitar 65-90% durasi, median 71%), dan di 8 video ia juga muncul di awal (5-15% durasi) sebagai pembuka cerita. 5 video tidak memakainya.
 - **Penutup:** tidak ada ajakan menonton, ringkasan, atau logo di akhir. Video berhenti di puncak aksi atau di kalimat penjelasan terakhir.
 - **Teks layar:** 1 sampai 3 kata mengikuti suara, putih tebal bergaris hitam, di tengah-bawah.
 - **Visual:** karakter datar berkepala bulat di dalam set 3D. Karakter dibedakan lewat warna dan topi. Gerak kamera hampir tidak pernah berhenti.
@@ -62,4 +63,4 @@ File video asli tidak disertakan di folder ini (Anda sudah memilikinya). Nama be
 - **Pembacaan visual:** deskripsi visual di `summary.md` berasal dari 35 keyframe contoh per video (`contact_sheet.jpg`) dan metadata, bukan dari tiap keyframe satu per satu. Hanya teks di layar yang dibaca dari semua frame (OCR). Audio (musik, efek) tidak dianalisis.
 - **Klaim:** ringkasan menandai klaim sejarah, hukum, atau ilmiah yang perlu dicek. Tafsiran visual diberi keterangan sebagai tafsiran.
 - **Dua gelombang:** 16 video pertama diproses lebih dulu, lalu 4 video tambahan (He Could Spot Winning Tickets, How Mine Salting Worked, Levels of Pirate Cannonballs, How a Mirror Rigged a Horse Race) dengan alur yang sama. Klip 'Why Perfect Railroads Don't Work' dianalisis terpisah dengan alat lain dan tidak ada di folder ini.
-- **Verifikasi transkrip:** teks yang tampil di layar dari seluruh 2.145 keyframe dibaca dengan OCR (`analysis/ocr_captions.json`) dan dibandingkan dengan transkrip. Teks layar hanya menampilkan sebagian kata, jadi pembandingnya terbatas. Hasilnya 4 koreksi atau penandaan, dicatat di `corrections.md`: "Oy" menjadi "One guy" (Samurai), "loaners" menjadi "loners" (kartu gosok), satu kata tidak jelas (Mine Salting), dan ±5 detik yang terlewat ASR (Second Draw). Selain itu tidak ditemukan kesalahan lain yang bisa dibuktikan, tetapi itu bukan jaminan transkrip bebas salah.
+- **Verifikasi transkrip:** teks yang tampil di layar dari seluruh 2145 keyframe dibaca dengan OCR (`analysis/ocr_captions.json`) dan dibandingkan dengan transkrip. Teks layar hanya menampilkan sebagian kata, jadi pembandingnya terbatas. Hasilnya 4 koreksi atau penandaan, dicatat di `corrections.md`: "Oy" menjadi "One guy" (Samurai), "loaners" menjadi "loners" (kartu gosok), satu kata tidak jelas (Mine Salting), dan ±5 detik yang terlewat ASR (Second Draw). Selain itu tidak ditemukan kesalahan lain yang bisa dibuktikan, tetapi itu bukan jaminan transkrip bebas salah.

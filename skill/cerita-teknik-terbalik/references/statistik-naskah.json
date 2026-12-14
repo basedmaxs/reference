@@ -1,0 +1,737 @@
+{
+ "summary": {
+  "videos": 20,
+  "words_per_s_median": 3.6799999999999997,
+  "words_per_sentence_median": 12.5,
+  "first_sentence_words_median": 14.0,
+  "first_sentence_ends_rel_median": 0.0625,
+  "connector_start_share_median": 0.305,
+  "first_question_rel_median": 0.212,
+  "you_see": {
+   "videos_with": 15,
+   "first_rel_median": 0.151
+  }
+ },
+ "videos": [
+  {
+   "file": "archive/2026-12-13_09-26-32 Ricks_Clips_-_Why_Sailors_Carried_Storm_Oil/analysis/transcript.json",
+   "duration_s": 64.6,
+   "sentences": 22,
+   "words": 246,
+   "words_per_s": 3.81,
+   "words_per_sentence_median": 10.0,
+   "words_per_sentence_max": 22,
+   "first_sentence_words": 21,
+   "first_sentence_ends_rel": 0.086,
+   "last_sentence_words": 14,
+   "last_sentence_text": "And 50 yards behind, it curls over and drops straight onto the pirate's deck.",
+   "first_question_rel": 0.136,
+   "question_sentences": 3,
+   "connector_start_share": 0.45,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.663
+    },
+    "But": {
+     "count": 4,
+     "first_rel": 0.154
+    },
+    "So": {
+     "count": 2,
+     "first_rel": 0.326
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.567
+    },
+    "And": {
+     "count": 6,
+     "first_rel": 0.136
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-32 Ricks_Clips_-_Why_Samurai_Feared_The_Flying_Thunder/analysis/transcript.json",
+   "duration_s": 59.1,
+   "sentences": 17,
+   "words": 211,
+   "words_per_s": 3.57,
+   "words_per_sentence_median": 12,
+   "words_per_sentence_max": 25,
+   "first_sentence_words": 15,
+   "first_sentence_ends_rel": 0.064,
+   "last_sentence_words": 19,
+   "last_sentence_text": "And right as the biggest guy in camp lifts a hammer over his head, it finally reaches the powder.",
+   "first_question_rel": 0.148,
+   "question_sentences": 2,
+   "connector_start_share": 0.53,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.066
+    },
+    "But": {
+     "count": 4,
+     "first_rel": 0.0
+    },
+    "So": {
+     "count": 6,
+     "first_rel": 0.148
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.415
+    },
+    "And": {
+     "count": 5,
+     "first_rel": 0.066
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-32 Ricks_Clips_-_Why_the_Second_Draw_Always_Wins/analysis/transcript.json",
+   "duration_s": 56.1,
+   "sentences": 20,
+   "words": 202,
+   "words_per_s": 3.6,
+   "words_per_sentence_median": 10.5,
+   "words_per_sentence_max": 17,
+   "first_sentence_words": 12,
+   "first_sentence_ends_rel": 0.065,
+   "last_sentence_words": 16,
+   "last_sentence_text": "He just waits for your hand to twitch and lets his body react on its own.",
+   "first_question_rel": 0.352,
+   "question_sentences": 1,
+   "connector_start_share": 0.25,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.65
+    },
+    "But": {
+     "count": 2,
+     "first_rel": 0.455
+    },
+    "So": {
+     "count": 1,
+     "first_rel": 0.243
+    },
+    "And": {
+     "count": 2,
+     "first_rel": 0.173
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-32 Ricks_Clips_-_Your_Brain_s_Secret_Idea_Zone/analysis/transcript.json",
+   "duration_s": 39.0,
+   "sentences": 9,
+   "words": 145,
+   "words_per_s": 3.72,
+   "words_per_sentence_median": 14,
+   "words_per_sentence_max": 32,
+   "first_sentence_words": 14,
+   "first_sentence_ends_rel": 0.099,
+   "last_sentence_words": 32,
+   "last_sentence_text": "Normally, you sink right past it and forget everything, but the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+   "first_question_rel": null,
+   "question_sentences": 0,
+   "connector_start_share": 0.33,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.1
+    },
+    "But": {
+     "count": 2,
+     "first_rel": 0.531
+    },
+    "So": {
+     "count": 1,
+     "first_rel": 0.796
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.252
+    },
+    "And": {
+     "count": 2,
+     "first_rel": 0.1
+    },
+    "Now": {
+     "count": 1,
+     "first_rel": 0.301
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-33 Ricks_Clips_-_The_Town_Built_Around_a_Button/analysis/transcript.json",
+   "duration_s": 65.4,
+   "sentences": 18,
+   "words": 245,
+   "words_per_s": 3.75,
+   "words_per_sentence_median": 13.0,
+   "words_per_sentence_max": 33,
+   "first_sentence_words": 14,
+   "first_sentence_ends_rel": 0.053,
+   "last_sentence_words": 6,
+   "last_sentence_text": "We'll build our town right here.",
+   "first_question_rel": null,
+   "question_sentences": 0,
+   "connector_start_share": 0.33,
+   "markers": {
+    "But": {
+     "count": 3,
+     "first_rel": 0.313
+    },
+    "So": {
+     "count": 1,
+     "first_rel": 0.474
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.922
+    },
+    "And": {
+     "count": 5,
+     "first_rel": 0.28
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-33 Ricks_Clips_-_The_Window_That_Breaks_Japan_s_Gambling_Law/analysis/transcript.json",
+   "duration_s": 45.1,
+   "sentences": 12,
+   "words": 161,
+   "words_per_s": 3.57,
+   "words_per_sentence_median": 13.5,
+   "words_per_sentence_max": 17,
+   "first_sentence_words": 14,
+   "first_sentence_ends_rel": 0.098,
+   "last_sentence_words": 15,
+   "last_sentence_text": "He slides the tokens through, a hand slides over cash, and on paper, nobody gambles.",
+   "first_question_rel": null,
+   "question_sentences": 0,
+   "connector_start_share": 0.25,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.673
+    },
+    "But": {
+     "count": 2,
+     "first_rel": 0.229
+    },
+    "So": {
+     "count": 2,
+     "first_rel": 0.303
+    },
+    "And": {
+     "count": 2,
+     "first_rel": 0.82
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-33 Ricks_Clips_-_What_the_Grave_Bell_Really_Meant/analysis/transcript.json",
+   "duration_s": 59.5,
+   "sentences": 18,
+   "words": 220,
+   "words_per_s": 3.69,
+   "words_per_sentence_median": 12.0,
+   "words_per_sentence_max": 29,
+   "first_sentence_words": 12,
+   "first_sentence_ends_rel": 0.053,
+   "last_sentence_words": 21,
+   "last_sentence_text": "You see, with him in the ground, every debt got buried right along with him, and the house was all hers.",
+   "first_question_rel": 0.603,
+   "question_sentences": 1,
+   "connector_start_share": 0.22,
+   "markers": {
+    "You see": {
+     "count": 2,
+     "first_rel": 0.054
+    },
+    "But": {
+     "count": 1,
+     "first_rel": 0.453
+    },
+    "So": {
+     "count": 1,
+     "first_rel": 0.645
+    },
+    "Then": {
+     "count": 2,
+     "first_rel": 0.258
+    },
+    "And": {
+     "count": 4,
+     "first_rel": 0.258
+    },
+    "Except": {
+     "count": 1,
+     "first_rel": 0.171
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-33 Ricks_Clips_-_Why_Astronauts_Can_t_Flush_in_Space/analysis/transcript.json",
+   "duration_s": 61.1,
+   "sentences": 19,
+   "words": 204,
+   "words_per_s": 3.34,
+   "words_per_sentence_median": 11,
+   "words_per_sentence_max": 26,
+   "first_sentence_words": 15,
+   "first_sentence_ends_rel": 0.063,
+   "last_sentence_words": 20,
+   "last_sentence_text": "And because there's no GPS out here, the only way to find home is by lining up the real stars.",
+   "first_question_rel": 0.207,
+   "question_sentences": 3,
+   "connector_start_share": 0.37,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.064
+    },
+    "But": {
+     "count": 1,
+     "first_rel": 0.538
+    },
+    "So": {
+     "count": 2,
+     "first_rel": 0.131
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.415
+    },
+    "And": {
+     "count": 3,
+     "first_rel": 0.47
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-33 Ricks_Clips_-_Why_Humans_Can_t_Pick_Random_Numbers/analysis/transcript.json",
+   "duration_s": 47.2,
+   "sentences": 13,
+   "words": 165,
+   "words_per_s": 3.5,
+   "words_per_sentence_median": 15,
+   "words_per_sentence_max": 26,
+   "first_sentence_words": 16,
+   "first_sentence_ends_rel": 0.075,
+   "last_sentence_words": 17,
+   "last_sentence_text": "So no matter how random you try to make yours, there's almost always a way to tell.",
+   "first_question_rel": 0.212,
+   "question_sentences": 1,
+   "connector_start_share": 0.23,
+   "markers": {
+    "But": {
+     "count": 3,
+     "first_rel": 0.212
+    },
+    "So": {
+     "count": 2,
+     "first_rel": 0.519
+    },
+    "And": {
+     "count": 3,
+     "first_rel": 0.075
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-34 Ricks_Clips_-_The_Prisoner_Who_Tunneled_Into_a_Bank/analysis/transcript.json",
+   "duration_s": 55.3,
+   "sentences": 14,
+   "words": 216,
+   "words_per_s": 3.91,
+   "words_per_sentence_median": 14.5,
+   "words_per_sentence_max": 29,
+   "first_sentence_words": 15,
+   "first_sentence_ends_rel": 0.072,
+   "last_sentence_words": 14,
+   "last_sentence_text": "Half for them and half for him to collect the day he gets out.",
+   "first_question_rel": 0.13,
+   "question_sentences": 1,
+   "connector_start_share": 0.29,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.751
+    },
+    "But": {
+     "count": 2,
+     "first_rel": 0.13
+    },
+    "So": {
+     "count": 1,
+     "first_rel": 0.886
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.548
+    },
+    "And": {
+     "count": 4,
+     "first_rel": 0.231
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-34 Ricks_Clips_-_The_Spike_Effect/analysis/transcript.json",
+   "duration_s": 60.0,
+   "sentences": 17,
+   "words": 224,
+   "words_per_s": 3.73,
+   "words_per_sentence_median": 11,
+   "words_per_sentence_max": 36,
+   "first_sentence_words": 14,
+   "first_sentence_ends_rel": 0.062,
+   "last_sentence_words": 36,
+   "last_sentence_text": "People stop at yellow lights like they're red, and the guy who's texted behind the wheel for 10 years is driving with both hands at 10 and 2 and his seat pushed all the way back.",
+   "first_question_rel": 0.468,
+   "question_sentences": 1,
+   "connector_start_share": 0.41,
+   "markers": {
+    "You see": {
+     "count": 2,
+     "first_rel": 0.064
+    },
+    "But": {
+     "count": 2,
+     "first_rel": 0.511
+    },
+    "So": {
+     "count": 2,
+     "first_rel": 0.209
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.637
+    },
+    "And": {
+     "count": 7,
+     "first_rel": 0.064
+    },
+    "Now": {
+     "count": 1,
+     "first_rel": 0.613
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-34 Ricks_Clips_-_The_Strangest_Tree_of_World_War_I/analysis/transcript.json",
+   "duration_s": 66.7,
+   "sentences": 14,
+   "words": 243,
+   "words_per_s": 3.65,
+   "words_per_sentence_median": 14.5,
+   "words_per_sentence_max": 39,
+   "first_sentence_words": 16,
+   "first_sentence_ends_rel": 0.055,
+   "last_sentence_words": 38,
+   "last_sentence_text": "And inside, a soldier sits on a little seat at the top with a pair of binoculars, peeking out through tiny holes in the bark and watching them haul ladders and cannons to the front before every attack.",
+   "first_question_rel": null,
+   "question_sentences": 0,
+   "connector_start_share": 0.43,
+   "markers": {
+    "You see": {
+     "count": 2,
+     "first_rel": 0.056
+    },
+    "But": {
+     "count": 2,
+     "first_rel": 0.405
+    },
+    "So": {
+     "count": 3,
+     "first_rel": 0.184
+    },
+    "And": {
+     "count": 6,
+     "first_rel": 0.143
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-35 Ricks_Clips_-_How_Painkillers_Actually_Work/analysis/transcript.json",
+   "duration_s": 34.2,
+   "sentences": 9,
+   "words": 137,
+   "words_per_s": 4.0,
+   "words_per_sentence_median": 17,
+   "words_per_sentence_max": 23,
+   "first_sentence_words": 8,
+   "first_sentence_ends_rel": 0.06,
+   "last_sentence_words": 20,
+   "last_sentence_text": "Every other alarm was already silent, so the only one you notice go quiet is the one in your head.",
+   "first_question_rel": 0.0,
+   "question_sentences": 4,
+   "connector_start_share": 0.22,
+   "markers": {
+    "So": {
+     "count": 2,
+     "first_rel": 0.32
+    },
+    "And": {
+     "count": 3,
+     "first_rel": 0.061
+    },
+    "Now": {
+     "count": 1,
+     "first_rel": 0.699
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-35 Ricks_Clips_-_The_Ancient_Jar_That_Warned_an_Empire/analysis/transcript.json",
+   "duration_s": 64.9,
+   "sentences": 19,
+   "words": 235,
+   "words_per_s": 3.62,
+   "words_per_sentence_median": 12,
+   "words_per_sentence_max": 21,
+   "first_sentence_words": 19,
+   "first_sentence_ends_rel": 0.08,
+   "last_sentence_words": 15,
+   "last_sentence_text": "All eight meant the biggest earthquake the empire had ever seen was right underneath them.",
+   "first_question_rel": 0.645,
+   "question_sentences": 1,
+   "connector_start_share": 0.21,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.113
+    },
+    "But": {
+     "count": 2,
+     "first_rel": 0.207
+    },
+    "So": {
+     "count": 1,
+     "first_rel": 0.455
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.507
+    },
+    "And": {
+     "count": 2,
+     "first_rel": 0.207
+    },
+    "Now": {
+     "count": 1,
+     "first_rel": 0.343
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-35 Ricks_Clips_-_The_Job_Nobody_Wants_in_Japan/analysis/transcript.json",
+   "duration_s": 60.5,
+   "sentences": 17,
+   "words": 224,
+   "words_per_s": 3.7,
+   "words_per_sentence_median": 13,
+   "words_per_sentence_max": 21,
+   "first_sentence_words": 13,
+   "first_sentence_ends_rel": 0.072,
+   "last_sentence_words": 18,
+   "last_sentence_text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+   "first_question_rel": 0.287,
+   "question_sentences": 1,
+   "connector_start_share": 0.35,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.814
+    },
+    "But": {
+     "count": 2,
+     "first_rel": 0.0
+    },
+    "So": {
+     "count": 2,
+     "first_rel": 0.633
+    },
+    "Then": {
+     "count": 2,
+     "first_rel": 0.36
+    },
+    "And": {
+     "count": 3,
+     "first_rel": 0.287
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-26-35 Ricks_Clips_-_The_Pink_Prison_Cell_Experiment/analysis/transcript.json",
+   "duration_s": 65.2,
+   "sentences": 19,
+   "words": 237,
+   "words_per_s": 3.63,
+   "words_per_sentence_median": 11,
+   "words_per_sentence_max": 30,
+   "first_sentence_words": 11,
+   "first_sentence_ends_rel": 0.051,
+   "last_sentence_words": 11,
+   "last_sentence_text": "Leave someone in any longer, and it does the exact opposite.",
+   "first_question_rel": 0.553,
+   "question_sentences": 1,
+   "connector_start_share": 0.32,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.808
+    },
+    "But": {
+     "count": 3,
+     "first_rel": 0.436
+    },
+    "So": {
+     "count": 2,
+     "first_rel": 0.341
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.221
+    },
+    "And": {
+     "count": 5,
+     "first_rel": 0.0
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-53-15 Ricks_Clips_-_He_Could_Spot_Winning_Tickets_Just_by_Looking/analysis/transcript.json",
+   "duration_s": 62.9,
+   "sentences": 17,
+   "words": 231,
+   "words_per_s": 3.67,
+   "words_per_sentence_median": 11,
+   "words_per_sentence_max": 30,
+   "first_sentence_words": 6,
+   "first_sentence_ends_rel": 0.023,
+   "last_sentence_words": 13,
+   "last_sentence_text": "By the end of the week, the game is gone from every store.",
+   "first_question_rel": 0.271,
+   "question_sentences": 2,
+   "connector_start_share": 0.29,
+   "markers": {
+    "But": {
+     "count": 2,
+     "first_rel": 0.215
+    },
+    "So": {
+     "count": 3,
+     "first_rel": 0.354
+    },
+    "And": {
+     "count": 4,
+     "first_rel": 0.39
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-53-15 Ricks_Clips_-_How_Mine_Salting_Worked/analysis/transcript.json",
+   "duration_s": 61.1,
+   "sentences": 21,
+   "words": 231,
+   "words_per_s": 3.78,
+   "words_per_sentence_median": 10,
+   "words_per_sentence_max": 27,
+   "first_sentence_words": 15,
+   "first_sentence_ends_rel": 0.061,
+   "last_sentence_words": 25,
+   "last_sentence_text": "And when the dust clears, there's a vein of real gold as thick as your arm, 10 feet past where the last guy gave up.",
+   "first_question_rel": 0.109,
+   "question_sentences": 2,
+   "connector_start_share": 0.48,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.151
+    },
+    "But": {
+     "count": 3,
+     "first_rel": 0.381
+    },
+    "So": {
+     "count": 4,
+     "first_rel": 0.109
+    },
+    "And": {
+     "count": 7,
+     "first_rel": 0.228
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-53-15 Ricks_Clips_-_How_a_Mirror_Rigged_a_Horse_Race/analysis/transcript.json",
+   "duration_s": 64.0,
+   "sentences": 17,
+   "words": 244,
+   "words_per_s": 3.81,
+   "words_per_sentence_median": 13,
+   "words_per_sentence_max": 27,
+   "first_sentence_words": 12,
+   "first_sentence_ends_rel": 0.05,
+   "last_sentence_words": 22,
+   "last_sentence_text": "So, while the room is still laughing, the wire starts clicking, and by the time it spells out 9, nobody's laughing anymore.",
+   "first_question_rel": 0.17,
+   "question_sentences": 1,
+   "connector_start_share": 0.24,
+   "markers": {
+    "You see": {
+     "count": 1,
+     "first_rel": 0.709
+    },
+    "So": {
+     "count": 1,
+     "first_rel": 0.902
+    },
+    "Then": {
+     "count": 1,
+     "first_rel": 0.542
+    },
+    "And": {
+     "count": 6,
+     "first_rel": 0.34
+    }
+   }
+  },
+  {
+   "file": "archive/2026-12-13_09-53-15 Ricks_Clips_-_Levels_of_Pirate_Cannonballs/analysis/transcript.json",
+   "duration_s": 63.5,
+   "sentences": 11,
+   "words": 221,
+   "words_per_s": 3.48,
+   "words_per_sentence_median": 20,
+   "words_per_sentence_max": 40,
+   "first_sentence_words": 16,
+   "first_sentence_ends_rel": 0.062,
+   "last_sentence_words": 35,
+   "last_sentence_text": "So, America built the Rodman Gun, a cannon that fired a single ball weighing over a thousand pounds, made to punch a hole in an iron warship big enough to sink it in one shot.",
+   "first_question_rel": null,
+   "question_sentences": 0,
+   "connector_start_share": 0.18,
+   "markers": {
+    "But": {
+     "count": 1,
+     "first_rel": 0.285
+    },
+    "So": {
+     "count": 3,
+     "first_rel": 0.188
+    },
+    "And": {
+     "count": 2,
+     "first_rel": 0.475
+    }
+   }
+  }
+ ]
+}

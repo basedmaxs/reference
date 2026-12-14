@@ -1,0 +1,34 @@
+{
+ "_catatan": "Token gaya dalam bahasa Inggris karena kebanyakan generator gambar/video merespons bahasa Inggris paling stabil. Diturunkan dari pengamatan 20 video rujukan; buat karakter dan latar ORIGINAL, jangan meniru desain karakter tertentu dari rujukan.",
+ "character": "flat 2D cartoon character with a perfectly round pale cream head, thick dark outline, thin stick-like limbs, small simple body in a solid-colored outfit, minimal face with short dash eyes and thick dash eyebrows, tiny mouth",
+ "face_default": "deadpan half-lidded eyes",
+ "expressions": {
+  "deadpan": "deadpan half-lidded eyes, flat mouth",
+  "smug": "one eyebrow raised, small smirk",
+  "panic": "wide round eyes with tiny pupils, sweat drop, clenched teeth grid",
+  "delight": "closed arc eyes, wide grin",
+  "shout": "open mouth, eyebrows slanted down, red face",
+  "dread": "tiny pupils, wavy mouth, sweat drop"
+ },
+ "set": "stylized 3D diorama environment with simplified geometry, clean surfaces, saturated colors, soft global illumination, slightly miniature feel",
+ "light": "one dominant key light source (lamp, fire, sun or window), warm light against cool shadows, soft rim light on the character",
+ "camera": "vertical 9:16 frame, 1080x1920, camera never fully still, slow push-in or gentle drift",
+ "composition": "subject near the center, keep the lower third calm and uncluttered for captions, strong foreground depth cues",
+ "shot_size_mod": {
+  "close-up": "extreme close-up of the face, shallow depth of field, large head filling the frame",
+  "medium": "medium shot, character full body with set behind",
+  "wide": "wide establishing shot from above, tiny characters, clear layout of the set",
+  "insert": "insert shot of a single prop in sharp focus on a simple background",
+  "diagram": "clean cutaway or cross-section diagram, labelled with a few short words, flat colors"
+ },
+ "camera_move_mod": {
+  "push-in": "slow push-in",
+  "dolly": "slow dolly forward",
+  "drift": "gentle sideways drift",
+  "orbit": "slow orbit around the subject",
+  "static": "locked-off",
+  "pull-back": "slow pull-back reveal"
+ },
+ "negative": "photorealistic human, realistic skin, anime style, 3D rendered face, text artifacts, watermark, logo, extra limbs, blurry, gore",
+ "video_note": "Untuk generator video: minta gerak kamera lambat dan gerak karakter kecil; gambar dasar dibuat dulu lalu dianimasikan (image-to-video) agar karakter konsisten antarshot."
+}

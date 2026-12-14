@@ -1,0 +1,485 @@
+{
+ "_catatan": "Palet dominan per video rujukan (k-means 6 warna, 10 fps) dari analyze_video.py. Hex adalah warna rata-rata klaster, bukan warna tepat dari file sumber.",
+ "palettes": {
+  "apartemen-gelap-kartu": {
+   "mood": "ungu-cokelat gelap, kartu jingga-emas bercahaya",
+   "source": "He_Could_Spot_Winning_Tickets_Just_by_Looking",
+   "colors": [
+    "#211a2a",
+    "#e1d8cd",
+    "#78452d",
+    "#918b96",
+    "#2f4073",
+    "#d38939"
+   ],
+   "shares": [
+    0.308,
+    0.201,
+    0.152,
+    0.123,
+    0.114,
+    0.103
+   ],
+   "luma_mean": 0.418,
+   "saturation_mean": 0.448,
+   "warm_share": 0.614,
+   "cool_share": 0.342
+  },
+  "tambang-hangat": {
+   "mood": "terowongan kayu dan batu cokelat-oranye, satu lampu hangat",
+   "source": "How_Mine_Salting_Worked",
+   "colors": [
+    "#6a4225",
+    "#331f15",
+    "#a26c38",
+    "#c39d71",
+    "#6c7580",
+    "#ebdfcd"
+   ],
+   "shares": [
+    0.302,
+    0.235,
+    0.192,
+    0.163,
+    0.054,
+    0.054
+   ],
+   "luma_mean": 0.391,
+   "saturation_mean": 0.548,
+   "warm_share": 0.967,
+   "cool_share": 0.025
+  },
+  "dalam-tubuh": {
+   "mood": "interior tubuh merah-merah muda, dapur krem di luar",
+   "source": "How_Painkillers_Actually_Work",
+   "colors": [
+    "#934639",
+    "#d56a5b",
+    "#572424",
+    "#c8a29d",
+    "#6b6882",
+    "#e8ddd4"
+   ],
+   "shares": [
+    0.273,
+    0.225,
+    0.197,
+    0.115,
+    0.095,
+    0.095
+   ],
+   "luma_mean": 0.462,
+   "saturation_mean": 0.507,
+   "warm_share": 0.87,
+   "cool_share": 0.072
+  },
+  "kota-pacuan-hangat": {
+   "mood": "kota hangat, hijau cerah bukit dan trek, langit biru",
+   "source": "How_a_Mirror_Rigged_a_Horse_Race",
+   "colors": [
+    "#36262c",
+    "#645f59",
+    "#b55f2c",
+    "#ad9a86",
+    "#d8d8de",
+    "#66a4eb"
+   ],
+   "shares": [
+    0.249,
+    0.246,
+    0.14,
+    0.14,
+    0.137,
+    0.089
+   ],
+   "luma_mean": 0.455,
+   "saturation_mean": 0.445,
+   "warm_share": 0.57,
+   "cool_share": 0.309
+  },
+  "pulau-karang-siang": {
+   "mood": "laut biru jernih, kayu hangat, senja pada tahap api",
+   "source": "Levels_of_Pirate_Cannonballs",
+   "colors": [
+    "#c08e69",
+    "#8f543b",
+    "#452d35",
+    "#d8ccbd",
+    "#6fafdd",
+    "#2c6a85"
+   ],
+   "shares": [
+    0.224,
+    0.219,
+    0.189,
+    0.127,
+    0.123,
+    0.118
+   ],
+   "luma_mean": 0.482,
+   "saturation_mean": 0.487,
+   "warm_share": 0.592,
+   "cool_share": 0.316
+  },
+  "istana-emas": {
+   "mood": "emas dan merah istana, oranye fajar, biru malam bencana",
+   "source": "The_Ancient_Jar_That_Warned_an_Empire",
+   "colors": [
+    "#362c3d",
+    "#9d7a69",
+    "#6e4f45",
+    "#e3ab7f",
+    "#445aa5",
+    "#d5d3d2"
+   ],
+   "shares": [
+    0.232,
+    0.218,
+    0.214,
+    0.138,
+    0.121,
+    0.077
+   ],
+   "luma_mean": 0.438,
+   "saturation_mean": 0.411,
+   "warm_share": 0.641,
+   "cool_share": 0.304
+  },
+  "kantor-sejuk": {
+   "mood": "kantor hijau-biru terang yang tampak ramah",
+   "source": "The_Job_Nobody_Wants_in_Japan",
+   "colors": [
+    "#6c8d9e",
+    "#1d43b2",
+    "#bab1b5",
+    "#312a3e",
+    "#e9e7e7",
+    "#a88b47"
+   ],
+   "shares": [
+    0.272,
+    0.175,
+    0.165,
+    0.148,
+    0.129,
+    0.112
+   ],
+   "luma_mean": 0.512,
+   "saturation_mean": 0.439,
+   "warm_share": 0.226,
+   "cool_share": 0.605
+  },
+  "penjara-merah-muda": {
+   "mood": "abu-biru dingin berhadapan dengan merah muda jenuh",
+   "source": "The_Pink_Prison_Cell_Experiment",
+   "colors": [
+    "#617383",
+    "#98a8b1",
+    "#2e3c52",
+    "#e4dede",
+    "#d15185",
+    "#ea90b3"
+   ],
+   "shares": [
+    0.227,
+    0.205,
+    0.204,
+    0.122,
+    0.122,
+    0.12
+   ],
+   "luma_mean": 0.528,
+   "saturation_mean": 0.372,
+   "warm_share": 0.293,
+   "cool_share": 0.51
+  },
+  "penjara-biru-emas": {
+   "mood": "biru-putih dingin penjara, emas hangat brankas",
+   "source": "The_Prisoner_Who_Tunneled_Into_a_Bank",
+   "colors": [
+    "#574d56",
+    "#272740",
+    "#bab1a3",
+    "#808386",
+    "#dfded6",
+    "#b98142"
+   ],
+   "shares": [
+    0.253,
+    0.224,
+    0.178,
+    0.149,
+    0.127,
+    0.069
+   ],
+   "luma_mean": 0.464,
+   "saturation_mean": 0.329,
+   "warm_share": 0.457,
+   "cool_share": 0.47
+  },
+  "kota-teal-taksi": {
+   "mood": "teal dan kuning taksi sebagai identitas kota",
+   "source": "The_Spike_Effect",
+   "colors": [
+    "#28252f",
+    "#665b63",
+    "#9296a7",
+    "#dbd7d2",
+    "#24a187",
+    "#d7983e"
+   ],
+   "shares": [
+    0.311,
+    0.261,
+    0.203,
+    0.137,
+    0.049,
+    0.04
+   ],
+   "luma_mean": 0.433,
+   "saturation_mean": 0.324,
+   "warm_share": 0.346,
+   "cool_share": 0.55
+  },
+  "parit-lumpur": {
+   "mood": "cokelat-oranye siang, abu-biru malam, kayu hangat di bunker",
+   "source": "The_Strangest_Tree_of_World_War_I",
+   "colors": [
+    "#2f1f25",
+    "#79503a",
+    "#ece3da",
+    "#c09267",
+    "#9ba6c9",
+    "#576897"
+   ],
+   "shares": [
+    0.239,
+    0.21,
+    0.184,
+    0.133,
+    0.124,
+    0.11
+   ],
+   "luma_mean": 0.482,
+   "saturation_mean": 0.384,
+   "warm_share": 0.684,
+   "cool_share": 0.286
+  },
+  "kota-lingkaran-biru": {
+   "mood": "biru malam kota melingkar; hijau terang padang setelah pembalikan",
+   "source": "The_Town_Built_Around_a_Button",
+   "colors": [
+    "#7f8cb1",
+    "#32468e",
+    "#453842",
+    "#d8cab5",
+    "#cb8f52",
+    "#549d34"
+   ],
+   "shares": [
+    0.22,
+    0.194,
+    0.187,
+    0.148,
+    0.126,
+    0.125
+   ],
+   "luma_mean": 0.476,
+   "saturation_mean": 0.459,
+   "warm_share": 0.275,
+   "cool_share": 0.512
+  },
+  "kota-neon": {
+   "mood": "gang malam ungu-biru, aula jingga-merah, neon",
+   "source": "The_Window_That_Breaks_Japan_s_Gambling_Law",
+   "colors": [
+    "#1b1f3f",
+    "#55251a",
+    "#494977",
+    "#ba9a89",
+    "#9a613d",
+    "#e8d3bd"
+   ],
+   "shares": [
+    0.333,
+    0.169,
+    0.162,
+    0.121,
+    0.115,
+    0.1
+   ],
+   "luma_mean": 0.337,
+   "saturation_mean": 0.515,
+   "warm_share": 0.485,
+   "cool_share": 0.466
+  },
+  "desa-senja-salju": {
+   "mood": "senja ungu-oranye, malam biru bersalju, kilas balik hijau cerah",
+   "source": "What_the_Grave_Bell_Really_Meant",
+   "colors": [
+    "#291d3e",
+    "#ddbcbd",
+    "#7a4c2f",
+    "#3e4295",
+    "#6b7fdd",
+    "#b3855a"
+   ],
+   "shares": [
+    0.234,
+    0.181,
+    0.176,
+    0.146,
+    0.146,
+    0.117
+   ],
+   "luma_mean": 0.416,
+   "saturation_mean": 0.517,
+   "warm_share": 0.385,
+   "cool_share": 0.483
+  },
+  "antariksa": {
+   "mood": "hitam-biru tua dengan aksen oranye pada pesawat",
+   "source": "Why_Astronauts_Can_t_Flush_in_Space",
+   "colors": [
+    "#06061a",
+    "#282939",
+    "#4c5773",
+    "#949ba7",
+    "#e5e9ea",
+    "#c98337"
+   ],
+   "shares": [
+    0.367,
+    0.296,
+    0.153,
+    0.091,
+    0.064,
+    0.03
+   ],
+   "luma_mean": 0.244,
+   "saturation_mean": 0.526,
+   "warm_share": 0.184,
+   "cool_share": 0.793
+  },
+  "bank-gurun-krem": {
+   "mood": "krem dan jingga hangat, senja merah muda di adegan penjelasan",
+   "source": "Why_Humans_Can_t_Pick_Random_Numbers",
+   "colors": [
+    "#e3b78e",
+    "#c58c62",
+    "#82614a",
+    "#ddd9ca",
+    "#4b3931",
+    "#729aa7"
+   ],
+   "shares": [
+    0.271,
+    0.188,
+    0.178,
+    0.139,
+    0.117,
+    0.106
+   ],
+   "luma_mean": 0.597,
+   "saturation_mean": 0.38,
+   "warm_share": 0.85,
+   "cool_share": 0.106
+  },
+  "laut-badai": {
+   "mood": "laut biru jenuh, kapal merah-oranye, kontras dingin-hangat tinggi",
+   "source": "Why_Sailors_Carried_Storm_Oil",
+   "colors": [
+    "#385bd4",
+    "#2b1a22",
+    "#202f8e",
+    "#e1a04f",
+    "#904727",
+    "#d6dee4"
+   ],
+   "shares": [
+    0.256,
+    0.172,
+    0.169,
+    0.155,
+    0.13,
+    0.118
+   ],
+   "luma_mean": 0.406,
+   "saturation_mean": 0.648,
+   "warm_share": 0.407,
+   "cool_share": 0.578
+  },
+  "kemah-malam": {
+   "mood": "malam biru dengan api unggun oranye sebagai satu-satunya cahaya hangat",
+   "source": "Why_Samurai_Feared_The_Flying_Thunder",
+   "colors": [
+    "#2a2934",
+    "#43495c",
+    "#683b2b",
+    "#7e7d88",
+    "#b3703b",
+    "#e9dbc5"
+   ],
+   "shares": [
+    0.397,
+    0.238,
+    0.145,
+    0.111,
+    0.065,
+    0.045
+   ],
+   "luma_mean": 0.302,
+   "saturation_mean": 0.374,
+   "warm_share": 0.437,
+   "cool_share": 0.553
+  },
+  "gurun-siang": {
+   "mood": "jalan kota barat di siang terik, langit biru jenuh, pasir jingga",
+   "source": "Why_the_Second_Draw_Always_Wins",
+   "colors": [
+    "#2d2238",
+    "#c79a72",
+    "#595f88",
+    "#84483a",
+    "#e3d2c1",
+    "#3d99f4"
+   ],
+   "shares": [
+    0.277,
+    0.264,
+    0.144,
+    0.143,
+    0.086,
+    0.086
+   ],
+   "luma_mean": 0.436,
+   "saturation_mean": 0.48,
+   "warm_share": 0.594,
+   "cool_share": 0.356
+  },
+  "ruang-fokus-gelap": {
+   "mood": "ruang bundar gelap, satu bohlam gantung, pola lingkaran konsentris",
+   "source": "Your_Brain_s_Secret_Idea_Zone",
+   "colors": [
+    "#191210",
+    "#482f21",
+    "#95643f",
+    "#355576",
+    "#dfc1a2",
+    "#7e9eb6"
+   ],
+   "shares": [
+    0.399,
+    0.25,
+    0.139,
+    0.097,
+    0.065,
+    0.05
+   ],
+   "luma_mean": 0.255,
+   "saturation_mean": 0.498,
+   "warm_share": 0.739,
+   "cool_share": 0.258
+  }
+ }
+}
