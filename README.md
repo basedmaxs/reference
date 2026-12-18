@@ -1,18 +1,51 @@
-# Referensi video-to-code: 20 klip (Ricks Clips)
+# Referensi 20 video penjelasan (Ricks Clips): data untuk skill lain
 
-Dibuat dengan skill `run-video-to-code-skill` v1.3 (`-vd 10`, `-sd 10`), pada ukuran dan fps asli.
+Repositori ini **hanya** berisi hasil analisis dari 20 video rujukan (vertikal 1080x1920, 30 fps, 34-67 detik): ringkasan per video, transkrip narasi,
+keyframe berukuran asli, teks layar hasil OCR, dan metrik terukur. Tidak ada skill, proyek, atau video buatan di sini. File video asli tidak disertakan.
 
-## Isi folder
+## Untuk skill lain: cara memakai
 
-- `archive/<waktu> <nama video>/`: satu folder per video.
-  - `summary.md`: ringkasan lengkap (bahasa Indonesia): ringkasan, Key Moments, pertanyaan dan isu, waktu analisis, Detailed Walkthrough.
-  - `narration.md`: transkrip narasi bahasa Inggris dengan rentang waktu.
-  - `analysis/`: `keyframes/` (PNG 1080x1920), `analysis.json`, `analysis.md`, `transcript.json`, `ocr_captions.json` (teks layar hasil OCR), `contact_sheet.jpg` (35 frame contoh), `process.log`.
-- `corrections.md`: koreksi transkrip beserta buktinya.
-- `skill/cerita-teknik-terbalik/`: skill dan library gaya (22 berkas `.md`, 17 alat `.py`, data) yang diturunkan dari koleksi ini. Mulai dari `SKILL.md` dan `library/README.md`.
-- `tools/`: skrip yang dipakai (pengganti `whisper`, pemroses batch, pembuat ringkasan teknis, OCR dan verifikasi transkrip).
+1. Baca `index.json`: satu entri per video dengan jalur berkas, spesifikasi video, ringkasan metrik, dan label struktur (label ini interpretasi saya).
+2. Butuh angka gaya (kecepatan potongan, gerak kamera, warna, caption)? Baca `metrics/corpus_stats.json` (median, p10, p90, rentang) atau
+   `metrics/per_video.json`; hitungan lengkap per video ada di `metrics/analyze/<nama>.json`.
+3. Butuh isi cerita dan pola naskah? Baca `archive/<folder>/summary.md` (bahasa Indonesia) dan `narration.md` (transkrip Inggris dengan waktu).
+4. Butuh bukti visual? `archive/<folder>/analysis/keyframes/` (PNG ukuran asli) dan `contact_sheet.jpg` (35 frame contoh).
+5. Butuh palet? `metrics/palettes.json` (palet dominan per video; nama suasana adalah label saya).
 
-File video asli tidak disertakan di folder ini (Anda sudah memilikinya). Nama berkasnya tercantum di tiap `summary.md`.
+```python
+import json
+idx = json.load(open("index.json"))
+for e in idx["entries"]:
+    if e["structure_label"] == "aturan-aneh" and e["metrics"]["camera"]["moving_share"] > 0.7:
+        print(e["title"], e["files"]["summary"])
+```
+
+## Struktur
+
+| Jalur | Isi |
+|---|---|
+| `index.json` | indeks mesin (skema versi 1) |
+| `archive/<waktu> <nama>/` | `summary.md`, `narration.md`, dan `analysis/` (keyframes, `analysis.json`, `transcript.json`, `ocr_captions.json`, `contact_sheet.jpg`, `process.log`) |
+| `metrics/` | `corpus_stats.json`, `per_video.json`, `palettes.json`, `corpus_report.md`, `narration_stats.json`, `analyze/`, `captions/`, `captions_video/` |
+| `corrections.md` | koreksi transkrip beserta bukti teks layar |
+| `tools/` | skrip untuk mereproduksi isi repositori (lihat `tools/README.md`) |
+
+## Label keandalan (penting bagi pemakai otomatis)
+
+- **terukur**: angka dari alat (metrics/). Metode dan ambangnya ada di docstring skrip di `tools/analisis/`.
+- **diamati**: pembacaan manusia/model atas lembar kontak dan transkrip (`summary.md`, pola di bagian bawah). Bukan angka.
+- **label saya**: `structure_label`, nama suasana pada palet, dan pengelompokan pola adalah interpretasi saya.
+
+## Batasan
+
+- 20 video dari satu kreator dan satu gaya; bukan norma semua video penjelasan.
+- Transkrip dihasilkan ASR (Parakeet, Inggris). Dibandingkan dengan teks layar, ditemukan 4 koreksi atau penandaan (`corrections.md`); itu bukan jaminan bebas salah.
+- Waktu kata dari transkripsi adalah perkiraan, jadi jeda dan porsi ucapan tidak diukur.
+- Deskripsi visual di `summary.md` berasal dari 35 frame contoh per video, bukan seluruh keyframe. Hanya teks layar yang dibaca dari semua frame.
+- Audio (musik dan efek bunyi) tidak dianalisis; kenyaringan hanya diukur sekilas (sekitar -14 LUFS pada semua video).
+- Gerak kamera diukur dengan aliran optik pada frame 108 px, pita caption dikecualikan; ini cenderung meremehkan gerak (batas bawah). Gerak objek besar bisa terbaca sebagai gerak kamera.
+- Klaim sejarah, hukum, dan ilmiah di video tidak bersumber dan tidak diverifikasi; ringkasan menandainya.
+- Keyframe adalah gambar dari video milik pemilik repositori. Jika repositori ini publik, keyframe terlihat siapa saja.
 
 ## Ringkasan koleksi
 

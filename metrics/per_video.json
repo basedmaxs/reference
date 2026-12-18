@@ -1,0 +1,1082 @@
+{
+ "Why_Sailors_Carried_Storm_Oil": {
+  "editing": {
+   "hard_cuts": 0,
+   "cuts_per_min": 0.0,
+   "scene_changes_per_min": 21.4,
+   "soft_share_of_scene_changes": 1.0
+  },
+  "camera": {
+   "moving_share": 0.795,
+   "fast_moving_share": 0.55,
+   "static_share": 0.205,
+   "zoom_in_share": 0.312,
+   "median_speed_widths_per_s": 0.067,
+   "jitter": 0.112,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.406,
+   "contrast_mean": 0.208,
+   "vignette_center_over_edge": 1.283,
+   "dark_frames_share": 0.05
+  },
+  "color": {
+   "palette": [
+    "#385bd4",
+    "#2b1a22",
+    "#202f8e",
+    "#e1a04f",
+    "#904727",
+    "#d6dee4"
+   ],
+   "saturation_mean": 0.648,
+   "warm_share": 0.407,
+   "cool_share": 0.578
+  },
+  "captions": {
+   "events_per_s": 2.21,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.97,
+   "words_per_phrase_mean_ocr": 1.3,
+   "center_y_frac": 0.704,
+   "text_height_frac": 0.0424
+  },
+  "narration": {
+   "sentences": 22,
+   "words": 246,
+   "words_per_s": 3.81,
+   "words_per_sentence_median": 10.0,
+   "first_sentence_words": 21,
+   "last_sentence_words": 14,
+   "first_question_rel": 0.136,
+   "you_see_first_rel": 0.663
+  }
+ },
+ "Why_Samurai_Feared_The_Flying_Thunder": {
+  "editing": {
+   "hard_cuts": 1,
+   "cuts_per_min": 1.0,
+   "scene_changes_per_min": 14.2,
+   "soft_share_of_scene_changes": 0.93
+  },
+  "camera": {
+   "moving_share": 0.552,
+   "fast_moving_share": 0.241,
+   "static_share": 0.448,
+   "zoom_in_share": 0.121,
+   "median_speed_widths_per_s": 0.046,
+   "jitter": 0.057,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.302,
+   "contrast_mean": 0.155,
+   "vignette_center_over_edge": 1.352,
+   "dark_frames_share": 0.269
+  },
+  "color": {
+   "palette": [
+    "#2a2934",
+    "#43495c",
+    "#683b2b",
+    "#7e7d88",
+    "#b3703b",
+    "#e9dbc5"
+   ],
+   "saturation_mean": 0.374,
+   "warm_share": 0.437,
+   "cool_share": 0.553
+  },
+  "captions": {
+   "events_per_s": 2.37,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.29,
+   "center_y_frac": 0.705,
+   "text_height_frac": 0.0469
+  },
+  "narration": {
+   "sentences": 17,
+   "words": 211,
+   "words_per_s": 3.57,
+   "words_per_sentence_median": 12,
+   "first_sentence_words": 15,
+   "last_sentence_words": 19,
+   "first_question_rel": 0.148,
+   "you_see_first_rel": 0.066
+  }
+ },
+ "Why_the_Second_Draw_Always_Wins": {
+  "editing": {
+   "hard_cuts": 3,
+   "cuts_per_min": 3.2,
+   "scene_changes_per_min": 17.1,
+   "soft_share_of_scene_changes": 0.81
+  },
+  "camera": {
+   "moving_share": 0.659,
+   "fast_moving_share": 0.454,
+   "static_share": 0.341,
+   "zoom_in_share": 0.156,
+   "median_speed_widths_per_s": 0.061,
+   "jitter": 0.104,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.436,
+   "contrast_mean": 0.195,
+   "vignette_center_over_edge": 1.243,
+   "dark_frames_share": 0.098
+  },
+  "color": {
+   "palette": [
+    "#2d2238",
+    "#c79a72",
+    "#595f88",
+    "#84483a",
+    "#e3d2c1",
+    "#3d99f4"
+   ],
+   "saturation_mean": 0.48,
+   "warm_share": 0.594,
+   "cool_share": 0.356
+  },
+  "captions": {
+   "events_per_s": 2.44,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.41,
+   "center_y_frac": 0.704,
+   "text_height_frac": 0.0406
+  },
+  "narration": {
+   "sentences": 20,
+   "words": 202,
+   "words_per_s": 3.6,
+   "words_per_sentence_median": 10.5,
+   "first_sentence_words": 12,
+   "last_sentence_words": 16,
+   "first_question_rel": 0.352,
+   "you_see_first_rel": 0.65
+  }
+ },
+ "Your_Brain_s_Secret_Idea_Zone": {
+  "editing": {
+   "hard_cuts": 0,
+   "cuts_per_min": 0.0,
+   "scene_changes_per_min": 18.4,
+   "soft_share_of_scene_changes": 1.0
+  },
+  "camera": {
+   "moving_share": 0.574,
+   "fast_moving_share": 0.31,
+   "static_share": 0.426,
+   "zoom_in_share": 0.359,
+   "median_speed_widths_per_s": 0.039,
+   "jitter": 0.042,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.255,
+   "contrast_mean": 0.189,
+   "vignette_center_over_edge": 1.847,
+   "dark_frames_share": 0.634
+  },
+  "color": {
+   "palette": [
+    "#191210",
+    "#482f21",
+    "#95643f",
+    "#355576",
+    "#dfc1a2",
+    "#7e9eb6"
+   ],
+   "saturation_mean": 0.498,
+   "warm_share": 0.739,
+   "cool_share": 0.258
+  },
+  "captions": {
+   "events_per_s": 2.4,
+   "on_screen_median_s": 0.37,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.76,
+   "center_y_frac": 0.703,
+   "text_height_frac": 0.0349
+  },
+  "narration": {
+   "sentences": 9,
+   "words": 145,
+   "words_per_s": 3.72,
+   "words_per_sentence_median": 14,
+   "first_sentence_words": 14,
+   "last_sentence_words": 32,
+   "first_question_rel": null,
+   "you_see_first_rel": 0.1
+  }
+ },
+ "The_Town_Built_Around_a_Button": {
+  "editing": {
+   "hard_cuts": 0,
+   "cuts_per_min": 0.0,
+   "scene_changes_per_min": 22.0,
+   "soft_share_of_scene_changes": 1.0
+  },
+  "camera": {
+   "moving_share": 0.687,
+   "fast_moving_share": 0.419,
+   "static_share": 0.313,
+   "zoom_in_share": 0.211,
+   "median_speed_widths_per_s": 0.068,
+   "jitter": 0.062,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.476,
+   "contrast_mean": 0.168,
+   "vignette_center_over_edge": 1.07,
+   "dark_frames_share": 0.0
+  },
+  "color": {
+   "palette": [
+    "#7f8cb1",
+    "#32468e",
+    "#453842",
+    "#d8cab5",
+    "#cb8f52",
+    "#549d34"
+   ],
+   "saturation_mean": 0.459,
+   "warm_share": 0.275,
+   "cool_share": 0.512
+  },
+  "captions": {
+   "events_per_s": 2.29,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.4,
+   "center_y_frac": 0.704,
+   "text_height_frac": 0.0396
+  },
+  "narration": {
+   "sentences": 18,
+   "words": 245,
+   "words_per_s": 3.75,
+   "words_per_sentence_median": 13.0,
+   "first_sentence_words": 14,
+   "last_sentence_words": 6,
+   "first_question_rel": null,
+   "you_see_first_rel": null
+  }
+ },
+ "The_Window_That_Breaks_Japan_s_Gambling_Law": {
+  "editing": {
+   "hard_cuts": 0,
+   "cuts_per_min": 0.0,
+   "scene_changes_per_min": 14.6,
+   "soft_share_of_scene_changes": 1.0
+  },
+  "camera": {
+   "moving_share": 0.708,
+   "fast_moving_share": 0.367,
+   "static_share": 0.292,
+   "zoom_in_share": 0.537,
+   "median_speed_widths_per_s": 0.033,
+   "jitter": 0.024,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.337,
+   "contrast_mean": 0.205,
+   "vignette_center_over_edge": 1.652,
+   "dark_frames_share": 0.324
+  },
+  "color": {
+   "palette": [
+    "#1b1f3f",
+    "#55251a",
+    "#494977",
+    "#ba9a89",
+    "#9a613d",
+    "#e8d3bd"
+   ],
+   "saturation_mean": 0.515,
+   "warm_share": 0.485,
+   "cool_share": 0.466
+  },
+  "captions": {
+   "events_per_s": 2.42,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.81,
+   "center_y_frac": 0.695,
+   "text_height_frac": 0.0109
+  },
+  "narration": {
+   "sentences": 12,
+   "words": 161,
+   "words_per_s": 3.57,
+   "words_per_sentence_median": 13.5,
+   "first_sentence_words": 14,
+   "last_sentence_words": 15,
+   "first_question_rel": null,
+   "you_see_first_rel": 0.673
+  }
+ },
+ "What_the_Grave_Bell_Really_Meant": {
+  "editing": {
+   "hard_cuts": 0,
+   "cuts_per_min": 0.0,
+   "scene_changes_per_min": 18.1,
+   "soft_share_of_scene_changes": 1.0
+  },
+  "camera": {
+   "moving_share": 0.719,
+   "fast_moving_share": 0.463,
+   "static_share": 0.281,
+   "zoom_in_share": 0.323,
+   "median_speed_widths_per_s": 0.055,
+   "jitter": 0.076,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.416,
+   "contrast_mean": 0.186,
+   "vignette_center_over_edge": 1.257,
+   "dark_frames_share": 0.116
+  },
+  "color": {
+   "palette": [
+    "#291d3e",
+    "#ddbcbd",
+    "#7a4c2f",
+    "#3e4295",
+    "#6b7fdd",
+    "#b3855a"
+   ],
+   "saturation_mean": 0.517,
+   "warm_share": 0.385,
+   "cool_share": 0.483
+  },
+  "captions": {
+   "events_per_s": 2.45,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.99,
+   "words_per_phrase_mean_ocr": 1.58,
+   "center_y_frac": 0.704,
+   "text_height_frac": 0.0396
+  },
+  "narration": {
+   "sentences": 18,
+   "words": 220,
+   "words_per_s": 3.69,
+   "words_per_sentence_median": 12.0,
+   "first_sentence_words": 12,
+   "last_sentence_words": 21,
+   "first_question_rel": 0.603,
+   "you_see_first_rel": 0.054
+  }
+ },
+ "Why_Astronauts_Can_t_Flush_in_Space": {
+  "editing": {
+   "hard_cuts": 7,
+   "cuts_per_min": 6.9,
+   "scene_changes_per_min": 18.6,
+   "soft_share_of_scene_changes": 0.74
+  },
+  "camera": {
+   "moving_share": 0.687,
+   "fast_moving_share": 0.391,
+   "static_share": 0.313,
+   "zoom_in_share": 0.238,
+   "median_speed_widths_per_s": 0.043,
+   "jitter": 0.09,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.244,
+   "contrast_mean": 0.226,
+   "vignette_center_over_edge": 1.625,
+   "dark_frames_share": 0.546
+  },
+  "color": {
+   "palette": [
+    "#06061a",
+    "#282939",
+    "#4c5773",
+    "#949ba7",
+    "#e5e9ea",
+    "#c98337"
+   ],
+   "saturation_mean": 0.526,
+   "warm_share": 0.184,
+   "cool_share": 0.793
+  },
+  "captions": {
+   "events_per_s": 2.06,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.99,
+   "words_per_phrase_mean_ocr": 1.71,
+   "center_y_frac": 0.704,
+   "text_height_frac": 0.038
+  },
+  "narration": {
+   "sentences": 19,
+   "words": 204,
+   "words_per_s": 3.34,
+   "words_per_sentence_median": 11,
+   "first_sentence_words": 15,
+   "last_sentence_words": 20,
+   "first_question_rel": 0.207,
+   "you_see_first_rel": 0.064
+  }
+ },
+ "Why_Humans_Can_t_Pick_Random_Numbers": {
+  "editing": {
+   "hard_cuts": 0,
+   "cuts_per_min": 0.0,
+   "scene_changes_per_min": 12.7,
+   "soft_share_of_scene_changes": 1.0
+  },
+  "camera": {
+   "moving_share": 0.711,
+   "fast_moving_share": 0.381,
+   "static_share": 0.289,
+   "zoom_in_share": 0.289,
+   "median_speed_widths_per_s": 0.059,
+   "jitter": 0.065,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.597,
+   "contrast_mean": 0.182,
+   "vignette_center_over_edge": 1.069,
+   "dark_frames_share": 0.0
+  },
+  "color": {
+   "palette": [
+    "#e3b78e",
+    "#c58c62",
+    "#82614a",
+    "#ddd9ca",
+    "#4b3931",
+    "#729aa7"
+   ],
+   "saturation_mean": 0.38,
+   "warm_share": 0.85,
+   "cool_share": 0.106
+  },
+  "captions": {
+   "events_per_s": 2.44,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.99,
+   "words_per_phrase_mean_ocr": 2.15,
+   "center_y_frac": 0.705,
+   "text_height_frac": 0.0372
+  },
+  "narration": {
+   "sentences": 13,
+   "words": 165,
+   "words_per_s": 3.5,
+   "words_per_sentence_median": 15,
+   "first_sentence_words": 16,
+   "last_sentence_words": 17,
+   "first_question_rel": 0.212,
+   "you_see_first_rel": null
+  }
+ },
+ "The_Prisoner_Who_Tunneled_Into_a_Bank": {
+  "editing": {
+   "hard_cuts": 1,
+   "cuts_per_min": 1.1,
+   "scene_changes_per_min": 21.7,
+   "soft_share_of_scene_changes": 0.95
+  },
+  "camera": {
+   "moving_share": 0.731,
+   "fast_moving_share": 0.515,
+   "static_share": 0.269,
+   "zoom_in_share": 0.174,
+   "median_speed_widths_per_s": 0.104,
+   "jitter": 0.07,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.464,
+   "contrast_mean": 0.205,
+   "vignette_center_over_edge": 1.173,
+   "dark_frames_share": 0.014
+  },
+  "color": {
+   "palette": [
+    "#574d56",
+    "#272740",
+    "#bab1a3",
+    "#808386",
+    "#dfded6",
+    "#b98142"
+   ],
+   "saturation_mean": 0.329,
+   "warm_share": 0.457,
+   "cool_share": 0.47
+  },
+  "captions": {
+   "events_per_s": 2.2,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.39,
+   "center_y_frac": 0.704,
+   "text_height_frac": 0.0391
+  },
+  "narration": {
+   "sentences": 14,
+   "words": 216,
+   "words_per_s": 3.91,
+   "words_per_sentence_median": 14.5,
+   "first_sentence_words": 15,
+   "last_sentence_words": 14,
+   "first_question_rel": 0.13,
+   "you_see_first_rel": 0.751
+  }
+ },
+ "The_Spike_Effect": {
+  "editing": {
+   "hard_cuts": 6,
+   "cuts_per_min": 6.0,
+   "scene_changes_per_min": 28.9,
+   "soft_share_of_scene_changes": 0.79
+  },
+  "camera": {
+   "moving_share": 0.75,
+   "fast_moving_share": 0.489,
+   "static_share": 0.25,
+   "zoom_in_share": 0.249,
+   "median_speed_widths_per_s": 0.07,
+   "jitter": 0.121,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.433,
+   "contrast_mean": 0.214,
+   "vignette_center_over_edge": 1.173,
+   "dark_frames_share": 0.065
+  },
+  "color": {
+   "palette": [
+    "#28252f",
+    "#665b63",
+    "#9296a7",
+    "#dbd7d2",
+    "#24a187",
+    "#d7983e"
+   ],
+   "saturation_mean": 0.324,
+   "warm_share": 0.346,
+   "cool_share": 0.55
+  },
+  "captions": {
+   "events_per_s": 2.44,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.99,
+   "words_per_phrase_mean_ocr": 1.83,
+   "center_y_frac": 0.704,
+   "text_height_frac": 0.0393
+  },
+  "narration": {
+   "sentences": 17,
+   "words": 224,
+   "words_per_s": 3.73,
+   "words_per_sentence_median": 11,
+   "first_sentence_words": 14,
+   "last_sentence_words": 36,
+   "first_question_rel": 0.468,
+   "you_see_first_rel": 0.064
+  }
+ },
+ "The_Strangest_Tree_of_World_War_I": {
+  "editing": {
+   "hard_cuts": 3,
+   "cuts_per_min": 2.7,
+   "scene_changes_per_min": 19.8,
+   "soft_share_of_scene_changes": 0.91
+  },
+  "camera": {
+   "moving_share": 0.685,
+   "fast_moving_share": 0.462,
+   "static_share": 0.315,
+   "zoom_in_share": 0.264,
+   "median_speed_widths_per_s": 0.061,
+   "jitter": 0.129,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.482,
+   "contrast_mean": 0.246,
+   "vignette_center_over_edge": 1.114,
+   "dark_frames_share": 0.016
+  },
+  "color": {
+   "palette": [
+    "#2f1f25",
+    "#79503a",
+    "#ece3da",
+    "#c09267",
+    "#9ba6c9",
+    "#576897"
+   ],
+   "saturation_mean": 0.384,
+   "warm_share": 0.684,
+   "cool_share": 0.286
+  },
+  "captions": {
+   "events_per_s": 2.29,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.99,
+   "words_per_phrase_mean_ocr": 1.31,
+   "center_y_frac": 0.705,
+   "text_height_frac": 0.0396
+  },
+  "narration": {
+   "sentences": 14,
+   "words": 243,
+   "words_per_s": 3.65,
+   "words_per_sentence_median": 14.5,
+   "first_sentence_words": 16,
+   "last_sentence_words": 38,
+   "first_question_rel": null,
+   "you_see_first_rel": 0.056
+  }
+ },
+ "How_Painkillers_Actually_Work": {
+  "editing": {
+   "hard_cuts": 1,
+   "cuts_per_min": 1.7,
+   "scene_changes_per_min": 26.1,
+   "soft_share_of_scene_changes": 1.0
+  },
+  "camera": {
+   "moving_share": 0.927,
+   "fast_moving_share": 0.602,
+   "static_share": 0.073,
+   "zoom_in_share": 0.482,
+   "median_speed_widths_per_s": 0.09,
+   "jitter": 0.129,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.462,
+   "contrast_mean": 0.184,
+   "vignette_center_over_edge": 1.27,
+   "dark_frames_share": 0.0
+  },
+  "color": {
+   "palette": [
+    "#934639",
+    "#d56a5b",
+    "#572424",
+    "#c8a29d",
+    "#6b6882",
+    "#e8ddd4"
+   ],
+   "saturation_mean": 0.507,
+   "warm_share": 0.87,
+   "cool_share": 0.072
+  },
+  "captions": {
+   "events_per_s": 2.61,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.43,
+   "center_y_frac": 0.705,
+   "text_height_frac": 0.0406
+  },
+  "narration": {
+   "sentences": 9,
+   "words": 137,
+   "words_per_s": 4.0,
+   "words_per_sentence_median": 17,
+   "first_sentence_words": 8,
+   "last_sentence_words": 20,
+   "first_question_rel": 0.0,
+   "you_see_first_rel": null
+  }
+ },
+ "The_Ancient_Jar_That_Warned_an_Empire": {
+  "editing": {
+   "hard_cuts": 3,
+   "cuts_per_min": 2.8,
+   "scene_changes_per_min": 24.0,
+   "soft_share_of_scene_changes": 0.92
+  },
+  "camera": {
+   "moving_share": 0.734,
+   "fast_moving_share": 0.503,
+   "static_share": 0.266,
+   "zoom_in_share": 0.258,
+   "median_speed_widths_per_s": 0.045,
+   "jitter": 0.08,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.438,
+   "contrast_mean": 0.171,
+   "vignette_center_over_edge": 1.199,
+   "dark_frames_share": 0.005
+  },
+  "color": {
+   "palette": [
+    "#362c3d",
+    "#9d7a69",
+    "#6e4f45",
+    "#e3ab7f",
+    "#445aa5",
+    "#d5d3d2"
+   ],
+   "saturation_mean": 0.411,
+   "warm_share": 0.641,
+   "cool_share": 0.304
+  },
+  "captions": {
+   "events_per_s": 2.42,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.99,
+   "words_per_phrase_mean_ocr": 1.4,
+   "center_y_frac": 0.705,
+   "text_height_frac": 0.0432
+  },
+  "narration": {
+   "sentences": 19,
+   "words": 235,
+   "words_per_s": 3.62,
+   "words_per_sentence_median": 12,
+   "first_sentence_words": 19,
+   "last_sentence_words": 15,
+   "first_question_rel": 0.645,
+   "you_see_first_rel": 0.113
+  }
+ },
+ "The_Job_Nobody_Wants_in_Japan": {
+  "editing": {
+   "hard_cuts": 0,
+   "cuts_per_min": 0.0,
+   "scene_changes_per_min": 25.8,
+   "soft_share_of_scene_changes": 1.0
+  },
+  "camera": {
+   "moving_share": 0.854,
+   "fast_moving_share": 0.627,
+   "static_share": 0.146,
+   "zoom_in_share": 0.478,
+   "median_speed_widths_per_s": 0.07,
+   "jitter": 0.083,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.512,
+   "contrast_mean": 0.199,
+   "vignette_center_over_edge": 1.133,
+   "dark_frames_share": 0.0
+  },
+  "color": {
+   "palette": [
+    "#6c8d9e",
+    "#1d43b2",
+    "#bab1b5",
+    "#312a3e",
+    "#e9e7e7",
+    "#a88b47"
+   ],
+   "saturation_mean": 0.439,
+   "warm_share": 0.226,
+   "cool_share": 0.605
+  },
+  "captions": {
+   "events_per_s": 2.11,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.55,
+   "center_y_frac": 0.705,
+   "text_height_frac": 0.0414
+  },
+  "narration": {
+   "sentences": 17,
+   "words": 224,
+   "words_per_s": 3.7,
+   "words_per_sentence_median": 13,
+   "first_sentence_words": 13,
+   "last_sentence_words": 18,
+   "first_question_rel": 0.287,
+   "you_see_first_rel": 0.814
+  }
+ },
+ "The_Pink_Prison_Cell_Experiment": {
+  "editing": {
+   "hard_cuts": 4,
+   "cuts_per_min": 3.7,
+   "scene_changes_per_min": 22.1,
+   "soft_share_of_scene_changes": 0.96
+  },
+  "camera": {
+   "moving_share": 0.536,
+   "fast_moving_share": 0.289,
+   "static_share": 0.464,
+   "zoom_in_share": 0.238,
+   "median_speed_widths_per_s": 0.027,
+   "jitter": 0.08,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.528,
+   "contrast_mean": 0.187,
+   "vignette_center_over_edge": 1.128,
+   "dark_frames_share": 0.003
+  },
+  "color": {
+   "palette": [
+    "#617383",
+    "#98a8b1",
+    "#2e3c52",
+    "#e4dede",
+    "#d15185",
+    "#ea90b3"
+   ],
+   "saturation_mean": 0.372,
+   "warm_share": 0.293,
+   "cool_share": 0.51
+  },
+  "captions": {
+   "events_per_s": 2.28,
+   "on_screen_median_s": 0.4,
+   "present_share": 1.0,
+   "words_per_phrase_mean_ocr": 1.53,
+   "center_y_frac": 0.706,
+   "text_height_frac": 0.0464
+  },
+  "narration": {
+   "sentences": 19,
+   "words": 237,
+   "words_per_s": 3.63,
+   "words_per_sentence_median": 11,
+   "first_sentence_words": 11,
+   "last_sentence_words": 11,
+   "first_question_rel": 0.553,
+   "you_see_first_rel": 0.808
+  }
+ },
+ "He_Could_Spot_Winning_Tickets_Just_by_Looking": {
+  "editing": {
+   "hard_cuts": 3,
+   "cuts_per_min": 2.8,
+   "scene_changes_per_min": 21.8,
+   "soft_share_of_scene_changes": 0.91
+  },
+  "camera": {
+   "moving_share": 0.485,
+   "fast_moving_share": 0.32,
+   "static_share": 0.515,
+   "zoom_in_share": 0.218,
+   "median_speed_widths_per_s": 0.027,
+   "jitter": 0.077,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.418,
+   "contrast_mean": 0.232,
+   "vignette_center_over_edge": 1.271,
+   "dark_frames_share": 0.194
+  },
+  "color": {
+   "palette": [
+    "#211a2a",
+    "#e1d8cd",
+    "#78452d",
+    "#918b96",
+    "#2f4073",
+    "#d38939"
+   ],
+   "saturation_mean": 0.448,
+   "warm_share": 0.614,
+   "cool_share": 0.342
+  },
+  "captions": {
+   "events_per_s": 2.31,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.99,
+   "words_per_phrase_mean_ocr": 2.47,
+   "center_y_frac": 0.707,
+   "text_height_frac": 0.0115
+  },
+  "narration": {
+   "sentences": 17,
+   "words": 231,
+   "words_per_s": 3.67,
+   "words_per_sentence_median": 11,
+   "first_sentence_words": 6,
+   "last_sentence_words": 13,
+   "first_question_rel": 0.271,
+   "you_see_first_rel": null
+  }
+ },
+ "How_Mine_Salting_Worked": {
+  "editing": {
+   "hard_cuts": 9,
+   "cuts_per_min": 8.8,
+   "scene_changes_per_min": 24.5,
+   "soft_share_of_scene_changes": 0.8
+  },
+  "camera": {
+   "moving_share": 0.692,
+   "fast_moving_share": 0.506,
+   "static_share": 0.308,
+   "zoom_in_share": 0.28,
+   "median_speed_widths_per_s": 0.061,
+   "jitter": 0.113,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.391,
+   "contrast_mean": 0.188,
+   "vignette_center_over_edge": 1.224,
+   "dark_frames_share": 0.088
+  },
+  "color": {
+   "palette": [
+    "#6a4225",
+    "#331f15",
+    "#a26c38",
+    "#c39d71",
+    "#6c7580",
+    "#ebdfcd"
+   ],
+   "saturation_mean": 0.548,
+   "warm_share": 0.967,
+   "cool_share": 0.025
+  },
+  "captions": {
+   "events_per_s": 2.39,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.48,
+   "center_y_frac": 0.703,
+   "text_height_frac": 0.0398
+  },
+  "narration": {
+   "sentences": 21,
+   "words": 231,
+   "words_per_s": 3.78,
+   "words_per_sentence_median": 10,
+   "first_sentence_words": 15,
+   "last_sentence_words": 25,
+   "first_question_rel": 0.109,
+   "you_see_first_rel": 0.151
+  }
+ },
+ "How_a_Mirror_Rigged_a_Horse_Race": {
+  "editing": {
+   "hard_cuts": 3,
+   "cuts_per_min": 2.8,
+   "scene_changes_per_min": 23.4,
+   "soft_share_of_scene_changes": 0.96
+  },
+  "camera": {
+   "moving_share": 0.732,
+   "fast_moving_share": 0.465,
+   "static_share": 0.268,
+   "zoom_in_share": 0.295,
+   "median_speed_widths_per_s": 0.069,
+   "jitter": 0.105,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.455,
+   "contrast_mean": 0.199,
+   "vignette_center_over_edge": 1.195,
+   "dark_frames_share": 0.023
+  },
+  "color": {
+   "palette": [
+    "#36262c",
+    "#645f59",
+    "#b55f2c",
+    "#ad9a86",
+    "#d8d8de",
+    "#66a4eb"
+   ],
+   "saturation_mean": 0.445,
+   "warm_share": 0.57,
+   "cool_share": 0.309
+  },
+  "captions": {
+   "events_per_s": 2.51,
+   "on_screen_median_s": 0.33,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.67,
+   "center_y_frac": 0.704,
+   "text_height_frac": 0.0393
+  },
+  "narration": {
+   "sentences": 17,
+   "words": 244,
+   "words_per_s": 3.81,
+   "words_per_sentence_median": 13,
+   "first_sentence_words": 12,
+   "last_sentence_words": 22,
+   "first_question_rel": 0.17,
+   "you_see_first_rel": 0.709
+  }
+ },
+ "Levels_of_Pirate_Cannonballs": {
+  "editing": {
+   "hard_cuts": 3,
+   "cuts_per_min": 2.8,
+   "scene_changes_per_min": 23.6,
+   "soft_share_of_scene_changes": 0.96
+  },
+  "camera": {
+   "moving_share": 0.746,
+   "fast_moving_share": 0.504,
+   "static_share": 0.254,
+   "zoom_in_share": 0.141,
+   "median_speed_widths_per_s": 0.097,
+   "jitter": 0.13,
+   "method": "flow, pita caption 58-82% dikecualikan"
+  },
+  "light": {
+   "luma_mean": 0.482,
+   "contrast_mean": 0.17,
+   "vignette_center_over_edge": 1.105,
+   "dark_frames_share": 0.024
+  },
+  "color": {
+   "palette": [
+    "#c08e69",
+    "#8f543b",
+    "#452d35",
+    "#d8ccbd",
+    "#6fafdd",
+    "#2c6a85"
+   ],
+   "saturation_mean": 0.487,
+   "warm_share": 0.592,
+   "cool_share": 0.316
+  },
+  "captions": {
+   "events_per_s": 2.39,
+   "on_screen_median_s": 0.4,
+   "present_share": 0.98,
+   "words_per_phrase_mean_ocr": 1.5,
+   "center_y_frac": 0.706,
+   "text_height_frac": 0.0453
+  },
+  "narration": {
+   "sentences": 11,
+   "words": 221,
+   "words_per_s": 3.48,
+   "words_per_sentence_median": 20,
+   "first_sentence_words": 16,
+   "last_sentence_words": 35,
+   "first_question_rel": null,
+   "you_see_first_rel": null
+  }
+ }
+}

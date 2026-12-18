@@ -1,0 +1,24 @@
+{
+ "timing": {
+  "frames": 113,
+  "frame_step_s": 0.53,
+  "phrases": 104,
+  "phrases_per_s": 1.72,
+  "words_per_phrase_median": 1.0,
+  "words_per_phrase_mean": 1.48,
+  "share_1_word": 0.68,
+  "share_2_words": 0.2,
+  "share_3plus_words": 0.12,
+  "phrase_on_screen_median_s": 0.53,
+  "coverage_of_duration": 0.94
+ },
+ "video_timing": {
+  "fps_used": 15,
+  "caption_events": 146,
+  "events_per_s": 2.39,
+  "on_screen_median_s": 0.33,
+  "on_screen_p10_s": 0.2,
+  "on_screen_p90_s": 0.6,
+  "present_share": 0.98
+ }
+}

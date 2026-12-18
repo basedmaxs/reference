@@ -1,0 +1,22 @@
+{
+ "timing": {
+  "frames": 103,
+  "frame_step_s": 0.53,
+  "phrases": 96,
+  "phrases_per_s": 1.76,
+  "words_per_phrase_median": 1.0,
+  "words_per_phrase_mean": 1.39,
+  "share_1_word": 0.66,
+  "share_2_words": 0.3,
+  "share_3plus_words": 0.04,
+  "phrase_on_screen_median_s": 0.53,
+  "coverage_of_duration": 0.96
+ },
+ "geometry": {
+  "samples": 10,
+  "center_y_frac_median": 0.704,
+  "center_x_frac_median": 0.5,
+  "text_height_frac_median": 0.0391,
+  "text_width_frac_median": 0.206
+ }
+}
